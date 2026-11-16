@@ -6,9 +6,9 @@
   "url": "https://github.com/chakra-ui/chakra-ui",
   "description": "Chakra UI is a component system for building SaaS products with speed ⚡️",
   "homepage": "https://chakra-ui.com",
-  "stars": 40722,
-  "forks": 3647,
-  "openIssues": 10,
+  "stars": 40727,
+  "forks": 3650,
+  "openIssues": 14,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -30,7 +30,7 @@
     "wai-aria"
   ],
   "createdAt": "2019-08-17T14:27:54Z",
-  "pushedAt": "2026-11-11T13:59:17Z",
+  "pushedAt": "2026-11-16T12:10:22Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/54212428?v=4",
   "readme": "Chakra UI is a component system for building products with speed. Accessible React components for building high-quality web apps and design systems. Works with Next.js RSC It's the https://chakra-ui.com website for the latest version of Chakra UI. Latest: https://chakra-ui.com v2: https://v2.chakra-ui.com v1: https://v1.chakra-ui.com v0: https://v0.chakra-ui.com",
@@ -55,5 +55,5 @@
     "uikit"
   ],
   "addedAt": "2026-11-11T17:41:33.476Z",
-  "updatedAt": "2026-11-11T17:41:33.476Z"
+  "updatedAt": "2026-11-16T12:50:59.253Z"
 }

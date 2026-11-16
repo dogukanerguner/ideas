@@ -6,9 +6,9 @@
   "url": "https://github.com/kurbaitaev/ghost-editor",
   "description": "Raw talking-head take in, finished reel out. Open-source AI video editor for Claude Code.",
   "homepage": "https://x.com/kurbaitaev",
-  "stars": 420,
-  "forks": 80,
-  "openIssues": 4,
+  "stars": 570,
+  "forks": 118,
+  "openIssues": 5,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -60,5 +60,5 @@
     "short-form-video"
   ],
   "addedAt": "2026-11-11T19:12:36.169Z",
-  "updatedAt": "2026-11-11T19:12:36.169Z"
+  "updatedAt": "2026-11-16T12:51:08.255Z"
 }

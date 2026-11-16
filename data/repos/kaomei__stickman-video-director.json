@@ -6,9 +6,9 @@
   "url": "https://github.com/kaomei/stickman-video-director",
   "description": "Turn any script into viral, multi-style animated stickman videos for Faceless YouTube Channels. Automate visuals, voiceover, captions & SFX. 100% Free & Open-Source.",
   "homepage": null,
-  "stars": 5646,
-  "forks": 920,
-  "openIssues": 4,
+  "stars": 6546,
+  "forks": 1135,
+  "openIssues": 9,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -33,10 +33,10 @@
     "youtube-automation"
   ],
   "createdAt": "2026-08-03T07:44:33Z",
-  "pushedAt": "2026-11-11T07:56:07Z",
+  "pushedAt": "2026-11-16T11:01:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/307886151?v=4",
-  "readme": "Turn any script into viral, multi-style animated stickman videos for Faceless YouTube Channels. Start with a topic, an article, or a script. Automatically orchestrate visuals, voiceovers, captions, and sound effects into a production-ready stickman video. ⚡ 100% Free & Open-Source. No camera, no $50/mo subscriptions, and ready in minutes, not days.",
+  "readme": "Turn raw scripts into high-retention animated explainers in minutes — across 13 battle-tested styles, complete with voiceovers, dynamic camera moves, and sound design. One stickman director, two ways to create your visuals: A uses video models to generate continuous shots; B uses code to animate layered assets. With the right tools, an Agent can take either approach through to a finished video, following the selected style’s specifications.",
   "category": "genmedia",
   "categories": [
     "genmedia"
@@ -58,5 +58,5 @@
     "storyboarding"
   ],
   "addedAt": "2026-11-12T07:09:07.561Z",
-  "updatedAt": "2026-11-12T07:09:07.561Z"
+  "updatedAt": "2026-11-16T12:51:07.756Z"
 }

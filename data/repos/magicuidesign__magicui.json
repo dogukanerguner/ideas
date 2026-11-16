@@ -6,9 +6,9 @@
   "url": "https://github.com/magicuidesign/magicui",
   "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
   "homepage": "https://magicui.design",
-  "stars": 23207,
-  "forks": 1243,
-  "openIssues": 14,
+  "stars": 23306,
+  "forks": 1259,
+  "openIssues": 7,
   "language": "MDX",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "typescript"
   ],
   "createdAt": "2023-06-26T19:17:10Z",
-  "pushedAt": "2026-11-09T15:21:22Z",
+  "pushedAt": "2026-11-13T14:33:41Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/166878038?v=4",
   "readme": "Visit our contributing guide to learn how to contribute. It only takes ~5 minutes to add your own!",
@@ -40,5 +40,5 @@
     "mdx"
   ],
   "addedAt": "2026-11-11T17:41:32.849Z",
-  "updatedAt": "2026-11-11T17:41:32.849Z"
+  "updatedAt": "2026-11-16T12:51:09.597Z"
 }

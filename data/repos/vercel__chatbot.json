@@ -6,9 +6,9 @@
   "url": "https://github.com/vercel/chatbot",
   "description": "A full-featured, hackable Next.js AI chatbot built by Vercel",
   "homepage": "https://chatbot.ai-sdk.dev",
-  "stars": 21045,
-  "forks": 6781,
-  "openIssues": 37,
+  "stars": 21054,
+  "forks": 6779,
+  "openIssues": 38,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -43,6 +43,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:44.308Z",
-  "updatedAt": "2026-11-11T17:41:44.308Z",
+  "updatedAt": "2026-11-16T12:51:20.061Z",
   "manualCategory": true
 }

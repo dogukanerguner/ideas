@@ -6,9 +6,9 @@
   "url": "https://github.com/Egonex-AI/Understand-Anything",
   "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
   "homepage": "https://understand-anything.com/",
-  "stars": 92119,
-  "forks": 7858,
-  "openIssues": 357,
+  "stars": 92797,
+  "forks": 7913,
+  "openIssues": 364,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,7 +31,7 @@
     "vibe-coding"
   ],
   "createdAt": "2026-03-15T02:30:51Z",
-  "pushedAt": "2026-11-11T04:34:25Z",
+  "pushedAt": "2026-11-15T12:10:30Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/257477979?v=4",
   "readme": "Turn any codebase, knowledge base, or docs into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Devin, Codex, Cursor, Copilot, Gemini CLI, and more. From the team behind Understand Anything: Meet Ego , a personal AI agent that builds your store and sells for you.",
@@ -56,5 +56,5 @@
     "opencode-skills"
   ],
   "addedAt": "2026-11-11T18:40:36.170Z",
-  "updatedAt": "2026-11-11T18:40:36.170Z"
+  "updatedAt": "2026-11-16T12:51:02.776Z"
 }

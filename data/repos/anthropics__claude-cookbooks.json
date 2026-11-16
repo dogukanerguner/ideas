@@ -6,9 +6,9 @@
   "url": "https://github.com/anthropics/claude-cookbooks",
   "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
   "homepage": null,
-  "stars": 54538,
-  "forks": 6616,
-  "openIssues": 376,
+  "stars": 54753,
+  "forks": 6655,
+  "openIssues": 378,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [],
@@ -28,5 +28,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-11-11T17:41:57.921Z",
-  "updatedAt": "2026-11-11T17:41:57.921Z"
+  "updatedAt": "2026-11-16T12:50:57.434Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/codecrafters-io/build-your-own-x",
   "description": "Master programming by recreating your favorite technologies from scratch.",
   "homepage": "https://codecrafters.io",
-  "stars": 561799,
-  "forks": 52565,
-  "openIssues": 696,
+  "stars": 563042,
+  "forks": 52687,
+  "openIssues": 704,
   "language": "Markdown",
   "license": null,
   "topics": [
@@ -38,5 +38,5 @@
     "markdown"
   ],
   "addedAt": "2026-11-11T17:41:55.689Z",
-  "updatedAt": "2026-11-11T17:41:55.689Z"
+  "updatedAt": "2026-11-16T12:50:59.997Z"
 }

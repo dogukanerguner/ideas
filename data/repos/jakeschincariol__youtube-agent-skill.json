@@ -6,9 +6,9 @@
   "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
   "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
   "homepage": null,
-  "stars": 5619,
-  "forks": 1616,
-  "openIssues": 118,
+  "stars": 6099,
+  "forks": 1740,
+  "openIssues": 129,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -27,5 +27,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T07:52:14.863Z",
-  "updatedAt": "2026-11-12T07:52:14.863Z"
+  "updatedAt": "2026-11-16T12:51:06.935Z"
 }

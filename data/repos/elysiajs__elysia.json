@@ -6,9 +6,9 @@
   "url": "https://github.com/elysiajs/elysia",
   "description": "Ergonomic Framework for Humans",
   "homepage": "https://elysiajs.com",
-  "stars": 19347,
+  "stars": 19360,
   "forks": 611,
-  "openIssues": 416,
+  "openIssues": 418,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -37,5 +37,5 @@
     "web"
   ],
   "addedAt": "2026-11-11T17:41:39.101Z",
-  "updatedAt": "2026-11-11T17:41:39.101Z"
+  "updatedAt": "2026-11-16T12:51:03.190Z"
 }

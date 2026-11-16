@@ -6,9 +6,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-  "stars": 5082,
-  "forks": 422,
-  "openIssues": 14,
+  "stars": 6144,
+  "forks": 544,
+  "openIssues": 32,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,10 +34,10 @@
     "whisper"
   ],
   "createdAt": "2026-09-03T14:33:38Z",
-  "pushedAt": "2026-11-11T10:36:36Z",
+  "pushedAt": "2026-11-16T01:08:43Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
-  "readme": "Give your coding agent a video editor. Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output. No cloud · No API keys · Python standard library Left half is the input, right half is what the command produced. Every before/after demo, with the exact command under each one → — all of it generated from synthetic footage by python3 demos/build.py, so you can rebuild every frame of it yourself.",
+  "readme": "Give your coding agent a video editor. Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output. No cloud · No API keys · Python standard library Left half is the input, right half is what the command produced. Every before/after demo, with the exact command under each one → — all of it built by python3 demos/build.py, so you can rebuild every frame of it yourself. The footage is synthetic (FFmpeg's own test sources) except in three demos, reframetalk, filleren and pauses_en, which use two AI-generated clips of people who do not exist (demos/footage/).",
   "category": "mcp",
   "categories": [
     "mcp",
@@ -61,5 +61,5 @@
     "subtitles"
   ],
   "addedAt": "2026-11-11T19:12:57.580Z",
-  "updatedAt": "2026-11-11T19:12:57.580Z"
+  "updatedAt": "2026-11-16T12:51:07.738Z"
 }

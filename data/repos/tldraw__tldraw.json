@@ -6,9 +6,9 @@
   "url": "https://github.com/tldraw/tldraw",
   "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
   "homepage": "https://tldraw.dev",
-  "stars": 51367,
-  "forks": 3604,
-  "openIssues": 606,
+  "stars": 51433,
+  "forks": 3606,
+  "openIssues": 615,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -26,7 +26,7 @@
     "whiteboard"
   ],
   "createdAt": "2021-05-09T11:48:37Z",
-  "pushedAt": "2026-11-11T17:41:09Z",
+  "pushedAt": "2026-11-16T12:41:30Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/86724562?v=4",
   "readme": "tldraw provides a feature-complete infinite canvas engine designed to be the foundation for any canvas app. Create custom shapes, tools, bindings and UI components for a custom experience. Use the default whiteboarding tool set or use the library's primitives to build entirely new shapes and interactions.",
@@ -50,5 +50,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:34.912Z",
-  "updatedAt": "2026-11-11T17:41:34.912Z"
+  "updatedAt": "2026-11-16T12:51:18.642Z"
 }

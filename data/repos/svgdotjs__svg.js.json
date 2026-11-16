@@ -6,9 +6,9 @@
   "url": "https://github.com/svgdotjs/svg.js",
   "description": "The lightweight library for manipulating and animating SVG",
   "homepage": "https://svgjs.dev",
-  "stars": 11912,
-  "forks": 1093,
-  "openIssues": 0,
+  "stars": 11927,
+  "forks": 1096,
+  "openIssues": 1,
   "language": "JavaScript",
   "license": "Other",
   "topics": [
@@ -33,5 +33,5 @@
     "svgjs"
   ],
   "addedAt": "2026-11-11T19:04:32.923Z",
-  "updatedAt": "2026-11-11T19:04:32.923Z"
+  "updatedAt": "2026-11-16T12:51:17.561Z"
 }

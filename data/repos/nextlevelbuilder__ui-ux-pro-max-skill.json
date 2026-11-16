@@ -6,9 +6,9 @@
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
   "homepage": "https://www.uupm.cc/",
-  "stars": 148156,
-  "forks": 15676,
-  "openIssues": 86,
+  "stars": 150222,
+  "forks": 15883,
+  "openIssues": 83,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,7 +33,7 @@
     "windsurf-ai"
   ],
   "createdAt": "2025-11-30T11:36:31Z",
-  "pushedAt": "2026-11-10T13:03:58Z",
+  "pushedAt": "2026-11-16T04:10:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
   "readme": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance .",
@@ -60,5 +60,5 @@
     "react"
   ],
   "addedAt": "2026-11-11T18:35:33.661Z",
-  "updatedAt": "2026-11-11T18:35:33.661Z"
+  "updatedAt": "2026-11-16T12:51:11.759Z"
 }

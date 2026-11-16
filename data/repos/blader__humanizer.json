@@ -6,9 +6,9 @@
   "url": "https://github.com/blader/humanizer",
   "description": "Agent skill that removes signs of AI-generated writing from text",
   "homepage": "https://skills.sh/blader/humanizer",
-  "stars": 67903,
-  "forks": 5334,
-  "openIssues": 2,
+  "stars": 69722,
+  "forks": 5481,
+  "openIssues": 4,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -54,5 +54,5 @@
     "openai"
   ],
   "addedAt": "2026-11-11T18:40:19.729Z",
-  "updatedAt": "2026-11-11T18:40:19.729Z"
+  "updatedAt": "2026-11-16T12:50:58.397Z"
 }

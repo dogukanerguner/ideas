@@ -6,7 +6,7 @@
   "url": "https://github.com/LPengYang/MotionClone",
   "description": "[ICLR 2025] Official implementation of MotionClone: Training-Free Motion Cloning for Controllable Video Generation",
   "homepage": null,
-  "stars": 537,
+  "stars": 545,
   "forks": 42,
   "openIssues": 4,
   "language": "Python",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T19:13:39.442Z",
-  "updatedAt": "2026-11-11T19:13:39.442Z"
+  "updatedAt": "2026-11-16T12:51:09.362Z"
 }

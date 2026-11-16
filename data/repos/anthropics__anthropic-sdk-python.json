@@ -6,8 +6,8 @@
   "url": "https://github.com/anthropics/anthropic-sdk-python",
   "description": "",
   "homepage": null,
-  "stars": 4067,
-  "forks": 908,
+  "stars": 4080,
+  "forks": 911,
   "openIssues": 233,
   "language": "Python",
   "license": "Apache-2.0",
@@ -26,5 +26,5 @@
     "claude"
   ],
   "addedAt": "2026-11-11T17:41:24.622Z",
-  "updatedAt": "2026-11-11T17:41:24.622Z"
+  "updatedAt": "2026-11-16T12:50:56.816Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/unclecode/crawl4ai",
   "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
   "homepage": "https://crawl4ai.com/?ref=github-about",
-  "stars": 87226,
-  "forks": 9090,
-  "openIssues": 331,
+  "stars": 87431,
+  "forks": 9125,
+  "openIssues": 347,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -30,7 +30,7 @@
     "web-scraping"
   ],
   "createdAt": "2024-05-09T09:48:50Z",
-  "pushedAt": "2026-11-10T12:30:15Z",
+  "pushedAt": "2026-11-13T13:32:17Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/12494079?v=4",
   "readme": "Crawl4AI Cloud is a hosted web scraping, extraction, and search API for AI agents and data pipelines. Turn pages into clean Markdown for RAG, extract structured JSON, or search the live web with one API key. Crawl4AI runs the browsers and manages the proxies. Get a free API key · 1,000 free credits every month. No credit card required.",
@@ -55,5 +55,5 @@
     "scraping"
   ],
   "addedAt": "2026-11-11T17:41:31.925Z",
-  "updatedAt": "2026-11-11T17:41:31.925Z"
+  "updatedAt": "2026-11-16T12:51:19.517Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/caddyserver/caddy",
   "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
   "homepage": "https://caddyserver.com",
-  "stars": 78976,
-  "forks": 5252,
-  "openIssues": 273,
+  "stars": 79093,
+  "forks": 5269,
+  "openIssues": 278,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -29,7 +29,7 @@
     "web-server"
   ],
   "createdAt": "2015-01-13T19:45:03Z",
-  "pushedAt": "2026-11-10T14:57:59Z",
+  "pushedAt": "2026-11-14T16:45:15Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/12955528?v=4",
   "readme": "Every site on HTTPS Caddy is an extensible server platform that uses TLS by default. Features Install Build from source For development With version information and/or plugins Quick start Overview Full documentation Getting help About Easy configuration with the Caddyfile Powerful configuration with its native JSON config Dynamic configuration with the JSON API Config adapters if you don't like JSON Automatic HTTPS by default ZeroSSL and Let's Encrypt for public names Fully-managed local CA for internal names & IPs Can coordinate with other Caddy instances in a cluster Multi-issuer fallback Encrypted ClientHello (ECH) support Stays up when other servers go down due to…",
@@ -54,5 +54,5 @@
     "web-server"
   ],
   "addedAt": "2026-11-11T17:41:45.234Z",
-  "updatedAt": "2026-11-11T17:41:45.234Z"
+  "updatedAt": "2026-11-16T12:50:58.946Z"
 }

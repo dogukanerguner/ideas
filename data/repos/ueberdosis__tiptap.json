@@ -6,8 +6,8 @@
   "url": "https://github.com/ueberdosis/tiptap",
   "description": "The headless rich text editor framework for web artisans.",
   "homepage": "https://tiptap.dev",
-  "stars": 39023,
-  "forks": 3202,
+  "stars": 39054,
+  "forks": 3207,
   "openIssues": 934,
   "language": "TypeScript",
   "license": "MIT",
@@ -25,7 +25,7 @@
     "wysiwyg-editor"
   ],
   "createdAt": "2018-08-20T19:58:58Z",
-  "pushedAt": "2026-11-11T12:50:30Z",
+  "pushedAt": "2026-11-16T12:22:21Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/16939337?v=4",
   "readme": "The Tiptap Editor is a headless, framework-agnostic rich text editor that's customizable and extendable through extensions. Its headless nature means it comes without a set user interface, offering full design freedom (for a jumpstart, see linked UI templates below). Tiptap is based on the highly reliable ProseMirror library.",
@@ -47,5 +47,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:36.055Z",
-  "updatedAt": "2026-11-11T17:41:36.055Z"
+  "updatedAt": "2026-11-16T12:51:19.219Z"
 }

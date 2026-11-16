@@ -6,9 +6,9 @@
   "url": "https://github.com/TanStack/table",
   "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table",
   "homepage": "https://tanstack.com/table",
-  "stars": 28567,
+  "stars": 28574,
   "forks": 3587,
-  "openIssues": 86,
+  "openIssues": 88,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,7 +33,7 @@
     "vue"
   ],
   "createdAt": "2016-10-20T17:25:08Z",
-  "pushedAt": "2026-11-02T21:34:42Z",
+  "pushedAt": "2026-11-14T17:38:06Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/72518640?v=4",
   "readme": "[!NOTE] You may know TanStack Table by the adapter names: - Angular Table - Lit Table - Octane Table - Preact Table - React Table - Solid Table - Svelte Table - Vue Table - Alpine Table - Ember Table A headless table library for building powerful datagrids with full control over markup, styles, and behavior.",
@@ -58,5 +58,5 @@
     "svelte"
   ],
   "addedAt": "2026-11-11T17:41:36.551Z",
-  "updatedAt": "2026-11-11T17:41:36.551Z"
+  "updatedAt": "2026-11-16T12:51:18.136Z"
 }

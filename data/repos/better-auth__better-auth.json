@@ -6,9 +6,9 @@
   "url": "https://github.com/better-auth/better-auth",
   "description": "The most comprehensive authentication framework",
   "homepage": "https://better-auth.com",
-  "stars": 30712,
-  "forks": 3068,
-  "openIssues": 948,
+  "stars": 30758,
+  "forks": 3085,
+  "openIssues": 1003,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -22,7 +22,7 @@
     "typescript"
   ],
   "createdAt": "2024-05-19T21:40:04Z",
-  "pushedAt": "2026-11-11T17:19:05Z",
+  "pushedAt": "2026-11-16T11:43:29Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/163827765?v=4",
   "readme": "Better Auth is a framework-agnostic authentication (and authorization) framework for TypeScript. It provides a comprehensive set of features out of the box and includes a plugin ecosystem that simplifies adding advanced functionalities with minimal code in a short amount of time. Whether you need 2FA, multi-tenant support, or other complex features, it lets you focus on building your actual application instead of reinventing the wheel.",
@@ -42,5 +42,5 @@
     "auth"
   ],
   "addedAt": "2026-11-11T17:41:42.426Z",
-  "updatedAt": "2026-11-11T17:41:42.426Z"
+  "updatedAt": "2026-11-16T12:50:58.063Z"
 }

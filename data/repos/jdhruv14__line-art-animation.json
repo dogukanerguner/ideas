@@ -6,9 +6,9 @@
   "url": "https://github.com/JDhruv14/line-art-animation",
   "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
   "homepage": null,
-  "stars": 418,
-  "forks": 61,
-  "openIssues": 0,
+  "stars": 883,
+  "forks": 136,
+  "openIssues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -36,5 +36,5 @@
     "animation"
   ],
   "addedAt": "2026-11-11T18:56:11.513Z",
-  "updatedAt": "2026-11-11T18:56:11.513Z"
+  "updatedAt": "2026-11-16T12:51:07.274Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/RooCodeInc/Roo-Code",
   "description": "Roo Code gives you a whole dev team of AI agents in your code editor.",
   "homepage": "https://roocode.com",
-  "stars": 24239,
-  "forks": 3434,
-  "openIssues": 1029,
+  "stars": 24238,
+  "forks": 3439,
+  "openIssues": 1028,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
@@ -29,6 +29,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:27.380Z",
-  "updatedAt": "2026-11-11T17:41:27.380Z",
+  "updatedAt": "2026-11-16T12:51:15.981Z",
   "manualCategory": true
 }

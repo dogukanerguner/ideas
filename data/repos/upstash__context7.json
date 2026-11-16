@@ -6,9 +6,9 @@
   "url": "https://github.com/upstash/context7",
   "description": "Context7 Platform -- Up-to-date docs for AI agents",
   "homepage": "https://context7.com",
-  "stars": 64610,
-  "forks": 3240,
-  "openIssues": 44,
+  "stars": 64901,
+  "forks": 3257,
+  "openIssues": 50,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "vibe-coding"
   ],
   "createdAt": "2025-03-26T23:40:39Z",
-  "pushedAt": "2026-11-11T15:17:53Z",
+  "pushedAt": "2026-11-16T12:33:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/74989412?v=4",
   "readme": "LLMs rely on outdated or generic information about the libraries you use. You get: ❌ Code examples are outdated and based on year-old training data ❌ Hallucinated APIs that don't even exist ❌ Generic answers for old package versions Context7 pulls up-to-date, version-specific documentation and code examples straight from the source — and gives them to your coding agent.",
@@ -34,5 +34,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:26.038Z",
-  "updatedAt": "2026-11-11T17:41:26.038Z"
+  "updatedAt": "2026-11-16T12:51:19.915Z"
 }

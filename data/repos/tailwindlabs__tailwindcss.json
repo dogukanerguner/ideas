@@ -6,9 +6,9 @@
   "url": "https://github.com/tailwindlabs/tailwindcss",
   "description": "A utility-first CSS framework for rapid UI development.",
   "homepage": "https://tailwindcss.com/",
-  "stars": 98580,
-  "forks": 6385,
-  "openIssues": 118,
+  "stars": 98663,
+  "forks": 6444,
+  "openIssues": 131,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "utility-classes"
   ],
   "createdAt": "2017-10-06T14:59:14Z",
-  "pushedAt": "2026-11-11T00:08:59Z",
+  "pushedAt": "2026-11-11T20:55:22Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/67109815?v=4",
   "readme": "A utility-first CSS framework for rapidly building custom user interfaces. If you're interested in contributing to Tailwind CSS, please read our contributing docs before submitting a pull request.",
@@ -40,5 +40,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:32.895Z",
-  "updatedAt": "2026-11-11T17:41:32.895Z"
+  "updatedAt": "2026-11-16T12:51:17.976Z"
 }

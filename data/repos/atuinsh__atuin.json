@@ -6,9 +6,9 @@
   "url": "https://github.com/atuinsh/atuin",
   "description": "✨ Making your shell magical",
   "homepage": "https://atuin.sh",
-  "stars": 32287,
-  "forks": 1029,
-  "openIssues": 462,
+  "stars": 32471,
+  "forks": 1047,
+  "openIssues": 459,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -20,10 +20,10 @@
     "zsh"
   ],
   "createdAt": "2020-10-04T23:01:58Z",
-  "pushedAt": "2026-11-11T02:41:53Z",
+  "pushedAt": "2026-11-16T07:00:46Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/122059230?v=4",
-  "readme": "Atuin replaces your existing shell history with a SQLite database, and records additional context for your commands. Additionally, it provides optional and fully encrypted synchronisation of your history between machines, via an Atuin server. You may use either the server I host, or host your own! Or just don't use sync at all. As all history sync is encrypted, I couldn't access your data even if I wanted to. And I really don't want to.",
+  "readme": "Atuin gives you, and your agents, a history of everything that happened in your terminal. Shell history Atuin replaces your shell history with a SQLite database that records exit codes, working directories, hosts and durations. Hit Ctrl r and find any command you've ever run, on any machine.",
   "category": "cli",
   "categories": [
     "cli"
@@ -37,5 +37,5 @@
     "zsh"
   ],
   "addedAt": "2026-11-11T17:41:52.745Z",
-  "updatedAt": "2026-11-11T17:41:52.745Z"
+  "updatedAt": "2026-11-16T12:50:57.952Z"
 }

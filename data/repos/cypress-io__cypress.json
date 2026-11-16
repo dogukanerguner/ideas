@@ -6,9 +6,9 @@
   "url": "https://github.com/cypress-io/cypress",
   "description": "Fast, easy and reliable testing for anything that runs in a browser.",
   "homepage": "https://cypress.io",
-  "stars": 51024,
-  "forks": 3593,
-  "openIssues": 1163,
+  "stars": 51028,
+  "forks": 3589,
+  "openIssues": 1159,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -27,7 +27,7 @@
     "vue-testing-library"
   ],
   "createdAt": "2015-03-04T00:46:28Z",
-  "pushedAt": "2026-11-11T17:28:27Z",
+  "pushedAt": "2026-11-16T07:37:59Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/8908513?v=4",
   "readme": "Please see our Contributing Guideline which explains repo organization, linting, testing, and other steps. Configure a badge for your project's README to show your test status or test count in the Cypress Cloud. Or let the world know your project is using Cypress with the badge below.",
@@ -52,5 +52,5 @@
     "react"
   ],
   "addedAt": "2026-11-11T17:41:54.638Z",
-  "updatedAt": "2026-11-11T17:41:54.638Z"
+  "updatedAt": "2026-11-16T12:51:00.968Z"
 }

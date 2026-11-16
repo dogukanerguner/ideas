@@ -6,9 +6,9 @@
   "url": "https://github.com/ollama/ollama",
   "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
   "homepage": "https://ollama.com",
-  "stars": 186665,
-  "forks": 19020,
-  "openIssues": 4620,
+  "stars": 187197,
+  "forks": 19117,
+  "openIssues": 4667,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -28,7 +28,7 @@
     "qwen"
   ],
   "createdAt": "2023-06-26T19:39:32Z",
-  "pushedAt": "2026-11-11T16:32:47Z",
+  "pushedAt": "2026-11-16T09:02:08Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/151674099?v=4",
   "readme": "Start building with open models. Access the latest releases locally or in the cloud with complete privacy. The official Ollama Docker image ollama/ollama is available on Docker Hub. You'll be prompted to run a model or connect Ollama to your existing agents or applications such as Claude Code, OpenClaw, OpenCode , Codex, Copilot, and more.",
@@ -51,5 +51,5 @@
     "qwen"
   ],
   "addedAt": "2026-11-11T17:41:28.280Z",
-  "updatedAt": "2026-11-11T17:41:28.280Z"
+  "updatedAt": "2026-11-16T12:51:12.295Z"
 }

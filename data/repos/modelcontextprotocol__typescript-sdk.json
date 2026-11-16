@@ -6,9 +6,9 @@
   "url": "https://github.com/modelcontextprotocol/typescript-sdk",
   "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
   "homepage": "https://ts.sdk.modelcontextprotocol.io/v2",
-  "stars": 13748,
-  "forks": 2379,
-  "openIssues": 663,
+  "stars": 13773,
+  "forks": 2392,
+  "openIssues": 677,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -32,5 +32,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:24.998Z",
-  "updatedAt": "2026-11-11T17:41:24.998Z"
+  "updatedAt": "2026-11-16T12:51:10.694Z"
 }

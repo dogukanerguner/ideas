@@ -6,9 +6,9 @@
   "url": "https://github.com/grafana/grafana",
   "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
   "homepage": "https://grafana.com",
-  "stars": 77837,
-  "forks": 14963,
-  "openIssues": 3298,
+  "stars": 77940,
+  "forks": 14984,
+  "openIssues": 3297,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -29,7 +29,7 @@
     "prometheus"
   ],
   "createdAt": "2013-12-11T15:59:56Z",
-  "pushedAt": "2026-11-11T17:25:23Z",
+  "pushedAt": "2026-11-16T12:45:38Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
   "readme": "Grafana allows you to query, visualize, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data-driven culture: Visualizations: Fast and flexible client side graphs with a multitude of options. Panel plugins offer many different ways to visualize metrics and logs. Dynamic Dashboards: Create dynamic & reusable dashboards with template variables that appear as dropdowns at the top of the dashboard. Explore Metrics: Explore your data through ad-hoc queries and dynamic drilldown. Split view and compare different time ranges, queries and data sources side by side. Explore Logs: Experience the magic of switching…",
@@ -55,5 +55,5 @@
     "prometheus"
   ],
   "addedAt": "2026-11-11T17:41:47.026Z",
-  "updatedAt": "2026-11-11T17:41:47.026Z"
+  "updatedAt": "2026-11-16T12:51:05.246Z"
 }

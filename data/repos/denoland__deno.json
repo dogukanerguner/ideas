@@ -6,9 +6,9 @@
   "url": "https://github.com/denoland/deno",
   "description": "A modern runtime for JavaScript and TypeScript.",
   "homepage": "https://deno.com",
-  "stars": 108860,
-  "forks": 7107,
-  "openIssues": 1723,
+  "stars": 108935,
+  "forks": 7446,
+  "openIssues": 1738,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -33,5 +33,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:39.650Z",
-  "updatedAt": "2026-11-11T17:41:39.650Z"
+  "updatedAt": "2026-11-16T12:51:01.257Z"
 }

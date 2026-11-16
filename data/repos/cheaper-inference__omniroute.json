@@ -6,9 +6,9 @@
   "url": "https://github.com/cheaper-inference/OmniRoute",
   "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
   "homepage": "https://omniroute.online",
-  "stars": 86762,
-  "forks": 13249,
-  "openIssues": 495,
+  "stars": 87950,
+  "forks": 13491,
+  "openIssues": 616,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "token-saver"
   ],
   "createdAt": "2026-02-13T12:38:31Z",
-  "pushedAt": "2026-11-12T13:03:26Z",
+  "pushedAt": "2026-11-16T12:11:01Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/320819803?v=4",
   "readme": "Bring your own provider accounts. This is an estimated aggregate across separately eligible third-party free tiers, not a token grant from OmniRoute. Sign up, obtain credentials where required, and connect the providers you can use; each provider controls its limits, availability, and terms. Stacking free tiers by hand is painful — dozens of SDKs, dozens of rate limits, and no idea how much you actually have. OmniRoute catalogs 465 free-tier entries across 34 recurring pool keys and computes the token headline from the 17 pools with a published positive monthly budget plus five per-model Groq caps, deduplicated by shared pool. Quotas that only open after a regional identity check (today:…",
@@ -60,5 +60,5 @@
     "kimi"
   ],
   "addedAt": "2026-11-12T13:45:05.619Z",
-  "updatedAt": "2026-11-12T13:45:05.619Z"
+  "updatedAt": "2026-11-16T12:50:59.754Z"
 }

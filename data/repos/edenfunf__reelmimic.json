@@ -6,8 +6,8 @@
   "url": "https://github.com/edenfunf/reelmimic",
   "description": "Show it a video you love. Get a new video in the same style. An AI crew (Claude Code or Codex) plans, builds and reviews it with you.",
   "homepage": null,
-  "stars": 1917,
-  "forks": 87,
+  "stars": 1999,
+  "forks": 102,
   "openIssues": 42,
   "language": "JavaScript",
   "license": "MIT",
@@ -47,5 +47,5 @@
     "javascript"
   ],
   "addedAt": "2026-11-11T19:15:40.178Z",
-  "updatedAt": "2026-11-11T19:15:40.178Z"
+  "updatedAt": "2026-11-16T12:51:02.520Z"
 }

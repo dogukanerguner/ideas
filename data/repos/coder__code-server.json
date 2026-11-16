@@ -6,9 +6,9 @@
   "url": "https://github.com/coder/code-server",
   "description": "VS Code in the browser",
   "homepage": "https://coder.com",
-  "stars": 79834,
-  "forks": 6938,
-  "openIssues": 152,
+  "stars": 79884,
+  "forks": 6943,
+  "openIssues": 156,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "vscode-remote"
   ],
   "createdAt": "2019-02-27T16:50:41Z",
-  "pushedAt": "2026-11-11T16:13:23Z",
+  "pushedAt": "2026-11-15T06:51:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/95932066?v=4",
   "readme": "Code on any device with a consistent development environment Use cloud servers to speed up tests, compilations, downloads, and more Preserve battery life when you're on the go; all intensive tasks run on your server See requirements for minimum specs, as well as instructions on how to set up a Google VM on which you can install code-server.",
@@ -41,6 +41,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:45.858Z",
-  "updatedAt": "2026-11-11T17:41:45.858Z",
+  "updatedAt": "2026-11-16T12:51:00.165Z",
   "manualCategory": true
 }

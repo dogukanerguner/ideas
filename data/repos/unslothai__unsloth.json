@@ -6,9 +6,9 @@
   "url": "https://github.com/unslothai/unsloth",
   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "homepage": "https://unsloth.ai/docs",
-  "stars": 79327,
-  "forks": 7385,
-  "openIssues": 504,
+  "stars": 79598,
+  "forks": 7428,
+  "openIssues": 440,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "unsloth"
   ],
   "createdAt": "2023-11-29T16:50:09Z",
-  "pushedAt": "2026-11-11T17:18:38Z",
+  "pushedAt": "2026-11-16T12:50:58Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/150920049?v=4",
   "readme": "The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Unsloth works on Windows, Linux, WSL and macOS. We support Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs and the Vulkan backend. Run and train LLMs, MLX, GGUF, diffusion, decision, embedding, audio models: Qwen3.8, GLM-5.3-Flash, Kimi K3, Qwen-Image-2.1, MiniMax-H3, DeepSeek-V4, Gemma 4. Agents & Tools:** Use local models with Claude Code, Codex, and MCP, including tool calling and code execution. Browser use:** Navigate sites, fill out forms, read PDFs, and edit files beside your chat with a local model. Sandboxing:** Restrict which files your model can access when it runs commands in a sandbox. Search & RAG:**…",
@@ -60,6 +60,6 @@
     "self-hosted"
   ],
   "addedAt": "2026-11-11T17:41:29.677Z",
-  "updatedAt": "2026-11-11T17:41:29.677Z",
+  "updatedAt": "2026-11-16T12:51:19.771Z",
   "manualCategory": true
 }

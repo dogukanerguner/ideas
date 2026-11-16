@@ -6,9 +6,9 @@
   "url": "https://github.com/mudler/LocalAI",
   "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
   "homepage": "https://localai.io",
-  "stars": 50320,
-  "forks": 4592,
-  "openIssues": 185,
+  "stars": 50391,
+  "forks": 4610,
+  "openIssues": 180,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -32,10 +32,10 @@
     "tts"
   ],
   "createdAt": "2023-03-18T22:58:02Z",
-  "pushedAt": "2026-11-11T15:18:32Z",
+  "pushedAt": "2026-11-16T12:31:13Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/2420543?v=4",
-  "readme": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. A small core, not a bundle. Each backend wraps a best-in-class engine (llama.cpp, vLLM, whisper.cpp, stable-diffusion, MLX...) in its own image, pulled only when a model needs it. You install nothing you don't use.",
+  "readme": "LocalAI is your own AI, on your own hardware, ready to work for you. It is open source. Chat with open models, run agents that use your files, and work on documents with your team. It also does voice, images, video and more. No GPU required. Agents, documents and a team: chats and saved agents that use tools, MCP servers, files, collections and skills. Users, roles, quotas and shared folders for a team (development builds). Add-ons: an admin installs add-ons from a library: Office, Sandbox, Tables, chat apps (Telegram, Slack, Discord), mail, calendar and more (development builds). Every kind of model, one API: text, vision, voice, images, video and embeddings, in the OpenAI, Anthropic and…",
   "category": "llm",
   "categories": [
     "llm",
@@ -58,6 +58,6 @@
     "object-detection"
   ],
   "addedAt": "2026-11-11T17:41:28.932Z",
-  "updatedAt": "2026-11-11T17:41:28.932Z",
+  "updatedAt": "2026-11-16T12:51:11.221Z",
   "manualCategory": true
 }
