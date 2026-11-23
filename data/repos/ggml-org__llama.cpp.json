@@ -6,16 +6,16 @@
   "url": "https://github.com/ggml-org/llama.cpp",
   "description": "LLM inference in C/C++",
   "homepage": "https://llama.app",
-  "stars": 135306,
-  "forks": 25661,
-  "openIssues": 2630,
+  "stars": 136192,
+  "forks": 25962,
+  "openIssues": 2649,
   "language": "C++",
   "license": "MIT",
   "topics": [
     "ggml"
   ],
   "createdAt": "2023-03-10T18:58:00Z",
-  "pushedAt": "2026-11-16T12:27:45Z",
+  "pushedAt": "2026-11-23T14:47:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/134263123?v=4",
   "readme": "v1.0.0 / ggml / ops / maintainer PRs%20sort%3Aupdated-desc) / dev stats / lib llama API / llama-server REST API The main goal of llama.cpp is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud.",
@@ -29,5 +29,5 @@
     "cpp"
   ],
   "addedAt": "2026-11-11T17:41:28.200Z",
-  "updatedAt": "2026-11-16T12:51:04.726Z"
+  "updatedAt": "2026-11-23T14:47:57.760Z"
 }

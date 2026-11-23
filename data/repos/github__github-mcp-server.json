@@ -6,9 +6,9 @@
   "url": "https://github.com/github/github-mcp-server",
   "description": "GitHub's official MCP Server",
   "homepage": null,
-  "stars": 34519,
-  "forks": 5358,
-  "openIssues": 463,
+  "stars": 34690,
+  "forks": 5411,
+  "openIssues": 459,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -17,7 +17,7 @@
     "mcp-server"
   ],
   "createdAt": "2025-03-04T16:42:04Z",
-  "pushedAt": "2026-11-16T12:36:52Z",
+  "pushedAt": "2026-11-21T08:39:12Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
   "readme": "The GitHub MCP Server connects AI tools directly to GitHub's platform. This gives AI agents, assistants, and chatbots the ability to read repositories and code files, manage issues and PRs, analyze code, and automate workflows. All through natural language interactions.",
@@ -30,5 +30,5 @@
     "go"
   ],
   "addedAt": "2026-11-11T17:41:26.219Z",
-  "updatedAt": "2026-11-16T12:51:04.985Z"
+  "updatedAt": "2026-11-23T14:47:58.146Z"
 }

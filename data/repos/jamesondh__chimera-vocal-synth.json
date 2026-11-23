@@ -6,24 +6,24 @@
   "url": "https://github.com/jamesondh/chimera-vocal-synth",
   "description": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
   "homepage": "https://chimera.audio",
-  "stars": 2522,
-  "forks": 317,
-  "openIssues": 43,
+  "stars": 2997,
+  "forks": 385,
+  "openIssues": 51,
   "language": "Rust",
   "license": "MIT",
   "topics": [],
   "createdAt": "2026-11-05T19:10:42Z",
-  "pushedAt": "2026-11-15T16:09:39Z",
+  "pushedAt": "2026-11-23T13:52:19Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/4026659?v=4",
   "readme": "A physical-modeling voice synthesizer in the browser. Every sound comes from a simulated airway (lungs, vocal folds or syrinx, a branched vocal tract, lips, nose), not from samples. The engine is Rust, compiled to WebAssembly for an AudioWorklet; the same code runs natively for tests and the chimera CLI.",
-  "category": "devtools",
+  "category": "cli",
   "categories": [
-    "devtools"
+    "cli"
   ],
   "tags": [
     "rust"
   ],
   "addedAt": "2026-11-13T08:31:35.756Z",
-  "updatedAt": "2026-11-16T12:51:07.002Z"
+  "updatedAt": "2026-11-23T14:48:00.338Z"
 }

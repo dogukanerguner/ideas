@@ -6,51 +6,33 @@
   "url": "https://github.com/cypress-io/cypress",
   "description": "Fast, easy and reliable testing for anything that runs in a browser.",
   "homepage": "https://cypress.io",
-  "stars": 51028,
-  "forks": 3589,
-  "openIssues": 1159,
+  "stars": 51045,
+  "forks": 3594,
+  "openIssues": 857,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
-    "angular-testing-library",
     "component-testing",
     "cypress",
-    "cypress-cloud",
-    "cypress-schematic",
     "end-to-end-testing",
-    "react-testing-library",
-    "svelte-testing-library",
-    "test-replay",
-    "testing-framework",
-    "testing-library",
-    "testing-tool",
-    "vue-testing-library"
+    "testing-framework"
   ],
   "createdAt": "2015-03-04T00:46:28Z",
-  "pushedAt": "2026-11-16T07:37:59Z",
+  "pushedAt": "2026-11-23T13:36:54Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/8908513?v=4",
-  "readme": "Please see our Contributing Guideline which explains repo organization, linting, testing, and other steps. Configure a badge for your project's README to show your test status or test count in the Cypress Cloud. Or let the world know your project is using Cypress with the badge below.",
+  "readme": "Run end-to-end and component tests in a real browser and rewind any failure. Works wherever you do: your machine, CI, or your coding agent. Cypress is a quality platform for teams shipping modern web applications. It tests anything that runs in a browser, on your machine and in CI.",
   "category": "testing",
   "categories": [
     "testing"
   ],
   "tags": [
-    "angular-testing-library",
     "component-testing",
     "cypress",
-    "cypress-cloud",
-    "cypress-schematic",
     "e2e",
-    "react-testing-library",
-    "svelte-testing-library",
-    "test-replay",
     "testing-framework",
-    "testing-library",
-    "testing-tool",
-    "vue-testing-library",
-    "react"
+    "typescript"
   ],
   "addedAt": "2026-11-11T17:41:54.638Z",
-  "updatedAt": "2026-11-16T12:51:00.968Z"
+  "updatedAt": "2026-11-23T14:47:53.458Z"
 }

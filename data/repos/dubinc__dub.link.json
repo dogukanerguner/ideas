@@ -6,9 +6,9 @@
   "url": "https://github.com/dubinc/dub.link",
   "description": "The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.",
   "homepage": "https://dub.link",
-  "stars": 25177,
-  "forks": 3409,
-  "openIssues": 75,
+  "stars": 25217,
+  "forks": 3410,
+  "openIssues": 76,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -48,6 +48,6 @@
     "vercel"
   ],
   "addedAt": "2026-11-11T17:41:48.887Z",
-  "updatedAt": "2026-11-16T12:51:02.207Z",
+  "updatedAt": "2026-11-23T14:47:54.858Z",
   "manualCategory": true
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/radix-ui/primitives",
   "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
   "homepage": "https://radix-ui.com/primitives",
-  "stars": 19505,
-  "forks": 1321,
-  "openIssues": 293,
+  "stars": 19550,
+  "forks": 1330,
+  "openIssues": 302,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -44,5 +44,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:32.315Z",
-  "updatedAt": "2026-11-16T12:51:15.236Z"
+  "updatedAt": "2026-11-23T14:48:09.185Z"
 }

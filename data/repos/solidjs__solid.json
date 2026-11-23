@@ -6,9 +6,9 @@
   "url": "https://github.com/solidjs/solid",
   "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
   "homepage": "https://solidjs.com",
-  "stars": 36273,
-  "forks": 1145,
-  "openIssues": 23,
+  "stars": 36930,
+  "forks": 1206,
+  "openIssues": 37,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -22,10 +22,10 @@
     "solid"
   ],
   "createdAt": "2018-04-24T16:36:27Z",
-  "pushedAt": "2026-11-16T12:00:23Z",
+  "pushedAt": "2026-11-23T05:48:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/79226042?v=4",
-  "readme": "Solid is a declarative JavaScript library for creating user interfaces. Instead of using a Virtual DOM, it compiles its templates to real DOM nodes and updates them with fine-grained reactions. Declare your state and use it throughout your app, and when a piece of state changes, only the code that depends on it will rerun.",
+  "readme": "Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivity. Declare your state and use it throughout your app — when a piece of state changes, only the code that depends on it re-runs.",
   "category": "frontend",
   "categories": [
     "frontend"
@@ -43,5 +43,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:37.891Z",
-  "updatedAt": "2026-11-16T12:51:16.799Z"
+  "updatedAt": "2026-11-23T14:48:10.582Z"
 }

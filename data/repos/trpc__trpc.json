@@ -6,9 +6,9 @@
   "url": "https://github.com/trpc/trpc",
   "description": "🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
   "homepage": "https://tRPC.io",
-  "stars": 40810,
-  "forks": 1735,
-  "openIssues": 116,
+  "stars": 40850,
+  "forks": 1750,
+  "openIssues": 108,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "typescript"
   ],
   "createdAt": "2020-07-18T01:17:11Z",
-  "pushedAt": "2026-11-16T03:56:54Z",
+  "pushedAt": "2026-11-23T14:10:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/78011399?v=4",
   "readme": "The client above is not importing any code from the server, only its type declarations. tRPC allows you to easily build & consume fully typesafe APIs without schemas or code generation. ✅ Well-tested and production ready. 🧙‍♂️ Full static typesafety & autocompletion on the client, for inputs, outputs, and errors. 🐎 Snappy DX - No code generation, run-time bloat, or build pipeline. 🍃 Light - tRPC has zero deps and a tiny client-side footprint. 🐻 Easy to add to your existing brownfield project. 🔋 Batteries included - React.js/Next.js/Express.js/Fastify adapters. (But tRPC is not tied to React, and there are many community adapters for other libraries) 🥃 Subscriptions support. ⚡️ Request…",
@@ -37,5 +37,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:39.564Z",
-  "updatedAt": "2026-11-16T12:51:19.174Z"
+  "updatedAt": "2026-11-23T14:48:12.574Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/usebruno/bruno",
   "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
   "homepage": "https://www.usebruno.com/",
-  "stars": 48413,
-  "forks": 3110,
-  "openIssues": 2006,
+  "stars": 48516,
+  "forks": 3136,
+  "openIssues": 1988,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -28,10 +28,10 @@
     "testing-tools"
   ],
   "createdAt": "2022-09-27T20:51:45Z",
-  "pushedAt": "2026-11-16T12:28:28Z",
+  "pushedAt": "2026-11-23T12:51:27Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/114530840?v=4",
-  "readme": "Bruno is a new and innovative API client, aimed at revolutionizing the status quo represented by Postman and similar tools out there. Bruno stores your collections directly in a folder on your filesystem. We use a plain text markup language, Bru, to save information about API requests.",
+  "readme": "Bruno is a new and innovative API client, aimed at revolutionizing the status quo represented by Postman and similar tools out there. Bruno stores your collections directly in a folder on your filesystem. We use OpenCollection YAML to save information about API requests.",
   "category": "selfhost",
   "categories": [
     "selfhost",
@@ -55,5 +55,5 @@
     "open-source-alternative"
   ],
   "addedAt": "2026-11-11T17:41:48.998Z",
-  "updatedAt": "2026-11-16T12:51:19.714Z"
+  "updatedAt": "2026-11-23T14:48:13.423Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/vercel/turborepo",
   "description": "The build system for coding agents.",
   "homepage": "https://turborepo.dev",
-  "stars": 31353,
-  "forks": 2491,
-  "openIssues": 31,
+  "stars": 31386,
+  "forks": 2504,
+  "openIssues": 47,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -19,7 +19,7 @@
     "typescript"
   ],
   "createdAt": "2021-10-05T17:37:11Z",
-  "pushedAt": "2026-11-15T03:57:10Z",
+  "pushedAt": "2026-11-23T14:46:39Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
   "readme": "The Turborepo community can be found on GitHub Discussions, where you can ask questions, voice ideas, and share your projects. To chat with other community members, you can join Vercel Community's #turborepo tag. Turborepo is used by the world's leading companies. Check out the Turborepo Showcase to learn more.",
@@ -38,6 +38,6 @@
     "rust"
   ],
   "addedAt": "2026-11-11T17:41:59.517Z",
-  "updatedAt": "2026-11-16T12:51:20.190Z",
+  "updatedAt": "2026-11-23T14:48:13.858Z",
   "manualCategory": true
 }

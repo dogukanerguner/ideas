@@ -6,14 +6,14 @@
   "url": "https://github.com/anomalyco/opencode",
   "description": "The open source coding agent.",
   "homepage": "https://opencode.ai",
-  "stars": 227199,
-  "forks": 30773,
-  "openIssues": 4041,
+  "stars": 228756,
+  "forks": 31093,
+  "openIssues": 4017,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "createdAt": "2025-04-30T20:08:00Z",
-  "pushedAt": "2026-11-16T12:42:53Z",
+  "pushedAt": "2026-11-23T14:44:56Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
   "readme": "OpenCode is also available as a desktop application. Download it from opencode.ai/download. OpenCode includes two built-in agents you can switch between with the Tab key. build - Default, full-access agent for development work plan - Read-only agent for analysis and code exploration Denies file edits by default Asks permission before running bash commands Ideal for exploring unfamiliar codebases or planning changes",
@@ -25,5 +25,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:27.663Z",
-  "updatedAt": "2026-11-16T12:50:56.769Z"
+  "updatedAt": "2026-11-23T14:47:49.350Z"
 }

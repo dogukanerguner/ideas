@@ -6,9 +6,9 @@
   "url": "https://github.com/run-llama/llama_index",
   "description": "LlamaIndex is the document processing platform for AI",
   "homepage": "https://developers.llamaindex.ai",
-  "stars": 52921,
-  "forks": 8568,
-  "openIssues": 1446,
+  "stars": 52987,
+  "forks": 8616,
+  "openIssues": 1532,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -24,7 +24,7 @@
     "vector-database"
   ],
   "createdAt": "2022-11-02T04:24:54Z",
-  "pushedAt": "2026-11-14T02:26:05Z",
+  "pushedAt": "2026-11-20T00:46:38Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
   "readme": "[!NOTE] The current focus of LlamaIndex is to build the best AI-powered engine for document parsing and extraction. LlamaParse is our enterprise platform for agentic OCR, parsing, extraction, indexing and more. LiteParse represents our efforts to build the best free, fast, cheap text parser in the market. ParseBench and ExtractBench represent our commitment towards open benchmarking for parsing and extraction. The company itself has undergone an evolution since when this OSS framework first launched 3 years ago in 2023. Since the early days, the framework has consisted of a broad set of orchestration tools enabling developers to build various RAG and agent applications. While we still have…",
@@ -48,5 +48,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:21.538Z",
-  "updatedAt": "2026-11-16T12:51:16.174Z"
+  "updatedAt": "2026-11-23T14:48:09.834Z"
 }

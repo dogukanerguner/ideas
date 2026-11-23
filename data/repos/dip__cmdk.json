@@ -6,9 +6,9 @@
   "url": "https://github.com/dip/cmdk",
   "description": "Fast, unstyled command menu React component.",
   "homepage": null,
-  "stars": 13155,
+  "stars": 13181,
   "forks": 384,
-  "openIssues": 86,
+  "openIssues": 88,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -36,5 +36,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:36.129Z",
-  "updatedAt": "2026-11-16T12:51:01.317Z"
+  "updatedAt": "2026-11-23T14:47:53.820Z"
 }

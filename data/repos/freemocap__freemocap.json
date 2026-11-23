@@ -6,9 +6,9 @@
   "url": "https://github.com/freemocap/freemocap",
   "description": "Free Motion Capture for Everyone 💀✨",
   "homepage": "http://freemocap.org",
-  "stars": 10821,
-  "forks": 1034,
-  "openIssues": 189,
+  "stars": 10885,
+  "forks": 1048,
+  "openIssues": 190,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [],
@@ -25,5 +25,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T19:00:17.834Z",
-  "updatedAt": "2026-11-16T12:51:04.468Z"
+  "updatedAt": "2026-11-23T14:47:57.600Z"
 }

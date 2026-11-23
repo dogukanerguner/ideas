@@ -6,9 +6,9 @@
   "url": "https://github.com/nocodb/nocodb",
   "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
   "homepage": "https://nocodb.com",
-  "stars": 65547,
-  "forks": 5137,
-  "openIssues": 560,
+  "stars": 65603,
+  "forks": 5131,
+  "openIssues": 243,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -28,7 +28,7 @@
     "swagger"
   ],
   "createdAt": "2017-10-29T18:51:48Z",
-  "pushedAt": "2026-11-16T12:35:00Z",
+  "pushedAt": "2026-11-23T13:23:32Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/50206778?v=4",
   "readme": "Auto-upstall is a single command that sets up NocoDB on a server for production usage. Behind the scenes it auto-generates docker-compose for you. Auto-upstall does the following: 🕊 🐳 Automatically installs all pre-requisites like docker, docker-compose 🚀 Automatically installs NocoDB with PostgreSQL, Redis, Traefik gateway using Docker Compose. 🐘 🗄️ 🌐 🔄 Automatically upgrades NocoDB to the latest version when you run the command again. 🔒 Automatically setups SSL and also renews it. Needs a domain or subdomain as input while installation. install.nocodb.com/noco.sh script can be found here in our github",
@@ -54,5 +54,5 @@
     "self-hosted"
   ],
   "addedAt": "2026-11-11T17:41:49.564Z",
-  "updatedAt": "2026-11-16T12:51:12.003Z"
+  "updatedAt": "2026-11-23T14:48:05.234Z"
 }

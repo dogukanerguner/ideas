@@ -6,9 +6,9 @@
   "url": "https://github.com/jesseduffield/lazygit",
   "description": "simple terminal UI for git commands",
   "homepage": null,
-  "stars": 83923,
-  "forks": 3261,
-  "openIssues": 1071,
+  "stars": 84031,
+  "forks": 3215,
+  "openIssues": 1082,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -17,7 +17,7 @@
     "terminal"
   ],
   "createdAt": "2018-05-19T00:53:06Z",
-  "pushedAt": "2026-11-15T18:40:34Z",
+  "pushedAt": "2026-11-23T09:12:27Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/8456633?v=4",
   "readme": "I (Jesse) co-founded Subble to save your company time and money by finding unused and over-provisioned SaaS licences. Check it out! Maintenance of this project is made possible by all the contributors and sponsors . If you'd like to sponsor this project and have your avatar or company logo appear below click here . 💙",
@@ -33,5 +33,5 @@
     "go"
   ],
   "addedAt": "2026-11-11T17:41:51.623Z",
-  "updatedAt": "2026-11-16T12:51:07.319Z"
+  "updatedAt": "2026-11-23T14:48:00.550Z"
 }

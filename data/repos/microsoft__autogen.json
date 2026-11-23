@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/autogen",
   "description": "A programming framework for agentic AI",
   "homepage": "https://microsoft.github.io/autogen/",
-  "stars": 61868,
+  "stars": 61965,
   "forks": 9411,
-  "openIssues": 1179,
+  "openIssues": 1183,
   "language": "Python",
   "license": "CC-BY-4.0",
   "topics": [
@@ -25,7 +25,7 @@
   ],
   "createdAt": "2023-08-18T11:43:45Z",
   "pushedAt": "2026-11-12T10:19:36Z",
-  "archived": false,
+  "archived": true,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "AutoGen is a framework for creating multi-agent AI applications that can act autonomously or work alongside humans. [!CAUTION] ⚠️ Project archived and no longer maintained This project has been archived and is no longer actively maintained by Microsoft. Microsoft is not providing bug fixes, security fixes, new features, or support for this project. The repository remains available for historical/reference purposes. Use archived repositories with caution. Without ongoing maintenance or security fixes, vulnerabilities in this project and its dependencies may remain unaddressed, increasing the security risks of continued use. Carefully assess these risks before using AutoGen, particularly when…",
   "category": "ai-agents",
@@ -47,5 +47,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:21.569Z",
-  "updatedAt": "2026-11-16T12:51:10.058Z"
+  "updatedAt": "2026-11-23T14:48:03.118Z"
 }

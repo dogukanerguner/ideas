@@ -6,9 +6,9 @@
   "url": "https://github.com/continuedev/continue",
   "description": "open-source coding agent",
   "homepage": "https://continue.dev",
-  "stars": 36493,
-  "forks": 5567,
-  "openIssues": 863,
+  "stars": 36543,
+  "forks": 5585,
+  "openIssues": 854,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -19,7 +19,7 @@
     "open-source"
   ],
   "createdAt": "2023-05-24T03:39:39Z",
-  "pushedAt": "2026-11-16T07:08:52Z",
+  "pushedAt": "2026-11-23T03:15:11Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/127876214?v=4",
   "readme": "Note: The continuedev/continue repository is no longer actively maintained and is read-only for all users. Continue is a coding agent available as a CLI, VS Code extension, and JetBrains plugin. To learn how to configure Continue, how it works, and how to customize it, check out the Continue Docs.",
@@ -36,5 +36,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:27.061Z",
-  "updatedAt": "2026-11-16T12:51:00.336Z"
+  "updatedAt": "2026-11-23T14:47:53.016Z"
 }

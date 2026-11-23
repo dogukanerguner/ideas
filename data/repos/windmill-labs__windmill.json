@@ -6,9 +6,9 @@
   "url": "https://github.com/windmill-labs/windmill",
   "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
   "homepage": "https://windmill.dev",
-  "stars": 18611,
-  "forks": 1160,
-  "openIssues": 884,
+  "stars": 18695,
+  "forks": 1170,
+  "openIssues": 862,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -27,7 +27,7 @@
     "workflow-engine"
   ],
   "createdAt": "2022-05-05T02:21:17Z",
-  "pushedAt": "2026-11-16T12:20:34Z",
+  "pushedAt": "2026-11-23T14:43:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/98025271?v=4",
   "readme": "Open-source, self-hostable code-first platform for workflows, apps and AI agents, running on the fastest self-hostable orchestrator. Engineers write code in 20+ languages and sync it with Git. Business teams build on the same platform with AI, while review, promotion between environments and isolated workers keep engineers in control of what ships. Self-hostable alternative to Lovable, Retool, n8n and a simplified Temporal.",
@@ -54,5 +54,5 @@
     "workflow"
   ],
   "addedAt": "2026-11-11T17:41:50.042Z",
-  "updatedAt": "2026-11-16T12:51:21.176Z"
+  "updatedAt": "2026-11-23T14:48:14.650Z"
 }

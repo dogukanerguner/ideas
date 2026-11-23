@@ -6,9 +6,9 @@
   "url": "https://github.com/wasp-lang/open-saas",
   "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
   "homepage": "https://opensaas.sh",
-  "stars": 16326,
-  "forks": 1978,
-  "openIssues": 109,
+  "stars": 16409,
+  "forks": 1984,
+  "openIssues": 110,
   "language": "MDX",
   "license": "MIT",
   "topics": [
@@ -59,5 +59,5 @@
     "saas-boilerplate"
   ],
   "addedAt": "2026-11-11T17:41:44.304Z",
-  "updatedAt": "2026-11-16T12:51:20.762Z"
+  "updatedAt": "2026-11-23T14:48:14.497Z"
 }

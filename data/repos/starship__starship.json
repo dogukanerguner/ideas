@@ -6,9 +6,9 @@
   "url": "https://github.com/starship/starship",
   "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
   "homepage": "https://starship.rs",
-  "stars": 60748,
-  "forks": 2886,
-  "openIssues": 1064,
+  "stars": 60871,
+  "forks": 2861,
+  "openIssues": 1063,
   "language": "Rust",
   "license": "ISC",
   "topics": [
@@ -26,7 +26,7 @@
     "zsh-theme"
   ],
   "createdAt": "2019-04-02T03:23:12Z",
-  "pushedAt": "2026-11-16T04:55:39Z",
+  "pushedAt": "2026-11-23T08:07:14Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/49654870?v=4",
   "readme": "The minimal, blazing-fast, and infinitely customizable prompt for any shell! Fast: it's fast – really really fast! 🚀 Customizable: configure every aspect of your prompt. Universal: works on any shell, on any operating system. Intelligent: shows relevant information at a glance. Feature rich: support for all your favorite tools. Easy: quick to install – start using it in minutes.",
@@ -49,5 +49,5 @@
     "zsh-theme"
   ],
   "addedAt": "2026-11-11T17:41:51.816Z",
-  "updatedAt": "2026-11-16T12:51:16.990Z"
+  "updatedAt": "2026-11-23T14:48:10.777Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/atuinsh/atuin",
   "description": "✨ Making your shell magical",
   "homepage": "https://atuin.sh",
-  "stars": 32471,
-  "forks": 1047,
-  "openIssues": 459,
+  "stars": 32575,
+  "forks": 1053,
+  "openIssues": 468,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "zsh"
   ],
   "createdAt": "2020-10-04T23:01:58Z",
-  "pushedAt": "2026-11-16T07:00:46Z",
+  "pushedAt": "2026-11-23T07:03:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/122059230?v=4",
   "readme": "Atuin gives you, and your agents, a history of everything that happened in your terminal. Shell history Atuin replaces your shell history with a SQLite database that records exit codes, working directories, hosts and durations. Hit Ctrl r and find any command you've ever run, on any machine.",
@@ -37,5 +37,5 @@
     "zsh"
   ],
   "addedAt": "2026-11-11T17:41:52.745Z",
-  "updatedAt": "2026-11-16T12:50:57.952Z"
+  "updatedAt": "2026-11-23T14:47:50.533Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/langchain-ai/langchain",
   "description": "The agent engineering platform.",
   "homepage": "https://docs.langchain.com/langchain/",
-  "stars": 149636,
-  "forks": 25148,
-  "openIssues": 745,
+  "stars": 149990,
+  "forks": 25162,
+  "openIssues": 787,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "typescript"
   ],
   "createdAt": "2022-10-17T02:58:36Z",
-  "pushedAt": "2026-11-16T11:36:37Z",
+  "pushedAt": "2026-11-23T08:20:50Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
   "readme": "LangChain is a framework for building agents and LLM-powered applications. It helps you chain together interoperable components and third-party integrations to simplify AI application development — all while future-proofing decisions as the underlying technology evolves.",
@@ -60,5 +60,5 @@
     "openai"
   ],
   "addedAt": "2026-11-11T17:41:21.524Z",
-  "updatedAt": "2026-11-16T12:51:08.267Z"
+  "updatedAt": "2026-11-23T14:48:01.520Z"
 }

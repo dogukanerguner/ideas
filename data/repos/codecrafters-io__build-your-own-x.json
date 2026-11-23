@@ -6,9 +6,9 @@
   "url": "https://github.com/codecrafters-io/build-your-own-x",
   "description": "Master programming by recreating your favorite technologies from scratch.",
   "homepage": "https://codecrafters.io",
-  "stars": 563042,
-  "forks": 52687,
-  "openIssues": 704,
+  "stars": 564909,
+  "forks": 52785,
+  "openIssues": 641,
   "language": "Markdown",
   "license": null,
   "topics": [
@@ -20,10 +20,10 @@
     "tutorials"
   ],
   "createdAt": "2018-05-09T12:03:18Z",
-  "pushedAt": "2026-11-08T16:38:15Z",
+  "pushedAt": "2026-11-19T05:32:02Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/58904235?v=4",
-  "readme": "This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch. 3D Renderer AI Model Augmented Reality BitTorrent Client Blockchain / Cryptocurrency Bot Command-Line Tool Database Docker Emulator / Virtual Machine Front-end Framework / Library Game Git Memory Allocator Network Stack Neural Network Operating System Physics Engine Processor Programming Language Regex Engine Search Engine Shell Template Engine Text Editor Visual Recognition System Voxel Engine Web Browser Web Server Uncategorized",
+  "readme": "This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch. 3D Renderer AI Model Augmented Reality BitTorrent Client Blockchain / Cryptocurrency Bot Command-Line Tool Database Distributed Systems Docker Emulator / Virtual Machine Front-end Framework / Library Game Git Memory Allocator Network Stack Neural Network Operating System Physics Engine Processor Programming Language Regex Engine Search Engine Shell Template Engine Text Editor Visual Recognition System Voxel Engine Web Browser Web Server Uncategorized",
   "category": "learning",
   "categories": [
     "learning"
@@ -38,5 +38,5 @@
     "markdown"
   ],
   "addedAt": "2026-11-11T17:41:55.689Z",
-  "updatedAt": "2026-11-16T12:50:59.997Z"
+  "updatedAt": "2026-11-23T14:47:52.432Z"
 }

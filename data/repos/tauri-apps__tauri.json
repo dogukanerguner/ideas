@@ -6,9 +6,9 @@
   "url": "https://github.com/tauri-apps/tauri",
   "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
   "homepage": "https://tauri.app",
-  "stars": 112939,
-  "forks": 4218,
-  "openIssues": 1517,
+  "stars": 113176,
+  "forks": 4234,
+  "openIssues": 1484,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -23,7 +23,7 @@
     "webview"
   ],
   "createdAt": "2019-07-13T09:09:37Z",
-  "pushedAt": "2026-11-16T12:46:01Z",
+  "pushedAt": "2026-11-23T14:36:13Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/54536011?v=4",
   "readme": "Tauri is a framework for building tiny, blazingly fast binaries for all major operating systems. Developers can integrate any front-end framework that compiles to HTML, JS and CSS for building their user interface. The backend of the application is a rust-sourced binary with an API that the front-end can interact with.",
@@ -43,5 +43,5 @@
     "webview"
   ],
   "addedAt": "2026-11-11T17:41:53.408Z",
-  "updatedAt": "2026-11-16T12:51:18.432Z"
+  "updatedAt": "2026-11-23T14:48:11.955Z"
 }

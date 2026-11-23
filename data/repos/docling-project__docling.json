@@ -6,9 +6,9 @@
   "url": "https://github.com/docling-project/docling",
   "description": "Get your documents ready for gen AI",
   "homepage": "https://docling-project.github.io/docling",
-  "stars": 70645,
-  "forks": 5362,
-  "openIssues": 1050,
+  "stars": 70917,
+  "forks": 5395,
+  "openIssues": 1079,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -29,7 +29,7 @@
     "xlsx"
   ],
   "createdAt": "2024-07-09T07:50:26Z",
-  "pushedAt": "2026-11-16T12:31:05Z",
+  "pushedAt": "2026-11-23T13:50:57Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/188446108?v=4",
   "readme": "Docling simplifies document processing by parsing diverse formats — including advanced PDF understanding — and providing seamless integrations with the generative AI ecosystem. 🗂️ Parsing of multiple document formats including PDF, DOCX, PPTX, XLSX, HTML, EPUB, Apple Pages, Numbers & Keynote, WAV, MP3, WebVTT, Box Notes, email formats (EML, MSG), iCalendar (ICS), images (PNG, TIFF, JPEG, ...), LaTeX, DocLang, plain text, and more 📑 Advanced PDF understanding incl. page layout, reading order, table structure, code, formulas, image classification, and more 🧬 A unified, expressive DoclingDocument representation format ↪️ Various export formats and options, including Markdown, HTML, WebVTT,…",
@@ -54,5 +54,5 @@
     "tables"
   ],
   "addedAt": "2026-11-11T17:41:31.911Z",
-  "updatedAt": "2026-11-16T12:51:01.472Z"
+  "updatedAt": "2026-11-23T14:47:54.203Z"
 }

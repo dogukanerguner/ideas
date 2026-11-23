@@ -6,14 +6,14 @@
   "url": "https://github.com/anthropics/claude-cookbooks",
   "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
   "homepage": null,
-  "stars": 54753,
-  "forks": 6655,
-  "openIssues": 378,
+  "stars": 55098,
+  "forks": 6698,
+  "openIssues": 392,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [],
   "createdAt": "2023-08-15T20:23:51Z",
-  "pushedAt": "2026-11-04T19:23:29Z",
+  "pushedAt": "2026-11-20T22:16:45Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
   "readme": "The Claude Cookbooks provide code and guides designed to help developers build with Claude, offering copy-able code snippets that you can easily integrate into your own projects. To make the most of the examples in this cookbook, you'll need a Claude API key (sign up for free here).",
@@ -28,5 +28,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-11-11T17:41:57.921Z",
-  "updatedAt": "2026-11-16T12:50:57.434Z"
+  "updatedAt": "2026-11-23T14:47:49.895Z"
 }

@@ -6,14 +6,14 @@
   "url": "https://github.com/tashfeenahmed/freellmapi",
   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
   "homepage": "https://freellmapi.co",
-  "stars": 53179,
-  "forks": 7456,
-  "openIssues": 50,
+  "stars": 57061,
+  "forks": 8150,
+  "openIssues": 58,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "createdAt": "2026-04-21T13:38:59Z",
-  "pushedAt": "2026-11-16T10:20:13Z",
+  "pushedAt": "2026-11-23T10:35:24Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/9307356?v=4",
   "readme": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. One OpenAI-compatible endpoint. Aggregate free tiers from dozens of providers, plus custom OpenAI-compatible chat, embedding, image, and audio endpoints, behind a single /v1 API. Keys are stored encrypted. A router picks the best available model for each request, falls over to the next provider when one is rate-limited, and tracks per-key usage so you stay under every free-tier cap.",
@@ -27,5 +27,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-12T13:44:10.925Z",
-  "updatedAt": "2026-11-16T12:51:18.080Z"
+  "updatedAt": "2026-11-23T14:48:11.807Z"
 }

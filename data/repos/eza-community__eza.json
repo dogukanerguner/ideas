@@ -6,9 +6,9 @@
   "url": "https://github.com/eza-community/eza",
   "description": "A modern alternative to ls",
   "homepage": "https://eza.rocks",
-  "stars": 23926,
-  "forks": 555,
-  "openIssues": 485,
+  "stars": 24010,
+  "forks": 563,
+  "openIssues": 494,
   "language": "Rust",
   "license": "EUPL-1.2",
   "topics": [
@@ -46,5 +46,5 @@
     "open-source-alternative"
   ],
   "addedAt": "2026-11-11T17:41:53.211Z",
-  "updatedAt": "2026-11-16T12:51:03.676Z"
+  "updatedAt": "2026-11-23T14:47:56.582Z"
 }

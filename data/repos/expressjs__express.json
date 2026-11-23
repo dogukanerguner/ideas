@@ -6,9 +6,9 @@
   "url": "https://github.com/expressjs/express",
   "description": "Fast, unopinionated, minimalist web framework for node.",
   "homepage": "https://expressjs.com",
-  "stars": 69682,
-  "forks": 25559,
-  "openIssues": 259,
+  "stars": 69784,
+  "forks": 25695,
+  "openIssues": 266,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "server"
   ],
   "createdAt": "2009-06-26T18:56:01Z",
-  "pushedAt": "2026-11-02T20:15:26Z",
+  "pushedAt": "2026-11-19T17:49:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/5658226?v=4",
   "readme": "![NPM Version][npm-url] ![NPM Downloads][npm-downloads-url] ![Linux Build][github-actions-ci-url] ![Test Coverage][coveralls-url] ![OpenSSF Scorecard Badge][ossf-scorecard-visualizer] Before installing, download and install Node.js. Node.js 18 or higher is required.",
@@ -33,5 +33,5 @@
     "server"
   ],
   "addedAt": "2026-11-11T17:41:39.085Z",
-  "updatedAt": "2026-11-16T12:51:03.681Z"
+  "updatedAt": "2026-11-23T14:47:56.502Z"
 }

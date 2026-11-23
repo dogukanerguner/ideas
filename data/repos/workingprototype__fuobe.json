@@ -6,8 +6,8 @@
   "url": "https://github.com/workingprototype/Fuobe",
   "description": "The open creative studio on ComfyUI: images, video, 3D and audio on open weights, on your own GPU or the cloud. Camera motions, effects, apps, Cinema, Layers, Image to 3D and an AI agent.",
   "homepage": "https://fuobe.com",
-  "stars": 130,
-  "forks": 24,
+  "stars": 259,
+  "forks": 50,
   "openIssues": 1,
   "language": "TypeScript",
   "license": "MIT",
@@ -31,7 +31,7 @@
     "wan"
   ],
   "createdAt": "2026-10-16T20:01:33Z",
-  "pushedAt": "2026-11-15T23:31:02Z",
+  "pushedAt": "2026-11-22T22:40:51Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/24686310?v=4",
   "readme": "The open creative studio on ComfyUI. Images, video, 3D and audio on open weights, on your own GPU or in the cloud. Fuobe is a complete creative studio that you run yourself. Use open-weight models through ComfyUI on your own GPU, or frontier models with your own fal.ai or Replicate key. Every preview clip and still was rendered locally on ComfyUI, on one RTX 5090.",
@@ -56,5 +56,5 @@
     "text-to-image"
   ],
   "addedAt": "2026-11-12T14:01:58.294Z",
-  "updatedAt": "2026-11-16T12:51:21.150Z"
+  "updatedAt": "2026-11-23T14:48:14.722Z"
 }

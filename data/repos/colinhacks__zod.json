@@ -6,9 +6,9 @@
   "url": "https://github.com/colinhacks/zod",
   "description": "TypeScript-first schema validation with static type inference",
   "homepage": "https://zod.dev",
-  "stars": 44334,
-  "forks": 2351,
-  "openIssues": 124,
+  "stars": 44394,
+  "forks": 2369,
+  "openIssues": 126,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -19,7 +19,7 @@
     "typescript"
   ],
   "createdAt": "2020-03-07T20:59:08Z",
-  "pushedAt": "2026-11-16T02:20:36Z",
+  "pushedAt": "2026-11-22T20:47:43Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/3084745?v=4",
   "readme": "Zod is a TypeScript-first validation library. Define a schema and parse some data with it. You'll get back a strongly typed, validated result. Zero external dependencies Works in Node.js and all modern browsers Tiny: 2kb core bundle (gzipped) Immutable API: methods return a new instance Concise interface Works with TypeScript and plain JS Built-in JSON Schema conversion Extensive ecosystem",
@@ -37,6 +37,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:36.481Z",
-  "updatedAt": "2026-11-16T12:51:00.342Z",
+  "updatedAt": "2026-11-23T14:47:52.857Z",
   "manualCategory": true
 }

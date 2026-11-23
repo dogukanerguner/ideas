@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/taste-skill",
   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
   "homepage": "https://tasteskill.dev",
-  "stars": 116566,
-  "forks": 7806,
-  "openIssues": 10,
+  "stars": 120480,
+  "forks": 8075,
+  "openIssues": 20,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -25,7 +25,7 @@
     "web-design"
   ],
   "createdAt": "2026-02-19T21:44:05Z",
-  "pushedAt": "2026-11-08T21:51:50Z",
+  "pushedAt": "2026-11-22T20:10:07Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
   "readme": "Taste Skill (tasteskill 2.5.1) is an Agent Skill that makes coding agents build professional company websites at the figma.com and x.ai level instead of assembling a generic landing page. Every build uses plain copy, one design system, one section per screen, equal left and right edges, real photographs (licensed stand-ins when the client has none), real brand icons and real product UI, a hero entrance and one or two dealt moments on every page, quiet micro-interactions, and shader effects and scroll scenes kept strictly for tech, gaming and software pages, all verified in a real browser by a checker and a finish gate that enforce the rules.",
@@ -50,5 +50,5 @@
     "javascript"
   ],
   "addedAt": "2026-11-11T18:37:00.067Z",
-  "updatedAt": "2026-11-16T12:51:08.753Z"
+  "updatedAt": "2026-11-23T14:48:02.019Z"
 }

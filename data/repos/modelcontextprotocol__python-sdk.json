@@ -6,9 +6,9 @@
   "url": "https://github.com/modelcontextprotocol/python-sdk",
   "description": "The official Python SDK for Model Context Protocol servers and clients",
   "homepage": "https://py.sdk.modelcontextprotocol.io/",
-  "stars": 24870,
-  "forks": 4134,
-  "openIssues": 415,
+  "stars": 24947,
+  "forks": 4164,
+  "openIssues": 432,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "python"
   ],
   "createdAt": "2024-09-24T21:01:35Z",
-  "pushedAt": "2026-11-16T11:46:19Z",
+  "pushedAt": "2026-11-17T09:38:48Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
   "readme": "![PyPI][pypi-url] ![MIT licensed][mit-url] ![Python Version][python-url] ![Documentation][docs-url] ![Protocol][protocol-url] ![Specification][spec-url] It has a Get started guide, What's new in v2, the API reference, and the migration guide. The Model Context Protocol lets you build servers that expose data and functionality to LLM applications in a secure, standardized way. Think of it like a web API, but designed for LLM interactions. With this SDK you can:",
@@ -32,5 +32,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:25.043Z",
-  "updatedAt": "2026-11-16T12:51:10.642Z"
+  "updatedAt": "2026-11-23T14:48:03.962Z"
 }

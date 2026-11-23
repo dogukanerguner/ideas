@@ -6,9 +6,9 @@
   "url": "https://github.com/mrdoob/three.js",
   "description": "JavaScript 3D Library.",
   "homepage": "https://threejs.org/",
-  "stars": 118614,
-  "forks": 37001,
-  "openIssues": 396,
+  "stars": 119212,
+  "forks": 37008,
+  "openIssues": 408,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -26,7 +26,7 @@
     "webxr"
   ],
   "createdAt": "2010-03-23T18:58:01Z",
-  "pushedAt": "2026-11-16T12:25:16Z",
+  "pushedAt": "2026-11-23T13:43:58Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/97088?v=4",
   "readme": "![NPM Package][npm-url] ![Build Size][build-size-url] ![NPM Downloads][npmtrends-url] ![jsDelivr Downloads][jsdelivr-url] ![Discord][discord-url] The aim of the project is to create an easy-to-use, lightweight, cross-browser, general-purpose 3D library. The current builds only include WebGL and WebGPU renderers but SVG and CSS3D renderers are also available as addons.",
@@ -49,5 +49,5 @@
     "webxr"
   ],
   "addedAt": "2026-11-11T17:41:34.840Z",
-  "updatedAt": "2026-11-16T12:51:11.169Z"
+  "updatedAt": "2026-11-23T14:48:04.340Z"
 }

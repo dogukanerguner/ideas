@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/playwright",
   "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
   "homepage": "https://playwright.dev",
-  "stars": 100308,
-  "forks": 6889,
-  "openIssues": 54,
+  "stars": 100893,
+  "forks": 6954,
+  "openIssues": 69,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -29,7 +29,7 @@
     "webkit"
   ],
   "createdAt": "2019-11-15T18:32:42Z",
-  "pushedAt": "2026-11-15T22:43:30Z",
+  "pushedAt": "2026-11-23T13:53:15Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "Playwright is a framework for web automation and testing. It drives Chromium, Firefox, and WebKit with a single API — in your tests, in your scripts, and as a tool for AI agents. Playwright Test is a full-featured test runner built for end-to-end testing. It runs tests across Chromium, Firefox, and WebKit with full browser isolation, auto-waiting, and web-first assertions.",
@@ -54,5 +54,5 @@
     "webkit"
   ],
   "addedAt": "2026-11-11T17:41:54.314Z",
-  "updatedAt": "2026-11-16T12:51:10.128Z"
+  "updatedAt": "2026-11-23T14:48:03.278Z"
 }

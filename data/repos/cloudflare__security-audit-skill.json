@@ -6,9 +6,9 @@
   "url": "https://github.com/cloudflare/security-audit-skill",
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
   "homepage": null,
-  "stars": 73554,
-  "forks": 4928,
-  "openIssues": 129,
+  "stars": 77382,
+  "forks": 5210,
+  "openIssues": 142,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "javascript"
   ],
   "addedAt": "2026-11-11T19:16:33.534Z",
-  "updatedAt": "2026-11-16T12:51:00.086Z"
+  "updatedAt": "2026-11-23T14:47:52.334Z"
 }

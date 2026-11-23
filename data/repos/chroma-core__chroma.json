@@ -6,9 +6,9 @@
   "url": "https://github.com/chroma-core/chroma",
   "description": "Search infrastructure for AI",
   "homepage": "https://www.trychroma.com/",
-  "stars": 29695,
-  "forks": 2607,
-  "openIssues": 979,
+  "stars": 29733,
+  "forks": 2615,
+  "openIssues": 988,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -20,7 +20,7 @@
     "rust-lang"
   ],
   "createdAt": "2022-10-05T17:58:44Z",
-  "pushedAt": "2026-11-13T21:08:18Z",
+  "pushedAt": "2026-11-20T21:09:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/105881770?v=4",
   "readme": "Our hosted service, Chroma Cloud, powers serverless vector, hybrid, and full-text search. It's extremely fast, cost-effective, scalable and painless. Create a DB and try it out in under 30 seconds with $5 of free credits. Chroma is a rapidly developing project. We welcome PR contributors and ideas for how to improve the project. Join the conversation on Discord - #contributing channel Review the 🛣️ Roadmap and contribute your ideas Grab an issue and open a PR - Good first issue tag Read our contributing guide",
@@ -38,6 +38,6 @@
     "rust-lang"
   ],
   "addedAt": "2026-11-11T17:41:30.243Z",
-  "updatedAt": "2026-11-16T12:50:59.743Z",
+  "updatedAt": "2026-11-23T14:47:52.323Z",
   "manualCategory": true
 }

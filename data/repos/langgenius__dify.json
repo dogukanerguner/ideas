@@ -6,9 +6,9 @@
   "url": "https://github.com/langgenius/dify",
   "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
   "homepage": "https://dify.ai",
-  "stars": 161267,
-  "forks": 25512,
-  "openIssues": 1397,
+  "stars": 161740,
+  "forks": 25542,
+  "openIssues": 1347,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -33,7 +33,7 @@
     "workflow"
   ],
   "createdAt": "2023-04-12T07:40:24Z",
-  "pushedAt": "2026-11-16T12:41:14Z",
+  "pushedAt": "2026-11-23T14:44:15Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
   "readme": "Dify is an open-source LLM app development platform. Its intuitive interface combines AI workflow, RAG pipeline, agent capabilities, model management, observability features (including Opik, Langfuse, and Arize Phoenix) and more, letting you quickly go from prototype to production. Here's a list of the core features:",
@@ -58,5 +58,5 @@
     "nextjs"
   ],
   "addedAt": "2026-11-11T17:41:32.230Z",
-  "updatedAt": "2026-11-16T12:51:08.474Z"
+  "updatedAt": "2026-11-23T14:48:01.914Z"
 }

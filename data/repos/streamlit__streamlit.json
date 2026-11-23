@@ -6,8 +6,8 @@
   "url": "https://github.com/streamlit/streamlit",
   "description": "Streamlit — The agent-native framework for data apps and dashboards.",
   "homepage": "https://streamlit.io",
-  "stars": 46386,
-  "forks": 4453,
+  "stars": 46481,
+  "forks": 4460,
   "openIssues": 1202,
   "language": "Python",
   "license": "Apache-2.0",
@@ -27,10 +27,10 @@
     "web-apps"
   ],
   "createdAt": "2019-08-24T00:14:52Z",
-  "pushedAt": "2026-11-16T12:22:09Z",
+  "pushedAt": "2026-11-23T14:40:55Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/45109972?v=4",
-  "readme": "Streamlit is the agent-native data app framework. Use it for dashboards, forecasting tools, review-and-approval workflows, and any other app built around your data. A Streamlit app is just Python, with no separate frontend or API layer. Streamlit is batteries-included and takes care of the hard parts: a consistent, well-designed interface, state, caching, sign-in, theming, and upgrades. Your team keeps only its own logic, written in a language it already reads every day.",
+  "readme": "Streamlit is the agent-native data app framework. Use it for dashboards, forecasting apps, workflow apps, and any other app built around your data. Each app is plain Python, written by you or your coding agent, with no separate frontend or API layer. Streamlit is batteries-included and takes care of the hard parts: a consistent, well-designed interface, state, caching, sign-in, theming, and upgrades. Your team keeps only its own logic, written in a language it already reads every day.",
   "category": "frontend",
   "categories": [
     "frontend",
@@ -54,6 +54,6 @@
     "charts"
   ],
   "addedAt": "2026-11-11T17:41:59.234Z",
-  "updatedAt": "2026-11-16T12:51:17.376Z",
+  "updatedAt": "2026-11-23T14:48:10.892Z",
   "manualCategory": true
 }

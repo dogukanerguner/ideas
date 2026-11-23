@@ -6,9 +6,9 @@
   "url": "https://github.com/honojs/hono",
   "description": "Web framework built on Web Standards",
   "homepage": "https://hono.dev",
-  "stars": 32961,
-  "forks": 1478,
-  "openIssues": 372,
+  "stars": 33040,
+  "forks": 1496,
+  "openIssues": 371,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "web-framework"
   ],
   "createdAt": "2021-12-14T20:05:30Z",
-  "pushedAt": "2026-11-16T12:51:02Z",
+  "pushedAt": "2026-11-23T09:54:43Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/98495527?v=4",
   "readme": "Hono - means flame🔥 in Japanese - is a small, simple, and ultrafast web framework built on Web Standards. It works on any JavaScript runtime: Cloudflare Workers, Fastly Compute, Deno, Bun, Vercel, AWS Lambda, Lambda@Edge, and Node.js. Ultrafast 🚀 - The router RegExpRouter is really fast. Not using linear loops. Fast. Lightweight 🪶 - The hono/tiny preset is under 12kB. Hono has zero dependencies and uses only the Web Standard API. Multi-runtime 🌍 - Works on Cloudflare Workers, Fastly Compute, Deno, Bun, AWS Lambda, Lambda@Edge, or Node.js. The same code runs on all platforms. Batteries Included 🔋 - Hono has built-in middleware, custom middleware, and third-party middleware. Batteries…",
@@ -44,5 +44,5 @@
     "web-framework"
   ],
   "addedAt": "2026-11-11T17:41:38.520Z",
-  "updatedAt": "2026-11-16T12:51:05.849Z"
+  "updatedAt": "2026-11-23T14:47:59.208Z"
 }

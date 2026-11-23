@@ -6,9 +6,9 @@
   "url": "https://github.com/ajeetdsouza/zoxide",
   "description": "A smarter cd command. Supports all major shells.",
   "homepage": "https://crates.io/crates/zoxide",
-  "stars": 40604,
-  "forks": 951,
-  "openIssues": 158,
+  "stars": 40708,
+  "forks": 997,
+  "openIssues": 164,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "zsh"
   ],
   "createdAt": "2020-03-05T13:11:40Z",
-  "pushedAt": "2026-11-08T02:51:28Z",
+  "pushedAt": "2026-11-21T21:52:21Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/1777663?v=4",
   "readme": "![crates.io][crates.io] ![Downloads][releases] ![Built with Nix][builtwithnix] It remembers which directories you use most frequently, so you can \"jump\" to them in just a few keystrokes. zoxide works on all major shells. zoxide runs on most major platforms. If your platform isn't listed below, please open an issue.",
@@ -59,5 +59,5 @@
     "xonsh"
   ],
   "addedAt": "2026-11-11T17:41:51.632Z",
-  "updatedAt": "2026-11-16T12:50:56.846Z"
+  "updatedAt": "2026-11-23T14:47:49.220Z"
 }
