@@ -21,7 +21,7 @@ export function qualityGate(r: Repo, now = Date.now()): Gate {
 
 const repoSlug = () => process.env.GITHUB_REPO ?? SITE.repo;
 function headers(token: string) {
-  return { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": "ideas-portal", "X-GitHub-Api-Version": "2022-11-28" };
+  return { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": "airepo-portal", "X-GitHub-Api-Version": "2022-11-28" };
 }
 async function gh<T>(token: string, path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`https://api.github.com${path}`, { ...init, headers: { ...headers(token), ...(init?.headers ?? {}) }, cache: "no-store" });

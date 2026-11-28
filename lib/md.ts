@@ -76,7 +76,7 @@ export function stackMd(s: StackResult): string {
   return `# Suggested open-source stack
 
 > Project: "${s.query}"
-> Built from the ideas catalog (${SITE.url}). Each section is a detected need with the best-fitting repos, strongest first.
+> Built from the AIRepo catalog (${SITE.url}). Each section is a detected need with the best-fitting repos, strongest first.
 
 ${s.needs
   .map(

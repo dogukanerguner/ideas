@@ -50,11 +50,11 @@ export default async function CategoryPage({ params }: P) {
           "@graph": [
             { "@type": "CollectionPage", name: `${c.name} repositories`, url: `${SITE.url}/c/${slug}`, description: c.blurb, mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.slice(0, 50).map((r, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}/r/${r.owner}/${r.name}`, name: r.fullName })) } },
             { "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
-            { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "ideas", item: SITE.url }, { "@type": "ListItem", position: 2, name: "Categories", item: `${SITE.url}/c` }, { "@type": "ListItem", position: 3, name: c.name, item: `${SITE.url}/c/${slug}` }] },
+            { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "AIRepo", item: SITE.url }, { "@type": "ListItem", position: 2, name: "Categories", item: `${SITE.url}/c` }, { "@type": "ListItem", position: 3, name: c.name, item: `${SITE.url}/c/${slug}` }] },
           ],
         }}
       />
-      <nav className="crumbs"><Link href="/">ideas</Link> <span>/</span> <Link href="/c">Categories</Link> <span>/</span> <span>{c.name}</span></nav>
+      <nav className="crumbs"><Link href="/">AIRepo</Link> <span>/</span> <Link href="/c">Categories</Link> <span>/</span> <span>{c.name}</span></nav>
       <section className="panel">
         <div className="panel-head">
           <CatIcon color={c.color} glyph={c.glyph} lg />

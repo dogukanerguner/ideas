@@ -5,7 +5,7 @@ export function GET() {
   const fmt = { name: "format", in: "query", schema: { type: "string", enum: ["json", "md"] }, description: "md returns markdown (best for LLMs)" };
   return Response.json({
     openapi: "3.1.0",
-    info: { title: "ideas catalog API", version: "1.0.0", description: SITE.description },
+    info: { title: "AIRepo catalog API", version: "1.0.0", description: SITE.description },
     servers: [{ url: SITE.url }],
     paths: {
       "/api/stack": { get: { operationId: "recommendStack", summary: "Recommend open-source repos for a project description", parameters: [{ name: "q", in: "query", required: true, schema: { type: "string" }, description: "One-sentence project description" }, fmt], responses: { "200": { description: "Detected needs with picked repos" } } } },

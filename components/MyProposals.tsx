@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 
 type Item = { n: number; repo: string; state: string; at: number };
-const KEY = "ideas:proposals";
+const KEY = "airepo:proposals";
 const LABEL: Record<string, string> = { publishing: "being added", pending: "in review", live: "live", rejected: "not added", failed: "stuck" };
 
 function read(): Item[] { try { return JSON.parse(localStorage.getItem(KEY) ?? "[]"); } catch { return []; } }
@@ -12,7 +12,7 @@ export function rememberProposal(p: { n: number; repo: string; state: string }) 
   try {
     const all = read().filter((x) => x.n !== p.n);
     localStorage.setItem(KEY, JSON.stringify([{ ...p, at: Date.now() }, ...all].slice(0, 50)));
-    window.dispatchEvent(new Event("ideas:proposals"));
+    window.dispatchEvent(new Event("airepo:proposals"));
   } catch {}
 }
 
@@ -20,8 +20,8 @@ export default function MyProposals() {
   const [items, setItems] = useState<Item[]>([]);
   useEffect(() => {
     const load = () => setItems(read());
-    load(); window.addEventListener("ideas:proposals", load);
-    return () => window.removeEventListener("ideas:proposals", load);
+    load(); window.addEventListener("airepo:proposals", load);
+    return () => window.removeEventListener("airepo:proposals", load);
   }, []);
   if (!items.length) return null;
   return (

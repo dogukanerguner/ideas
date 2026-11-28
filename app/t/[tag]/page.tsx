@@ -32,7 +32,7 @@ export default async function TagPage({ params }: P) {
   return (
     <main className="wrap wrap-wide">
       <JsonLd data={{ "@context": "https://schema.org", "@type": "CollectionPage", name: `#${tag} repositories`, url: `${SITE.url}/t/${tag}`, mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.slice(0, 50).map((r, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}/r/${r.owner}/${r.name}`, name: r.fullName })) } }} />
-      <nav className="crumbs"><Link href="/">ideas</Link> <span>/</span> <Link href="/t">Tags</Link> <span>/</span> <span>#{tag}</span></nav>
+      <nav className="crumbs"><Link href="/">AIRepo</Link> <span>/</span> <Link href="/t">Tags</Link> <span>/</span> <span>#{tag}</span></nav>
       <section className="panel">
         <div className="panel-head"><span className="ico ico-cmd">#</span><div style={{ flex: 1 }}><h1>#{tag}</h1><div className="sub">Repositories tagged {tag}, ranked by vibe score</div></div><span className="kbd">{items.length}</span></div>
         <div className="panel-body">{items.map((r, i) => <RepoRow key={r.id} r={r} rank={i + 1} />)}</div>

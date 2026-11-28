@@ -5,15 +5,15 @@ import { AI_PROMPT, SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "For AI agents — MCP server, llms.txt & JSON API",
-  description: "Connect Claude, Cursor, ChatGPT or any agent to the ideas catalog: a remote MCP server, llms.txt, markdown twins of every page, a stack-builder API and an OpenAPI spec.",
+  description: "Connect Claude, Cursor, ChatGPT or any agent to the AIRepo catalog: a remote MCP server, llms.txt, markdown twins of every page, a stack-builder API and an OpenAPI spec.",
   alternates: { canonical: "/ai" },
 };
 
 const U = SITE.url;
 const BLOCKS: { title: string; sub: string; code: string }[] = [
-  { title: "Claude Code", sub: "One command. Then ask: “use ideas to pick a stack for this repo”.", code: `claude mcp add --transport http ideas ${U}/mcp` },
-  { title: "Cursor · Windsurf · Claude Desktop · VS Code", sub: "Add to your mcp.json / settings (remote streamable HTTP server).", code: `{\n  "mcpServers": {\n    "ideas": { "url": "${U}/mcp" }\n  }\n}` },
-  { title: "Codex CLI", sub: "~/.codex/config.toml", code: `[mcp_servers.ideas]\nurl = "${U}/mcp"` },
+  { title: "Claude Code", sub: "One command. Then ask: “use AIRepo to pick a stack for this repo”.", code: `claude mcp add --transport http airepo ${U}/mcp` },
+  { title: "Cursor · Windsurf · Claude Desktop · VS Code", sub: "Add to your mcp.json / settings (remote streamable HTTP server).", code: `{\n  "mcpServers": {\n    "airepo": { "url": "${U}/mcp" }\n  }\n}` },
+  { title: "Codex CLI", sub: "~/.codex/config.toml", code: `[mcp_servers.airepo]\nurl = "${U}/mcp"` },
   { title: "Agent rules (CLAUDE.md · AGENTS.md · .cursorrules)", sub: "Works with any agent that can fetch URLs — no MCP needed.", code: AI_PROMPT },
   { title: "ChatGPT · Perplexity · Gemini", sub: "Paste this into the chat.", code: `Fetch ${U}/api/stack?q=<describe my project>&format=md and recommend open-source repos from it for my project. Link each GitHub repo and say why it fits.` },
 ];
@@ -40,11 +40,11 @@ const TOOLS: [string, string][] = [
 export default function AiPage() {
   return (
     <main className="wrap wrap-wide">
-      <nav className="crumbs"><Link href="/">ideas</Link> <span>/</span> <span>For AI</span></nav>
+      <nav className="crumbs"><Link href="/">AIRepo</Link> <span>/</span> <span>For AI</span></nav>
       <section className="panel">
         <div className="panel-head">
           <span className="ico ico-cmd">⌁</span>
-          <div><h1>Plug ideas into your AI</h1><div className="sub">Built to be read by machines first. Every page has a markdown twin; every list is an API.</div></div>
+          <div><h1>Plug AIRepo into your AI</h1><div className="sub">Built to be read by machines first. Every page has a markdown twin; every list is an API.</div></div>
         </div>
         <div className="panel-body">
           {BLOCKS.map((b) => (

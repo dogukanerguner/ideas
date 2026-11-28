@@ -42,7 +42,7 @@ export function CopyButton({ text, label = "Copy", msg, className = "btn btn-sm 
 
 export function OpenPaletteButton() {
   return (
-    <button type="button" className="kbtn" onClick={() => window.dispatchEvent(new Event("ideas:palette"))} aria-label="Open command palette">
+    <button type="button" className="kbtn" onClick={() => window.dispatchEvent(new Event("airepo:palette"))} aria-label="Open command palette">
       Search <span className="kbd">⌘K</span>
     </button>
   );

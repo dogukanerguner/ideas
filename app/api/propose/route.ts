@@ -30,7 +30,7 @@ export async function POST(req: Request) {
     if (again) return json({ ok: true, state: "live", repo: again.fullName, page: `/r/${again.owner}/${again.name}` }, 200, false);
     const open = await findOpenProposal(token, rec.fullName);
     if (open) return json({ ok: true, state: open.labels.some((l) => l.name === "pending") ? "pending" : "publishing", repo: rec.fullName, issue: open.number, track: `/add/status/${open.number}`, duplicate: true }, 200, false);
-    if ((await proposalsLastHour(token)) >= HOURLY_LIMIT) return json({ error: "ideas is getting a lot of proposals right now. Please try again in an hour." }, 429, false);
+    if ((await proposalsLastHour(token)) >= HOURLY_LIMIT) return json({ error: "AIRepo is getting a lot of proposals right now. Please try again in an hour." }, 429, false);
 
     const gate = qualityGate(rec);
     const category = body.category && body.category !== rec.category && CATEGORY_MAP[body.category] ? body.category : undefined;

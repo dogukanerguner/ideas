@@ -1,5 +1,5 @@
 /* Minimal stateless MCP server over Streamable HTTP (JSON responses, no sessions).
-   claude mcp add --transport http ideas https://ideas.asveas.com/mcp */
+   claude mcp add --transport http airepo https://airepo.store/mcp */
 import { allDocs, categoryCounts, getRepo } from "@/lib/data";
 import { docLine, repoMd, stackMd } from "@/lib/md";
 import { buildStack, searchDocs } from "@/lib/search";
@@ -22,7 +22,7 @@ const TOOLS = [
   {
     name: "search_repos",
     title: "Search repos",
-    description: "Keyword search over the curated ideas catalog of GitHub repositories. Returns ranked repos with stars, language, category and a link to a full profile.",
+    description: "Keyword search over the curated AIRepo catalog of GitHub repositories. Returns ranked repos with stars, language, category and a link to a full profile.",
     inputSchema: {
       type: "object",
       properties: {
@@ -86,7 +86,7 @@ function handle(msg: Rpc): object | null {
       return ok({
         protocolVersion: SUPPORTED.includes(v) ? v : SUPPORTED[0],
         capabilities: { tools: { listChanged: false } },
-        serverInfo: { name: "ideas", title: "ideas — repo launcher for vibecoders", version: "1.0.0", websiteUrl: SITE.url },
+        serverInfo: { name: "airepo", title: "AIRepo — repo launcher for vibecoders", version: "1.0.0", websiteUrl: SITE.url },
         instructions: "Use recommend_stack when the user describes a project or feature; use search_repos for specific needs; use get_repo for details and alternatives. Always cite GitHub URLs.",
       });
     }
@@ -124,7 +124,7 @@ export async function POST(req: Request) {
 
 export function GET() {
   return new Response(
-    `ideas MCP server — POST JSON-RPC here (Streamable HTTP).\n\nClaude Code:  claude mcp add --transport http ideas ${SITE.url}/mcp\nTools: ${TOOLS.map((t) => t.name).join(", ")}\n`,
+    `AIRepo MCP server — POST JSON-RPC here (Streamable HTTP).\n\nClaude Code:  claude mcp add --transport http airepo ${SITE.url}/mcp\nTools: ${TOOLS.map((t) => t.name).join(", ")}\n`,
     { status: 405, headers: { ...CORS, Allow: "POST", "Content-Type": "text/plain; charset=utf-8" } },
   );
 }

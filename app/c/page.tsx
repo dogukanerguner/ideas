@@ -15,8 +15,8 @@ export default function Categories() {
   const counts = categoryCounts().filter((c) => c.count);
   return (
     <main className="wrap wrap-wide">
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "ItemList", name: "ideas categories", itemListElement: counts.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}/c/${c.slug}`, name: getCategory(c.slug).name })) }} />
-      <nav className="crumbs"><Link href="/">ideas</Link> <span>/</span> <span>Categories</span></nav>
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "ItemList", name: "AIRepo categories", itemListElement: counts.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}/c/${c.slug}`, name: getCategory(c.slug).name })) }} />
+      <nav className="crumbs"><Link href="/">AIRepo</Link> <span>/</span> <span>Categories</span></nav>
       <section className="panel">
         <div className="panel-head">
           <span className="ico ico-cmd">▦</span>

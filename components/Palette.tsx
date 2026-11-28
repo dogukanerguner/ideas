@@ -262,7 +262,7 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
       <div className="actionbar">
         <span className="left">
           <span className="brand-mark" style={{ width: 16, height: 16, fontSize: 9, borderRadius: 4 }}>i</span>
-          <span className="hide-sm">{data ? `${data.docs.length} repos · ${data.cats.length} categories` : "ideas"}</span>
+          <span className="hide-sm">{data ? `${data.docs.length} repos · ${data.cats.length} categories` : "AIRepo"}</span>
           <span className="hide-sm" style={{ color: "var(--text-3)" }}>·</span>
           <span style={{ color: "var(--text-3)" }}>↑↓ to move</span>
         </span>

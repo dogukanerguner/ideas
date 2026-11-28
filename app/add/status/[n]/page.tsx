@@ -13,7 +13,7 @@ type P = { params: Promise<{ n: string }> };
 const COPY = {
   publishing: { t: "Being added", d: "It met the quality bar and is being published. It usually goes live within a couple of minutes." },
   pending: { t: "Waiting for review", d: `It's saved and in the review queue. Repos with ${BAR.minStars}+ stars and activity in the last year go in automatically; others are reviewed by hand.` },
-  live: { t: "Live on ideas", d: "It's in the catalog. Thanks for adding it!" },
+  live: { t: "Live on AIRepo", d: "It's in the catalog. Thanks for adding it!" },
   rejected: { t: "Not added", d: "The curator decided not to add this one." },
   failed: { t: "Stuck", d: "Something went wrong while publishing. It's saved and the curator can see the error, so it won't be lost." },
 } as const;
@@ -28,7 +28,7 @@ export default async function StatusPage({ params }: P) {
   const [owner, name] = (s.repo ?? "/").split("/");
   return (
     <main className="wrap">
-      <nav className="crumbs"><Link href="/">ideas</Link> <span>/</span> <Link href="/add">Add a repo</Link> <span>/</span> <span>#{s.number}</span></nav>
+      <nav className="crumbs"><Link href="/">AIRepo</Link> <span>/</span> <Link href="/add">Add a repo</Link> <span>/</span> <span>#{s.number}</span></nav>
       <section className="panel panel-pad">
         <div className="section-title" style={{ padding: "0 0 6px" }}>Proposal #{s.number} · {new Date(s.createdAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</div>
         <h1 style={{ margin: "4px 0 10px" }}>{s.repo ?? s.title}</h1>

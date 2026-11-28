@@ -31,10 +31,10 @@ export default function GlobalPalette() {
       }
     };
     window.addEventListener("keydown", onKey);
-    window.addEventListener("ideas:palette", trigger);
+    window.addEventListener("airepo:palette", trigger);
     return () => {
       window.removeEventListener("keydown", onKey);
-      window.removeEventListener("ideas:palette", trigger);
+      window.removeEventListener("airepo:palette", trigger);
     };
   }, []);
 

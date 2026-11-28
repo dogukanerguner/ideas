@@ -22,8 +22,8 @@ const EXAMPLES = [
 export async function generateMetadata({ searchParams }: P): Promise<Metadata> {
   const { q } = await searchParams;
   return q
-    ? { title: `Open-source stack for “${q.slice(0, 80)}”`, description: `Repos picked by the ideas stack builder for: ${q.slice(0, 140)}`, robots: { index: false, follow: true }, alternates: { canonical: "/stack" } }
-    : { title: "Stack builder — describe your project, get the repos", description: "Type one sentence about what you're building. ideas detects every need (auth, payments, AI, database, deploy…) and picks the best open-source repo for each.", alternates: { canonical: "/stack" } };
+    ? { title: `Open-source stack for “${q.slice(0, 80)}”`, description: `Repos picked by the AIRepo stack builder for: ${q.slice(0, 140)}`, robots: { index: false, follow: true }, alternates: { canonical: "/stack" } }
+    : { title: "Stack builder — describe your project, get the repos", description: "Type one sentence about what you're building. AIRepo detects every need (auth, payments, AI, database, deploy…) and picks the best open-source repo for each.", alternates: { canonical: "/stack" } };
 }
 
 export default async function StackPage({ searchParams }: P) {
@@ -33,7 +33,7 @@ export default async function StackPage({ searchParams }: P) {
 
   return (
     <main className="wrap wrap-wide">
-      <nav className="crumbs"><Link href="/">ideas</Link> <span>/</span> <span>Stack builder</span></nav>
+      <nav className="crumbs"><Link href="/">AIRepo</Link> <span>/</span> <span>Stack builder</span></nav>
       <section className="panel">
         <form action="/stack" method="get" className="search-row" role="search">
           <SearchIcon />

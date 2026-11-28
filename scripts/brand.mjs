@@ -1,5 +1,5 @@
-// ideas brand kit, generated from code (reproducible):  node scripts/brand.mjs
-// The mark is the "i" of ideas: a launcher keycap (coral) with a command-line stem and the idea spark ✦ as its dot.
+// AIRepo brand kit, generated from code (reproducible):  node scripts/brand.mjs
+// The mark is the "I" of AIRepo: a launcher keycap (coral) with a command-line stem and the idea spark ✦ as its dot.
 // The wordmark is custom monoline lettering (no font needed anywhere). Mascot İdi = the same i, alive.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -35,29 +35,30 @@ function mark({ size = 512, flat = false, mono = null, padding = 0, bg = null } 
 }
 
 /* ---------------------------- the wordmark ---------------------------- */
-// monoline, round caps, x-height 60 units, stroke 14; letters: i d e a s
-function wordmark({ color = C.text, sparkColor = C.coral, height = 120 } = {}) {
+// monoline, round caps, cap height 76 units, stroke 14; letters: A I R e p o — the spark ✦ sits on the I
+export const WM = { vb: "0 2 366 126", w: 366, h: 126 };
+function wordmark({ color = C.text, sparkColor = C.coral, aiColor = C.coral, height = 120 } = {}) {
   const sw = 14;
-  const st = `fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"`;
+  const st = (c) => `fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"`;
   const parts = [
-    `<path d="${spark(7, 20, 12)}" fill="${sparkColor}"/>`, // i dot = spark
-    `<line x1="7" y1="47" x2="7" y2="93" ${st}/>`, // i
-    `<circle cx="56" cy="70" r="23" ${st}/><line x1="79" y1="17" x2="79" y2="93" ${st}/>`, // d
-    `<path d="M105 70 H151 A23 23 0 1 0 144.3 86.3" ${st}/>`, // e
-    `<circle cx="200" cy="70" r="23" ${st}/><line x1="223" y1="47" x2="223" y2="93" ${st}/>`, // a
-    `<path d="M283 54 C279 47 270 46 263 46 C253 46 248 52 249 58 C250 66 259 68 267 70 C277 72 285 75 285 83 C285 90 278 94 268 94 C259 94 251 91 247 85" ${st}/>`, // s
+    `<path d="${spark(101, 15, 9)}" fill="${sparkColor}"/>`, // spark on the I
+    `<path d="M8 93 L33 17 L58 93 M19 67 H47" ${st(aiColor)}/>`, // A
+    `<path d="M82 17 V93" ${st(aiColor)}/>`, // I
+    `<path d="M118 93 V17 H139 A19 19 0 0 1 139 55 H118 M136 55 L158 93" ${st(color)}/>`, // R
+    `<path d="M182 70 H228 A23 23 0 1 0 221.3 86.3" ${st(color)}/>`, // e
+    `<path d="M252 47 V118 M252 70 A23 23 0 1 0 298 70 A23 23 0 1 0 252 70" ${st(color)}/>`, // p
+    `<circle cx="334" cy="70" r="23" ${st(color)}/>`, // o
   ];
-  const vbW = 300, vbH = 110;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${(height * vbW) / vbH}" height="${height}" viewBox="-8 2 ${vbW} ${vbH}">${parts.join("")}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${(height * WM.w) / WM.h}" height="${height}" viewBox="${WM.vb}">${parts.join("")}</svg>`;
 }
 
 function lockup({ dark = true, height = 160 } = {}) {
   const color = dark ? C.text : C.ink;
   const m = mark({ size: 100 }).replace(/<svg[^>]*>/, "").replace("</svg>", "");
   const w = wordmark({ color }).replace(/<svg[^>]*>/, "").replace("</svg>", "");
-  return `<svg xmlns="http://www.w3.org/2000/svg" height="${height}" width="${(height * 440) / 110}" viewBox="0 0 440 110">
+  return `<svg xmlns="http://www.w3.org/2000/svg" height="${height}" width="${(height * 456) / 110}" viewBox="0 0 456 110">
   <g transform="translate(0 5) scale(1.5625)">${m}</g>
-  <g transform="translate(128 0)"><svg viewBox="-8 2 300 110" width="300" height="110">${w}</svg></g>
+  <g transform="translate(128 2)"><svg viewBox="${WM.vb}" width="${(106 * WM.w) / WM.h}" height="106">${w}</svg></g>
 </svg>`;
 }
 
@@ -96,8 +97,8 @@ frames.forEach((buf, i) => {
 writeFileSync(join(root, "app", "favicon.ico"), Buffer.concat([header, ...frames]));
 
 // raster logos for docs, press and social
-await png(lockup({ dark: true, height: 220 }), join(OUT, "lockup-on-dark.png"), 880, 220);
-await png(lockup({ dark: false, height: 220 }), join(OUT, "lockup-on-light.png"), 880, 220);
+await png(lockup({ dark: true, height: 220 }), join(OUT, "lockup-on-dark.png"), 912, 220);
+await png(lockup({ dark: false, height: 220 }), join(OUT, "lockup-on-light.png"), 912, 220);
 await png(mark({ size: 1024 }), join(OUT, "mark-1024.png"), 1024);
 
 // GitHub social preview 1280×640 (upload: repo Settings → Social preview)
@@ -105,8 +106,8 @@ const social = `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640
   <defs><radialGradient id="r" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="${C.coral}" stop-opacity=".22"/><stop offset="1" stop-color="${C.coral}" stop-opacity="0"/></radialGradient>
   <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.night2}"/><stop offset="1" stop-color="${C.night}"/></linearGradient></defs>
   <rect width="1280" height="640" fill="url(#b)"/><rect width="1280" height="640" fill="url(#r)"/>
-  <g transform="translate(250 190)">${lockup({ dark: true, height: 195 }).replace(/<svg[^>]*>/, '<svg viewBox="0 0 440 110" width="780" height="195">')}</g>
-  <text x="640" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="${C.text}" fill-opacity=".62">The repo launcher for vibecoders · ideas.asveas.com</text>
+  <g transform="translate(236 190)">${lockup({ dark: true, height: 195 }).replace(/<svg[^>]*>/, '<svg viewBox="0 0 456 110" width="808" height="195">')}</g>
+  <text x="640" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="${C.text}" fill-opacity=".62">The repo launcher for vibecoders · airepo.store</text>
 </svg>`;
 write("social-preview.svg", social);
 await png(social, join(OUT, "social-preview.png"), 1280, 640);

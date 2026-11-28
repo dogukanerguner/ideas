@@ -25,7 +25,7 @@ export default function AddForm({ initialUrl = "", canPublish }: { initialUrl?: 
   const ran = useRef(false);
 
   useEffect(() => {
-    try { setToken(localStorage.getItem("ideas-admin") ?? ""); } catch {}
+    try { setToken(localStorage.getItem("airepo-admin") ?? ""); } catch {}
     if (initialUrl && !ran.current) { ran.current = true; analyze(initialUrl); }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -53,7 +53,7 @@ export default function AddForm({ initialUrl = "", canPublish }: { initialUrl?: 
     if (!a) return;
     setBusy(true); setErr("");
     try {
-      try { localStorage.setItem("ideas-admin", token); } catch {}
+      try { localStorage.setItem("airepo-admin", token); } catch {}
       const res = await fetch("/api/submit", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` }, body: JSON.stringify({ url: a.repo.url, category, note }) });
       const j = await res.json();
       if (!res.ok) throw new Error(j.error ?? "Publish failed");
@@ -71,7 +71,7 @@ export default function AddForm({ initialUrl = "", canPublish }: { initialUrl?: 
       if (!res.ok) throw new Error(j.error ?? "Could not save your proposal");
       setProposed(j);
       if (j.issue) rememberProposal({ n: j.issue, repo: j.repo ?? a.repo.fullName, state: j.state });
-      toast(j.state === "publishing" ? "Saved — adding it now" : j.state === "live" ? "Already on ideas" : "Saved — waiting for review");
+      toast(j.state === "publishing" ? "Saved — adding it now" : j.state === "live" ? "Already on AIRepo" : "Saved — waiting for review");
     } catch (e) { setErr((e as Error).message); } finally { setBusy(false); }
   }
 
@@ -93,7 +93,7 @@ export default function AddForm({ initialUrl = "", canPublish }: { initialUrl?: 
         {err && <div className="empty" style={{ color: "var(--accent)" }}>{err}</div>}
         {!a && !err && (
           <div className="empty">
-            Paste any public GitHub repo. ideas reads its metadata, topics and README,<br />then picks a category, tags and a vibe score — in about a second.
+            Paste any public GitHub repo. AIRepo reads its metadata, topics and README,<br />then picks a category, tags and a vibe score — in about a second.
           </div>
         )}
         {r && (
@@ -159,7 +159,7 @@ export default function AddForm({ initialUrl = "", canPublish }: { initialUrl?: 
                 {proposed ? (
                   <div className="note" style={{ marginTop: canPublish ? 14 : 0 }}>
                     {proposed.state === "live" ? (
-                      <><b>Already on ideas.</b> <a href={proposed.page} style={{ textDecoration: "underline" }}>Open its page</a></>
+                      <><b>Already on AIRepo.</b> <a href={proposed.page} style={{ textDecoration: "underline" }}>Open its page</a></>
                     ) : proposed.state === "publishing" ? (
                       <><b>{proposed.duplicate ? "Someone already proposed it —" : "Saved."}</b> It meets the quality bar, so it&apos;s being added now (usually live in a couple of minutes). </>
                     ) : (
@@ -169,10 +169,10 @@ export default function AddForm({ initialUrl = "", canPublish }: { initialUrl?: 
                   </div>
                 ) : (
                   <>
-                    <p className="muted" style={{ fontSize: 12.5, margin: canPublish ? "14px 0 8px" : "0 0 8px" }}>{a.exists ? "This repo is already listed." : "Add it to ideas — no account needed. Repos with 50+ stars and activity in the last year go live automatically; others are reviewed."}</p>
+                    <p className="muted" style={{ fontSize: 12.5, margin: canPublish ? "14px 0 8px" : "0 0 8px" }}>{a.exists ? "This repo is already listed." : "Add it to AIRepo — no account needed. Repos with 50+ stars and activity in the last year go live automatically; others are reviewed."}</p>
                     <input type="text" name="website" value={hp} onChange={(e) => setHp(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, width: 1, height: 1, opacity: 0 }} />
                     <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-                      {!a.exists && <button type="button" className="btn btn-accent" disabled={busy} onClick={propose}>{busy ? "Saving…" : "Add to ideas"}</button>}
+                      {!a.exists && <button type="button" className="btn btn-accent" disabled={busy} onClick={propose}>{busy ? "Saving…" : "Add to AIRepo"}</button>}
                       <a className="btn" href={issueUrl} target="_blank" rel="noopener">Propose via GitHub issue ↗</a>
                       <CopyButton className="btn" text={cli} label="Copy CLI command" msg="CLI command copied" />
                     </div>

@@ -11,5 +11,5 @@ export async function GET(_req: Request, { params }: { params: Promise<{ path: s
     if (r) return md(repoMd(r));
   } else if (kind === "c" && a && CATEGORY_MAP[a]) return md(categoryMd(a));
   else if (kind === "t" && a && tagIndex().has(a)) return md(tagMd(a));
-  return md("# Not found\n\nSee https://ideas.asveas.com/llms.txt\n", 404);
+  return md("# Not found\n\nSee https://airepo.store/llms.txt\n", 404);
 }

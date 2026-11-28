@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     description,
     keywords: [r.name, r.fullName, ...r.tags, c.name, `${r.name} alternatives`],
     alternates: { canonical: path, types: { "text/markdown": `${path}.md` } },
-    openGraph: { title: `${r.fullName} · ideas`, description, url: path, type: "article" },
+    openGraph: { title: `${r.fullName} · AIRepo`, description, url: path, type: "article" },
   };
 }
 
@@ -81,7 +81,7 @@ export default async function RepoPage({ params }: P) {
             {
               "@type": "BreadcrumbList",
               itemListElement: [
-                { "@type": "ListItem", position: 1, name: "ideas", item: SITE.url },
+                { "@type": "ListItem", position: 1, name: "AIRepo", item: SITE.url },
                 { "@type": "ListItem", position: 2, name: c.name, item: `${SITE.url}/c/${c.slug}` },
                 { "@type": "ListItem", position: 3, name: r.fullName, item: `${SITE.url}${path}` },
               ],
@@ -90,7 +90,7 @@ export default async function RepoPage({ params }: P) {
         }}
       />
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href="/">ideas</Link> <span>/</span> <Link href={`/c/${c.slug}`}>{c.name}</Link> <span>/</span> <span style={{ color: "var(--text-2)" }}>{r.fullName}</span>
+        <Link href="/">AIRepo</Link> <span>/</span> <Link href={`/c/${c.slug}`}>{c.name}</Link> <span>/</span> <span style={{ color: "var(--text-2)" }}>{r.fullName}</span>
       </nav>
 
       <article className="panel">

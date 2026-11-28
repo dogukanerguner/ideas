@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // old domain → new brand domain (keeps every deep link, MCP URL and shared /r/… link working)
+  async redirects() {
+    return [{ source: "/:path*", has: [{ type: "host", value: "ideas.asveas.com" }], destination: "https://airepo.store/:path*", permanent: true }];
+  },
   async rewrites() {
     return [
       { source: "/mcp", destination: "/api/mcp" },

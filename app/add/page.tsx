@@ -5,7 +5,7 @@ import MyProposals from "@/components/MyProposals";
 
 export const metadata: Metadata = {
   title: "Add a GitHub repo — auto-categorized in a second",
-  description: "Paste a GitHub URL. ideas fetches the repo, reads its README and topics, then categorizes, tags and scores it automatically.",
+  description: "Paste a GitHub URL. AIRepo fetches the repo, reads its README and topics, then categorizes, tags and scores it automatically.",
   alternates: { canonical: "/add" },
 };
 
@@ -16,7 +16,7 @@ export default async function AddPage({ searchParams }: P) {
   const canPublish = Boolean(process.env.ADMIN_TOKEN && process.env.GITHUB_TOKEN);
   return (
     <main className="wrap wrap-wide">
-      <nav className="crumbs"><Link href="/">ideas</Link> <span>/</span> <span>Add a repo</span></nav>
+      <nav className="crumbs"><Link href="/">AIRepo</Link> <span>/</span> <span>Add a repo</span></nav>
       <AddForm initialUrl={url} canPublish={canPublish} />
       <MyProposals />
     </main>

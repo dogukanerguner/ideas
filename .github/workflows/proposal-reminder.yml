@@ -18,6 +18,6 @@ jobs:
           gh issue list -R "$REPO" --state open --label pending --limit 200 --json number,createdAt,labels \
             --jq ".[] | select(.createdAt < \"$cutoff\") | select([.labels[].name] | index(\"reminded\") | not) | .number" |
           while read -r n; do
-            gh issue comment "$n" -R "$REPO" --body "⏳ This proposal has been waiting for a week. Add the \`approved\` label to publish it, or close it with the \`rejected\` label and a short reason (the submitter sees the reason on https://ideas.asveas.com/add/status/$n)."
+            gh issue comment "$n" -R "$REPO" --body "⏳ This proposal has been waiting for a week. Add the \`approved\` label to publish it, or close it with the \`rejected\` label and a short reason (the submitter sees the reason on https://airepo.store/add/status/$n)."
             gh issue edit "$n" -R "$REPO" --add-label reminded
           done

@@ -10,4 +10,4 @@ const repos = readdirSync(dir)
   .map((f) => JSON.parse(readFileSync(join(dir, f), "utf8")))
   .sort((a, b) => b.stars - a.stars);
 writeFileSync(join(root, "data", "index.json"), JSON.stringify({ generatedAt: new Date().toISOString(), repos }));
-console.log(`ideas: indexed ${repos.length} repos`);
+console.log(`AIRepo: indexed ${repos.length} repos`);

@@ -1,11 +1,11 @@
 <div align="center">
 
-# ◆ ideas
+# ◆ AIRepo
 
 **The repo launcher for vibecoders.**
 Every GitHub repo worth building with: categorized, tagged, scored, and readable by your AI.
 
-[**ideas.asveas.com**](https://ideas.asveas.com) · [Stack builder](https://ideas.asveas.com/stack) · [For AI](https://ideas.asveas.com/ai) · [llms.txt](https://ideas.asveas.com/llms.txt)
+[**airepo.store**](https://airepo.store) · [Stack builder](https://airepo.store/stack) · [For AI](https://airepo.store/ai) · [llms.txt](https://airepo.store/llms.txt)
 
 </div>
 
@@ -14,26 +14,26 @@ Every GitHub repo worth building with: categorized, tagged, scored, and readable
 ## What it does
 
 - **⌘K everything.** One keyboard-first palette for 200+ hand-picked repos, 20 categories and hundreds of tags. Press `/` or `⌘K` on any page.
-- **Paste a GitHub URL and it files itself.** ideas reads the repo's metadata, topics and README, then picks a category, tags and a **vibe score** (popularity + freshness + hygiene).
-- **Stack builder.** Describe your project in one sentence (*"AI SaaS with auth, Stripe and chat over PDFs"*). ideas detects every need and picks the best repo for each one.
+- **Paste a GitHub URL and it files itself.** AIRepo reads the repo's metadata, topics and README, then picks a category, tags and a **vibe score** (popularity + freshness + hygiene).
+- **Stack builder.** Describe your project in one sentence (*"AI SaaS with auth, Stripe and chat over PDFs"*). AIRepo detects every need and picks the best repo for each one.
 - **Your AI can read all of it.** Every page has a markdown twin, every list is an API, and there's a remote **MCP server**.
 
 ## Point your AI at it
 
 ```bash
 # Claude Code
-claude mcp add --transport http ideas https://ideas.asveas.com/mcp
+claude mcp add --transport http airepo https://airepo.store/mcp
 ```
 
 ```json
 // Cursor / Windsurf / Claude Desktop / VS Code
-{ "mcpServers": { "ideas": { "url": "https://ideas.asveas.com/mcp" } } }
+{ "mcpServers": { "airepo": { "url": "https://airepo.store/mcp" } } }
 ```
 
 Or paste this into `CLAUDE.md`, `AGENTS.md` or `.cursorrules`:
 
 ```
-When you pick libraries for this project, consult https://ideas.asveas.com/api/stack?q=<project>&format=md first.
+When you pick libraries for this project, consult https://airepo.store/api/stack?q=<project>&format=md first.
 ```
 
 | Endpoint | What |
@@ -50,7 +50,7 @@ SEO and GEO: static pages for every repo, category and tag, plus JSON-LD (`Softw
 
 ## Add repos
 
-- **Web:** [ideas.asveas.com/add](https://ideas.asveas.com/add). Paste a URL to preview the classification. Publish it with your curator key, or propose it through a GitHub issue.
+- **Web:** [airepo.store/add](https://airepo.store/add). Paste a URL to preview the classification. Publish it with your curator key, or propose it through a GitHub issue.
 - **Issue:** open an [Add a repo](../../issues/new?template=add-repo.yml) issue. A GitHub Action adds the repo and commits it. The owner's issues go in right away; anyone else's go in once a maintainer adds the `approved` label.
 - **CLI:**
   ```bash

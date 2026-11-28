@@ -6,7 +6,7 @@ import type { IdiAccessory, IdiPose } from "@/components/brand/Idi";
 
 export const metadata: Metadata = {
   title: "Brand — logo, colours and İdi the mascot",
-  description: "The ideas logo, wordmark, colours and mascot İdi. Free to use when you link to or write about ideas.",
+  description: "The AIRepo logo, wordmark, colours and mascot İdi. Free to use when you link to or write about AIRepo.",
   alternates: { canonical: "/brand" },
 };
 
@@ -17,14 +17,14 @@ const CAST: [IdiPose, IdiAccessory, string][] = [["wave", "none", "Hi"], ["think
 export default function BrandPage() {
   return (
     <main className="wrap wrap-wide">
-      <nav className="crumbs"><Link href="/">ideas</Link> <span>/</span> <span>Brand</span></nav>
+      <nav className="crumbs"><Link href="/">AIRepo</Link> <span>/</span> <span>Brand</span></nav>
       <section className="panel panel-pad">
         <div style={{ display: "flex", alignItems: "center", gap: 18, flexWrap: "wrap" }}>
-          <Mark size={88} title="ideas" />
+          <Mark size={88} title="AIRepo" />
           <Wordmark height={64} />
         </div>
         <p className="lede" style={{ marginTop: 18 }}>
-          The mark is the <b>i</b> of ideas on a launcher keycap: the stem is a command-line caret, the dot is the <b>idea spark ✦</b>. Coral keycap, ink glyph, plenty of room around it. Don&apos;t recolour, stretch, outline or rotate it.
+          The mark is the <b>i</b> of AIRepo on a launcher keycap: the stem is a command-line caret, the dot is the <b>idea spark ✦</b>. Coral keycap, ink glyph, plenty of room around it. Don&apos;t recolour, stretch, outline or rotate it.
         </p>
       </section>
 
@@ -56,7 +56,7 @@ export default function BrandPage() {
       <section className="panel panel-pad stack-gap">
         <div className="section-title" style={{ padding: "0 0 10px" }}>Downloads</div>
         <div className="chips">{FILES.map(([n, f]) => <a key={f} className="chip" href={f} download>{n} ↓</a>)}</div>
-        <p className="muted" style={{ fontSize: 12.5, marginBottom: 0 }}>Free to use when linking to or writing about ideas. Everything is generated from <code>scripts/brand.mjs</code>.</p>
+        <p className="muted" style={{ fontSize: 12.5, marginBottom: 0 }}>Free to use when linking to or writing about AIRepo. Everything is generated from <code>scripts/brand.mjs</code>.</p>
       </section>
     </main>
   );

@@ -33,7 +33,7 @@ async function gh(path: string, token?: string, accept = "application/vnd.github
   return fetch(`https://api.github.com${path}`, {
     headers: {
       Accept: accept,
-      "User-Agent": "ideas-portal",
+      "User-Agent": "airepo-portal",
       "X-GitHub-Api-Version": "2022-11-28",
       ...(token ? { Authorization: `Bearer ${token}` } : {}),
     },

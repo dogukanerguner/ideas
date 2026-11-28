@@ -4,7 +4,7 @@ import { getCategory } from "@/lib/taxonomy";
 
 export const size = OG_SIZE;
 export const contentType = "image/png";
-export const alt = "Repository on ideas";
+export const alt = "Repository on AIRepo";
 
 export function generateStaticParams() {
   return allRepos().map((r) => ({ owner: r.owner, repo: r.name }));
@@ -21,6 +21,6 @@ export default async function OG({ params }: { params: Promise<{ owner: string; 
       { title: r.name, sub: r.description, right: `${fmtStars(r.stars)} stars`, color: c.color, selected: true },
       ...alts.map((a) => ({ title: a.name, sub: a.description, right: `${fmtStars(a.stars)} stars`, color: getCategory(a.category).color })),
     ],
-    footer: `${c.name} · vibe ${r.vibe}/100 · ideas.asveas.com`,
+    footer: `${c.name} · vibe ${r.vibe}/100 · airepo.store`,
   });
 }

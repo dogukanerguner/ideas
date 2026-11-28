@@ -1,5 +1,5 @@
 name: "➕ Add a repo"
-description: Propose a GitHub repository for the ideas catalog. It's auto-categorized and tagged.
+description: Propose a GitHub repository for the AIRepo catalog. It's auto-categorized and tagged.
 title: "Add "
 labels: ["add-repo"]
 body:

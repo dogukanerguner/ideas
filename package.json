@@ -1,8 +1,8 @@
 {
-  "name": "ideas",
+  "name": "airepo",
   "version": "1.0.0",
   "private": true,
-  "description": "ideas — the repo launcher for vibecoders. A curated, auto-categorized, AI-readable directory of GitHub repositories.",
+  "description": "AIRepo — the repo launcher for vibecoders. A curated, auto-categorized, AI-readable directory of GitHub repositories.",
   "license": "MIT",
   "type": "module",
   "scripts": {

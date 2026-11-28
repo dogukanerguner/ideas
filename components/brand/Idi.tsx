@@ -1,4 +1,4 @@
-/* İdi — the ideas mascot. The "i" of the ideas logo come alive: a coral rounded stem (body) with the idea spark ✦
+/* İdi — the AIRepo mascot. The "i" of the AIRepo logo come alive: a coral rounded stem (body) with the idea spark ✦
    floating above its head (the dot of the i). Fully procedural SVG, deterministic, driven by a local time `lt`.
 
    <Idi pose="wave" lt={c.lt} size={420} />            size = rendered height in px (body + spark)

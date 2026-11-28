@@ -12,7 +12,7 @@ const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter",
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: SITE.title, template: "%s · ideas" },
+  title: { default: SITE.title, template: "%s · AIRepo" },
   description: SITE.description,
   applicationName: SITE.name,
   keywords: ["vibe coding", "github repositories", "open source", "awesome list", "AI tools", "MCP", "llms.txt", "developer tools", "SaaS starter", "tech stack"],
@@ -54,8 +54,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
         <header className="topbar">
-          <Link href="/" className="brand" aria-label="ideas home">
-            <Mark size={24} /> <Wordmark height={17} /> <small>/ repo launcher</small>
+          <Link href="/" className="brand" aria-label="AIRepo home">
+            <Mark size={24} /> <Wordmark height={20} /> <small>/ repo launcher</small>
           </Link>
           <nav className="nav" aria-label="Main">
             <Link href="/c" className="hide-sm">Browse</Link>
@@ -68,7 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <footer className="footer">
           <span>
-            ideas · curated by humans, readable by machines · design: <a href={SITE.design.url}>{SITE.design.name}</a>
+            AIRepo · curated by humans, readable by machines · design: <a href={SITE.design.url}>{SITE.design.name}</a>
           </span>
           <nav aria-label="Machine-readable">
             <a href="/llms.txt">llms.txt</a>

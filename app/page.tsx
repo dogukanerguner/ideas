@@ -67,11 +67,11 @@ export default function Home() {
             </div>
             <div className="code" style={{ marginTop: 10, paddingRight: 70 }}>
               <span className="c"># Claude Code</span>
-              {"\n"}claude mcp add --transport http ideas {SITE.url}/mcp
-              <CopyButton text={`claude mcp add --transport http ideas ${SITE.url}/mcp`} msg="MCP command copied" />
+              {"\n"}claude mcp add --transport http airepo {SITE.url}/mcp
+              <CopyButton text={`claude mcp add --transport http airepo ${SITE.url}/mcp`} msg="MCP command copied" />
             </div>
             <p className="muted" style={{ margin: "10px 2px 0", fontSize: 12.5 }}>
-              Or just say: <span className="mono" style={{ color: "var(--text)" }}>“find repos for my project on ideas.asveas.com”</span> — every page has a clean <span className="mono">.md</span> twin. <Link href="/ai" style={{ color: "var(--accent)" }}>All integrations →</Link>
+              Or just say: <span className="mono" style={{ color: "var(--text)" }}>“find repos for my project on airepo.store”</span> — every page has a clean <span className="mono">.md</span> twin. <Link href="/ai" style={{ color: "var(--accent)" }}>All integrations →</Link>
             </p>
           </div>
         </section>
