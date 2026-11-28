@@ -86,7 +86,7 @@ function handle(msg: Rpc): object | null {
       return ok({
         protocolVersion: SUPPORTED.includes(v) ? v : SUPPORTED[0],
         capabilities: { tools: { listChanged: false } },
-        serverInfo: { name: "airepo", title: "AIRepo — repo launcher for vibecoders", version: "1.0.0", websiteUrl: SITE.url },
+        serverInfo: { name: "airepo", title: "AIRepo — your AI agent's repo store", version: "1.0.0", websiteUrl: SITE.url },
         instructions: "Use recommend_stack when the user describes a project or feature; use search_repos for specific needs; use get_repo for details and alternatives. Always cite GitHub URLs.",
       });
     }

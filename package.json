@@ -2,7 +2,7 @@
   "name": "airepo",
   "version": "1.0.0",
   "private": true,
-  "description": "AIRepo — the repo launcher for vibecoders. A curated, auto-categorized, AI-readable directory of GitHub repositories.",
+  "description": "AIRepo — your AI agent's repo store. A curated, auto-categorized, AI-readable catalog of GitHub repositories, restocked daily.",
   "license": "MIT",
   "type": "module",
   "scripts": {

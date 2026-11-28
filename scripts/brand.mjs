@@ -1,6 +1,6 @@
 // AIRepo brand kit, generated from code (reproducible):  node scripts/brand.mjs
-// The mark is the "I" of AIRepo: a launcher keycap (coral) with a command-line stem and the idea spark ✦ as its dot.
-// The wordmark is custom monoline lettering (no font needed anywhere). Mascot İdi = the same i, alive.
+// AIRepo = "your AI agent's repo store". The mark is a shopping bag on the coral keycap; the AI spark ✦ is punched into the bag.
+// The wordmark is custom monoline lettering (no font needed anywhere). Mascot Sepo (sepet + repo) = the same bag, alive.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -29,8 +29,10 @@ function mark({ size = 512, flat = false, mono = null, padding = 0, bg = null } 
   <defs><linearGradient id="g" x1="0" y1="0" x2="0.7" y2="1"><stop offset="0" stop-color="${C.coral2}"/><stop offset="1" stop-color="${C.deep}"/></linearGradient></defs>
   <rect width="64" height="64" rx="16" fill="${body}"/>
   ${flat || mono ? "" : `<rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/><path d="M8 12 Q8 6 14 6 H50" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>`}
-  <rect x="25.5" y="30" width="13" height="25" rx="6.5" fill="${glyph}"/>
-  <path d="${spark(32, 17.5, 10.5)}" fill="${glyph}"/>
+  <path d="M23.5 30 V20.5 A8.5 8 0 0 1 40.5 20.5 V30" fill="none" stroke="${glyph}" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M19.2 25 H44.8 A2.6 2.6 0 0 1 47.4 27.4 L49.6 50.6 A3.2 3.2 0 0 1 46.4 54 H17.6 A3.2 3.2 0 0 1 14.4 50.6 L16.6 27.4 A2.6 2.6 0 0 1 19.2 25 Z" fill="${glyph}"/>
+  <path d="${spark(32, 41, 8.2)}" fill="${body === "url(#g)" ? C.coral2 : body}"/>
+  <circle cx="23.5" cy="30" r="1.9" fill="${body === "url(#g)" ? C.coral2 : body}"/><circle cx="40.5" cy="30" r="1.9" fill="${body === "url(#g)" ? C.coral2 : body}"/>
 </svg>`;
 }
 
@@ -107,7 +109,7 @@ const social = `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640
   <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.night2}"/><stop offset="1" stop-color="${C.night}"/></linearGradient></defs>
   <rect width="1280" height="640" fill="url(#b)"/><rect width="1280" height="640" fill="url(#r)"/>
   <g transform="translate(236 190)">${lockup({ dark: true, height: 195 }).replace(/<svg[^>]*>/, '<svg viewBox="0 0 456 110" width="808" height="195">')}</g>
-  <text x="640" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="${C.text}" fill-opacity=".62">The repo launcher for vibecoders · airepo.store</text>
+  <text x="640" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="${C.text}" fill-opacity=".62">Your AI agent\u2019s repo store · airepo.store</text>
 </svg>`;
 write("social-preview.svg", social);
 await png(social, join(OUT, "social-preview.png"), 1280, 640);

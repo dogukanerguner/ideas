@@ -92,7 +92,7 @@ Refine: ${SITE.url}/stack?q=${encodeURIComponent(s.query)} · API: ${SITE.url}/a
 
 export function llmsTxt(): string {
   const counts = categoryCounts();
-  return `# ${SITE.name} — the repo launcher for vibecoders
+  return `# ${SITE.title}
 
 > ${SITE.description}
 

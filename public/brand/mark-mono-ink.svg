@@ -3,6 +3,8 @@
   <defs><linearGradient id="g" x1="0" y1="0" x2="0.7" y2="1"><stop offset="0" stop-color="#ff8a6b"/><stop offset="1" stop-color="#e2444f"/></linearGradient></defs>
   <rect width="64" height="64" rx="16" fill="#1a0b0b"/>
   
-  <rect x="25.5" y="30" width="13" height="25" rx="6.5" fill="#f6f1ea"/>
-  <path d="M32 7 C33.47 14.35 35.15 16.03 42.5 17.5 C35.15 18.97 33.47 20.65 32 28 C30.53 20.65 28.85 18.97 21.5 17.5 C28.85 16.03 30.53 14.35 32 7Z" fill="#f6f1ea"/>
+  <path d="M23.5 30 V20.5 A8.5 8 0 0 1 40.5 20.5 V30" fill="none" stroke="#f6f1ea" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M19.2 25 H44.8 A2.6 2.6 0 0 1 47.4 27.4 L49.6 50.6 A3.2 3.2 0 0 1 46.4 54 H17.6 A3.2 3.2 0 0 1 14.4 50.6 L16.6 27.4 A2.6 2.6 0 0 1 19.2 25 Z" fill="#f6f1ea"/>
+  <path d="M32 32.8 C33.148 38.54 34.46 39.852 40.2 41 C34.46 42.148 33.148 43.46 32 49.2 C30.852 43.46 29.54 42.148 23.8 41 C29.54 39.852 30.852 38.54 32 32.8Z" fill="#1a0b0b"/>
+  <circle cx="23.5" cy="30" r="1.9" fill="#1a0b0b"/><circle cx="40.5" cy="30" r="1.9" fill="#1a0b0b"/>
 </svg>

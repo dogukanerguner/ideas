@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Palette from "@/components/Palette";
-import IdiLive from "@/components/brand/IdiLive";
+import Sepo from "@/components/brand/Sepo";
 import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { CatIcon, JsonLd } from "@/components/ui";
@@ -31,16 +31,21 @@ export default function Home() {
       />
       <div className="wrap">
         <section className="hero" style={{ position: "relative" }}>
-          <div className="hero-idi" aria-hidden><IdiLive pose="wave" size={150} /></div>
+          <div className="hero-idi" aria-hidden><Sepo pose="wave" size={170} /></div>
           <span className="kicker">
-            <span className="dot" /> {repos.length} repos · updated {GENERATED_AT.slice(0, 10)}
+            <span className="dot" /> {repos.length} repos on the shelves · restocked {GENERATED_AT.slice(0, 10)}
           </span>
           <h1>
-            Every repo worth <em>vibing</em> with.
+            Your AI agent&apos;s
             <br />
-            One keystroke away.
+            repo <em>store</em>.
           </h1>
-          <p>Search it, paste a GitHub link to add it, or describe your project and get a whole stack. Your AI can read all of it.</p>
+          <p>Tell your agent <b style={{ color: "var(--text)" }}>“shop at airepo.store”</b>. It skips stale tutorials and abandoned libraries and comes back with the best, most current repo for every part of your project.</p>
+          <ol className="shop-steps" aria-label="How your agent shops">
+            <li><b>1</b> You say “shop at airepo.store”</li>
+            <li><b>2</b> Your agent browses the shelves</li>
+            <li><b>3</b> It checks out the freshest fit</li>
+          </ol>
         </section>
 
         <Palette data={data} autoFocus />

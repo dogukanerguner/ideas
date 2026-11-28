@@ -1,4 +1,4 @@
-/* AIRepo logo, inline (no request, crisp at any size). Source of truth: scripts/brand.mjs */
+/* AIRepo logo (shopping bag + AI spark on the coral keycap), inline (no request, crisp at any size). Source of truth: scripts/brand.mjs */
 const spark = (cx: number, cy: number, r: number) => {
   const k = 0.14, m = 0.3;
   return `M${cx} ${cy - r} C${cx + r * k} ${cy - r * m} ${cx + r * m} ${cy - r * k} ${cx + r} ${cy} C${cx + r * m} ${cy + r * k} ${cx + r * k} ${cy + r * m} ${cx} ${cy + r} C${cx - r * k} ${cy + r * m} ${cx - r * m} ${cy + r * k} ${cx - r} ${cy} C${cx - r * m} ${cy - r * k} ${cx - r * k} ${cy - r * m} ${cx} ${cy - r}Z`;
@@ -10,8 +10,10 @@ export function Mark({ size = 24, title }: { size?: number; title?: string }) {
       <defs><linearGradient id="airepo-mark-g" x1="0" y1="0" x2="0.7" y2="1"><stop offset="0" stopColor="#ff8a6b" /><stop offset="1" stopColor="#e2444f" /></linearGradient></defs>
       <rect width="64" height="64" rx="16" fill="url(#airepo-mark-g)" />
       <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="#fff" strokeOpacity=".28" strokeWidth="1.5" />
-      <rect x="25.5" y="30" width="13" height="25" rx="6.5" fill="#1a0b0b" />
-      <path d={spark(32, 17.5, 10.5)} fill="#1a0b0b" />
+      <path d="M23.5 30 V20.5 A8.5 8 0 0 1 40.5 20.5 V30" fill="none" stroke="#1a0b0b" strokeWidth="3.6" strokeLinecap="round" />
+      <path d="M19.2 25 H44.8 A2.6 2.6 0 0 1 47.4 27.4 L49.6 50.6 A3.2 3.2 0 0 1 46.4 54 H17.6 A3.2 3.2 0 0 1 14.4 50.6 L16.6 27.4 A2.6 2.6 0 0 1 19.2 25 Z" fill="#1a0b0b" />
+      <path d={spark(32, 41, 8.2)} fill="#ff8a6b" />
+      <circle cx="23.5" cy="30" r="1.9" fill="#ff8a6b" /><circle cx="40.5" cy="30" r="1.9" fill="#ff8a6b" />
     </svg>
   );
 }

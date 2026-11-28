@@ -55,7 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <header className="topbar">
           <Link href="/" className="brand" aria-label="AIRepo home">
-            <Mark size={24} /> <Wordmark height={20} /> <small>/ repo launcher</small>
+            <Mark size={24} /> <Wordmark height={20} /> <small className="hide-sm">/ your agent&apos;s repo store</small>
           </Link>
           <nav className="nav" aria-label="Main">
             <Link href="/c" className="hide-sm">Browse</Link>
@@ -68,7 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <footer className="footer">
           <span>
-            AIRepo · curated by humans, readable by machines · design: <a href={SITE.design.url}>{SITE.design.name}</a>
+            AIRepo · your AI agent&apos;s repo store · curated by humans, restocked daily · design: <a href={SITE.design.url}>{SITE.design.name}</a>
           </span>
           <nav aria-label="Machine-readable">
             <a href="/llms.txt">llms.txt</a>

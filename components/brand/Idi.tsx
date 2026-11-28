@@ -5,7 +5,9 @@
    poses: idle · wave · point · jump · celebrate · think · shock · sad · walk · run · dance · type · present · peek · nod · shrug · facepalm · sneak · spin
    props: look [-1..1, -1..1] (eyes), dir 1|-1 (facing / pointing side), accessory, tint, outline (ink line for paper/flat worlds),
           spark: "lit" | "dim" | "off" | "burst", mouth override, blush, shadow
-   Every pose loops forever, so it can sit on screen for a whole line. Mix poses by swapping `pose` per line or per beat. */
+   Every pose loops forever, so it can sit on screen for a whole line. Mix poses by swapping `pose` per line or per beat.
+   body="bag" draws Sepo, the AIRepo website mascot (sepet + repo): the same rig as a shopping bag with a handle, the AI spark above it.
+   The videos keep the default body="stem". */
 import React from "react";
 
 export type IdiPose =
@@ -18,6 +20,7 @@ export type IdiProps = {
   pose?: IdiPose; lt: number; size?: number; look?: [number, number]; dir?: 1 | -1;
   accessory?: IdiAccessory | IdiAccessory[]; tint?: string; tint2?: string; outline?: string; spark?: "lit" | "dim" | "off" | "burst";
   mouth?: "smile" | "grin" | "o" | "flat" | "worried" | "tongue" | "smirk"; blush?: boolean; shadow?: boolean; style?: React.CSSProperties;
+  body?: "stem" | "bag";
 };
 
 export const IDI = { coral: "#ff6363", coral2: "#ff8a6b", deep: "#e2444f", ink: "#1a0b0b", spark: "#ffd166", spark2: "#fff3c4", cheek: "#ff9aa2" };
@@ -100,13 +103,14 @@ const Accessory: React.FC<{ a: IdiAccessory; ink: string; topY: number; w: numbe
   }
 };
 
-export const Idi: React.FC<IdiProps> = ({ pose = "idle", lt, size = 400, look, dir = 1, accessory = "none", tint, tint2, outline, spark, mouth, blush = true, shadow = true, style }) => {
+export const Idi: React.FC<IdiProps> = ({ pose = "idle", lt, size = 400, look, dir = 1, accessory = "none", tint, tint2, outline, spark, mouth, blush = true, shadow = true, style, body = "stem" }) => {
   const R = rig(pose, lt, dir);
   const ink = IDI.ink;
   const line = outline;
   const lw = outline ? 6 : 0;
   // body box (feet at y=0, up is negative)
-  const BW = 120, BH = 168, legH = 26;
+  const bag = body === "bag";
+  const BW = bag ? 156 : 120, BH = bag ? 150 : 168, legH = 26, handleH = bag ? 58 : 0;
   const sx = 1 + R.sq * 0.7, sy = 1 - R.sq;
   const bodyTop = -legH - BH;
   const lookX = look ? look[0] : R.lookX, lookY = look ? look[1] : R.lookY;
@@ -159,7 +163,7 @@ export const Idi: React.FC<IdiProps> = ({ pose = "idle", lt, size = 400, look, d
   const extra = R.extra;
   const t = lt;
   // total height ≈ spark top (-legH-BH-70) … 0  → fit into `size`
-  const H = legH + BH + 120 + hatLift, Wd = 360;
+  const H = legH + BH + 120 + hatLift + handleH, Wd = 360;
   return (
     <svg width={(size * Wd) / H} height={size} viewBox={`${-Wd / 2} ${-H + 10} ${Wd} ${H + 10}`} style={{ overflow: "visible", ...style }}>
       <defs>
@@ -172,8 +176,21 @@ export const Idi: React.FC<IdiProps> = ({ pose = "idle", lt, size = 400, look, d
           {leg(-1, R.legL)}{leg(1, R.legR)}
           {arm(-1, R.armL, R.elbowL)}
           {/* body: the stem of the i */}
-          <rect x={-BW / 2} y={bodyTop} width={BW} height={BH} rx={BW / 2} fill={`url(#${gid})`} stroke={line ?? "none"} strokeWidth={lw} />
-          <rect x={-BW / 2 + 16} y={bodyTop + 14} width={22} height={BH * 0.42} rx={11} fill="#fff" opacity={0.22} />
+          {bag ? (
+            <g>
+              {/* handle, then the bag (slightly wider at the bottom), its rim and the two handle rivets */}
+              <path d={`M-38 ${bodyTop + 26} V${bodyTop - 22} A38 34 0 0 1 38 ${bodyTop - 22} V${bodyTop + 26}`} fill="none" stroke={line ?? c2} strokeWidth={14 + lw} strokeLinecap="round" />
+              <path d={`M${-BW / 2 + 12} ${bodyTop} H${BW / 2 - 12} Q${BW / 2 - 2} ${bodyTop} ${BW / 2} ${bodyTop + 12} L${BW / 2 + 10} ${bodyTop + BH - 18} Q${BW / 2 + 12} ${bodyTop + BH} ${BW / 2 - 8} ${bodyTop + BH} H${-BW / 2 + 8} Q${-BW / 2 - 12} ${bodyTop + BH} ${-BW / 2 - 10} ${bodyTop + BH - 18} L${-BW / 2} ${bodyTop + 12} Q${-BW / 2 + 2} ${bodyTop} ${-BW / 2 + 12} ${bodyTop} Z`} fill={`url(#${gid})`} stroke={line ?? "none"} strokeWidth={lw} />
+              <rect x={-BW / 2 + 2} y={bodyTop + 2} width={BW - 4} height={16} rx={8} fill="#fff" opacity={0.2} />
+              <circle cx={-38} cy={bodyTop + 26} r={7} fill={ink} opacity={0.85} /><circle cx={38} cy={bodyTop + 26} r={7} fill={ink} opacity={0.85} />
+              <rect x={-BW / 2 + 14} y={bodyTop + 30} width={18} height={BH * 0.4} rx={9} fill="#fff" opacity={0.18} />
+            </g>
+          ) : (
+            <g>
+              <rect x={-BW / 2} y={bodyTop} width={BW} height={BH} rx={BW / 2} fill={`url(#${gid})`} stroke={line ?? "none"} strokeWidth={lw} />
+              <rect x={-BW / 2 + 16} y={bodyTop + 14} width={22} height={BH * 0.42} rx={11} fill="#fff" opacity={0.22} />
+            </g>
+          )}
           {/* face (hidden when seen from behind during a spin) */}
           {spinK > 0 && (
             <g>
@@ -184,7 +201,7 @@ export const Idi: React.FC<IdiProps> = ({ pose = "idle", lt, size = 400, look, d
                   <circle cx={lookX * 6 + 4} cy={lookY * 7 - 4} r={3.6} fill="#fff" />
                 </g>
               ))}
-              {blush && <><ellipse cx={-44} cy={eyeY + 34} rx={12} ry={7} fill={IDI.cheek} opacity={0.75} /><ellipse cx={44} cy={eyeY + 34} rx={12} ry={7} fill={IDI.cheek} opacity={0.75} /></>}
+              {blush && <><ellipse cx={bag ? -52 : -44} cy={eyeY + 34} rx={12} ry={7} fill={IDI.cheek} opacity={0.75} /><ellipse cx={bag ? 52 : 44} cy={eyeY + 34} rx={12} ry={7} fill={IDI.cheek} opacity={0.75} /></>}
               {mouthKind === "o" ? <ellipse cx={0} cy={mY + 6} rx={11} ry={14 + Math.sin(t * 9) * 2} fill={ink} /> :
                 <path d={mouthPath} fill={mouthKind === "grin" || mouthKind === "tongue" ? ink : "none"} stroke={ink} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" />}
               {mouthKind === "grin" && <path d={`M-12 ${mY + 10} Q0 ${mY + 18} 12 ${mY + 10}`} fill="#ff8fa0" />}
@@ -195,13 +212,13 @@ export const Idi: React.FC<IdiProps> = ({ pose = "idle", lt, size = 400, look, d
           )}
           {accs.includes("bowtie") && <path d={`M0 ${bodyTop + 138} l-26 -14 v28 z M0 ${bodyTop + 138} l26 -14 v28 z`} fill="#1a0b0b" />}
           {accs.includes("scarf") && <g><rect x={-BW / 2 - 4} y={bodyTop + 120} width={BW + 8} height={20} rx={10} fill="#2a9d8f" /><rect x={BW / 2 - 30} y={bodyTop + 128} width={18} height={50} rx={8} fill="#2a9d8f" transform={`rotate(${Math.sin(t * 4) * 8} ${BW / 2 - 21} ${bodyTop + 128})`} /></g>}
-          {accs.filter((a) => !["glasses", "monocle", "bowtie", "scarf"].includes(a)).map((a) => <Accessory key={a} a={a} ink={ink} topY={bodyTop} w={BW} />)}
+          {accs.filter((a) => !["glasses", "monocle", "bowtie", "scarf"].includes(a)).map((a) => <Accessory key={a} a={a} ink={ink} topY={bodyTop - handleH} w={bag ? 100 : BW} />)}
           {arm(1, R.armR, R.elbowR)}
           {/* sweat drop */}
           {R.sweat > 0 && <path d={`M${BW / 2 + 6} ${bodyTop + 24 + ((t * 40) % 30)} q8 14 0 20 q-8 -6 0 -20z`} fill="#7cc8ff" opacity={R.sweat} />}
         </g>
         {/* the dot of the i: the idea spark, floating */}
-        <g transform={`translate(${Math.sin(t * 2.2) * 4} ${bodyTop * sy - 46 - hatLift + Math.sin(t * 3) * 6}) scale(${R.sparkScale})`}>
+        <g transform={`translate(${Math.sin(t * 2.2) * 4} ${bodyTop * sy - 46 - handleH - hatLift + Math.sin(t * 3) * 6}) scale(${R.sparkScale})`}>
           <Spark r={28} mode={spark ?? R.spark} spin={R.sparkSpin} outline={line} t={t} />
         </g>
         {extra === "dots" && [0, 1, 2].map((i) => <circle key={i} cx={-90 - i * 22} cy={bodyTop - 10 - i * 18} r={7 + i * 2} fill="#fff" opacity={s01(t * 5 - i)} stroke={ink} strokeWidth={2} />)}

@@ -2,7 +2,7 @@
 
 # ◆ AIRepo
 
-**The repo launcher for vibecoders.**
+**Your AI agent's repo store.** Tell your agent to shop at [airepo.store](https://airepo.store) and it picks the best, most current open-source repos for your project.
 Every GitHub repo worth building with: categorized, tagged, scored, and readable by your AI.
 
 [**airepo.store**](https://airepo.store) · [Stack builder](https://airepo.store/stack) · [For AI](https://airepo.store/ai) · [llms.txt](https://airepo.store/llms.txt)

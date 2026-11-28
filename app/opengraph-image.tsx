@@ -5,12 +5,12 @@ import { getCategory } from "@/lib/taxonomy";
 
 export const size = OG_SIZE;
 export const contentType = "image/png";
-export const alt = "AIRepo — the repo launcher for vibecoders";
+export const alt = "AIRepo — your AI agent's repo store";
 
 export default function OG() {
   const top = [...allRepos()].sort((a, b) => b.vibe - a.vibe).slice(0, 4);
   return paletteOg({
-    query: "Every repo worth vibing with.",
+    query: "Your AI agent's repo store.",
     rows: top.map((r, i) => ({ title: r.name, sub: r.description, right: `${fmtStars(r.stars)} stars`, color: getCategory(r.category).color, selected: i === 0 })),
     footer: `airepo.store · ${allRepos().length} repos`,
   });
