@@ -5,9 +5,10 @@ import { CATEGORY_MAP } from "@/lib/taxonomy";
 
 export async function GET(_req: Request, { params }: { params: Promise<{ path: string[] }> }) {
   const { path } = await params;
-  const [kind, a, b] = path.map((p) => decodeURIComponent(p).replace(/\.md$/, ""));
+  const raw = path.map((p) => decodeURIComponent(p));
+  const [kind, a, b] = raw.map((p) => p.replace(/\.md$/, ""));
   if (kind === "r" && a && b) {
-    const r = getRepo(a, b);
+    const r = getRepo(a, b) ?? getRepo(a, raw[2]); // repos named *.md: /r/x/design.md.md and Accept-negotiated /r/x/design.md
     if (r) return md(repoMd(r));
   } else if (kind === "c" && a && CATEGORY_MAP[a]) return md(categoryMd(a));
   else if (kind === "t" && a && tagIndex().has(a)) return md(tagMd(a));
