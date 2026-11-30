@@ -6,9 +6,9 @@
   "url": "https://github.com/Significant-Gravitas/AutoGPT",
   "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
   "homepage": "https://agpt.co",
-  "stars": 188156,
-  "forks": 45822,
-  "openIssues": 824,
+  "stars": 188231,
+  "forks": 45817,
+  "openIssues": 800,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -25,7 +25,7 @@
     "python"
   ],
   "createdAt": "2023-03-16T09:21:07Z",
-  "pushedAt": "2026-11-23T14:46:25Z",
+  "pushedAt": "2026-11-30T15:09:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/130738209?v=4",
   "readme": "Bring in specialists for content, sales, research, and recurring work. Brief them in plain English. Let Otto coordinate. Sign up for a trial · Watch the demo · Meet the Experts · Pricing · Self-host · Contribute Tell Otto what's on your plate. It brings in the right Experts, hands over the work, and keeps you up to date. Talk to a specialist directly when you want to get into the details.",
@@ -47,5 +47,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:22.646Z",
-  "updatedAt": "2026-11-23T14:48:10.216Z"
+  "updatedAt": "2026-11-30T15:37:33.763Z"
 }

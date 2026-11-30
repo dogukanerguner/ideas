@@ -6,14 +6,14 @@
   "url": "https://github.com/anthropics/claude-code",
   "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
   "homepage": "https://code.claude.com/docs/en/overview",
-  "stars": 156781,
-  "forks": 25110,
-  "openIssues": 16035,
+  "stars": 157602,
+  "forks": 25116,
+  "openIssues": 16048,
   "language": "TypeScript",
   "license": null,
   "topics": [],
   "createdAt": "2025-02-22T17:41:21Z",
-  "pushedAt": "2026-11-23T10:14:33Z",
+  "pushedAt": "2026-11-30T15:02:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
   "readme": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows -- all through natural language commands. Use it in your terminal, IDE, or tag @claude on Github.",
@@ -28,5 +28,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:40:58.940Z",
-  "updatedAt": "2026-11-23T14:47:49.888Z"
+  "updatedAt": "2026-11-30T15:37:03.174Z"
 }

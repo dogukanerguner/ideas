@@ -6,9 +6,9 @@
   "url": "https://github.com/umami-software/umami",
   "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
   "homepage": "https://umami.is",
-  "stars": 40307,
-  "forks": 8639,
-  "openIssues": 148,
+  "stars": 40491,
+  "forks": 8706,
+  "openIssues": 150,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "web-analytics"
   ],
   "createdAt": "2020-07-17T07:59:00Z",
-  "pushedAt": "2026-11-20T20:51:25Z",
+  "pushedAt": "2026-11-29T02:50:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/105618662?v=4",
   "readme": "Umami is an open-source web and product analytics platform. Understand acquisition, behavior, conversion, and retention with privacy-first analytics — no cookies, self-hosted or in the cloud. A server with Node.js version 20.19+ (22 LTS recommended). A PostgreSQL database version v12.14+.",
@@ -46,5 +46,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:46.899Z",
-  "updatedAt": "2026-11-23T14:48:13.003Z"
+  "updatedAt": "2026-11-30T15:37:38.621Z"
 }

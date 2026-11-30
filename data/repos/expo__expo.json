@@ -6,9 +6,9 @@
   "url": "https://github.com/expo/expo",
   "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
   "homepage": "https://docs.expo.dev",
-  "stars": 53734,
-  "forks": 15255,
-  "openIssues": 1085,
+  "stars": 53886,
+  "forks": 15373,
+  "openIssues": 1084,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -30,7 +30,7 @@
     "web-framework"
   ],
   "createdAt": "2016-08-15T17:14:25Z",
-  "pushedAt": "2026-11-23T14:46:27Z",
+  "pushedAt": "2026-11-30T15:32:21Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/12504344?v=4",
   "readme": "Try Expo in the Browser &ensp;•&ensp; Read the Documentation &ensp;•&ensp; Learn more on our blog &ensp;•&ensp; Request a feature Expo is an open-source platform for making universal native apps that run on Android, iOS, and the web. It includes a universal runtime and libraries that let you build native apps by writing React and JavaScript.",
@@ -55,5 +55,5 @@
     "universal"
   ],
   "addedAt": "2026-11-11T17:41:53.196Z",
-  "updatedAt": "2026-11-23T14:47:56.438Z"
+  "updatedAt": "2026-11-30T15:37:13.043Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/excalidraw/excalidraw",
   "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
   "homepage": "https://excalidraw.com",
-  "stars": 136173,
-  "forks": 16260,
-  "openIssues": 3600,
+  "stars": 136596,
+  "forks": 16376,
+  "openIssues": 3641,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,10 +21,10 @@
     "whiteboard"
   ],
   "createdAt": "2020-01-02T01:04:43Z",
-  "pushedAt": "2026-11-23T11:24:37Z",
+  "pushedAt": "2026-11-30T14:37:17Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/59452120?v=4",
-  "readme": "An open source virtual hand-drawn style whiteboard. Collaborative and end-to-end encrypted. Create beautiful hand-drawn like diagrams, wireframes, or whatever you like. 💯 Free & open-source. 🎨 Infinite, canvas-based whiteboard. ✍️ Hand-drawn like style. 🌓 Dark mode. 🏗️ Customizable. 📷 Image support. 😀 Shape libraries support. 🌐 Localization (i18n) support. 🖼️ Export to PNG, SVG & clipboard. 💾 Open format - export drawings as an .excalidraw json file. ⚒️ Wide range of tools - rectangle, circle, diamond, arrow, line, free-draw, eraser... ➡️ Arrow-binding & labeled arrows. 🔙 Undo / Redo. 🔍 Zoom and panning support.",
+  "readme": "An open source virtual whiteboard with a hand-drawn style, collaborative and end-to-end encrypted. Sketch diagrams, wireframes or whatever you like at excalidraw.com, or embed the editor in your own app with the @excalidraw/excalidraw React component. 💯 Free and open source: MIT licensed. 🎨 Infinite canvas: zoom and pan without running out of room, with a minimap to find your way around. ✍️ Hand-drawn style: shapes, arrows and text that look sketched, with a choice of fonts, in light or dark mode. ⚒️ Wide range of tools: rectangle, diamond, ellipse, arrow, line, free-draw, text, sticky notes, frames, web embeds, laser pointer, eraser and more. ➡️ Arrows that follow your shapes: arrow…",
   "category": "ui",
   "categories": [
     "ui"
@@ -39,5 +39,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:34.747Z",
-  "updatedAt": "2026-11-23T14:47:56.396Z"
+  "updatedAt": "2026-11-30T15:37:14.457Z"
 }

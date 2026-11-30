@@ -6,9 +6,9 @@
   "url": "https://github.com/infiniflow/ragflow",
   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
   "homepage": "https://ragflow.io",
-  "stars": 94590,
-  "forks": 11372,
-  "openIssues": 1293,
+  "stars": 94947,
+  "forks": 11447,
+  "openIssues": 1358,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -30,7 +30,7 @@
     "search-harness"
   ],
   "createdAt": "2023-12-12T06:13:13Z",
-  "pushedAt": "2026-11-23T13:10:49Z",
+  "pushedAt": "2026-11-30T13:11:00Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/69962740?v=4",
   "readme": "💡 What is RAGFlow? 🎮 Get Started 🔥 Latest Updates 🌟 Key Features 🔎 System Architecture 🏠 Local Deployment 📚 Documentation 📜 Roadmap 🏄 Community 🙌 Contributing RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs. It offers a streamlined RAG workflow adaptable to enterprises of any scale. Powered by a converged context engine and pre-built agent templates, RAGFlow enables developers to transform complex data into high-fidelity, production-ready AI systems with exceptional efficiency and precision.",
@@ -55,5 +55,5 @@
     "retrieval-harness"
   ],
   "addedAt": "2026-11-11T17:41:31.197Z",
-  "updatedAt": "2026-11-23T14:47:59.874Z"
+  "updatedAt": "2026-11-30T15:37:18.241Z"
 }

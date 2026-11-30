@@ -6,8 +6,8 @@
   "url": "https://github.com/pmndrs/zustand",
   "description": "🐻 Bear necessities for state management in React",
   "homepage": "https://zustand-demo.pmnd.rs/",
-  "stars": 58985,
-  "forks": 2400,
+  "stars": 59086,
+  "forks": 2461,
   "openIssues": 2,
   "language": "TypeScript",
   "license": "MIT",
@@ -21,7 +21,7 @@
     "state-management"
   ],
   "createdAt": "2019-04-09T09:10:06Z",
-  "pushedAt": "2026-11-23T00:21:49Z",
+  "pushedAt": "2026-11-23T18:43:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/45790596?v=4",
   "readme": "A small, fast and scalable bearbones state-management solution using simplified flux principles. Has a comfy API based on hooks, isn't boilerplatey or opinionated. Don't disregard it because it's cute. It has quite the claws, lots of time was spent dealing with common pitfalls, like the dreaded zombie child problem, react concurrency, and context loss between mixed renderers. It may be the one state-manager in the React space that gets all of these right.",
@@ -38,5 +38,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:38.525Z",
-  "updatedAt": "2026-11-23T14:48:07.375Z"
+  "updatedAt": "2026-11-30T15:37:29.728Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/astral-sh/uv",
   "description": "An extremely fast Python package and project manager, written in Rust.",
   "homepage": "https://docs.astral.sh/uv",
-  "stars": 92644,
-  "forks": 3930,
-  "openIssues": 3112,
+  "stars": 92770,
+  "forks": 4001,
+  "openIssues": 3130,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -18,7 +18,7 @@
     "uv"
   ],
   "createdAt": "2023-10-02T20:24:11Z",
-  "pushedAt": "2026-11-23T11:20:52Z",
+  "pushedAt": "2026-11-30T15:30:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/115962839?v=4",
   "readme": "An extremely fast Python package and project manager, written in Rust. A single tool to replace pip, pip-tools, pipx, poetry, pyenv, twine, virtualenv, and more. 10-100x faster than pip. Provides comprehensive project management, with a universal lockfile. Runs scripts, with support for inline dependency metadata. Installs and manages Python versions. Runs and installs tools published as Python packages. Includes a pip-compatible interface for a performance boost with a familiar CLI. Supports Cargo-style workspaces for scalable projects. Disk-space efficient, with a global cache for dependency deduplication. Installable without Rust or Python via curl or pip. Supports macOS, Linux, and Windows.",
@@ -35,6 +35,6 @@
     "rust"
   ],
   "addedAt": "2026-11-11T17:41:59.872Z",
-  "updatedAt": "2026-11-23T14:47:50.075Z",
+  "updatedAt": "2026-11-30T15:37:03.952Z",
   "manualCategory": true
 }

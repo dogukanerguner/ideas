@@ -4,38 +4,50 @@
   "name": "atuin",
   "fullName": "atuinsh/atuin",
   "url": "https://github.com/atuinsh/atuin",
-  "description": "✨ Making your shell magical",
+  "description": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
   "homepage": "https://atuin.sh",
-  "stars": 32575,
-  "forks": 1053,
-  "openIssues": 468,
+  "stars": 32740,
+  "forks": 1068,
+  "openIssues": 432,
   "language": "Rust",
   "license": "MIT",
   "topics": [
+    "ai-agents",
     "bash",
+    "claude-code",
+    "codex",
     "fish",
     "history",
+    "mcp",
     "rust",
+    "session-history",
     "shell",
     "zsh"
   ],
   "createdAt": "2020-10-04T23:01:58Z",
-  "pushedAt": "2026-11-23T07:03:04Z",
+  "pushedAt": "2026-11-30T07:46:53Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/122059230?v=4",
-  "readme": "Atuin gives you, and your agents, a history of everything that happened in your terminal. Shell history Atuin replaces your shell history with a SQLite database that records exit codes, working directories, hosts and durations. Hit Ctrl r and find any command you've ever run, on any machine.",
+  "readme": "Atuin gives you, and your agents, a history of everything that happened in your terminal. Shell history: Atuin replaces your shell history with a SQLite database that records exit codes, working directories, hosts and durations. Hit Ctrl + R and find any command you've ever run, on any machine.",
   "category": "cli",
   "categories": [
-    "cli"
+    "cli",
+    "ai-agents"
   ],
   "tags": [
+    "ai-agents",
     "bash",
+    "claude-code",
+    "codex",
     "fish",
     "history",
+    "mcp",
     "rust",
+    "session-history",
     "shell",
-    "zsh"
+    "zsh",
+    "claude"
   ],
   "addedAt": "2026-11-11T17:41:52.745Z",
-  "updatedAt": "2026-11-23T14:47:50.533Z"
+  "updatedAt": "2026-11-30T15:37:04.037Z"
 }

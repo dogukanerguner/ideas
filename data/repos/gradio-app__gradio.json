@@ -6,9 +6,9 @@
   "url": "https://github.com/gradio-app/gradio",
   "description": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!",
   "homepage": "http://www.gradio.app",
-  "stars": 44129,
-  "forks": 3685,
-  "openIssues": 118,
+  "stars": 44200,
+  "forks": 3698,
+  "openIssues": 132,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -28,7 +28,7 @@
     "ui-components"
   ],
   "createdAt": "2018-12-19T08:24:04Z",
-  "pushedAt": "2026-11-22T06:01:16Z",
+  "pushedAt": "2026-11-30T07:27:00Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/51063788?v=4",
   "readme": "Gradio is an open-source Python package that allows you to quickly build a demo or web application for your machine learning model, API, or any arbitrary Python function. You can then share a link to your demo or web application in just a few seconds using Gradio's built-in sharing features. No JavaScript, CSS, or web hosting experience needed!",
@@ -53,5 +53,5 @@
     "ui-components"
   ],
   "addedAt": "2026-11-11T17:41:59.007Z",
-  "updatedAt": "2026-11-23T14:47:58.317Z"
+  "updatedAt": "2026-11-30T15:37:16.259Z"
 }

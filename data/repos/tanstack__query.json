@@ -6,9 +6,9 @@
   "url": "https://github.com/TanStack/query",
   "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
   "homepage": "https://tanstack.com/query",
-  "stars": 50618,
+  "stars": 50725,
   "forks": 4233,
-  "openIssues": 126,
+  "openIssues": 140,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -30,7 +30,7 @@
     "vue"
   ],
   "createdAt": "2019-09-10T19:23:58Z",
-  "pushedAt": "2026-11-23T14:10:04Z",
+  "pushedAt": "2026-11-30T06:50:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/72518640?v=4",
   "readme": "An async state management library built to simplify fetching, caching, synchronizing, and updating server state. Protocol‑agnostic fetching (REST, GraphQL, promises, etc.) Caching, refetching, pagination & infinite scroll Mutations, dependent queries & background updates Prefetching, cancellation & React Suspense support",
@@ -55,5 +55,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:35.889Z",
-  "updatedAt": "2026-11-23T14:48:11.757Z"
+  "updatedAt": "2026-11-30T15:37:36.196Z"
 }

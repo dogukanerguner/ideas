@@ -6,9 +6,9 @@
   "url": "https://github.com/trpc/trpc",
   "description": "🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
   "homepage": "https://tRPC.io",
-  "stars": 40850,
-  "forks": 1750,
-  "openIssues": 108,
+  "stars": 40927,
+  "forks": 1759,
+  "openIssues": 87,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,14 +20,13 @@
     "typescript"
   ],
   "createdAt": "2020-07-18T01:17:11Z",
-  "pushedAt": "2026-11-23T14:10:34Z",
+  "pushedAt": "2026-11-30T15:36:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/78011399?v=4",
-  "readme": "The client above is not importing any code from the server, only its type declarations. tRPC allows you to easily build & consume fully typesafe APIs without schemas or code generation. ✅ Well-tested and production ready. 🧙‍♂️ Full static typesafety & autocompletion on the client, for inputs, outputs, and errors. 🐎 Snappy DX - No code generation, run-time bloat, or build pipeline. 🍃 Light - tRPC has zero deps and a tiny client-side footprint. 🐻 Easy to add to your existing brownfield project. 🔋 Batteries included - React.js/Next.js/Express.js/Fastify adapters. (But tRPC is not tied to React, and there are many community adapters for other libraries) 🥃 Subscriptions support. ⚡️ Request…",
+  "readme": "The client above is not importing any code from the server, only its type declarations. tRPC lets you build and consume fully typesafe APIs without schemas or code generation. 🧙‍♂️ Full static typesafety and autocompletion on the client, for inputs, outputs, and errors. 🐎 No code generation, runtime bloat, or build pipeline. 🍃 Zero dependencies and a tiny client-side footprint. 🐻 Easy to add to an existing project. 🔋 Adapters for Next.js, Express, Fastify, AWS Lambda, Fetch and more, plus TanStack Query integration. Not tied to React; see the community add-ons. 🥃 Subscriptions over SSE and WebSockets. ⚡️ Request batching: queries made at the same time can be combined into one request,…",
   "category": "backend",
   "categories": [
-    "backend",
-    "frontend"
+    "backend"
   ],
   "tags": [
     "api",
@@ -37,5 +36,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:39.564Z",
-  "updatedAt": "2026-11-23T14:48:12.574Z"
+  "updatedAt": "2026-11-30T15:37:38.089Z"
 }

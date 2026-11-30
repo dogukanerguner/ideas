@@ -6,14 +6,14 @@
   "url": "https://github.com/anthropics/claude-agent-sdk-python",
   "description": "",
   "homepage": null,
-  "stars": 8630,
-  "forks": 1455,
-  "openIssues": 688,
+  "stars": 8673,
+  "forks": 1473,
+  "openIssues": 697,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "createdAt": "2025-06-11T21:33:43Z",
-  "pushedAt": "2026-11-20T23:28:32Z",
+  "pushedAt": "2026-11-25T02:22:25Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
   "readme": "Python SDK for Claude Agent. See the Claude Agent SDK documentation for more information. Note: The Claude Code CLI is automatically bundled with the package - no separate installation required! The SDK will use the bundled CLI by default. If you prefer to use a system-wide installation or a specific version, you can:",
@@ -26,5 +26,5 @@
     "claude"
   ],
   "addedAt": "2026-11-11T17:41:24.113Z",
-  "updatedAt": "2026-11-23T14:47:49.446Z"
+  "updatedAt": "2026-11-30T15:37:02.750Z"
 }

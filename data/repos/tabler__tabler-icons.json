@@ -6,9 +6,9 @@
   "url": "https://github.com/tabler/tabler-icons",
   "description": "A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.",
   "homepage": "https://tabler.io/icons",
-  "stars": 22772,
-  "forks": 1289,
-  "openIssues": 87,
+  "stars": 22889,
+  "forks": 1302,
+  "openIssues": 84,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -28,10 +28,10 @@
     "tabler-icons"
   ],
   "createdAt": "2020-02-27T15:10:04Z",
-  "pushedAt": "2026-11-23T13:36:38Z",
+  "pushedAt": "2026-11-30T11:41:27Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/35471246?v=4",
-  "readme": "A set of 6545 free, MIT-licensed, high-quality SVG icons for your web projects. Each icon is designed on a 24x24 grid with a 2px stroke. If you want to support our project and help us grow it, you can become a sponsor on GitHub or donate on PayPal. Tabler Icons is distributed as a set of official packages, one for each format and framework. All packages are published to npm from this repository and share the same version number. The full documentation is available at tabler.io/docs/icons.",
+  "readme": "A set of 6581 free, MIT-licensed, high-quality SVG icons for your web projects. Each icon is designed on a 24x24 grid with a 2px stroke. If you want to support our project and help us grow it, you can become a sponsor on GitHub or donate on PayPal. Tabler Icons is distributed as a set of official packages, one for each format and framework. All packages are published to npm from this repository and share the same version number. The full documentation is available at tabler.io/docs/icons.",
   "category": "ui",
   "categories": [
     "ui"
@@ -53,5 +53,5 @@
     "tabler-icons"
   ],
   "addedAt": "2026-11-11T17:41:33.901Z",
-  "updatedAt": "2026-11-23T14:48:11.490Z"
+  "updatedAt": "2026-11-30T15:37:38.785Z"
 }

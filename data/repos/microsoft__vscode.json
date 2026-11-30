@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/vscode",
   "description": "Visual Studio Code",
   "homepage": "https://code.visualstudio.com",
-  "stars": 195787,
-  "forks": 43890,
-  "openIssues": 21866,
+  "stars": 195894,
+  "forks": 44324,
+  "openIssues": 21980,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -19,7 +19,7 @@
     "visual-studio-code"
   ],
   "createdAt": "2015-09-03T20:23:38Z",
-  "pushedAt": "2026-11-23T14:41:59Z",
+  "pushedAt": "2026-11-30T15:36:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "This repository (\"Code - OSS\") is where we (Microsoft) develop the Visual Studio Code product together with the community. Not only do we work on code and issues here, but we also publish our roadmap, monthly iteration plans, and our endgame plans. This source code is available to everyone under the standard MIT license.",
@@ -38,6 +38,6 @@
     "code-editor"
   ],
   "addedAt": "2026-11-11T17:41:52.673Z",
-  "updatedAt": "2026-11-23T14:48:03.524Z",
+  "updatedAt": "2026-11-30T15:37:23.505Z",
   "manualCategory": true
 }

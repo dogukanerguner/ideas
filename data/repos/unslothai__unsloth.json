@@ -6,9 +6,9 @@
   "url": "https://github.com/unslothai/unsloth",
   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "homepage": "https://unsloth.ai/docs",
-  "stars": 80054,
-  "forks": 7454,
-  "openIssues": 519,
+  "stars": 80544,
+  "forks": 7526,
+  "openIssues": 565,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "unsloth"
   ],
   "createdAt": "2023-11-29T16:50:09Z",
-  "pushedAt": "2026-11-23T14:46:09Z",
+  "pushedAt": "2026-11-30T15:32:19Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/150920049?v=4",
   "readme": "The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. If endpoint protection blocks irm ... | iex on a managed PC, use winget. Unsloth works on Windows, Linux, WSL and macOS. We support Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs and the Vulkan backend.",
@@ -60,6 +60,6 @@
     "self-hosted"
   ],
   "addedAt": "2026-11-11T17:41:29.677Z",
-  "updatedAt": "2026-11-23T14:48:13.247Z",
+  "updatedAt": "2026-11-30T15:37:38.859Z",
   "manualCategory": true
 }

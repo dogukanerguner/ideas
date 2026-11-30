@@ -6,9 +6,9 @@
   "url": "https://github.com/mem0ai/mem0",
   "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
   "homepage": "https://mem0.ai",
-  "stars": 69371,
-  "forks": 8250,
-  "openIssues": 982,
+  "stars": 69691,
+  "forks": 8301,
+  "openIssues": 1042,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -28,7 +28,7 @@
     "state-management"
   ],
   "createdAt": "2023-06-20T08:58:36Z",
-  "pushedAt": "2026-11-23T10:36:02Z",
+  "pushedAt": "2026-11-27T15:43:44Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/137054526?v=4",
   "readme": "All benchmarks run on the same production-representative model stack. Single-pass retrieval (one call, no agentic loops) at a top_200 retrieval budget. Scores reflect Mem0's managed platform, which includes proprietary optimizations not available in the open-source SDK; open-source users should expect directionally similar gains but not identical numbers.",
@@ -54,6 +54,6 @@
     "openai"
   ],
   "addedAt": "2026-11-11T17:41:31.355Z",
-  "updatedAt": "2026-11-23T14:48:03.159Z",
+  "updatedAt": "2026-11-30T15:37:23.205Z",
   "manualCategory": true
 }

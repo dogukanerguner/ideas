@@ -6,9 +6,9 @@
   "url": "https://github.com/morluto/rea",
   "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
   "homepage": "https://rea.tools",
-  "stars": 475110,
-  "forks": 115796,
-  "openIssues": 1309,
+  "stars": 484383,
+  "forks": 117459,
+  "openIssues": 1074,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "typescript"
   ],
   "createdAt": "2026-04-14T00:51:32Z",
-  "pushedAt": "2026-11-23T14:25:35Z",
+  "pushedAt": "2026-11-30T15:35:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
   "readme": "See a feature you like. Understand how it works, down to the binary level. Quick start · Showcases · How REA works · What you can analyze · Build RL environments · FAQ · Documentation [!IMPORTANT] Get REA from morluto/rea, rea.tools, or the rea-agents npm package. Follow the installation and release links from these official sources. A similar repository name or copied README does not establish that a download is official.",
@@ -61,5 +61,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T09:01:18.433Z",
-  "updatedAt": "2026-11-23T14:48:03.959Z"
+  "updatedAt": "2026-11-30T15:37:24.300Z"
 }

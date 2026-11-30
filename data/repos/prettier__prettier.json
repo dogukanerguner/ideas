@@ -6,9 +6,9 @@
   "url": "https://github.com/prettier/prettier",
   "description": "Prettier is an opinionated code formatter.",
   "homepage": "https://prettier.io",
-  "stars": 52448,
-  "forks": 5044,
-  "openIssues": 1476,
+  "stars": 52481,
+  "forks": 5066,
+  "openIssues": 1510,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -32,7 +32,7 @@
     "yaml"
   ],
   "createdAt": "2016-11-29T17:13:37Z",
-  "pushedAt": "2026-11-23T12:49:58Z",
+  "pushedAt": "2026-11-30T06:13:49Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/25822731?v=4",
   "readme": "Prettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary. Prettier can be run in your editor on-save, in a pre-commit hook, or in CI environments to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again!",
@@ -57,5 +57,5 @@
     "printer"
   ],
   "addedAt": "2026-11-11T17:41:55.162Z",
-  "updatedAt": "2026-11-23T14:48:07.914Z"
+  "updatedAt": "2026-11-30T15:37:30.790Z"
 }

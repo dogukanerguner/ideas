@@ -6,9 +6,9 @@
   "url": "https://github.com/saadeghi/daisyui",
   "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
   "homepage": "https://daisyui.com",
-  "stars": 42949,
-  "forks": 1726,
-  "openIssues": 60,
+  "stars": 43056,
+  "forks": 1734,
+  "openIssues": 69,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "ui-pattern"
   ],
   "createdAt": "2020-11-28T22:57:27Z",
-  "pushedAt": "2026-11-20T22:07:35Z",
+  "pushedAt": "2026-11-26T11:27:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/7342023?v=4",
   "readme": "The most popular, free and open-source component library for Tailwind CSS ![](https://www.npmjs.com/package/daisyui) ![](https://github.com/saadeghi/daisyui) ![](https://github.com/saadeghi/daisyui/blob/master/LICENSE) ![](https://github.com/saadeghi/daisyui) ![](https://www.npmjs.com/package/daisyui) ![](https://cdn.jsdelivr.net/npm/daisyui@5) ![](https://daisyui.com/discord/) ![](https://opencollective.com/daisyui)",
@@ -59,5 +59,5 @@
     "ui-design"
   ],
   "addedAt": "2026-11-11T17:41:33.160Z",
-  "updatedAt": "2026-11-23T14:48:09.839Z"
+  "updatedAt": "2026-11-30T15:37:33.170Z"
 }

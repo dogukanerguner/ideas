@@ -6,9 +6,9 @@
   "url": "https://github.com/triggerdotdev/trigger.dev",
   "description": "Trigger.dev – build and deploy durable AI agents and workflows",
   "homepage": "https://trigger.dev/changelog",
-  "stars": 16806,
-  "forks": 1540,
-  "openIssues": 268,
+  "stars": 16852,
+  "forks": 1552,
+  "openIssues": 271,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -27,7 +27,7 @@
     "workflows"
   ],
   "createdAt": "2022-11-30T14:59:07Z",
-  "pushedAt": "2026-11-23T12:37:16Z",
+  "pushedAt": "2026-11-30T09:53:03Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/95297378?v=4",
   "readme": "Trigger.dev is the open-source platform for building AI workflows in TypeScript. Long-running tasks with retries, queues, LLM observability, and elastic scaling. Build AI agents using all the frameworks, services and LLMs you're used to, deploy them to Trigger.dev and get durable, long-running agents with retries, queues, LLM observability, and elastic scaling out of the box.",
@@ -54,6 +54,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:40.129Z",
-  "updatedAt": "2026-11-23T14:48:12.712Z",
+  "updatedAt": "2026-11-30T15:37:37.964Z",
   "manualCategory": true
 }

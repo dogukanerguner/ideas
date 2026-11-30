@@ -6,9 +6,9 @@
   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
   "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
   "homepage": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills/",
-  "stars": 10533,
-  "forks": 1078,
-  "openIssues": 5,
+  "stars": 12442,
+  "forks": 1310,
+  "openIssues": 10,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "unreal"
   ],
   "createdAt": "2026-06-24T07:18:39Z",
-  "pushedAt": "2026-11-12T07:38:53Z",
+  "pushedAt": "2026-11-30T08:07:53Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/297345382?v=4",
   "readme": "Make games with your AI coding agent, in the engine you already use. 79 skills for 12 engines: say what you're building, and a router loads the right 2 or 3 skills before your agent writes code. Agent Skills are small capability files an AI agent loads only when it needs them. This repo gives your agent 79 game-dev skills and a router that picks the right ones for you. You describe what you're building; the agent loads the matching engine and task skills before it writes code.",
@@ -60,5 +60,5 @@
     "kiro"
   ],
   "addedAt": "2026-11-13T15:07:11.928Z",
-  "updatedAt": "2026-11-23T14:47:57.514Z"
+  "updatedAt": "2026-11-30T15:37:15.701Z"
 }

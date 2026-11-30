@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/earshot",
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
-  "stars": 5614,
-  "forks": 389,
-  "openIssues": 1,
+  "stars": 6131,
+  "forks": 444,
+  "openIssues": 2,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -43,5 +43,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T04:16:47.451Z",
-  "updatedAt": "2026-11-23T14:48:01.974Z"
+  "updatedAt": "2026-11-30T15:37:20.985Z"
 }

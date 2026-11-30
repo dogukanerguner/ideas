@@ -6,9 +6,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-  "stars": 10063,
-  "forks": 882,
-  "openIssues": 50,
+  "stars": 12923,
+  "forks": 1030,
+  "openIssues": 15,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,10 +34,10 @@
     "whisper"
   ],
   "createdAt": "2026-09-03T14:33:38Z",
-  "pushedAt": "2026-11-23T14:32:32Z",
+  "pushedAt": "2026-11-30T06:42:26Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
-  "readme": "Give your coding agent a video editor. Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output. No cloud · No API keys · Python standard library Twelve clips edited by asking: colour, slow motion and reframing, a talk laid out with its slides and cut into a captioned short, a pause removed, a green-screen composite, a levelled horizon, and three phone clips (stabilised, a night shot lifted and denoised, 60 fps slowed down). Watch them (English and Japanese) · the request and the exact commands . Nine clips are AI-generated with Google Veo; three are shot on a phone.",
+  "readme": "Give your coding agent a video editor. Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output. No cloud · No API keys · Python standard library What you install and what it touches Use cases, end to end: a vertical short with captions · a podcast as an audiogram · cleaning a phone clip · a cut-down of a long recording · one master, several platforms · a talk from two cameras",
   "category": "mcp",
   "categories": [
     "mcp",
@@ -61,5 +61,5 @@
     "subtitles"
   ],
   "addedAt": "2026-11-11T19:12:57.580Z",
-  "updatedAt": "2026-11-23T14:48:00.998Z"
+  "updatedAt": "2026-11-30T15:37:19.582Z"
 }

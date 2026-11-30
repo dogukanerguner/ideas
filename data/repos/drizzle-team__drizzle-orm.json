@@ -6,9 +6,9 @@
   "url": "https://github.com/drizzle-team/drizzle-orm",
   "description": "ORM",
   "homepage": "https://orm.drizzle.team",
-  "stars": 36362,
-  "forks": 1797,
-  "openIssues": 2082,
+  "stars": 36467,
+  "forks": 1809,
+  "openIssues": 2097,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -24,7 +24,7 @@
     "typescript"
   ],
   "createdAt": "2021-06-24T09:03:05Z",
-  "pushedAt": "2026-11-20T19:31:55Z",
+  "pushedAt": "2026-11-25T22:28:15Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/108468352?v=4",
   "readme": "Headless ORM for NodeJS, TypeScript and JavaScript 🚀 Website • Documentation • Twitter • Discord Drizzle is a modern TypeScript ORM developers wanna use in their next project. It is lightweight at only ~7.4kb minified+gzipped, and it's tree shakeable with exactly 0 dependencies.",
@@ -44,5 +44,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:40.620Z",
-  "updatedAt": "2026-11-23T14:47:54.822Z"
+  "updatedAt": "2026-11-30T15:37:11.118Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/firecrawl/firecrawl",
   "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
   "homepage": "https://firecrawl.dev",
-  "stars": 207555,
-  "forks": 10846,
-  "openIssues": 923,
+  "stars": 213487,
+  "forks": 11349,
+  "openIssues": 844,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -33,7 +33,7 @@
     "webscraping"
   ],
   "createdAt": "2024-04-15T21:02:29Z",
-  "pushedAt": "2026-11-23T14:35:55Z",
+  "pushedAt": "2026-11-30T15:34:44Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
   "readme": "Knowledge infrastructure to make your agents smarter. 🔥 You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Firecrawl Local. Run Firecrawl on your own machine as one binary that turns websites into clean markdown, plugs into your AI agent as an MCP server and serves the Firecrawl API on localhost. Firecrawl Cloud. Use the hosted service at firecrawl.dev for everything Local does at scale with nothing to run, plus search and the 550+ data providers in Firecrawl Alexandria for far more knowledge than scraping alone. Self-hosting. Deploy the full Firecrawl server from apps/api with its own queues,…",
@@ -58,5 +58,5 @@
     "web-data-extraction"
   ],
   "addedAt": "2026-11-11T17:41:31.714Z",
-  "updatedAt": "2026-11-23T14:47:57.095Z"
+  "updatedAt": "2026-11-30T15:37:14.117Z"
 }

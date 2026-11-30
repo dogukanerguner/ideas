@@ -6,9 +6,9 @@
   "url": "https://github.com/openai/openai-cookbook",
   "description": "Examples and guides for using the OpenAI API",
   "homepage": "https://cookbook.openai.com",
-  "stars": 77433,
-  "forks": 13074,
-  "openIssues": 371,
+  "stars": 77569,
+  "forks": 13097,
+  "openIssues": 379,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "openai-api"
   ],
   "createdAt": "2022-03-11T02:08:53Z",
-  "pushedAt": "2026-11-23T01:37:30Z",
+  "pushedAt": "2026-11-25T01:37:26Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
   "readme": "Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environment variable called OPENAIAPIKEY with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an .env file at the root of your repo containing OPENAIAPIKEY= , which will be picked up by the notebooks.",
@@ -35,6 +35,6 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-11-11T17:41:57.571Z",
-  "updatedAt": "2026-11-23T14:48:06.078Z",
+  "updatedAt": "2026-11-30T15:37:27.504Z",
   "manualCategory": true
 }

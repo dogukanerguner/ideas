@@ -6,9 +6,9 @@
   "url": "https://github.com/pgvector/pgvector",
   "description": "Open-source vector similarity search for Postgres",
   "homepage": null,
-  "stars": 23786,
-  "forks": 1403,
-  "openIssues": 20,
+  "stars": 23874,
+  "forks": 1421,
+  "openIssues": 22,
   "language": "C",
   "license": "Other",
   "topics": [
@@ -16,7 +16,7 @@
     "nearest-neighbor-search"
   ],
   "createdAt": "2021-04-20T21:13:52Z",
-  "pushedAt": "2026-11-23T07:24:42Z",
+  "pushedAt": "2026-11-29T22:09:56Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/98363230?v=4",
   "readme": "exact and approximate nearest neighbor search single-precision, half-precision, binary, and sparse vectors L2 distance, inner product, cosine distance, L1 distance, Hamming distance, and Jaccard distance any language with a Postgres client Plus ACID compliance, point-in-time recovery, JOINs, and all of the other great features of Postgres",
@@ -30,5 +30,5 @@
     "postgres"
   ],
   "addedAt": "2026-11-11T17:41:30.382Z",
-  "updatedAt": "2026-11-23T14:48:07.137Z"
+  "updatedAt": "2026-11-30T15:37:29.300Z"
 }

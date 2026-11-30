@@ -6,9 +6,9 @@
   "url": "https://github.com/zed-industries/zed",
   "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
   "homepage": "https://zed.dev",
-  "stars": 95559,
-  "forks": 11816,
-  "openIssues": 3088,
+  "stars": 96052,
+  "forks": 11932,
+  "openIssues": 3037,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -18,7 +18,7 @@
     "zed"
   ],
   "createdAt": "2021-02-20T03:01:06Z",
-  "pushedAt": "2026-11-23T14:46:07Z",
+  "pushedAt": "2026-11-30T15:34:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/79345384?v=4",
   "readme": "Welcome to Zed, a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. On macOS, Linux, and Windows you can download Zed directly or install Zed via your local package manager (macOS/Linux/Windows). Building Zed for macOS Building Zed for Linux Building Zed for Windows",
@@ -35,5 +35,5 @@
     "code-editor"
   ],
   "addedAt": "2026-11-11T17:41:52.551Z",
-  "updatedAt": "2026-11-23T14:48:15.314Z"
+  "updatedAt": "2026-11-30T15:37:41.970Z"
 }

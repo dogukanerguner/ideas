@@ -6,9 +6,9 @@
   "url": "https://github.com/electron/electron",
   "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
   "homepage": "https://electronjs.org",
-  "stars": 124068,
-  "forks": 17895,
-  "openIssues": 807,
+  "stars": 124213,
+  "forks": 17922,
+  "openIssues": 820,
   "language": "C++",
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "works-with-codespaces"
   ],
   "createdAt": "2013-04-12T01:47:36Z",
-  "pushedAt": "2026-11-23T14:00:21Z",
+  "pushedAt": "2026-11-30T13:49:25Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/13409222?v=4",
   "readme": "The Electron framework lets you write cross-platform desktop applications using JavaScript, HTML and CSS. It is based on Node.js and Chromium and is used by the Visual Studio Code and many other apps. This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to coc@electronjs.org.",
@@ -45,5 +45,5 @@
     "cpp"
   ],
   "addedAt": "2026-11-11T17:41:53.726Z",
-  "updatedAt": "2026-11-23T14:47:55.890Z"
+  "updatedAt": "2026-11-30T15:37:11.915Z"
 }

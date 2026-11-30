@@ -6,9 +6,9 @@
   "url": "https://github.com/public-apis/public-apis",
   "description": "A collective list of free APIs",
   "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-  "stars": 500983,
-  "forks": 56268,
-  "openIssues": 2852,
+  "stars": 502215,
+  "forks": 56601,
+  "openIssues": 3044,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -27,7 +27,7 @@
     "software"
   ],
   "createdAt": "2016-03-20T23:49:42Z",
-  "pushedAt": "2026-11-22T19:57:21Z",
+  "pushedAt": "2026-11-30T03:49:51Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/51121562?v=4",
   "readme": "APILayer unified suite allows you to integrate production-grade REST APIs using One Account, One Dashboard, and One API key. Whether you need to geocode an address, validate an email, fetch a flight, pull stock market data, or scrape a search result. Fork our official APILayer Postman Collection and get started in under 60 seconds.",
@@ -50,5 +50,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:56.874Z",
-  "updatedAt": "2026-11-23T14:48:08.394Z"
+  "updatedAt": "2026-11-30T15:37:31.473Z"
 }
