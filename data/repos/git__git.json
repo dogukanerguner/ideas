@@ -1,0 +1,33 @@
+{
+  "id": "git/git",
+  "owner": "git",
+  "name": "git",
+  "fullName": "git/git",
+  "url": "https://github.com/git/git",
+  "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+  "homepage": null,
+  "stars": 64608,
+  "forks": 28722,
+  "openIssues": 426,
+  "language": "C",
+  "license": "Other",
+  "topics": [
+    "c",
+    "hacktoberfest",
+    "shell"
+  ],
+  "createdAt": "2008-07-23T14:21:26Z",
+  "pushedAt": "2026-11-30T16:49:03Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/18133?v=4",
+  "readme": "Git is a fast, scalable, distributed revision control system with an unusually rich command set that provides both high-level operations and full access to internals. Git is an Open Source project covered by the GNU General Public License version 2 (some parts of it are under different licenses, compatible with the GPLv2). It was originally written by Linus Torvalds with help of a group of hackers around the net.",
+  "category": "cli",
+  "categories": [
+    "cli"
+  ],
+  "tags": [
+    "shell"
+  ],
+  "addedAt": "2026-12-02T21:07:21.543Z",
+  "updatedAt": "2026-12-02T21:07:21.543Z"
+}

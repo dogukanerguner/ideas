@@ -1,0 +1,42 @@
+{
+  "id": "567-labs/instructor",
+  "owner": "567-labs",
+  "name": "instructor",
+  "fullName": "567-labs/instructor",
+  "url": "https://github.com/567-labs/instructor",
+  "description": "structured outputs for llms",
+  "homepage": "https://python.useinstructor.com/",
+  "stars": 14168,
+  "forks": 1435,
+  "openIssues": 110,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "openai",
+    "openai-function-calli",
+    "openai-functions",
+    "pydantic-v2",
+    "python",
+    "validation"
+  ],
+  "createdAt": "2023-06-14T10:42:23Z",
+  "pushedAt": "2026-11-30T21:57:11Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/152629781?v=4",
+  "readme": "Define the data you need as a Pydantic model. Instructor asks your LLM for those fields and validates the response. Install Instructor and set OPENAIAPIKEY to run this example. If a response fails validation, Instructor can retry with feedback from Pydantic. Extract your first record or stream a list of records.",
+  "category": "llm",
+  "categories": [
+    "llm"
+  ],
+  "tags": [
+    "openai",
+    "openai-function-calli",
+    "openai-functions",
+    "pydantic-v2",
+    "python",
+    "validation",
+    "llm"
+  ],
+  "addedAt": "2026-12-02T21:07:26.101Z",
+  "updatedAt": "2026-12-02T21:07:26.101Z"
+}

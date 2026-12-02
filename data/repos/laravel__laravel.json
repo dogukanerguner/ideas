@@ -1,0 +1,37 @@
+{
+  "id": "laravel/laravel",
+  "owner": "laravel",
+  "name": "laravel",
+  "fullName": "laravel/laravel",
+  "url": "https://github.com/laravel/laravel",
+  "description": "Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things.",
+  "homepage": "https://laravel.com",
+  "stars": 85495,
+  "forks": 25311,
+  "openIssues": 31,
+  "language": "Blade",
+  "license": null,
+  "topics": [
+    "framework",
+    "laravel",
+    "php"
+  ],
+  "createdAt": "2011-06-08T03:06:08Z",
+  "pushedAt": "2026-11-25T15:43:55Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/958072?v=4",
+  "readme": "Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:",
+  "category": "ai-coding",
+  "categories": [
+    "ai-coding",
+    "learning"
+  ],
+  "tags": [
+    "framework",
+    "laravel",
+    "php",
+    "blade"
+  ],
+  "addedAt": "2026-12-02T21:07:30.425Z",
+  "updatedAt": "2026-12-02T21:07:30.425Z"
+}

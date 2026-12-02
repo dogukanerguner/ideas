@@ -1,0 +1,35 @@
+{
+  "id": "testing-library/react-testing-library",
+  "owner": "testing-library",
+  "name": "react-testing-library",
+  "fullName": "testing-library/react-testing-library",
+  "url": "https://github.com/testing-library/react-testing-library",
+  "description": "🐐 Simple and complete React DOM testing utilities that encourage good testing practices.",
+  "homepage": "https://testing-library.com/react",
+  "stars": 19698,
+  "forks": 1169,
+  "openIssues": 87,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "javascript",
+    "reactjs",
+    "testing"
+  ],
+  "createdAt": "2018-03-19T13:39:49Z",
+  "pushedAt": "2026-08-27T17:40:18Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/49996085?v=4",
+  "readme": "Simple and complete React DOM testing utilities that encourage good testing practices. ![Build Status][build] ![Code Coverage][coverage] ![version][package] ![downloads][npmtrends] ![MIT License][license] ![All Contributors](#contributors) ![PRs Welcome][prs] ![Code of Conduct][coc] ![Discord][discord]",
+  "category": "testing",
+  "categories": [
+    "testing"
+  ],
+  "tags": [
+    "javascript",
+    "react",
+    "testing"
+  ],
+  "addedAt": "2026-12-02T21:07:53.039Z",
+  "updatedAt": "2026-12-02T21:07:53.039Z"
+}

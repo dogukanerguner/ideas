@@ -1,0 +1,40 @@
+{
+  "id": "mapbox/mapbox-gl-js",
+  "owner": "mapbox",
+  "name": "mapbox-gl-js",
+  "fullName": "mapbox/mapbox-gl-js",
+  "url": "https://github.com/mapbox/mapbox-gl-js",
+  "description": "Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL",
+  "homepage": "https://docs.mapbox.com/mapbox-gl-js/",
+  "stars": 12508,
+  "forks": 2386,
+  "openIssues": 1463,
+  "language": "TypeScript",
+  "license": "Other",
+  "topics": [
+    "3d",
+    "javascript",
+    "maps",
+    "priority",
+    "webgl"
+  ],
+  "createdAt": "2013-03-07T14:45:24Z",
+  "pushedAt": "2026-12-02T17:23:29Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/600935?v=4",
+  "readme": "Mapbox GL JS is a JavaScript library for interactive, customizable vector maps on the web. It takes map styles that conform to the Mapbox Style Specification, applies them to vector tiles that conform to the Mapbox Vector Tile Specification, and renders them using WebGL.",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "tags": [
+    "3d",
+    "javascript",
+    "maps",
+    "priority",
+    "webgl",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:32.389Z",
+  "updatedAt": "2026-12-02T21:07:32.389Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "jesseduffield/lazydocker",
+  "owner": "jesseduffield",
+  "name": "lazydocker",
+  "fullName": "jesseduffield/lazydocker",
+  "url": "https://github.com/jesseduffield/lazydocker",
+  "description": "The lazier way to manage everything docker",
+  "homepage": null,
+  "stars": 53520,
+  "forks": 1782,
+  "openIssues": 316,
+  "language": "Go",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2019-05-18T08:53:50Z",
+  "pushedAt": "2026-11-15T00:20:12Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/8456633?v=4",
+  "readme": "A simple terminal UI for both docker and docker-compose, written in Go with the gocui library. Maintenance of this project is made possible by all the contributors and sponsors . If you'd like to sponsor this project and have your avatar or company logo appear below click here . 💙",
+  "category": "devops",
+  "categories": [
+    "devops"
+  ],
+  "tags": [
+    "docker",
+    "go"
+  ],
+  "addedAt": "2026-12-02T21:07:26.733Z",
+  "updatedAt": "2026-12-02T21:07:26.733Z"
+}

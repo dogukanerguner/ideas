@@ -1,0 +1,29 @@
+{
+  "id": "alpinejs/alpine",
+  "owner": "alpinejs",
+  "name": "alpine",
+  "fullName": "alpinejs/alpine",
+  "url": "https://github.com/alpinejs/alpine",
+  "description": "A rugged, minimal framework for composing JavaScript behavior in your markup.",
+  "homepage": "https://alpinejs.dev",
+  "stars": 32056,
+  "forks": 1537,
+  "openIssues": 44,
+  "language": "HTML",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2019-11-28T13:51:55Z",
+  "pushedAt": "2026-12-01T13:35:20Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/59030169?v=4",
+  "readme": "You are welcome to submit updates to the docs by submitting a PR to this repo. Docs are located in the /packages/docs directory. clone this repo locally run npm install & npm run build Include the /packages/alpinejs/dist/cdn.js file from a tag on a webpage and you're good to go!",
+  "category": "devtools",
+  "categories": [
+    "devtools"
+  ],
+  "tags": [
+    "html"
+  ],
+  "addedAt": "2026-12-02T21:07:08.937Z",
+  "updatedAt": "2026-12-02T21:07:08.937Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "pallets/flask",
+  "owner": "pallets",
+  "name": "flask",
+  "fullName": "pallets/flask",
+  "url": "https://github.com/pallets/flask",
+  "description": "The Python micro framework for building web applications.",
+  "homepage": "https://flask.palletsprojects.com",
+  "stars": 75411,
+  "forks": 17325,
+  "openIssues": 4,
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "topics": [
+    "flask",
+    "jinja",
+    "pallets",
+    "python",
+    "web-framework",
+    "werkzeug",
+    "wsgi"
+  ],
+  "createdAt": "2010-04-06T11:11:59Z",
+  "pushedAt": "2026-10-30T15:05:22Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/16748505?v=4",
+  "readme": "Flask is a lightweight [WSGI] web application framework. It is designed to make getting started quick and easy, with the ability to scale up to complex applications. It began as a simple wrapper around [Werkzeug] and [Jinja], and has become one of the most popular Python web application frameworks.",
+  "category": "frontend",
+  "categories": [
+    "frontend",
+    "backend"
+  ],
+  "tags": [
+    "flask",
+    "jinja",
+    "pallets",
+    "python",
+    "web-framework",
+    "werkzeug",
+    "wsgi"
+  ],
+  "addedAt": "2026-12-02T21:07:40.617Z",
+  "updatedAt": "2026-12-02T21:07:40.617Z"
+}

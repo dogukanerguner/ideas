@@ -1,0 +1,51 @@
+{
+  "id": "astral-sh/ruff",
+  "owner": "astral-sh",
+  "name": "ruff",
+  "fullName": "astral-sh/ruff",
+  "url": "https://github.com/astral-sh/ruff",
+  "description": "An extremely fast Python linter and code formatter, written in Rust.",
+  "homepage": "https://docs.astral.sh/ruff",
+  "stars": 51726,
+  "forks": 2850,
+  "openIssues": 2314,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "linter",
+    "pep8",
+    "python",
+    "python3",
+    "ruff",
+    "rust",
+    "rustpython",
+    "static-analysis",
+    "static-code-analysis",
+    "style-guide",
+    "styleguide"
+  ],
+  "createdAt": "2022-08-09T17:17:44Z",
+  "pushedAt": "2026-12-02T20:56:31Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/115962839?v=4",
+  "readme": "⚡️ 10-100x faster than existing linters (like Flake8) and formatters (like Black) 🐍 Installable via pip 🛠️ pyproject.toml support 🤝 Python 3.15 compatibility ⚖️ Drop-in parity with Flake8, isort, and Black 📦 Built-in caching, to avoid re-analyzing unchanged files 🔧 Fix support, for automatic error correction (e.g., automatically remove unused imports) 📏 Over 900 built-in rules, with native re-implementations of popular Flake8 plugins, like flake8-bugbear ⌨️ First-party editor integrations for VS Code and more 🌎 Monorepo-friendly, with hierarchical and cascading configuration",
+  "category": "testing",
+  "categories": [
+    "testing"
+  ],
+  "tags": [
+    "linter",
+    "pep8",
+    "python",
+    "python3",
+    "ruff",
+    "rust",
+    "rustpython",
+    "static-analysis",
+    "static-code-analysis",
+    "style-guide",
+    "styleguide"
+  ],
+  "addedAt": "2026-12-02T21:07:10.920Z",
+  "updatedAt": "2026-12-02T21:07:10.920Z"
+}

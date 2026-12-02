@@ -1,0 +1,40 @@
+{
+  "id": "phosphor-icons/homepage",
+  "owner": "phosphor-icons",
+  "name": "homepage",
+  "fullName": "phosphor-icons/homepage",
+  "url": "https://github.com/phosphor-icons/homepage",
+  "description": "The homepage of Phosphor Icons, a flexible icon family for everyone",
+  "homepage": "https://phosphoricons.com",
+  "stars": 7891,
+  "forks": 233,
+  "openIssues": 529,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "icon-font",
+    "icon-pack",
+    "icons",
+    "phosphor",
+    "svgs"
+  ],
+  "createdAt": "2020-07-14T21:45:56Z",
+  "pushedAt": "2026-08-26T05:10:48Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/69737287?v=4",
+  "readme": "Phosphor is a flexible icon family for interfaces, diagrams, presentations — whatever, really. 1,248 icons and counting 6 weights: Thin, Light, Regular, Bold, Fill, and Duotone Designed at 16 x 16px to read well small and scale up big Raw stroke information retained to fine-tune the style",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "tags": [
+    "icon-font",
+    "icon-pack",
+    "icons",
+    "phosphor",
+    "svgs",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:41.779Z",
+  "updatedAt": "2026-12-02T21:07:41.779Z"
+}

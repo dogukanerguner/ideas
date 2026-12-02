@@ -1,0 +1,30 @@
+{
+  "id": "makenotion/notion-mcp-server",
+  "owner": "makenotion",
+  "name": "notion-mcp-server",
+  "fullName": "makenotion/notion-mcp-server",
+  "url": "https://github.com/makenotion/notion-mcp-server",
+  "description": "Official Notion MCP Server",
+  "homepage": null,
+  "stars": 4738,
+  "forks": 656,
+  "openIssues": 220,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2025-03-10T18:09:08Z",
+  "pushedAt": "2026-10-29T16:10:22Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/4792552?v=4",
+  "readme": "Version 2.0.0 migrates to the Notion API 2025-09-03 which introduces data sources as the primary abstraction for databases. post-database-query - replaced by query-data-source update-a-database - replaced by update-a-data-source create-a-database - replaced by create-a-data-source",
+  "category": "mcp",
+  "categories": [
+    "mcp"
+  ],
+  "tags": [
+    "mcp",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:32.473Z",
+  "updatedAt": "2026-12-02T21:07:32.473Z"
+}

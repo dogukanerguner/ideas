@@ -1,0 +1,29 @@
+{
+  "id": "hexgrad/kokoro",
+  "owner": "hexgrad",
+  "name": "kokoro",
+  "fullName": "hexgrad/kokoro",
+  "url": "https://github.com/hexgrad/kokoro",
+  "description": "https://hf.co/hexgrad/Kokoro-82M",
+  "homepage": null,
+  "stars": 10533,
+  "forks": 1204,
+  "openIssues": 231,
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "topics": [],
+  "createdAt": "2025-01-10T21:37:05Z",
+  "pushedAt": "2025-08-06T22:28:53Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/166769057?v=4",
+  "readme": "Kokoro is an open-weight TTS model with 82 million parameters. Despite its lightweight architecture, it delivers comparable quality to larger models while being significantly faster and more cost-efficient. With Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects.",
+  "category": "devtools",
+  "categories": [
+    "devtools"
+  ],
+  "tags": [
+    "javascript"
+  ],
+  "addedAt": "2026-12-02T21:07:23.435Z",
+  "updatedAt": "2026-12-02T21:07:23.435Z"
+}

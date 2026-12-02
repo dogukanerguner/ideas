@@ -1,0 +1,34 @@
+{
+  "id": "wan-video/wan2.1",
+  "owner": "Wan-Video",
+  "name": "Wan2.1",
+  "fullName": "Wan-Video/Wan2.1",
+  "url": "https://github.com/Wan-Video/Wan2.1",
+  "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+  "homepage": "https://wan.video",
+  "stars": 17550,
+  "forks": 4147,
+  "openIssues": 395,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "aigc",
+    "videogeneration"
+  ],
+  "createdAt": "2025-02-25T11:49:33Z",
+  "pushedAt": "2026-03-05T09:38:07Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/200620180?v=4",
+  "readme": "In this repository, we present Wan2.1, a comprehensive and open suite of video foundation models that pushes the boundaries of video generation. Wan2.1 offers these key features: 👍 SOTA Performance: Wan2.1 consistently outperforms existing open-source models and state-of-the-art commercial solutions across multiple benchmarks. 👍 Supports Consumer-grade GPUs: The T2V-1.3B model requires only 8.19 GB VRAM, making it compatible with almost all consumer-grade GPUs. It can generate a 5-second 480P video on an RTX 4090 in about 4 minutes (without optimization techniques like quantization). Its performance is even comparable to some closed-source models. 👍 Multiple Tasks: Wan2.1 excels in…",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "aigc",
+    "videogeneration",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:56.187Z",
+  "updatedAt": "2026-12-02T21:07:56.187Z"
+}

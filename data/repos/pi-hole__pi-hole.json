@@ -1,0 +1,51 @@
+{
+  "id": "pi-hole/pi-hole",
+  "owner": "pi-hole",
+  "name": "pi-hole",
+  "fullName": "pi-hole/pi-hole",
+  "url": "https://github.com/pi-hole/pi-hole",
+  "description": "A black hole for Internet advertisements",
+  "homepage": "https://pi-hole.net",
+  "stars": 62327,
+  "forks": 3408,
+  "openIssues": 43,
+  "language": "Shell",
+  "license": "Other",
+  "topics": [
+    "ad-blocker",
+    "blocker",
+    "cloud",
+    "dashboard",
+    "dhcp",
+    "dhcp-server",
+    "dns-server",
+    "dnsmasq",
+    "pi-hole",
+    "raspberry-pi",
+    "shell"
+  ],
+  "createdAt": "2014-06-08T15:02:55Z",
+  "pushedAt": "2026-11-29T17:59:17Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/16827203?v=4",
+  "readme": "The Pi-hole® is a DNS sinkhole that protects your devices from unwanted content without installing any client-side software. Easy-to-install: our dialogs walk you through the simple installation process in less than ten minutes Resolute: content is blocked in non-browser locations, such as ad-laden mobile apps and smart TVs Responsive: seamlessly speeds up the feel of everyday browsing by caching DNS queries Lightweight: runs smoothly with minimal hardware and software requirements Robust: a command-line interface that is quality assured for interoperability Insightful: a beautiful responsive Web Interface dashboard to view and control your Pi-hole Versatile: can optionally function as a…",
+  "category": "cli",
+  "categories": [
+    "cli"
+  ],
+  "tags": [
+    "ad-blocker",
+    "blocker",
+    "cloud",
+    "dashboard",
+    "dhcp",
+    "dhcp-server",
+    "dns-server",
+    "dnsmasq",
+    "pi-hole",
+    "raspberry-pi",
+    "shell"
+  ],
+  "addedAt": "2026-12-02T21:07:41.788Z",
+  "updatedAt": "2026-12-02T21:07:41.788Z"
+}

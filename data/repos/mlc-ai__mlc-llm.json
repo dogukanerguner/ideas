@@ -1,0 +1,38 @@
+{
+  "id": "mlc-ai/mlc-llm",
+  "owner": "mlc-ai",
+  "name": "mlc-llm",
+  "fullName": "mlc-ai/mlc-llm",
+  "url": "https://github.com/mlc-ai/mlc-llm",
+  "description": "Universal LLM Deployment Engine with ML Compilation",
+  "homepage": "https://llm.mlc.ai/",
+  "stars": 23494,
+  "forks": 2186,
+  "openIssues": 371,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "language-model",
+    "llm",
+    "machine-learning-compilation",
+    "tvm"
+  ],
+  "createdAt": "2023-04-29T01:59:25Z",
+  "pushedAt": "2026-11-21T11:46:42Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/106173866?v=4",
+  "readme": "MLC LLM is a machine learning compiler and high-performance deployment engine for large language models. The mission of this project is to enable everyone to develop, optimize, and deploy AI models natively on everyone's platforms. MLC LLM compiles and runs code on MLCEngine -- a unified high-performance LLM inference engine across the above platforms. MLCEngine provides OpenAI-compatible API available through REST server, python, javascript, iOS, Android, all backed by the same engine and compiler that we keep improving with the community.",
+  "category": "llm",
+  "categories": [
+    "llm"
+  ],
+  "tags": [
+    "language-model",
+    "llm",
+    "machine-learning-compilation",
+    "tvm",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:35.629Z",
+  "updatedAt": "2026-12-02T21:07:35.629Z"
+}

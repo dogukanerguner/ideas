@@ -1,0 +1,49 @@
+{
+  "id": "taskforcesh/bullmq",
+  "owner": "taskforcesh",
+  "name": "bullmq",
+  "fullName": "taskforcesh/bullmq",
+  "url": "https://github.com/taskforcesh/bullmq",
+  "description": "BullMQ - Message Queue and Batch processing for NodeJS, Python, .NET, Elixir, Rust and PHP based on Redis or PostgreSQL",
+  "homepage": "https://bullmq.io",
+  "stars": 9654,
+  "forks": 785,
+  "openIssues": 484,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "background-jobs",
+    "elixir",
+    "nodejs",
+    "php",
+    "python",
+    "queue",
+    "redis",
+    "rust",
+    "typescript"
+  ],
+  "createdAt": "2018-12-19T21:46:28Z",
+  "pushedAt": "2026-12-02T18:49:02Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/29824808?v=4",
+  "readme": "The fastest, most reliable, Redis-based distributed queue for Node.js, Python, Elixir, .NET, Rust, PHP, and more. Carefully written for rock solid stability and atomicity. You can find tutorials and news in this blog: https://blog.taskforce.sh/ Node.js / Bun — This repository (npm install bullmq) Python — python/ directory (pip install bullmq) Rust — rust/ directory (cargo add bullmq-official --rename bullmq) Elixir — elixir/ directory ({:bullmq, \"~> x.x\"}) .Net — dotnet/ directory (dotnet add package BullMQ) Go — golang/ directory (go get github.com/taskforcesh/bullmq-go) PHP — php/ directory",
+  "category": "backend",
+  "categories": [
+    "backend",
+    "database"
+  ],
+  "tags": [
+    "background-jobs",
+    "elixir",
+    "node",
+    "php",
+    "python",
+    "queue",
+    "redis",
+    "rust",
+    "typescript",
+    "postgres"
+  ],
+  "addedAt": "2026-12-02T21:07:52.028Z",
+  "updatedAt": "2026-12-02T21:07:52.028Z"
+}

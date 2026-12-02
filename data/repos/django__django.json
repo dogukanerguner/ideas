@@ -1,0 +1,48 @@
+{
+  "id": "django/django",
+  "owner": "django",
+  "name": "django",
+  "fullName": "django/django",
+  "url": "https://github.com/django/django",
+  "description": "The Web framework for perfectionists with deadlines.",
+  "homepage": "https://www.djangoproject.com/",
+  "stars": 91902,
+  "forks": 35016,
+  "openIssues": 537,
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "topics": [
+    "apps",
+    "django",
+    "framework",
+    "models",
+    "orm",
+    "python",
+    "templates",
+    "views",
+    "web"
+  ],
+  "createdAt": "2012-04-28T02:47:18Z",
+  "pushedAt": "2026-12-02T17:59:14Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/27804?v=4",
+  "readme": "Django is a high-level Python web framework that encourages rapid development and clean, pragmatic design. Thanks for checking it out. All documentation is in the \"`docs\" directory and online at https://docs.djangoproject.com/en/stable/. If you're just getting started, here's how we recommend you read the docs:",
+  "category": "database",
+  "categories": [
+    "database",
+    "frontend"
+  ],
+  "tags": [
+    "apps",
+    "django",
+    "framework",
+    "models",
+    "orm",
+    "python",
+    "templates",
+    "views",
+    "web"
+  ],
+  "addedAt": "2026-12-02T21:07:16.655Z",
+  "updatedAt": "2026-12-02T21:07:16.655Z"
+}

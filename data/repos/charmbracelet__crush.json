@@ -1,0 +1,40 @@
+{
+  "id": "charmbracelet/crush",
+  "owner": "charmbracelet",
+  "name": "crush",
+  "fullName": "charmbracelet/crush",
+  "url": "https://github.com/charmbracelet/crush",
+  "description": "Glamourous agentic coding for all 💘",
+  "homepage": null,
+  "stars": 29268,
+  "forks": 2417,
+  "openIssues": 593,
+  "language": "Go",
+  "license": "Other",
+  "topics": [
+    "agentic-ai",
+    "ai",
+    "llms",
+    "ravishing"
+  ],
+  "createdAt": "2025-05-21T12:14:57Z",
+  "pushedAt": "2026-12-02T20:34:42Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/57376114?v=4",
+  "readme": "Your new coding bestie, now available in your favourite terminal. Your tools, your code, and your workflows, wired into your LLM of choice. 终端里的编程新搭档， 无缝接入你的工具、代码与工作流，全面兼容主流 LLM 模型。 Multi-Model: choose from a wide range of LLMs or add your own via OpenAI- or Anthropic-compatible APIs Flexible: switch LLMs mid-session while preserving context Session-Based: maintain multiple work sessions and contexts per project LSP-Enhanced: Crush uses LSPs for additional context, just like you do Extensible: add capabilities via MCPs (http, stdio, and sse) Channel-Ready: MCP servers can push real-time events into your session via Claude Channels — CI failures, webhooks, and more, acting on them without…",
+  "category": "llm",
+  "categories": [
+    "llm",
+    "ai-agents"
+  ],
+  "tags": [
+    "agentic-ai",
+    "ai",
+    "llm",
+    "ravishing",
+    "ai-agents",
+    "go"
+  ],
+  "addedAt": "2026-12-02T21:07:13.080Z",
+  "updatedAt": "2026-12-02T21:07:13.080Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "gin-gonic/gin",
+  "owner": "gin-gonic",
+  "name": "gin",
+  "fullName": "gin-gonic/gin",
+  "url": "https://github.com/gin-gonic/gin",
+  "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+  "homepage": "https://gin-gonic.com/",
+  "stars": 89666,
+  "forks": 8843,
+  "openIssues": 844,
+  "language": "Go",
+  "license": "MIT",
+  "topics": [
+    "framework",
+    "gin",
+    "go",
+    "middleware",
+    "performance",
+    "router",
+    "server"
+  ],
+  "createdAt": "2014-06-16T23:57:25Z",
+  "pushedAt": "2026-11-28T07:49:37Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/7894478?v=4",
+  "readme": "We're excited to announce the release of Gin 1.12.0! This release brings new features, performance improvements, and important bug fixes. Check out the release announcement on our official blog for the full details. Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices where speed and developer productivity are essential.",
+  "category": "backend",
+  "categories": [
+    "backend",
+    "frontend"
+  ],
+  "tags": [
+    "framework",
+    "gin",
+    "go",
+    "middleware",
+    "performance",
+    "router",
+    "server"
+  ],
+  "addedAt": "2026-12-02T21:07:21.517Z",
+  "updatedAt": "2026-12-02T21:07:21.517Z"
+}

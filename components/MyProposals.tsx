@@ -2,10 +2,10 @@
 /* "My proposals": kept in this browser only, so people can always find what they submitted. */
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { lhref, t, type Lang } from "@/lib/i18n";
 
 type Item = { n: number; repo: string; state: string; at: number };
 const KEY = "airepo:proposals";
-const LABEL: Record<string, string> = { publishing: "being added", pending: "in review", live: "live", rejected: "not added", failed: "stuck" };
 
 function read(): Item[] { try { return JSON.parse(localStorage.getItem(KEY) ?? "[]"); } catch { return []; } }
 export function rememberProposal(p: { n: number; repo: string; state: string }) {
@@ -16,7 +16,8 @@ export function rememberProposal(p: { n: number; repo: string; state: string }) 
   } catch {}
 }
 
-export default function MyProposals() {
+export default function MyProposals({ lang = "en" }: { lang?: Lang }) {
+  const d = t(lang).add;
   const [items, setItems] = useState<Item[]>([]);
   useEffect(() => {
     const load = () => setItems(read());
@@ -26,11 +27,11 @@ export default function MyProposals() {
   if (!items.length) return null;
   return (
     <section className="panel panel-pad" style={{ marginTop: 16 }}>
-      <div className="section-title" style={{ padding: "0 0 8px" }}>Your proposals (saved in this browser)</div>
+      <div className="section-title" style={{ padding: "0 0 8px" }}>{d.mine}</div>
       {items.map((x) => (
         <div key={x.n} style={{ display: "flex", justifyContent: "space-between", gap: 12, padding: "6px 0", borderTop: "1px solid var(--line-soft)" }}>
-          <Link href={`/add/status/${x.n}`} style={{ textDecoration: "underline" }}>{x.repo}</Link>
-          <span className="kbd">{LABEL[x.state] ?? x.state}</span>
+          <Link href={lhref(lang, `/add/status/${x.n}`)} style={{ textDecoration: "underline" }}>{x.repo}</Link>
+          <span className="kbd">{d.stateLabel[x.state] ?? x.state}</span>
         </div>
       ))}
     </section>

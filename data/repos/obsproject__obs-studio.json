@@ -1,0 +1,50 @@
+{
+  "id": "obsproject/obs-studio",
+  "owner": "obsproject",
+  "name": "obs-studio",
+  "fullName": "obsproject/obs-studio",
+  "url": "https://github.com/obsproject/obs-studio",
+  "description": "OBS Studio - Free and open source software for live streaming and screen recording",
+  "homepage": "https://obsproject.com",
+  "stars": 80435,
+  "forks": 11442,
+  "openIssues": 1224,
+  "language": "C",
+  "license": "GPL-2.0",
+  "topics": [
+    "c",
+    "c-plus-plus",
+    "directshow",
+    "facebook-live",
+    "ffmpeg",
+    "game-capture",
+    "live-streaming",
+    "screen-capture",
+    "twitch-tv",
+    "video-recording",
+    "youtube-live"
+  ],
+  "createdAt": "2013-10-01T02:40:31Z",
+  "pushedAt": "2026-11-29T00:47:03Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/7725691?v=4",
+  "readme": ".. image:: https://github.com/obsproject/obs-studio/actions/workflows/push.yaml/badge.svg?branch=master :alt: OBS Studio Build Status - GitHub Actions :target: https://github.com/obsproject/obs-studio/actions/workflows/push.yaml?query=branch%3Amaster .. image:: https://badges.crowdin.net/obs-studio/localized.svg :alt: OBS Studio Translation Project Progress :target: https://crowdin.com/project/obs-studio",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "c-plus-plus",
+    "directshow",
+    "facebook-live",
+    "ffmpeg",
+    "game-capture",
+    "live-streaming",
+    "screen-capture",
+    "twitch-tv",
+    "video-recording",
+    "youtube-live"
+  ],
+  "addedAt": "2026-12-02T21:07:38.647Z",
+  "updatedAt": "2026-12-02T21:07:38.647Z"
+}

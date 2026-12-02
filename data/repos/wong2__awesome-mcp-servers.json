@@ -1,0 +1,30 @@
+{
+  "id": "wong2/awesome-mcp-servers",
+  "owner": "wong2",
+  "name": "awesome-mcp-servers",
+  "fullName": "wong2/awesome-mcp-servers",
+  "url": "https://github.com/wong2/awesome-mcp-servers",
+  "description": "A curated list of Model Context Protocol (MCP) servers",
+  "homepage": "https://mcpservers.org",
+  "stars": 4422,
+  "forks": 2399,
+  "openIssues": 34,
+  "language": null,
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2024-11-28T12:27:45Z",
+  "pushedAt": "2026-07-13T12:44:30Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/321947?v=4",
+  "readme": "[!NOTE] We do not accept PRs. Please submit your MCP on the website: https://mcpservers.org/submit These servers aim to demonstrate MCP features and the TypeScript and Python SDKs. Everything - Reference / test server with prompts, resources, and tools Fetch - Web content fetching and conversion for efficient LLM usage Filesystem - Secure file operations with configurable access controls Git - Tools to read, search, and manipulate Git repositories Memory - Knowledge graph-based persistent memory system Sequential Thinking - Dynamic and reflective problem-solving through thought sequences Time - Time and timezone conversion capabilities",
+  "category": "learning",
+  "categories": [
+    "learning",
+    "mcp"
+  ],
+  "tags": [
+    "mcp"
+  ],
+  "addedAt": "2026-12-02T21:07:56.660Z",
+  "updatedAt": "2026-12-02T21:07:56.660Z"
+}

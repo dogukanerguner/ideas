@@ -1,0 +1,31 @@
+{
+  "id": "openai/swarm",
+  "owner": "openai",
+  "name": "swarm",
+  "fullName": "openai/swarm",
+  "url": "https://github.com/openai/swarm",
+  "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
+  "homepage": null,
+  "stars": 22195,
+  "forks": 2359,
+  "openIssues": 41,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2024-02-22T20:53:54Z",
+  "pushedAt": "2026-04-15T17:10:28Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "readme": "[!IMPORTANT] Swarm is now replaced by the OpenAI Agents SDK, which is a production-ready evolution of Swarm. The Agents SDK features key improvements and will be actively maintained by the OpenAI team. We recommend migrating to the Agents SDK for all production use cases.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "openai",
+    "ai-agents",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:08:12.958Z",
+  "updatedAt": "2026-12-02T21:08:12.958Z"
+}

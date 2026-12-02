@@ -1,0 +1,43 @@
+{
+  "id": "rails/rails",
+  "owner": "rails",
+  "name": "rails",
+  "fullName": "rails/rails",
+  "url": "https://github.com/rails/rails",
+  "description": "Ruby on Rails",
+  "homepage": "https://rubyonrails.org",
+  "stars": 59182,
+  "forks": 22958,
+  "openIssues": 1740,
+  "language": "Ruby",
+  "license": "MIT",
+  "topics": [
+    "activejob",
+    "activerecord",
+    "framework",
+    "html",
+    "mvc",
+    "rails",
+    "ruby"
+  ],
+  "createdAt": "2008-04-11T02:19:47Z",
+  "pushedAt": "2026-12-02T20:31:35Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/4223?v=4",
+  "readme": "Rails is a web application framework that includes everything needed to create database-backed web applications according to the Model-View-Controller (MVC) pattern. Understanding the MVC pattern is key to understanding Rails. MVC divides your application into three layers: Model, View, and Controller, each with a specific responsibility.",
+  "category": "learning",
+  "categories": [
+    "learning"
+  ],
+  "tags": [
+    "activejob",
+    "activerecord",
+    "framework",
+    "html",
+    "mvc",
+    "rails",
+    "ruby"
+  ],
+  "addedAt": "2026-12-02T21:07:44.907Z",
+  "updatedAt": "2026-12-02T21:07:44.907Z"
+}

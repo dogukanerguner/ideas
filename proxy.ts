@@ -2,21 +2,71 @@ import { NextResponse, type NextRequest } from "next/server";
 import MD_NAMES from "./data/md-names.json";
 
 const REAL_MD = new Set((MD_NAMES as string[]).map((n) => `r/${n}`.toLowerCase()));
+const COOKIE = "lang";
+const YEAR = 60 * 60 * 24 * 365;
+const BOT = /bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|lighthouse|headless|curl|wget|python|node-fetch|axios|go-http|httpx|claude|gpt|perplexity/i;
 
-/** Markdown twins: /r/a/b.md, /c/x.md, /t/y.md — and content negotiation for agents sending Accept: text/markdown. */
+/**
+ * 1. Markdown twins: /r/a/b.md, /c/x.md, /t/y.md, and content negotiation for agents sending Accept: text/markdown.
+ * 2. Language: English lives at the root (served from /en internally), Turkish under /tr.
+ *    Default = `lang` cookie (set when someone switches), else Turkish for visitors from Turkey, else English.
+ *    Crawlers and agents are never geo-redirected; they find /tr through hreflang.
+ */
 export function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
+
   const m = pathname.match(/^\/(r\/[^/]+\/[^/]+|c\/[^/]+|t\/[^/]+)$/);
-  if (!m) return NextResponse.next();
-  const accept = req.headers.get("accept") ?? "";
-  const real = REAL_MD.has(decodeURIComponent(m[1]).toLowerCase()); // a repo literally named *.md → its page, not a twin
-  const isMd = pathname.endsWith(".md") && !real;
-  if (isMd || (/text\/markdown/.test(accept) && !/text\/html/.test(accept))) {
-    const url = req.nextUrl.clone();
-    url.pathname = `/api/md/${m[1]}`;
-    return NextResponse.rewrite(url);
+  if (m) {
+    const accept = req.headers.get("accept") ?? "";
+    const real = REAL_MD.has(decodeURIComponent(m[1]).toLowerCase()); // a repo literally named *.md → its page, not a twin
+    const isMd = pathname.endsWith(".md") && !real;
+    if (isMd || (/text\/markdown/.test(accept) && !/text\/html/.test(accept))) {
+      const url = req.nextUrl.clone();
+      url.pathname = `/api/md/${m[1]}`;
+      return NextResponse.rewrite(url);
+    }
   }
-  return NextResponse.next();
+
+  if (pathname.includes("/opengraph-image")) return NextResponse.next(); // /en/opengraph-image… is a real file route
+
+  const cookie = req.cookies.get(COOKIE)?.value;
+
+  // /tr/… is the Turkish site. Remember the choice.
+  if (pathname === "/tr" || pathname.startsWith("/tr/")) {
+    const res = NextResponse.next();
+    if (cookie !== "tr") res.cookies.set(COOKIE, "tr", { path: "/", maxAge: YEAR, sameSite: "lax" });
+    return res;
+  }
+
+  // /en/… is only the language switch: store the choice and go to the canonical, unprefixed URL.
+  if (pathname === "/en" || pathname.startsWith("/en/")) {
+    const url = req.nextUrl.clone();
+    url.pathname = pathname.slice(3) || "/";
+    const res = NextResponse.redirect(url, 307);
+    res.cookies.set(COOKIE, "en", { path: "/", maxAge: YEAR, sameSite: "lax" });
+    return res;
+  }
+
+  const ua = req.headers.get("user-agent") ?? "";
+  const country = req.headers.get("x-vercel-ip-country") ?? "";
+  const wantsTr = cookie ? cookie === "tr" : !BOT.test(ua) && (country === "TR" || (!country && /^tr\b/i.test(req.headers.get("accept-language") ?? "")));
+
+  if (wantsTr) {
+    const url = req.nextUrl.clone();
+    url.pathname = pathname === "/" ? "/tr" : `/tr${pathname}`;
+    const res = NextResponse.redirect(url, 307);
+    res.headers.set("Vary", "Cookie, X-Vercel-IP-Country");
+    return res;
+  }
+
+  const url = req.nextUrl.clone();
+  url.pathname = pathname === "/" ? "/en" : `/en${pathname}`;
+  return NextResponse.rewrite(url);
 }
 
-export const config = { matcher: ["/r/:path*", "/c/:path*", "/t/:path*"] };
+export const config = {
+  // every page route; skip APIs, Next internals, machine files, OG images and anything in /public
+  matcher: [
+    "/((?!api/|_next/|og/|mcp|sse|llms|openapi\\.json|robots\\.txt|sitemap\\.xml|manifest|favicon|icon|apple-icon|opengraph-image|brand/|.*\\.(?:png|svg|ico|jpg|jpeg|webp|txt|xml|json|webmanifest)$).*)",
+  ],
+};

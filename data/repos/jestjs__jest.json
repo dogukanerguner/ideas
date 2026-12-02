@@ -1,0 +1,48 @@
+{
+  "id": "jestjs/jest",
+  "owner": "jestjs",
+  "name": "jest",
+  "fullName": "jestjs/jest",
+  "url": "https://github.com/jestjs/jest",
+  "description": "Delightful JavaScript Testing.",
+  "homepage": "https://jestjs.io",
+  "stars": 45481,
+  "forks": 6857,
+  "openIssues": 291,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "easy",
+    "expectation",
+    "facebook",
+    "immersive",
+    "javascript",
+    "painless",
+    "painless-javascript-testing",
+    "snapshot",
+    "testing"
+  ],
+  "createdAt": "2013-12-10T00:18:04Z",
+  "pushedAt": "2026-12-02T20:10:35Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/103283236?v=4",
+  "readme": "👩🏻‍💻 Developer Ready: A comprehensive JavaScript testing solution. Works out of the box for most JavaScript projects. 🏃🏽 Instant Feedback: Fast, interactive watch mode only runs test files related to changed files. 📸 Snapshot Testing: Capture snapshots of large objects to simplify testing and to analyze how they change over time.",
+  "category": "testing",
+  "categories": [
+    "testing"
+  ],
+  "tags": [
+    "easy",
+    "expectation",
+    "facebook",
+    "immersive",
+    "javascript",
+    "painless",
+    "painless-javascript-testing",
+    "snapshot",
+    "testing",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:27.102Z",
+  "updatedAt": "2026-12-02T21:07:27.102Z"
+}

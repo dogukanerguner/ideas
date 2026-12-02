@@ -1,0 +1,36 @@
+{
+  "id": "burntsushi/xsv",
+  "owner": "BurntSushi",
+  "name": "xsv",
+  "fullName": "BurntSushi/xsv",
+  "url": "https://github.com/BurntSushi/xsv",
+  "description": "A fast CSV command line toolkit written in Rust.",
+  "homepage": null,
+  "stars": 10814,
+  "forks": 528,
+  "openIssues": 164,
+  "language": "Rust",
+  "license": "Unlicense",
+  "topics": [
+    "cli",
+    "command-line",
+    "csv",
+    "rust"
+  ],
+  "createdAt": "2014-09-02T01:01:46Z",
+  "pushedAt": "2025-04-24T13:09:22Z",
+  "archived": true,
+  "avatar": "https://avatars.githubusercontent.com/u/456674?v=4",
+  "readme": "xsv is a command line program for indexing, slicing, analyzing, splitting and joining CSV files. Commands should be simple, fast and composable: 1. Simple tasks should be easy. 2. Performance trade offs should be exposed in the CLI interface. 3. Composition should not come at the expense of performance.",
+  "category": "cli",
+  "categories": [
+    "cli"
+  ],
+  "tags": [
+    "cli",
+    "csv",
+    "rust"
+  ],
+  "addedAt": "2026-12-02T21:07:12.993Z",
+  "updatedAt": "2026-12-02T21:07:12.993Z"
+}

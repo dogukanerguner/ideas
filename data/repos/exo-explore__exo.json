@@ -1,0 +1,29 @@
+{
+  "id": "exo-explore/exo",
+  "owner": "exo-explore",
+  "name": "exo",
+  "fullName": "exo-explore/exo",
+  "url": "https://github.com/exo-explore/exo",
+  "description": "Run frontier AI locally.",
+  "homepage": null,
+  "stars": 48683,
+  "forks": 3636,
+  "openIssues": 478,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "createdAt": "2024-06-24T18:36:22Z",
+  "pushedAt": "2026-11-06T22:00:57Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/162823259?v=4",
+  "readme": "exo connects all your devices into an AI cluster. Not only does exo enable running models larger than would fit on a single device, but with day-0 support for RDMA over Thunderbolt, makes models run faster as you add more devices. Automatic Device Discovery: Devices running exo automatically discover each other - no manual configuration. RDMA over Thunderbolt: exo ships with day-0 support for RDMA over Thunderbolt 5, enabling 99% reduction in latency between devices. Topology-Aware Auto Parallel: exo figures out the best way to split your model across all available devices based on a realtime view of your device topology. It takes into account device resources and network latency/bandwidth…",
+  "category": "llm",
+  "categories": [
+    "llm"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:18.246Z",
+  "updatedAt": "2026-12-02T21:07:18.246Z"
+}

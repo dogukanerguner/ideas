@@ -1,0 +1,49 @@
+{
+  "id": "huggingface/text-generation-inference",
+  "owner": "huggingface",
+  "name": "text-generation-inference",
+  "fullName": "huggingface/text-generation-inference",
+  "url": "https://github.com/huggingface/text-generation-inference",
+  "description": "Large Language Model Text Generation Inference",
+  "homepage": "http://hf.co/docs/text-generation-inference",
+  "stars": 10876,
+  "forks": 1293,
+  "openIssues": 324,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "bloom",
+    "deep-learning",
+    "falcon",
+    "gpt",
+    "inference",
+    "nlp",
+    "pytorch",
+    "starcoder",
+    "transformer"
+  ],
+  "createdAt": "2022-10-08T10:26:28Z",
+  "pushedAt": "2026-03-21T11:34:22Z",
+  "archived": true,
+  "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
+  "readme": "[!CAUTION] text-generation-inference is now in maintenance mode. Going forward, we will accept pull requests for minor bug fixes, documentation improvements and lightweight maintenance tasks. TGI has initiated the movement for optimized inference engines to rely on a transformers model architectures. This approach is now adopted by downstream inference engines, which we contribute to and recommend using going forward: vllm, SGLang, as well as local engines with inter-compatibility such as llama.cpp or MLX.",
+  "category": "llm",
+  "categories": [
+    "llm"
+  ],
+  "tags": [
+    "bloom",
+    "deep-learning",
+    "falcon",
+    "gpt",
+    "inference",
+    "nlp",
+    "pytorch",
+    "starcoder",
+    "transformer",
+    "llm",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:24.765Z",
+  "updatedAt": "2026-12-02T21:07:24.765Z"
+}

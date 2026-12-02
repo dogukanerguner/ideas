@@ -1,0 +1,49 @@
+{
+  "id": "stanford-oval/storm",
+  "owner": "stanford-oval",
+  "name": "storm",
+  "fullName": "stanford-oval/storm",
+  "url": "https://github.com/stanford-oval/storm",
+  "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
+  "homepage": "http://storm.genie.stanford.edu",
+  "stars": 32000,
+  "forks": 3028,
+  "openIssues": 126,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agentic-rag",
+    "deep-research",
+    "emnlp2024",
+    "knowledge-curation",
+    "large-language-models",
+    "naacl",
+    "nlp",
+    "report-generation",
+    "retrieval-augmented-generation"
+  ],
+  "createdAt": "2024-03-24T16:23:39Z",
+  "pushedAt": "2025-09-30T18:07:21Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/13667124?v=4",
+  "readme": "[2025/01] We add litellm integration for language models and embedding models in knowledge-storm v1.1.0. [2024/09] Co-STORM codebase is now released and integrated into knowledge-storm python package v1.0.0. Run pip install knowledge-storm --upgrade to check it out.",
+  "category": "rag",
+  "categories": [
+    "rag"
+  ],
+  "tags": [
+    "agentic-rag",
+    "deep-research",
+    "emnlp2024",
+    "knowledge-curation",
+    "llm",
+    "naacl",
+    "nlp",
+    "report-generation",
+    "rag",
+    "ai-agents",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:08:13.476Z",
+  "updatedAt": "2026-12-02T21:08:13.476Z"
+}

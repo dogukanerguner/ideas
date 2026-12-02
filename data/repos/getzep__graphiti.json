@@ -1,0 +1,40 @@
+{
+  "id": "getzep/graphiti",
+  "owner": "getzep",
+  "name": "graphiti",
+  "fullName": "getzep/graphiti",
+  "url": "https://github.com/getzep/graphiti",
+  "description": "Build Real-Time Knowledge Graphs for AI Agents",
+  "homepage": "https://help.getzep.com/graphiti",
+  "stars": 33259,
+  "forks": 3432,
+  "openIssues": 585,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agents",
+    "graph",
+    "llms",
+    "rag"
+  ],
+  "createdAt": "2024-08-08T22:08:30Z",
+  "pushedAt": "2026-12-02T21:03:34Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/132832125?v=4",
+  "readme": "[!NOTE] We're Hiring! Build context graphs that power reliable, personalized, fast production AI agents. Come build with us — we're hiring Engineers and Developer Relations folks. View open roles. ⭐ Help us reach more developers and grow the Graphiti community. Star this repo!",
+  "category": "rag",
+  "categories": [
+    "rag",
+    "ai-agents"
+  ],
+  "tags": [
+    "ai-agents",
+    "graph",
+    "llm",
+    "rag",
+    "realtime",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:21.336Z",
+  "updatedAt": "2026-12-02T21:07:21.336Z"
+}

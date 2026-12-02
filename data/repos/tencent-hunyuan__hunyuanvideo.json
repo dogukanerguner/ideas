@@ -1,0 +1,36 @@
+{
+  "id": "tencent-hunyuan/hunyuanvideo",
+  "owner": "Tencent-Hunyuan",
+  "name": "HunyuanVideo",
+  "fullName": "Tencent-Hunyuan/HunyuanVideo",
+  "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+  "description": "HunyuanVideo: A Systematic Framework For Large Video Generation Model",
+  "homepage": "https://aivideo.hunyuan.tencent.com",
+  "stars": 12867,
+  "forks": 1419,
+  "openIssues": 188,
+  "language": "Python",
+  "license": "Other",
+  "topics": [
+    "diffusion-models",
+    "diffusion-transformer",
+    "video-generation"
+  ],
+  "createdAt": "2024-11-28T08:38:31Z",
+  "pushedAt": "2026-10-08T08:57:37Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/210980732?v=4",
+  "readme": "This repo contains PyTorch model definitions, pre-trained weights and inference/sampling code for our paper exploring HunyuanVideo. You can find more visualizations on our project page. Nov 21, 2025: 🎉 We release the HunyuanVideo-1.5, a highly efficient and powerful new foundation model. May 28, 2025: 💃 We release the HunyuanVideo-Avatar, an audio-driven human animation model based on HunyuanVideo. May 09, 2025: 🙆 We release the HunyuanCustom, a multimodal-driven architecture for customized video generation based on HunyuanVideo. Mar 06, 2025: 🌅 We release the HunyuanVideo-I2V, an image-to-video model based on HunyuanVideo. Jan 13, 2025: 📈 We release the Penguin Video Benchmark. Dec…",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "diffusion-models",
+    "diffusion-transformer",
+    "video-generation",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:52.771Z",
+  "updatedAt": "2026-12-02T21:07:52.771Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hpcaitech/open-sora",
+  "owner": "hpcaitech",
+  "name": "Open-Sora",
+  "fullName": "hpcaitech/Open-Sora",
+  "url": "https://github.com/hpcaitech/Open-Sora",
+  "description": "Open-Sora: Democratizing Efficient Video Production for All",
+  "homepage": "https://hpcaitech.github.io/Open-Sora/",
+  "stars": 29978,
+  "forks": 3117,
+  "openIssues": 16,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "createdAt": "2024-02-20T03:01:34Z",
+  "pushedAt": "2026-04-09T01:52:40Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/88699314?v=4",
+  "readme": "We design and implement Open-Sora, an initiative dedicated to efficiently producing high-quality video. We hope to make the model, tools and all details accessible to all. By embracing open-source principles, Open-Sora not only democratizes access to advanced video generation techniques, but also offers a streamlined and user-friendly platform that simplifies the complexities of video generation. With Open-Sora, our goal is to foster innovation, creativity, and inclusivity within the field of content creation.",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:24.381Z",
+  "updatedAt": "2026-12-02T21:07:24.381Z"
+}

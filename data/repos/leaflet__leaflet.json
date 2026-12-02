@@ -1,0 +1,35 @@
+{
+  "id": "leaflet/leaflet",
+  "owner": "Leaflet",
+  "name": "Leaflet",
+  "fullName": "Leaflet/Leaflet",
+  "url": "https://github.com/Leaflet/Leaflet",
+  "description": "🍃 number one JavaScript library for interactive maps 🇺🇦",
+  "homepage": "https://leafletjs.com",
+  "stars": 46024,
+  "forks": 6319,
+  "openIssues": 210,
+  "language": "JavaScript",
+  "license": "BSD-2-Clause",
+  "topics": [
+    "javascript",
+    "leaflet",
+    "maps"
+  ],
+  "createdAt": "2010-09-22T16:57:44Z",
+  "pushedAt": "2026-12-02T14:39:43Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/2854298?v=4",
+  "readme": "Leaflet was created in 2010 by Volodymyr Agafonkin, a Ukrainian living in Kyiv. Russia's full-scale invasion of Ukraine began in February 2022 and is still going. Russian troops have killed tens of thousands of civilians and committed mass war crimes. Missiles and drones hit Kyiv and other Ukrainian cities day and night.",
+  "category": "mobile-desktop",
+  "categories": [
+    "mobile-desktop"
+  ],
+  "tags": [
+    "javascript",
+    "leaflet",
+    "maps"
+  ],
+  "addedAt": "2026-12-02T21:07:30.475Z",
+  "updatedAt": "2026-12-02T21:07:30.475Z"
+}

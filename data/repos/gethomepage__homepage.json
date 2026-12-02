@@ -1,0 +1,46 @@
+{
+  "id": "gethomepage/homepage",
+  "owner": "gethomepage",
+  "name": "homepage",
+  "fullName": "gethomepage/homepage",
+  "url": "https://github.com/gethomepage/homepage",
+  "description": "A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.",
+  "homepage": "https://gethomepage.dev",
+  "stars": 33920,
+  "forks": 2189,
+  "openIssues": 1,
+  "language": "JavaScript",
+  "license": "GPL-3.0",
+  "topics": [
+    "docker",
+    "homepage",
+    "nextjs",
+    "node",
+    "react",
+    "self-hosted",
+    "startpage"
+  ],
+  "createdAt": "2022-08-24T07:29:42Z",
+  "pushedAt": "2026-12-02T20:54:02Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/122929872?v=4",
+  "readme": "A modern, fast , secure fully proxied , highly customizable application dashboard with integrations for over 100 services and translations into multiple languages. Easily configured via YAML files or through docker label discovery. With features like quick search, bookmarks, weather support, a wide range of integrations and widgets, an elegant and modern design, and a focus on performance, Homepage is your ideal start to the day and a handy companion throughout it.",
+  "category": "devops",
+  "categories": [
+    "devops",
+    "selfhost",
+    "frontend"
+  ],
+  "tags": [
+    "docker",
+    "homepage",
+    "nextjs",
+    "node",
+    "react",
+    "self-hosted",
+    "startpage",
+    "javascript"
+  ],
+  "addedAt": "2026-12-02T21:07:20.808Z",
+  "updatedAt": "2026-12-02T21:07:20.808Z"
+}

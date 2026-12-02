@@ -1,0 +1,32 @@
+{
+  "id": "sveltejs/kit",
+  "owner": "sveltejs",
+  "name": "kit",
+  "fullName": "sveltejs/kit",
+  "url": "https://github.com/sveltejs/kit",
+  "description": "web development, streamlined",
+  "homepage": "https://svelte.dev/docs/kit",
+  "stars": 20936,
+  "forks": 2394,
+  "openIssues": 951,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "svelte"
+  ],
+  "createdAt": "2020-10-15T14:00:23Z",
+  "pushedAt": "2026-12-02T14:42:42Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/23617963?v=4",
+  "readme": "Please make sure the issue you're reporting involves SvelteKit. Many issues related to how a project builds originate from Vite, which is used to build a SvelteKit project. You can create a new Vite project with npm create vite@latest for client-side only repros and npm create vite-extra@latest for SSR or library repros.",
+  "category": "frontend",
+  "categories": [
+    "frontend"
+  ],
+  "tags": [
+    "svelte",
+    "javascript"
+  ],
+  "addedAt": "2026-12-02T21:07:50.382Z",
+  "updatedAt": "2026-12-02T21:07:50.382Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "jwasham/coding-interview-university",
+  "owner": "jwasham",
+  "name": "coding-interview-university",
+  "fullName": "jwasham/coding-interview-university",
+  "url": "https://github.com/jwasham/coding-interview-university",
+  "description": "A complete computer science study plan to become a software engineer.",
+  "homepage": null,
+  "stars": 365339,
+  "forks": 85305,
+  "openIssues": 27,
+  "language": null,
+  "license": "CC-BY-SA-4.0",
+  "topics": [
+    "algorithm",
+    "algorithms",
+    "coding-interview",
+    "coding-interviews",
+    "computer-science",
+    "data-structures",
+    "interview",
+    "interview-prep",
+    "interview-preparation",
+    "programming-interviews",
+    "software-engineering",
+    "study-plan"
+  ],
+  "createdAt": "2016-06-06T02:34:12Z",
+  "pushedAt": "2026-11-07T16:03:02Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/3771963?v=4",
+  "readme": "I originally created this as a short to-do list of study topics for becoming a software engineer, but it grew to the large list you see today. After going through this study plan, I got hired as a Software Development Engineer at Amazon! You probably won't have to study as much as I did. Anyway, everything you need is here. I studied about 8-12 hours a day, for several months. This is my story: Why I studied full-time for 8 months for a Google interview Please Note: You won't need to study as much as I did. I wasted a lot of time on things I didn't need to know. More info about that is below. I'll help you get there without wasting your precious time. The items listed here will prepare you…",
+  "category": "learning",
+  "categories": [
+    "learning"
+  ],
+  "tags": [
+    "algorithm",
+    "algorithms",
+    "coding-interview",
+    "coding-interviews",
+    "computer-science",
+    "data-structures",
+    "interview",
+    "interview-prep",
+    "interview-preparation",
+    "programming-interviews",
+    "software-engineering",
+    "study-plan"
+  ],
+  "addedAt": "2026-12-02T21:07:27.729Z",
+  "updatedAt": "2026-12-02T21:07:27.729Z"
+}

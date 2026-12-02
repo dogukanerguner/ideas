@@ -1,0 +1,52 @@
+{
+  "id": "mochajs/mocha",
+  "owner": "mochajs",
+  "name": "mocha",
+  "fullName": "mochajs/mocha",
+  "url": "https://github.com/mochajs/mocha",
+  "description": "☕️ Classic, reliable, trusted test framework for Node.js and the browser",
+  "homepage": "https://mochajs.org",
+  "stars": 22908,
+  "forks": 3300,
+  "openIssues": 252,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "bdd",
+    "browser",
+    "javascript",
+    "mocha",
+    "mochajs",
+    "node",
+    "nodejs",
+    "tdd",
+    "test",
+    "test-framework",
+    "testing",
+    "testing-tools"
+  ],
+  "createdAt": "2011-03-07T18:44:25Z",
+  "pushedAt": "2026-12-02T17:34:41Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/8770005?v=4",
+  "readme": "☕️ Classic, reliable, trusted test framework for Node.js and the browser ☕️ Documentation Release Notes / History / Changes Code of Conduct Contributing Development Discord (ask questions here!) Issue Tracker Become a backer and show your support to our open source project on our site.",
+  "category": "testing",
+  "categories": [
+    "testing"
+  ],
+  "tags": [
+    "bdd",
+    "browser",
+    "javascript",
+    "mocha",
+    "mochajs",
+    "node",
+    "tdd",
+    "test",
+    "test-framework",
+    "testing",
+    "testing-tools"
+  ],
+  "addedAt": "2026-12-02T21:08:12.423Z",
+  "updatedAt": "2026-12-02T21:08:12.423Z"
+}

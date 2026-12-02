@@ -1,0 +1,49 @@
+{
+  "id": "plotly/plotly.js",
+  "owner": "plotly",
+  "name": "plotly.js",
+  "fullName": "plotly/plotly.js",
+  "url": "https://github.com/plotly/plotly.js",
+  "description": "Open-source JavaScript charting library behind Plotly and Dash",
+  "homepage": "https://plotly.com/javascript/",
+  "stars": 18397,
+  "forks": 2084,
+  "openIssues": 837,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "charting-library",
+    "charts",
+    "d3",
+    "data-visualization",
+    "plotly",
+    "plotly-dash",
+    "regl",
+    "visualization",
+    "webgl"
+  ],
+  "createdAt": "2015-11-05T23:27:17Z",
+  "pushedAt": "2026-12-01T18:49:53Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/5997976?v=4",
+  "readme": "Plotly.js is a standalone JavaScript data visualization library, and it also powers the Python and R modules named plotly in those respective ecosystems (referred to as Plotly.py and Plotly.R). Plotly.js can be used to produce dozens of chart types and visualizations, including statistical charts, 3D graphs, scientific charts, SVG and tile maps, financial charts and more.",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "tags": [
+    "charting-library",
+    "charts",
+    "d3",
+    "data-visualization",
+    "plotly",
+    "plotly-dash",
+    "regl",
+    "visualization",
+    "webgl",
+    "3d",
+    "javascript"
+  ],
+  "addedAt": "2026-12-02T21:07:41.890Z",
+  "updatedAt": "2026-12-02T21:07:41.890Z"
+}

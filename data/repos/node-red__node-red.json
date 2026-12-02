@@ -1,0 +1,41 @@
+{
+  "id": "node-red/node-red",
+  "owner": "node-red",
+  "name": "node-red",
+  "fullName": "node-red/node-red",
+  "url": "https://github.com/node-red/node-red",
+  "description": "Low-code programming for event-driven applications",
+  "homepage": "http://nodered.org",
+  "stars": 23915,
+  "forks": 3980,
+  "openIssues": 371,
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "flow-based-programming",
+    "javascript",
+    "low-code",
+    "node-red",
+    "openjs-foundation",
+    "visual-programming"
+  ],
+  "createdAt": "2013-09-05T13:30:47Z",
+  "pushedAt": "2026-11-24T17:20:02Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/5375661?v=4",
+  "readme": "![Nodes][link-nodes] ![Flows][link-flows] ![Collections][link-collections] Check out https://nodered.org/docs/getting-started/ for full instructions on getting started. [!NOTE] More documentation can be found here. For further help, or general discussion, please join the Node-RED Forum or Node-RED Slack.",
+  "category": "automation",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "flow-based-programming",
+    "javascript",
+    "low-code",
+    "node-red",
+    "openjs-foundation",
+    "visual-programming"
+  ],
+  "addedAt": "2026-12-02T21:07:38.189Z",
+  "updatedAt": "2026-12-02T21:07:38.189Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "remix-run/remix",
+  "owner": "remix-run",
+  "name": "remix",
+  "fullName": "remix-run/remix",
+  "url": "https://github.com/remix-run/remix",
+  "description": "The fully-stacked web framework",
+  "homepage": "https://remix.run",
+  "stars": 33554,
+  "forks": 2803,
+  "openIssues": 113,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "remix",
+    "web",
+    "web-application",
+    "web-development"
+  ],
+  "createdAt": "2020-10-26T19:57:28Z",
+  "pushedAt": "2026-12-02T19:49:15Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/64235328?v=4",
+  "readme": "Remix is a full-stack TypeScript framework for building web applications. It comes with everything you need to build fast, safe, modern web applications. We use it to build many of our production applications at Shopify. With Node.js 24.3 or later, create an app and start the development server.",
+  "category": "frontend",
+  "categories": [
+    "frontend",
+    "backend",
+    "auth-payments"
+  ],
+  "tags": [
+    "remix",
+    "web",
+    "web-application",
+    "web-development",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:45.034Z",
+  "updatedAt": "2026-12-02T21:07:45.034Z"
+}

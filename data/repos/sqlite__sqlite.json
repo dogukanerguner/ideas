@@ -1,0 +1,29 @@
+{
+  "id": "sqlite/sqlite",
+  "owner": "sqlite",
+  "name": "sqlite",
+  "fullName": "sqlite/sqlite",
+  "url": "https://github.com/sqlite/sqlite",
+  "description": "Official Git mirror of the SQLite source tree",
+  "homepage": null,
+  "stars": 11235,
+  "forks": 1744,
+  "openIssues": 26,
+  "language": "C",
+  "license": "Other",
+  "topics": [],
+  "createdAt": "2019-03-18T12:21:01Z",
+  "pushedAt": "2026-12-02T19:30:19Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/48680494?v=4",
+  "readme": "This repository contains the complete source code for the SQLite database engine going back to 2000-05-29. The tree includes many tests and some documentation, though additional tests and most documentation are managed separately. See the on-line documentation for more information about what SQLite is and how it works from a user's perspective. This README file is about the source code that goes into building SQLite, not about how SQLite is used.",
+  "category": "database",
+  "categories": [
+    "database"
+  ],
+  "tags": [
+    "sqlite"
+  ],
+  "addedAt": "2026-12-02T21:07:48.164Z",
+  "updatedAt": "2026-12-02T21:07:48.164Z"
+}

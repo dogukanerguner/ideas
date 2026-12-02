@@ -6,7 +6,8 @@ import { searchDocs } from "@/lib/search";
 import { AI_PROMPT, SITE } from "@/lib/site";
 import type { Doc } from "@/lib/types";
 import { Avatar, CatIcon, CmdIcon, SearchIcon } from "./ui";
-import { copyText, toast } from "./client";
+import { copyText, toast, useLang } from "./client";
+import { lhref, t, type Lang } from "@/lib/i18n";
 
 export type PaletteCat = { slug: string; name: string; color: string; glyph: string; count: number };
 export type PaletteData = { docs: Doc[]; cats: PaletteCat[]; tags: { tag: string; count: number }[] };
@@ -26,16 +27,13 @@ type Item = {
 const fmt = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 100_000 ? 0 : 1).replace(/\.0$/, "")}k` : String(n));
 const GH_RE = /(?:github\.com[/:])?([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+?)(?:\.git)?\/?$/;
 
-const PLACEHOLDERS = [
-  "Search 200+ repos, categories, tags…",
-  "Try “auth for next.js”",
-  "Describe a project: “AI SaaS with payments”",
-  "Paste a GitHub URL to add it",
-  "Try “local llm”, “vector db”, “tui”…",
-];
 
-export default function Palette({ data: initial, modal, onClose, autoFocus }: { data?: PaletteData; modal?: boolean; onClose?: () => void; autoFocus?: boolean }) {
+export default function Palette({ data: initial, modal, onClose, autoFocus, lang: langProp }: { data?: PaletteData; modal?: boolean; onClose?: () => void; autoFocus?: boolean; lang?: Lang }) {
   const router = useRouter();
+  const urlLang = useLang();
+  const lang = langProp ?? urlLang;
+  const d = t(lang).palette;
+  const L = useCallback((p: string) => lhref(lang, p), [lang]);
   const [data, setData] = useState<PaletteData | undefined>(initial);
   const [q, setQ] = useState("");
   const [sel, setSel] = useState(0);
@@ -47,15 +45,15 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
 
   useEffect(() => {
     if (data) return;
-    fetch("/api/palette").then((r) => r.json()).then(setData).catch(() => toast("Could not load the catalog"));
-  }, [data]);
+    fetch(lang === "tr" ? "/api/palette/tr" : "/api/palette").then((r) => r.json()).then(setData).catch(() => toast(d.loadFail));
+  }, [data, lang, d]);
 
   useEffect(() => {
     if (autoFocus || modal) inputRef.current?.focus({ preventScroll: true });
   }, [autoFocus, modal]);
 
   useEffect(() => {
-    const t = setInterval(() => setPh((p) => (p + 1) % PLACEHOLDERS.length), 3200);
+    const t = setInterval(() => setPh((p) => (p + 1) % 5), 3200);
     return () => clearInterval(t);
   }, []);
 
@@ -69,28 +67,28 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
   );
 
   const repoItem = useCallback(
-    (d: Doc, section: string): Item => ({
-      key: `r:${d.id}`,
+    (doc: Doc, section: string): Item => ({
+      key: `r:${doc.id}`,
       section,
-      title: d.name,
-      sub: d.description,
-      icon: <Avatar src={d.avatar} alt="" />,
+      title: doc.name,
+      sub: doc.description,
+      icon: <Avatar src={doc.avatar} alt="" />,
       right: (
         <>
-          <span className="hide-sm mono">{d.owner}</span>
-          <span className="kbd">★ {fmt(d.stars)}</span>
+          <span className="hide-sm mono">{doc.owner}</span>
+          <span className="kbd">★ {fmt(doc.stars)}</span>
         </>
       ),
-      run: () => go(`/r/${d.owner}/${d.name}`),
+      run: () => go(L(`/r/${doc.owner}/${doc.name}`)),
       actions: [
-        { label: "Open details", kbd: "↵", run: () => go(`/r/${d.owner}/${d.name}`) },
-        { label: "Open on GitHub", kbd: "⌘↵", run: () => go(`https://github.com/${d.fullName}`) },
-        { label: "Copy clone command", run: () => copyText(`git clone https://github.com/${d.fullName}.git`, "Clone command copied") },
-        { label: "Copy AI-readable link (.md)", run: () => copyText(`${SITE.url}/r/${d.owner}/${d.name}.md`, "Markdown link copied") },
-        { label: "Find alternatives", run: () => go(`/c/${d.category}`) },
+        { label: d.openDetails, kbd: "↵", run: () => go(L(`/r/${doc.owner}/${doc.name}`)) },
+        { label: d.openGh, kbd: "⌘↵", run: () => go(`https://github.com/${doc.fullName}`) },
+        { label: d.copyClone, run: () => copyText(`git clone https://github.com/${doc.fullName}.git`, d.cloneCopied) },
+        { label: d.copyMd, run: () => copyText(`${SITE.url}/r/${doc.owner}/${doc.name}.md`, d.mdCopied) },
+        { label: d.findAlts, run: () => go(L(`/c/${doc.category}`)) },
       ],
     }),
-    [go],
+    [go, L, d],
   );
 
   const items = useMemo<Item[]>(() => {
@@ -98,22 +96,22 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
     const query = q.trim();
     const out: Item[] = [];
     const cmds: Item[] = [
-      { key: "c:stack", section: "Commands", title: "Build a stack from a sentence", sub: "Describe your project, get the repos", icon: <CmdIcon>✦</CmdIcon>, right: <span className="kbd">S</span>, run: () => go(query ? `/stack?q=${encodeURIComponent(query)}` : "/stack") },
-      { key: "c:add", section: "Commands", title: "Add a GitHub repo", sub: "Paste a URL — auto-categorized & tagged", icon: <CmdIcon>＋</CmdIcon>, right: <span className="kbd">A</span>, run: () => go("/add") },
-      { key: "c:ai", section: "Commands", title: "Connect your AI", sub: "MCP server, llms.txt, JSON API", icon: <CmdIcon>⌁</CmdIcon>, right: <span className="kbd">AI</span>, run: () => go("/ai") },
-      { key: "c:prompt", section: "Commands", title: "Copy prompt for CLAUDE.md / .cursorrules", sub: "Make your agent use this catalog", icon: <CmdIcon>⧉</CmdIcon>, run: () => copyText(AI_PROMPT, "AI prompt copied — paste it into your agent rules") },
-      { key: "c:random", section: "Commands", title: "Surprise me", sub: "Open a random repo", icon: <CmdIcon>⚄</CmdIcon>, run: () => { const d = data.docs[Math.floor(Math.random() * data.docs.length)]; go(`/r/${d.owner}/${d.name}`); } },
-      { key: "c:browse", section: "Commands", title: "Browse all categories", icon: <CmdIcon>▦</CmdIcon>, run: () => go("/c") },
+      { key: "c:stack", section: d.commands, title: d.stackT, sub: d.stackS, icon: <CmdIcon>✦</CmdIcon>, right: <span className="kbd">S</span>, run: () => go(query ? `${L("/stack")}?q=${encodeURIComponent(query)}` : L("/stack")) },
+      { key: "c:add", section: d.commands, title: d.addT, sub: d.addS, icon: <CmdIcon>＋</CmdIcon>, right: <span className="kbd">A</span>, run: () => go(L("/add")) },
+      { key: "c:ai", section: d.commands, title: d.aiT, sub: d.aiS, icon: <CmdIcon>⌁</CmdIcon>, right: <span className="kbd">AI</span>, run: () => go(L("/ai")) },
+      { key: "c:prompt", section: d.commands, title: d.promptT, sub: d.promptS, icon: <CmdIcon>⧉</CmdIcon>, run: () => copyText(AI_PROMPT, d.promptCopied) },
+      { key: "c:random", section: d.commands, title: d.randT, sub: d.randS, icon: <CmdIcon>⚄</CmdIcon>, run: () => { const r = data.docs[Math.floor(Math.random() * data.docs.length)]; go(L(`/r/${r.owner}/${r.name}`)); } },
+      { key: "c:browse", section: d.commands, title: d.browseT, icon: <CmdIcon>▦</CmdIcon>, run: () => go(L("/c")) },
     ];
 
     if (!query) {
       out.push(...cmds.slice(0, 5));
       const recent = [...data.docs].sort((a, b) => b.addedAt.localeCompare(a.addedAt) || b.vibe - a.vibe).slice(0, 5);
-      out.push(...recent.map((d) => repoItem(d, "Recently added")));
+      out.push(...recent.map((r) => repoItem(r, d.recent)));
       out.push(
         ...data.cats.map((c) => ({
-          key: `cat:${c.slug}`, section: "Categories", title: c.name, icon: <CatIcon color={c.color} glyph={c.glyph} />,
-          right: <span className="kbd">{c.count}</span>, run: () => go(`/c/${c.slug}`),
+          key: `cat:${c.slug}`, section: d.categories, title: c.name, icon: <CatIcon color={c.color} glyph={c.glyph} />,
+          right: <span className="kbd">{c.count}</span>, run: () => go(L(`/c/${c.slug}`)),
         })),
       );
       return out;
@@ -122,26 +120,26 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
     const gh = query.match(GH_RE);
     if (gh && (query.includes("github.com") || (query.includes("/") && !query.includes(" ")))) {
       const full = `${gh[1]}/${gh[2]}`;
-      const known = data.docs.find((d) => d.id === full.toLowerCase());
-      if (known) out.push({ ...repoItem(known, "Already in the catalog") });
-      else out.push({ key: "c:addurl", section: "Add", title: `Analyze & add ${full}`, sub: "Fetch, categorize and tag it", icon: <CmdIcon>＋</CmdIcon>, right: <span className="kbd kbd-accent">↵</span>, run: () => go(`/add?url=${encodeURIComponent(`https://github.com/${full}`)}`) });
+      const known = data.docs.find((x) => x.id === full.toLowerCase());
+      if (known) out.push({ ...repoItem(known, d.inCatalog) });
+      else out.push({ key: "c:addurl", section: d.addSec, title: d.analyzeAdd(full), sub: d.analyzeSub, icon: <CmdIcon>＋</CmdIcon>, right: <span className="kbd kbd-accent">↵</span>, run: () => go(`${L("/add")}?url=${encodeURIComponent(`https://github.com/${full}`)}`) });
     }
     const words = query.split(/\s+/).filter(Boolean).length;
     if (words >= 3) {
-      out.push({ key: "c:stackq", section: "Stack builder", title: `Build a stack for “${query}”`, sub: "Picks the best repo for every need it detects", icon: <CmdIcon>✦</CmdIcon>, right: <span className="kbd kbd-accent">↵</span>, run: () => go(`/stack?q=${encodeURIComponent(query)}`) });
+      out.push({ key: "c:stackq", section: d.stackSec, title: d.stackFor(query), sub: d.stackForSub, icon: <CmdIcon>✦</CmdIcon>, right: <span className="kbd kbd-accent">↵</span>, run: () => go(`${L("/stack")}?q=${encodeURIComponent(query)}`) });
     }
     const hits = searchDocs(data.docs, query, { limit: 9 });
-    out.push(...hits.map((h) => repoItem(h.doc, "Repositories")));
+    out.push(...hits.map((h) => repoItem(h.doc, d.repos)));
     const ql = query.toLowerCase();
-    const cats = data.cats.filter((c) => c.name.toLowerCase().includes(ql) || c.slug.includes(ql)).slice(0, 3);
-    out.push(...cats.map((c) => ({ key: `cat:${c.slug}`, section: "Categories", title: c.name, icon: <CatIcon color={c.color} glyph={c.glyph} />, right: <span className="kbd">{c.count}</span>, run: () => go(`/c/${c.slug}`) })));
+    const cats = data.cats.filter((c) => c.name.toLocaleLowerCase(lang === "tr" ? "tr-TR" : "en-US").includes(ql) || c.slug.includes(ql)).slice(0, 3);
+    out.push(...cats.map((c) => ({ key: `cat:${c.slug}`, section: d.categories, title: c.name, icon: <CatIcon color={c.color} glyph={c.glyph} />, right: <span className="kbd">{c.count}</span>, run: () => go(L(`/c/${c.slug}`)) })));
     const tags = data.tags.filter((t) => t.tag.includes(ql.replace(/\s+/g, "-"))).slice(0, 4);
-    out.push(...tags.map((t) => ({ key: `tag:${t.tag}`, section: "Tags", title: `#${t.tag}`, icon: <CmdIcon>#</CmdIcon>, right: <span className="kbd">{t.count}</span>, run: () => go(`/t/${t.tag}`) })));
+    out.push(...tags.map((tg) => ({ key: `tag:${tg.tag}`, section: d.tags, title: `#${tg.tag}`, icon: <CmdIcon>#</CmdIcon>, right: <span className="kbd">{tg.count}</span>, run: () => go(L(`/t/${tg.tag}`)) })));
     const cm = cmds.filter((c) => (c.title + " " + (c.sub ?? "")).toLowerCase().includes(ql));
     out.push(...cm);
-    if (words < 3 && hits.length < 3) out.push({ ...cmds[0], key: "c:stack2", section: "Stack builder", title: `Build a stack for “${query}”` });
+    if (words < 3 && hits.length < 3) out.push({ ...cmds[0], key: "c:stack2", section: d.stackSec, title: d.stackFor(query) });
     return out;
-  }, [data, q, go, repoItem]);
+  }, [data, q, go, repoItem, L, d, lang]);
 
   useEffect(() => {
     setSel(0);
@@ -153,7 +151,7 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
   }, [sel]);
 
   const current = items[sel];
-  const actions: Action[] = current?.actions ?? [{ label: "Open", kbd: "↵", run: () => current?.run() }];
+  const actions: Action[] = current?.actions ?? [{ label: d.open, kbd: "↵", run: () => current?.run() }];
 
   function onKey(e: React.KeyboardEvent) {
     const meta = e.metaKey || e.ctrlKey;
@@ -194,7 +192,7 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
           className="search-input"
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          aria-label="Search repositories, categories and commands"
+          aria-label={d.aria}
           role="combobox"
           aria-expanded="true"
           aria-controls="palette-results"
@@ -205,19 +203,19 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
         {!q && (
           <div className="search-ghost" aria-hidden>
             <span className="caret" />
-            <span>{PLACEHOLDERS[ph]}</span>
+            <span>{d.placeholders(data?.docs.length ?? 500)[ph]}</span>
           </div>
         )}
         {modal ? <span className="kbd">esc</span> : <span className="kbd">⌘K</span>}
       </div>
       <div className="results" id="palette-results" role="listbox" ref={listRef}>
-        {!data && <div className="empty">Loading catalog…</div>}
+        {!data && <div className="empty">{d.loading}</div>}
         {data && !items.length && (
           <div className="empty">
-            No results for <b>“{q}”</b>.<br />
-            Press <span className="kbd">esc</span> to clear, or{" "}
-            <a href={`/stack?q=${encodeURIComponent(q)}`} style={{ color: "var(--accent)" }}>
-              try the stack builder
+            {d.noResults}<b>“{q}”</b>.<br />
+            {d.escClear}<span className="kbd">esc</span>{d.escClear2}
+            <a href={`${L("/stack")}?q=${encodeURIComponent(q)}`} style={{ color: "var(--accent)" }}>
+              {d.tryStack}
             </a>
             .
           </div>
@@ -262,17 +260,17 @@ export default function Palette({ data: initial, modal, onClose, autoFocus }: { 
       <div className="actionbar">
         <span className="left">
           <span className="brand-mark" style={{ width: 16, height: 16, fontSize: 9, borderRadius: 4 }}>i</span>
-          <span className="hide-sm">{data ? `${data.docs.length} repos · ${data.cats.length} categories` : "AIRepo"}</span>
+          <span className="hide-sm">{data ? d.count(data.docs.length, data.cats.length) : "AIRepo"}</span>
           <span className="hide-sm" style={{ color: "var(--text-3)" }}>·</span>
-          <span style={{ color: "var(--text-3)" }}>↑↓ to move</span>
+          <span style={{ color: "var(--text-3)" }}>{d.move}</span>
         </span>
         <span className="right">
           <button type="button" className="act" onClick={() => current?.run()}>
-            Open <span className="kbd">↵</span>
+            {d.open} <span className="kbd">↵</span>
           </button>
           <span className="sep" />
           <button type="button" className="act" onClick={() => { setActSel(0); setActionsOpen((o) => !o); inputRef.current?.focus(); }}>
-            Actions <span className="kbd">⌘K</span>
+            {d.actions} <span className="kbd">⌘K</span>
           </button>
         </span>
       </div>

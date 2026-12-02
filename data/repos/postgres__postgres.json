@@ -1,0 +1,29 @@
+{
+  "id": "postgres/postgres",
+  "owner": "postgres",
+  "name": "postgres",
+  "fullName": "postgres/postgres",
+  "url": "https://github.com/postgres/postgres",
+  "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch",
+  "homepage": "https://www.postgresql.org/",
+  "stars": 23046,
+  "forks": 6092,
+  "openIssues": 0,
+  "language": "C",
+  "license": "Other",
+  "topics": [],
+  "createdAt": "2010-09-21T11:35:45Z",
+  "pushedAt": "2026-12-02T18:49:43Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/177543?v=4",
+  "readme": "This directory contains the source code distribution of the PostgreSQL database management system. PostgreSQL is an advanced object-relational database management system that supports an extended subset of the SQL standard, including transactions, foreign keys, subqueries, triggers, user-defined types and functions. This distribution also contains C language bindings.",
+  "category": "database",
+  "categories": [
+    "database"
+  ],
+  "tags": [
+    "postgres"
+  ],
+  "addedAt": "2026-12-02T21:07:42.714Z",
+  "updatedAt": "2026-12-02T21:07:42.714Z"
+}

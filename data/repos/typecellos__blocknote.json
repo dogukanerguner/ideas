@@ -1,0 +1,53 @@
+{
+  "id": "typecellos/blocknote",
+  "owner": "TypeCellOS",
+  "name": "BlockNote",
+  "fullName": "TypeCellOS/BlockNote",
+  "url": "https://github.com/TypeCellOS/BlockNote",
+  "description": "A React Rich Text Editor that's block-based (Notion style) and extensible. Built on top of Prosemirror and Tiptap.",
+  "homepage": "https://www.blocknotejs.org/",
+  "stars": 10425,
+  "forks": 798,
+  "openIssues": 172,
+  "language": "TypeScript",
+  "license": "Other",
+  "topics": [
+    "block-based",
+    "editor",
+    "javascript",
+    "notion",
+    "notion-editor",
+    "prosemirror",
+    "react",
+    "rich-text-editor",
+    "tiptap",
+    "typescript",
+    "wysiwyg",
+    "yjs"
+  ],
+  "createdAt": "2022-03-02T07:24:48Z",
+  "pushedAt": "2026-12-02T19:16:53Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/125679560?v=4",
+  "readme": "Welcome to BlockNote! The open source Block-Based React rich text editor. Easily add a modern text editing experience to your app. See our homepage @ https://www.blocknotejs.org or browse the examples. @blocknote/react comes with a fully styled UI that makes it an instant, polished editor ready to use in your app.",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "tags": [
+    "block-based",
+    "editor",
+    "javascript",
+    "notion",
+    "notion-editor",
+    "prosemirror",
+    "react",
+    "rich-text-editor",
+    "tiptap",
+    "typescript",
+    "wysiwyg",
+    "yjs"
+  ],
+  "addedAt": "2026-12-02T21:08:14.482Z",
+  "updatedAt": "2026-12-02T21:08:14.482Z"
+}

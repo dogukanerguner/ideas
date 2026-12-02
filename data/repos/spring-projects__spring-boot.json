@@ -1,0 +1,37 @@
+{
+  "id": "spring-projects/spring-boot",
+  "owner": "spring-projects",
+  "name": "spring-boot",
+  "fullName": "spring-projects/spring-boot",
+  "url": "https://github.com/spring-projects/spring-boot",
+  "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
+  "homepage": "https://spring.io/projects/spring-boot",
+  "stars": 81968,
+  "forks": 42592,
+  "openIssues": 489,
+  "language": "Java",
+  "license": "Apache-2.0",
+  "topics": [
+    "framework",
+    "java",
+    "spring",
+    "spring-boot"
+  ],
+  "createdAt": "2012-10-19T15:02:57Z",
+  "pushedAt": "2026-12-01T22:24:00Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/317776?v=4",
+  "readme": "= Spring Boot image:https://github.com/spring-projects/spring-boot/actions/workflows/build-and-deploy-snapshot.yml/badge.svg?branch=main[\"Build Status\", link=\"https://github.com/spring-projects/spring-boot/actions/workflows/build-and-deploy-snapshot.yml?query=branch%3Amain\"] image:https://img.shields.io/badge/Revved%20up%20by-Develocity-06A0CE?logo=Gradle&labelColor=02303A[\"Revved up by Develocity\", link=\"https://ge.spring.io/scans?&search.rootProjectNames=Spring%20Boot%20Build&search.rootProjectNames=spring-boot-build\"]",
+  "category": "learning",
+  "categories": [
+    "learning"
+  ],
+  "tags": [
+    "framework",
+    "java",
+    "spring",
+    "spring-boot"
+  ],
+  "addedAt": "2026-12-02T21:07:48.157Z",
+  "updatedAt": "2026-12-02T21:07:48.157Z"
+}

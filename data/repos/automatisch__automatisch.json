@@ -1,0 +1,43 @@
+{
+  "id": "automatisch/automatisch",
+  "owner": "automatisch",
+  "name": "automatisch",
+  "fullName": "automatisch/automatisch",
+  "url": "https://github.com/automatisch/automatisch",
+  "description": "The open source Zapier alternative. Build workflow automation without spending time and money.",
+  "homepage": "https://automatisch.io",
+  "stars": 14039,
+  "forks": 1068,
+  "openIssues": 292,
+  "language": "JavaScript",
+  "license": "Other",
+  "topics": [
+    "automation",
+    "automatisch",
+    "low-code",
+    "no-code",
+    "open-source",
+    "self-hosted",
+    "workflow"
+  ],
+  "createdAt": "2021-09-30T20:28:16Z",
+  "pushedAt": "2026-02-11T19:53:04Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/91699546?v=4",
+  "readme": "🧐 Automatisch is a business automation tool that lets you connect different services like Twitter, Slack, and more to automate your business processes. 💸 Automating your workflows doesn't have to be a difficult or expensive process. You also don't need any programming knowledge to use Automatisch.",
+  "category": "automation",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "automation",
+    "automatisch",
+    "low-code",
+    "no-code",
+    "self-hosted",
+    "workflow",
+    "javascript"
+  ],
+  "addedAt": "2026-12-02T21:07:11.356Z",
+  "updatedAt": "2026-12-02T21:07:11.356Z"
+}

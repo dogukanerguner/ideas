@@ -1,0 +1,44 @@
+{
+  "id": "github/spec-kit",
+  "owner": "github",
+  "name": "spec-kit",
+  "fullName": "github/spec-kit",
+  "url": "https://github.com/github/spec-kit",
+  "description": "💫 Toolkit to help you get started with SDD or any other process!",
+  "homepage": "https://github.github.com/spec-kit/",
+  "stars": 153496,
+  "forks": 13787,
+  "openIssues": 255,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai",
+    "copilot",
+    "development",
+    "engineering",
+    "prd",
+    "spec",
+    "spec-driven"
+  ],
+  "createdAt": "2025-08-21T22:54:31Z",
+  "pushedAt": "2026-12-02T20:55:32Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
+  "readme": "🌱 Spec Kit Build with a spec, fix a bug, or assess an idea — with your coding agent. Spec Kit is an open source toolkit that gives AI coding agents structured processes, reusable templates, and documented outcomes. Start with a ready-made process, customize it, or bring your own.",
+  "category": "ai-coding",
+  "categories": [
+    "ai-coding"
+  ],
+  "tags": [
+    "ai",
+    "copilot",
+    "development",
+    "engineering",
+    "prd",
+    "spec",
+    "spec-driven",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:22.171Z",
+  "updatedAt": "2026-12-02T21:07:22.171Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fishaudio/fish-speech",
+  "owner": "fishaudio",
+  "name": "fish-speech",
+  "fullName": "fishaudio/fish-speech",
+  "url": "https://github.com/fishaudio/fish-speech",
+  "description": "SOTA Open Source TTS",
+  "homepage": "https://speech.fish.audio",
+  "stars": 33965,
+  "forks": 2972,
+  "openIssues": 30,
+  "language": "Python",
+  "license": "Other",
+  "topics": [
+    "llama",
+    "transformer",
+    "tts",
+    "valle",
+    "vits",
+    "vqgan",
+    "vqvae"
+  ],
+  "createdAt": "2023-10-10T03:16:51Z",
+  "pushedAt": "2026-11-14T10:03:36Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/122017386?v=4",
+  "readme": "[!IMPORTANT] License Notice This codebase and its associated model weights are released under FISH AUDIO COMMUNITY LICENSE. The S2-Pro weights remain under the Fish Audio Research License. Please refer to LICENSE for more details. We will take action against any violation of the license.",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "llama",
+    "transformer",
+    "tts",
+    "valle",
+    "vits",
+    "vqgan",
+    "vqvae",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:19.774Z",
+  "updatedAt": "2026-12-02T21:07:19.774Z"
+}

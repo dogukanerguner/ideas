@@ -1,0 +1,29 @@
+{
+  "id": "lllyasviel/fooocus",
+  "owner": "lllyasviel",
+  "name": "Fooocus",
+  "fullName": "lllyasviel/Fooocus",
+  "url": "https://github.com/lllyasviel/Fooocus",
+  "description": "Focus on prompting and generating",
+  "homepage": null,
+  "stars": 54020,
+  "forks": 8616,
+  "openIssues": 316,
+  "language": "Python",
+  "license": "GPL-3.0",
+  "topics": [],
+  "createdAt": "2023-08-09T18:43:40Z",
+  "pushedAt": "2025-12-01T19:17:07Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/19834515?v=4",
+  "readme": "Fooocus presents a rethinking of image generator designs. The software is offline, open source, and free, while at the same time, similar to many online image generators like Midjourney, the manual tweaking is not needed, and users only need to focus on the prompts and images. Fooocus has also simplified the installation: between pressing \"download\" and generating the first image, the number of needed mouse clicks is strictly limited to less than 3. Minimal GPU memory requirement is 4GB (Nvidia).",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:31.483Z",
+  "updatedAt": "2026-12-02T21:07:31.483Z"
+}

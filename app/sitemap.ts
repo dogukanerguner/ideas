@@ -1,14 +1,26 @@
 import type { MetadataRoute } from "next";
 import { allRepos, categoryCounts, GENERATED_AT, popularTags } from "@/lib/data";
+import { lhref } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
+
+type Entry = MetadataRoute.Sitemap[number];
+
+/** Every page twice (English at the root, Turkish under /tr), each pointing at the other through hreflang. */
+function both(path: string, e: Omit<Entry, "url" | "alternates">): Entry[] {
+  const languages = { en: `${SITE.url}${path === "/" ? "" : path}`, tr: `${SITE.url}${lhref("tr", path)}` };
+  return [
+    { ...e, url: languages.en, alternates: { languages } },
+    { ...e, url: languages.tr, alternates: { languages } },
+  ];
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date(GENERATED_AT);
   return [
-    { url: SITE.url, lastModified: now, changeFrequency: "daily", priority: 1 },
-    ...["/stack", "/c", "/t", "/ai", "/add", "/brand"].map((p) => ({ url: `${SITE.url}${p}`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.7 })),
-    ...categoryCounts().filter((c) => c.count).map((c) => ({ url: `${SITE.url}/c/${c.slug}`, lastModified: now, changeFrequency: "daily" as const, priority: 0.8 })),
-    ...allRepos().map((r) => ({ url: `${SITE.url}/r/${r.owner}/${r.name}`, lastModified: new Date(r.updatedAt), changeFrequency: "weekly" as const, priority: 0.6 })),
-    ...popularTags(3).map((t) => ({ url: `${SITE.url}/t/${t.tag}`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.4 })),
+    ...both("/", { lastModified: now, changeFrequency: "daily", priority: 1 }),
+    ...["/stack", "/c", "/t", "/ai", "/add", "/brand"].flatMap((p) => both(p, { lastModified: now, changeFrequency: "weekly", priority: 0.7 })),
+    ...categoryCounts().filter((c) => c.count).flatMap((c) => both(`/c/${c.slug}`, { lastModified: now, changeFrequency: "daily", priority: 0.8 })),
+    ...allRepos().flatMap((r) => both(`/r/${r.owner}/${r.name}`, { lastModified: new Date(r.updatedAt), changeFrequency: "weekly", priority: 0.6 })),
+    ...popularTags(3).flatMap((tg) => both(`/t/${tg.tag}`, { lastModified: now, changeFrequency: "weekly", priority: 0.4 })),
   ];
 }

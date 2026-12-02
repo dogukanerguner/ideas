@@ -1,0 +1,43 @@
+{
+  "id": "actix/actix-web",
+  "owner": "actix",
+  "name": "actix-web",
+  "fullName": "actix/actix-web",
+  "url": "https://github.com/actix/actix-web",
+  "description": "Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust.",
+  "homepage": "https://actix.rs",
+  "stars": 25026,
+  "forks": 1935,
+  "openIssues": 209,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "actix",
+    "actix-web",
+    "async",
+    "rust",
+    "web",
+    "web-development",
+    "websockets"
+  ],
+  "createdAt": "2017-09-30T15:30:02Z",
+  "pushedAt": "2026-12-02T15:37:43Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/32776943?v=4",
+  "readme": "Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust Supports HTTP/1.x and HTTP/2 Streaming and pipelining Powerful request routing with optional macros Full Tokio compatibility Keep-alive and slow requests handling Client/server WebSockets support Transparent content compression/decompression (br, gzip, deflate, zstd) Multipart streams Static assets SSL support using OpenSSL or Rustls Middlewares (Logger, Session, CORS, etc) Integrates with the awc HTTP client Runs on stable Rust 1.89+",
+  "category": "backend",
+  "categories": [
+    "backend"
+  ],
+  "tags": [
+    "actix",
+    "actix-web",
+    "async",
+    "rust",
+    "web",
+    "web-development",
+    "websockets"
+  ],
+  "addedAt": "2026-12-02T21:07:07.949Z",
+  "updatedAt": "2026-12-02T21:07:07.949Z"
+}

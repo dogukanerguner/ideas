@@ -1,0 +1,29 @@
+{
+  "id": "facebookresearch/audiocraft",
+  "owner": "facebookresearch",
+  "name": "audiocraft",
+  "fullName": "facebookresearch/audiocraft",
+  "url": "https://github.com/facebookresearch/audiocraft",
+  "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
+  "homepage": null,
+  "stars": 23992,
+  "forks": 2730,
+  "openIssues": 403,
+  "language": "Jupyter Notebook",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2023-06-08T06:41:36Z",
+  "pushedAt": "2026-03-03T21:50:32Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/16943930?v=4",
+  "readme": "AudioCraft is a PyTorch library for deep learning research on audio generation. AudioCraft contains inference and training code for two state-of-the-art AI generative models producing high-quality audio: AudioGen and MusicGen. AudioCraft requires Python 3.9, PyTorch 2.1.0. To install AudioCraft, you can run the following:",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "jupyter-notebook"
+  ],
+  "addedAt": "2026-12-02T21:07:18.699Z",
+  "updatedAt": "2026-12-02T21:07:18.699Z"
+}

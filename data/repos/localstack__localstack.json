@@ -1,0 +1,44 @@
+{
+  "id": "localstack/localstack",
+  "owner": "localstack",
+  "name": "localstack",
+  "fullName": "localstack/localstack",
+  "url": "https://github.com/localstack/localstack",
+  "description": "💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline",
+  "homepage": "https://localstack.cloud",
+  "stars": 65099,
+  "forks": 4834,
+  "openIssues": 0,
+  "language": "Python",
+  "license": "Other",
+  "topics": [
+    "aws",
+    "cloud",
+    "continuous-integration",
+    "developer-tools",
+    "localstack",
+    "python",
+    "testing"
+  ],
+  "createdAt": "2016-10-25T23:48:03Z",
+  "pushedAt": "2026-03-23T08:52:01Z",
+  "archived": true,
+  "avatar": "https://avatars.githubusercontent.com/u/28732122?v=4",
+  "readme": "[!IMPORTANT] Project Update: Consolidation into the Unified LocalStack Image To provide a more reliable and streamlined experience, we are consolidating our development into a single, unified image. As part of this transition, this repository is now archived and read-only. This decision reflects our commitment to reducing fragmentation and focusing our resources on building the most robust AWS emulation layer possible. We are deeply grateful to the contributors who helped make this project into what it is today–your work remains integral to the future of the LocalStack ecosystem. What this means for your workflow: - LocalStack for AWS offers a range of options including a free Hobby plan…",
+  "category": "testing",
+  "categories": [
+    "testing"
+  ],
+  "tags": [
+    "aws",
+    "cloud",
+    "continuous-integration",
+    "developer-tools",
+    "localstack",
+    "python",
+    "testing",
+    "serverless"
+  ],
+  "addedAt": "2026-12-02T21:07:31.567Z",
+  "updatedAt": "2026-12-02T21:07:31.567Z"
+}

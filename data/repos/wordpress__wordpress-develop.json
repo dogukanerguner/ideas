@@ -1,0 +1,29 @@
+{
+  "id": "wordpress/wordpress-develop",
+  "owner": "WordPress",
+  "name": "wordpress-develop",
+  "fullName": "WordPress/wordpress-develop",
+  "url": "https://github.com/WordPress/wordpress-develop",
+  "description": "WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.",
+  "homepage": "https://make.wordpress.org/core/handbook/contribute/git/github-pull-requests-for-code-review/",
+  "stars": 3522,
+  "forks": 3805,
+  "openIssues": 3699,
+  "language": "PHP",
+  "license": "GPL-2.0",
+  "topics": [],
+  "createdAt": "2016-12-05T16:41:44Z",
+  "pushedAt": "2026-12-02T19:51:10Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/276006?v=4",
+  "readme": "Welcome to the WordPress development repository! Please check out the contributor handbook for information about how to open bug reports, contribute patches, test changes, write documentation, or get involved in any way you can. WordPress is a PHP, MySQL, and JavaScript-based project, and uses Node for its JavaScript dependencies. A local development environment is available to quickly get up and running.",
+  "category": "devops",
+  "categories": [
+    "devops"
+  ],
+  "tags": [
+    "php"
+  ],
+  "addedAt": "2026-12-02T21:07:56.966Z",
+  "updatedAt": "2026-12-02T21:07:56.966Z"
+}

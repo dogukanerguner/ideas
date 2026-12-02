@@ -1,0 +1,38 @@
+{
+  "id": "vercel/commerce",
+  "owner": "vercel",
+  "name": "commerce",
+  "fullName": "vercel/commerce",
+  "url": "https://github.com/vercel/commerce",
+  "description": "Next.js Commerce",
+  "homepage": null,
+  "stars": 14307,
+  "forks": 5445,
+  "openIssues": 1,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ecommerce",
+    "nextjs",
+    "react",
+    "shopify"
+  ],
+  "createdAt": "2020-10-26T22:30:00Z",
+  "pushedAt": "2026-10-19T17:00:06Z",
+  "archived": true,
+  "avatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
+  "readme": "[!WARNING] This repository is archived and the template is deprecated. Development has moved to vercel/shop, Vercel's Shopify storefront built with Next.js. A high-performance, server-rendered Next.js App Router ecommerce application. This template uses React Server Components, Server Actions, Suspense, useOptimistic, and more.",
+  "category": "frontend",
+  "categories": [
+    "frontend"
+  ],
+  "tags": [
+    "ecommerce",
+    "nextjs",
+    "react",
+    "shopify",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:55.169Z",
+  "updatedAt": "2026-12-02T21:07:55.169Z"
+}

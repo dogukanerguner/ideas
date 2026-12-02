@@ -1,0 +1,38 @@
+{
+  "id": "killbill/killbill",
+  "owner": "killbill",
+  "name": "killbill",
+  "fullName": "killbill/killbill",
+  "url": "https://github.com/killbill/killbill",
+  "description": "Open-Source Subscription Billing & Payments Platform",
+  "homepage": "https://killbill.io",
+  "stars": 5881,
+  "forks": 999,
+  "openIssues": 259,
+  "language": "Java",
+  "license": "Apache-2.0",
+  "topics": [
+    "billing",
+    "killbill",
+    "payments",
+    "subscriptions"
+  ],
+  "createdAt": "2012-10-21T20:55:05Z",
+  "pushedAt": "2026-12-02T02:59:43Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/2446739?v=4",
+  "readme": "Kill Bill is an open source subscription billing and payments platform, in production since 2010. It handles catalogs and pricing, subscriptions, usage metering, invoicing, payments across gateways, credits, tax and dunning. You run it on your own infrastructure and you own your data, so there is no vendor lock-in.",
+  "category": "auth-payments",
+  "categories": [
+    "auth-payments"
+  ],
+  "tags": [
+    "billing",
+    "killbill",
+    "payments",
+    "subscriptions",
+    "java"
+  ],
+  "addedAt": "2026-12-02T21:07:28.654Z",
+  "updatedAt": "2026-12-02T21:07:28.654Z"
+}

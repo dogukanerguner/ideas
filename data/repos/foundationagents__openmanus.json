@@ -1,0 +1,29 @@
+{
+  "id": "foundationagents/openmanus",
+  "owner": "FoundationAgents",
+  "name": "OpenManus",
+  "fullName": "FoundationAgents/OpenManus",
+  "url": "https://github.com/FoundationAgents/OpenManus",
+  "description": "No fortress, purely open ground.  OpenManus is Coming.",
+  "homepage": "https://openmanus.github.io/",
+  "stars": 59066,
+  "forks": 10242,
+  "openIssues": 458,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2025-03-06T14:08:14Z",
+  "pushedAt": "2026-11-02T08:38:21Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/198047230?v=4",
+  "readme": "Manus is incredible, but OpenManus can achieve any idea without an Invite Code 🛫! Our team members @Xinbing Liang and @Jinyu Xiang (core authors), along with @Zhaoyang Yu, @Jiayi Zhang, and @Sirui Hong, we are from @MetaGPT. The prototype is launched within 3 hours and we are keeping building!",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:19.915Z",
+  "updatedAt": "2026-12-02T21:07:19.915Z"
+}

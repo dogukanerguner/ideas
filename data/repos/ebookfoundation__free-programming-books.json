@@ -1,0 +1,38 @@
+{
+  "id": "ebookfoundation/free-programming-books",
+  "owner": "EbookFoundation",
+  "name": "free-programming-books",
+  "fullName": "EbookFoundation/free-programming-books",
+  "url": "https://github.com/EbookFoundation/free-programming-books",
+  "description": ":books: Freely available programming books",
+  "homepage": "https://ebookfoundation.github.io/free-programming-books/",
+  "stars": 403068,
+  "forks": 67365,
+  "openIssues": 147,
+  "language": "Python",
+  "license": "CC-BY-4.0",
+  "topics": [
+    "books",
+    "education",
+    "hacktoberfest",
+    "list",
+    "resource"
+  ],
+  "createdAt": "2013-10-11T06:50:37Z",
+  "pushedAt": "2026-12-02T17:03:23Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/14127308?v=4",
+  "readme": "Search the list at https://ebookfoundation.github.io/free-programming-books-search/ . This page is available as an easy-to-read website. Access it by clicking on . This list was originally a clone of StackOverflow - List of Freely Available Programming Books with contributions from Karan Bhangui and George Stocker.",
+  "category": "learning",
+  "categories": [
+    "learning"
+  ],
+  "tags": [
+    "books",
+    "education",
+    "resource",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:16.998Z",
+  "updatedAt": "2026-12-02T21:07:16.998Z"
+}

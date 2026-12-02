@@ -1,0 +1,36 @@
+{
+  "id": "letta-ai/letta",
+  "owner": "letta-ai",
+  "name": "letta",
+  "fullName": "letta-ai/letta",
+  "url": "https://github.com/letta-ai/letta",
+  "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+  "homepage": "https://docs.letta.com/",
+  "stars": 25625,
+  "forks": 2702,
+  "openIssues": 1,
+  "language": null,
+  "license": "Apache-2.0",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "llm",
+    "llm-agent"
+  ],
+  "createdAt": "2023-10-11T07:38:37Z",
+  "pushedAt": "2026-10-18T22:28:04Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/177780362?v=4",
+  "readme": "Build stateful agents with memory that can learn and improve over time. Letta (f.k.a. MemGPT) is actively developed. The current source code lives in letta-ai/letta-code, which includes the agent harness, interactive terminal UI, App Server, channels, and the runtime used by the desktop and web apps.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "ai",
+    "ai-agents",
+    "llm"
+  ],
+  "addedAt": "2026-12-02T21:07:30.632Z",
+  "updatedAt": "2026-12-02T21:07:30.632Z"
+}

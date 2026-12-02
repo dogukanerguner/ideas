@@ -13,7 +13,7 @@ Every GitHub repo worth building with: categorized, tagged, scored, and readable
 
 ## What it does
 
-- **⌘K everything.** One keyboard-first palette for 200+ hand-picked repos, 20 categories and hundreds of tags. Press `/` or `⌘K` on any page.
+- **⌘K everything.** One keyboard-first palette for 500+ hand-picked repos, 20 categories and hundreds of tags. Press `/` or `⌘K` on any page.
 - **Paste a GitHub URL and it files itself.** AIRepo reads the repo's metadata, topics and README, then picks a category, tags and a **vibe score** (popularity + freshness + hygiene).
 - **Stack builder.** Describe your project in one sentence (*"AI SaaS with auth, Stripe and chat over PDFs"*). AIRepo detects every need and picks the best repo for each one.
 - **Your AI can read all of it.** Every page has a markdown twin, every list is an API, and there's a remote **MCP server**.

@@ -1,0 +1,52 @@
+{
+  "id": "evanw/esbuild",
+  "owner": "evanw",
+  "name": "esbuild",
+  "fullName": "evanw/esbuild",
+  "url": "https://github.com/evanw/esbuild",
+  "description": "An extremely fast bundler for the web",
+  "homepage": "https://esbuild.github.io/",
+  "stars": 40240,
+  "forks": 1547,
+  "openIssues": 727,
+  "language": "Go",
+  "license": "MIT",
+  "topics": [
+    "bundler",
+    "commonjs",
+    "compiler",
+    "css",
+    "esm",
+    "javascript",
+    "jsx",
+    "minifier",
+    "react",
+    "tsx",
+    "typescript"
+  ],
+  "createdAt": "2016-06-14T16:08:50Z",
+  "pushedAt": "2026-08-09T17:20:12Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/406394?v=4",
+  "readme": "Our current build tools for the web are 10-100x slower than they could be: The main goal of the esbuild bundler project is to bring about a new era of build tool performance, and create an easy-to-use modern bundler along the way. Extreme speed without needing a cache JavaScript, CSS, TypeScript, and JSX built-in A straightforward API for CLI, JS, and Go Bundles ESM and CommonJS modules Bundles CSS including CSS modules Tree shaking, minification, and source maps Local server, watch mode, and plugins",
+  "category": "frontend",
+  "categories": [
+    "frontend"
+  ],
+  "tags": [
+    "bundler",
+    "commonjs",
+    "compiler",
+    "css",
+    "esm",
+    "javascript",
+    "jsx",
+    "minifier",
+    "react",
+    "tsx",
+    "typescript",
+    "go"
+  ],
+  "addedAt": "2026-12-02T21:07:17.536Z",
+  "updatedAt": "2026-12-02T21:07:17.536Z"
+}

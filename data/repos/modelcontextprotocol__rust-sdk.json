@@ -1,0 +1,36 @@
+{
+  "id": "modelcontextprotocol/rust-sdk",
+  "owner": "modelcontextprotocol",
+  "name": "rust-sdk",
+  "fullName": "modelcontextprotocol/rust-sdk",
+  "url": "https://github.com/modelcontextprotocol/rust-sdk",
+  "description": "The official Rust SDK for the Model Context Protocol",
+  "homepage": "https://docs.rs/rmcp",
+  "stars": 4186,
+  "forks": 743,
+  "openIssues": 87,
+  "language": "Rust",
+  "license": "Other",
+  "topics": [
+    "mcp",
+    "mcp-client",
+    "mcp-server",
+    "rust"
+  ],
+  "createdAt": "2025-02-18T10:55:26Z",
+  "pushedAt": "2026-12-02T19:28:50Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
+  "readme": "An official Rust Model Context Protocol SDK implementation with tokio async runtime. Migrating to 3.x? See the migration guide for breaking changes and upgrade instructions. rmcp: The core crate providing the RMCP protocol implementation - see rmcp rmcp-macros: A procedural macro crate for generating RMCP tool implementations - see rmcp-macros",
+  "category": "mcp",
+  "categories": [
+    "mcp"
+  ],
+  "tags": [
+    "mcp",
+    "mcp-client",
+    "rust"
+  ],
+  "addedAt": "2026-12-02T21:07:36.201Z",
+  "updatedAt": "2026-12-02T21:07:36.201Z"
+}

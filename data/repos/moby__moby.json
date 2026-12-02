@@ -1,0 +1,36 @@
+{
+  "id": "moby/moby",
+  "owner": "moby",
+  "name": "moby",
+  "fullName": "moby/moby",
+  "url": "https://github.com/moby/moby",
+  "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+  "homepage": "https://mobyproject.org/",
+  "stars": 72342,
+  "forks": 19395,
+  "openIssues": 3980,
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "containers",
+    "docker",
+    "go",
+    "golang"
+  ],
+  "createdAt": "2013-01-18T18:10:57Z",
+  "pushedAt": "2026-12-02T20:24:26Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/27259197?v=4",
+  "readme": "Moby is an open-source project created by Docker to enable and accelerate software containerization. It provides a \"Lego set\" of toolkit components, the framework for assembling them into custom container-based systems, and a place for all container enthusiasts and professionals to experiment and exchange ideas. Components include container build tools, a container registry, orchestration tools, a runtime and more, and these can be used as building blocks in conjunction with other tools and projects.",
+  "category": "devops",
+  "categories": [
+    "devops"
+  ],
+  "tags": [
+    "containers",
+    "docker",
+    "go"
+  ],
+  "addedAt": "2026-12-02T21:07:35.876Z",
+  "updatedAt": "2026-12-02T21:07:35.876Z"
+}

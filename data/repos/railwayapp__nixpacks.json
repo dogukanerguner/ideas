@@ -1,0 +1,41 @@
+{
+  "id": "railwayapp/nixpacks",
+  "owner": "railwayapp",
+  "name": "nixpacks",
+  "fullName": "railwayapp/nixpacks",
+  "url": "https://github.com/railwayapp/nixpacks",
+  "description": "App source + Nix packages + Docker = Image",
+  "homepage": "https://nixpacks.com",
+  "stars": 3560,
+  "forks": 322,
+  "openIssues": 97,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "buildpacks",
+    "cli",
+    "docker",
+    "nix",
+    "nixpkgs",
+    "rust"
+  ],
+  "createdAt": "2022-03-27T05:10:16Z",
+  "pushedAt": "2026-10-02T01:52:28Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/66716858?v=4",
+  "readme": "⚠️ Maintenance Mode: This project is currently in maintenance mode and is not under active development. We recommend using Railpack as a replacement. Nixpacks takes a source directory and produces an OCI compliant image that can be deployed anywhere. The project was started by the Railway team as an alternative to Buildpacks and attempts to address a lot of the shortcomings and issues that occurred when deploying thousands of user apps to the Railway platform. The biggest change is that system and language dependencies are pulled from the Nix ecosystem.",
+  "category": "devops",
+  "categories": [
+    "devops"
+  ],
+  "tags": [
+    "buildpacks",
+    "cli",
+    "docker",
+    "nix",
+    "nixpkgs",
+    "rust"
+  ],
+  "addedAt": "2026-12-02T21:07:45.043Z",
+  "updatedAt": "2026-12-02T21:07:45.043Z"
+}

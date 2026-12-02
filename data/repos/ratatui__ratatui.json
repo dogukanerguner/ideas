@@ -1,0 +1,43 @@
+{
+  "id": "ratatui/ratatui",
+  "owner": "ratatui",
+  "name": "ratatui",
+  "fullName": "ratatui/ratatui",
+  "url": "https://github.com/ratatui/ratatui",
+  "description": "A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs",
+  "homepage": "https://ratatui.rs",
+  "stars": 23498,
+  "forks": 839,
+  "openIssues": 172,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "cli",
+    "ratatui",
+    "rust",
+    "terminal",
+    "terminal-user-interface",
+    "tui",
+    "widgets"
+  ],
+  "createdAt": "2023-02-12T21:56:20Z",
+  "pushedAt": "2026-11-30T18:14:40Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/125200832?v=4",
+  "readme": "Quickstart Documentation Templates Built with Ratatui Contributing Acknowledgements License [![Crate Badge]][Crate] [![Repo Badge]][Repo] [![Docs Badge]][Docs] [![License Badge]][License] \\ [![CI Badge]][CI] [![Deps Badge]][Deps] [![Codecov Badge]][Codecov] [![Sponsors Badge]][Sponsors] \\ [Ratatui Website] · [Docs] · [Widget Examples] · [App Examples] · [Changelog] \\ [Breaking Changes] · [Contributing] · [Report a bug] · [Request a Feature]",
+  "category": "cli",
+  "categories": [
+    "cli"
+  ],
+  "tags": [
+    "cli",
+    "ratatui",
+    "rust",
+    "terminal",
+    "terminal-user-interface",
+    "tui",
+    "widgets"
+  ],
+  "addedAt": "2026-12-02T21:07:44.972Z",
+  "updatedAt": "2026-12-02T21:07:44.972Z"
+}

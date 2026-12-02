@@ -1,0 +1,46 @@
+{
+  "id": "postmanlabs/httpbin",
+  "owner": "postmanlabs",
+  "name": "httpbin",
+  "fullName": "postmanlabs/httpbin",
+  "url": "https://github.com/postmanlabs/httpbin",
+  "description": "HTTP Request & Response Service, written in Python + Flask.",
+  "homepage": "https://httpbin.org",
+  "stars": 13640,
+  "forks": 1921,
+  "openIssues": 1,
+  "language": "Python",
+  "license": "ISC",
+  "topics": [
+    "api",
+    "http",
+    "http-server",
+    "httpbin",
+    "json",
+    "python",
+    "service",
+    "testing"
+  ],
+  "createdAt": "2011-05-20T21:14:01Z",
+  "pushedAt": "2026-11-16T22:05:17Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/10251060?v=4",
+  "readme": "httpbin is a small web service for testing HTTP clients. It echoes back what you send (headers, query, body, files, cookies, your IP) and answers on demand with the status code, delay, redirect, compression, auth challenge or data you ask for, so you can check how your code behaves against each of them. It is what runs at http://httpbin.org.",
+  "category": "backend",
+  "categories": [
+    "backend",
+    "testing"
+  ],
+  "tags": [
+    "api",
+    "http",
+    "http-server",
+    "httpbin",
+    "json",
+    "python",
+    "service",
+    "testing"
+  ],
+  "addedAt": "2026-12-02T21:07:42.837Z",
+  "updatedAt": "2026-12-02T21:07:42.837Z"
+}

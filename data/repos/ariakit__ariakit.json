@@ -1,0 +1,51 @@
+{
+  "id": "ariakit/ariakit",
+  "owner": "ariakit",
+  "name": "ariakit",
+  "fullName": "ariakit/ariakit",
+  "url": "https://github.com/ariakit/ariakit",
+  "description": "Toolkit with accessible components, styles, and examples for your next web app",
+  "homepage": "https://ariakit.com",
+  "stars": 8665,
+  "forks": 428,
+  "openIssues": 65,
+  "language": "TypeScript",
+  "license": null,
+  "topics": [
+    "a11y",
+    "accessibility",
+    "accessible",
+    "aria",
+    "ariakit",
+    "components",
+    "css",
+    "react",
+    "reactjs",
+    "tailwindcss",
+    "wai-aria"
+  ],
+  "createdAt": "2017-09-19T22:00:42Z",
+  "pushedAt": "2026-12-02T15:05:37Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/40200111?v=4",
+  "readme": "Toolkit with accessible components, styles, and examples for your next web app. @ariakit/react @ariakit/solid (experimental) @ariakit/tailwind (experimental) This repository contains code with different licenses. Please read this section carefully. Each of these directories contains its own license file with the full terms. Always refer to the most specific license file that applies to the code you are using.",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "tags": [
+    "a11y",
+    "accessibility",
+    "accessible",
+    "aria",
+    "ariakit",
+    "components",
+    "css",
+    "react",
+    "tailwind",
+    "wai-aria",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:10.550Z",
+  "updatedAt": "2026-12-02T21:07:10.550Z"
+}

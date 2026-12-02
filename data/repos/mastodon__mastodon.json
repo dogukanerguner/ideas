@@ -1,0 +1,49 @@
+{
+  "id": "mastodon/mastodon",
+  "owner": "mastodon",
+  "name": "mastodon",
+  "fullName": "mastodon/mastodon",
+  "url": "https://github.com/mastodon/mastodon",
+  "description": "Your self-hosted, globally interconnected microblogging community",
+  "homepage": "https://joinmastodon.org",
+  "stars": 50652,
+  "forks": 7550,
+  "openIssues": 4657,
+  "language": "Ruby",
+  "license": "AGPL-3.0",
+  "topics": [
+    "activity-stream",
+    "activitypub",
+    "docker",
+    "fediverse",
+    "mastodon",
+    "microblog",
+    "social-network",
+    "social-web",
+    "webfinger"
+  ],
+  "createdAt": "2016-02-22T15:01:25Z",
+  "pushedAt": "2026-12-02T14:38:01Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/24979032?v=4",
+  "readme": "[!NOTE] Want to learn more about Mastodon? Click below to find out more in a video. Mastodon is a free, open-source social network server based on ActivityPub where users can follow friends and discover new ones. On Mastodon, users can publish anything they want: links, pictures, text, and video. All Mastodon servers are interoperable as a federated network (users on one server can seamlessly communicate with users from another one, including non-Mastodon software that implements ActivityPub!)",
+  "category": "devops",
+  "categories": [
+    "devops"
+  ],
+  "tags": [
+    "activity-stream",
+    "activitypub",
+    "docker",
+    "fediverse",
+    "mastodon",
+    "microblog",
+    "social-network",
+    "social-web",
+    "webfinger",
+    "self-hosted",
+    "ruby"
+  ],
+  "addedAt": "2026-12-02T21:07:32.537Z",
+  "updatedAt": "2026-12-02T21:07:32.537Z"
+}

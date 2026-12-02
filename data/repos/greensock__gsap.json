@@ -1,0 +1,51 @@
+{
+  "id": "greensock/gsap",
+  "owner": "greensock",
+  "name": "GSAP",
+  "fullName": "greensock/GSAP",
+  "url": "https://github.com/greensock/GSAP",
+  "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+  "homepage": "https://gsap.com",
+  "stars": 31698,
+  "forks": 2523,
+  "openIssues": 12,
+  "language": "JavaScript",
+  "license": null,
+  "topics": [
+    "animation",
+    "canvas",
+    "gsap",
+    "javascript",
+    "javascript-library",
+    "react",
+    "scroll",
+    "scrolltrigger",
+    "spring",
+    "svg",
+    "web-animations"
+  ],
+  "createdAt": "2012-09-21T18:03:25Z",
+  "pushedAt": "2026-11-04T00:56:41Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/2386673?v=4",
+  "readme": "GSAP is a 100% free framework-agnostic JavaScript animation library that turns developers into animation superheroes. Build high-performance animations that work in every major browser. Animate CSS, SVG, canvas, React, Vue, WebGL, colors, strings, motion paths, generic objects... anything JavaScript can touch! GSAP's ScrollTrigger plugin delivers jaw-dropping scroll-based animations with minimal code. gsap.matchMedia() makes building responsive, accessibility-friendly animations a breeze.",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "tags": [
+    "animation",
+    "canvas",
+    "gsap",
+    "javascript",
+    "javascript-library",
+    "react",
+    "scroll",
+    "scrolltrigger",
+    "spring",
+    "svg",
+    "web-animations"
+  ],
+  "addedAt": "2026-12-02T21:07:23.117Z",
+  "updatedAt": "2026-12-02T21:07:23.117Z"
+}

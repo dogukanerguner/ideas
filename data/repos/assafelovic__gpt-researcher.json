@@ -1,0 +1,52 @@
+{
+  "id": "assafelovic/gpt-researcher",
+  "owner": "assafelovic",
+  "name": "gpt-researcher",
+  "fullName": "assafelovic/gpt-researcher",
+  "url": "https://github.com/assafelovic/gpt-researcher",
+  "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+  "homepage": "https://gptr.dev",
+  "stars": 31040,
+  "forks": 4296,
+  "openIssues": 46,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent",
+    "ai",
+    "automation",
+    "deepresearch",
+    "llms",
+    "mcp",
+    "mcp-server",
+    "python",
+    "research",
+    "search",
+    "webscraping"
+  ],
+  "createdAt": "2023-05-12T10:33:54Z",
+  "pushedAt": "2026-11-28T18:34:39Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/13554167?v=4",
+  "readme": "GPT Researcher is the first open deep research agent designed for both web and local research on any given task. The agent produces detailed, factual, and unbiased research reports with citations. GPT Researcher provides a full suite of customization options to create tailor made and domain specific research agents. GPT Researcher goes well beyond RAG: planner and execution agents break each task into research questions, decision models keep only the context that is actually useful for answering them, multi-agent workflows coordinate specialized agents from planning to publication, and recursive deep research explores a topic in both breadth and depth. Research runs in parallel, which keeps…",
+  "category": "mcp",
+  "categories": [
+    "mcp",
+    "ai-agents",
+    "llm"
+  ],
+  "tags": [
+    "ai-agents",
+    "ai",
+    "automation",
+    "deepresearch",
+    "llm",
+    "mcp",
+    "python",
+    "research",
+    "search",
+    "webscraping"
+  ],
+  "addedAt": "2026-12-02T21:07:11.047Z",
+  "updatedAt": "2026-12-02T21:07:11.047Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rvc-boss/gpt-sovits",
+  "owner": "RVC-Boss",
+  "name": "GPT-SoVITS",
+  "fullName": "RVC-Boss/GPT-SoVITS",
+  "url": "https://github.com/RVC-Boss/GPT-SoVITS",
+  "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+  "homepage": null,
+  "stars": 118,
+  "forks": 15,
+  "openIssues": 0,
+  "language": null,
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2026-11-23T12:58:36Z",
+  "pushedAt": "2026-11-11T16:26:18Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/129054828?v=4",
+  "readme": "GPT-SoVITS-WebUI A Powerful Few-shot Voice Conversion and Text-to-Speech WebUI. 1. Zero-shot TTS: Input a 5-second vocal sample and experience instant text-to-speech conversion. 2. Few-shot TTS: Fine-tune the model with just 1 minute of training data for improved voice similarity and realism.",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T21:07:45.994Z",
+  "updatedAt": "2026-12-02T21:07:45.994Z"
+}

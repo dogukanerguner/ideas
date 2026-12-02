@@ -1,0 +1,41 @@
+{
+  "id": "textualize/textual",
+  "owner": "Textualize",
+  "name": "textual",
+  "fullName": "Textualize/textual",
+  "url": "https://github.com/Textualize/textual",
+  "description": "The lean application framework for Python.  Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser.",
+  "homepage": "https://textual.textualize.io/",
+  "stars": 37812,
+  "forks": 1563,
+  "openIssues": 424,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "cli",
+    "framework",
+    "python",
+    "rich",
+    "terminal",
+    "tui"
+  ],
+  "createdAt": "2021-04-08T15:24:47Z",
+  "pushedAt": "2026-11-09T13:42:07Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/93378883?v=4",
+  "readme": "Build cross-platform user interfaces with a simple Python API. Run your apps in the terminal or a web browser. Textual's API combines modern Python with the best of developments from the web world, for a lean app development experience. De-coupled components and an advanced testing framework ensure you can maintain your app for the long-term.",
+  "category": "cli",
+  "categories": [
+    "cli"
+  ],
+  "tags": [
+    "cli",
+    "framework",
+    "python",
+    "rich",
+    "terminal",
+    "tui"
+  ],
+  "addedAt": "2026-12-02T21:07:52.951Z",
+  "updatedAt": "2026-12-02T21:07:52.951Z"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "pinecone-io/canopy",
+  "owner": "pinecone-io",
+  "name": "canopy",
+  "fullName": "pinecone-io/canopy",
+  "url": "https://github.com/pinecone-io/canopy",
+  "description": "Retrieval Augmented Generation (RAG) framework and context engine powered by Pinecone",
+  "homepage": "https://www.pinecone.io/",
+  "stars": 1030,
+  "forks": 129,
+  "openIssues": 29,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "generative-ai",
+    "llm",
+    "rag",
+    "vector-database"
+  ],
+  "createdAt": "2023-08-08T15:42:16Z",
+  "pushedAt": "2024-11-13T06:32:28Z",
+  "archived": true,
+  "avatar": "https://avatars.githubusercontent.com/u/54333248?v=4",
+  "readme": "[!NOTE] The Canopy team is no longer maintaining this repository. Thank you for your support and enthusiasm for the project! If you're looking for a high quality managed RAG solution with continued updates and improvements, please check out the Pinecone Assistant.",
+  "category": "rag",
+  "categories": [
+    "rag"
+  ],
+  "tags": [
+    "generative-ai",
+    "llm",
+    "rag",
+    "vector-db",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:41.831Z",
+  "updatedAt": "2026-12-02T21:07:41.831Z"
+}

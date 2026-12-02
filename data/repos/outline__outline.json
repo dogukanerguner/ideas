@@ -1,0 +1,46 @@
+{
+  "id": "outline/outline",
+  "owner": "outline",
+  "name": "outline",
+  "fullName": "outline/outline",
+  "url": "https://github.com/outline/outline",
+  "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+  "homepage": "https://www.getoutline.com",
+  "stars": 41451,
+  "forks": 3696,
+  "openIssues": 51,
+  "language": "TypeScript",
+  "license": "Other",
+  "topics": [
+    "docker",
+    "javascript",
+    "mobx",
+    "nodejs",
+    "react",
+    "slack",
+    "wiki"
+  ],
+  "createdAt": "2016-05-22T21:31:47Z",
+  "pushedAt": "2026-12-02T18:55:59Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/1765001?v=4",
+  "readme": "A fast, collaborative, knowledge base for your team built using React and Node.js. Try out Outline using our hosted version at www.getoutline.com . This is the source code that runs Outline and all the associated services. If you want to use Outline then you don't need to run this code, A hosted version of the app is offered at getoutline.com. You can also find documentation on using Outline in our guide.",
+  "category": "devops",
+  "categories": [
+    "devops",
+    "frontend"
+  ],
+  "tags": [
+    "docker",
+    "javascript",
+    "mobx",
+    "node",
+    "react",
+    "slack",
+    "wiki",
+    "realtime",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:40.720Z",
+  "updatedAt": "2026-12-02T21:07:40.720Z"
+}

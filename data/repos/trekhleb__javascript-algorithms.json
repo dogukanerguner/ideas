@@ -1,0 +1,45 @@
+{
+  "id": "trekhleb/javascript-algorithms",
+  "owner": "trekhleb",
+  "name": "javascript-algorithms",
+  "fullName": "trekhleb/javascript-algorithms",
+  "url": "https://github.com/trekhleb/javascript-algorithms",
+  "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+  "homepage": null,
+  "stars": 196771,
+  "forks": 30953,
+  "openIssues": 445,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "algorithm",
+    "algorithms",
+    "computer-science",
+    "data-structures",
+    "interview",
+    "interview-preparation",
+    "javascript",
+    "javascript-algorithms"
+  ],
+  "createdAt": "2018-03-24T07:47:04Z",
+  "pushedAt": "2026-07-26T02:43:08Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/3000285?v=4",
+  "readme": "🇺🇦 UKRAINE IS BEING ATTACKED BY RUSSIAN ARMY. CIVILIANS ARE GETTING KILLED. RESIDENTIAL AREAS ARE GETTING BOMBED. - Help Ukraine via: - Serhiy Prytula Charity Foundation - Come Back Alive Charity Foundation - National Bank of Ukraine - More info on war.ukraine.ua and MFA of Ukraine",
+  "category": "learning",
+  "categories": [
+    "learning"
+  ],
+  "tags": [
+    "algorithm",
+    "algorithms",
+    "computer-science",
+    "data-structures",
+    "interview",
+    "interview-preparation",
+    "javascript",
+    "javascript-algorithms"
+  ],
+  "addedAt": "2026-12-02T21:07:54.104Z",
+  "updatedAt": "2026-12-02T21:07:54.104Z"
+}

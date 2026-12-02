@@ -1,0 +1,43 @@
+{
+  "id": "mattermost/mattermost",
+  "owner": "mattermost",
+  "name": "mattermost",
+  "fullName": "mattermost/mattermost",
+  "url": "https://github.com/mattermost/mattermost",
+  "description": "Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..",
+  "homepage": "https://mattermost.com",
+  "stars": 39779,
+  "forks": 9146,
+  "openIssues": 1183,
+  "language": "TypeScript",
+  "license": "Other",
+  "topics": [
+    "collaboration",
+    "golang",
+    "hacktoberfest",
+    "mattermost",
+    "monorepo",
+    "react",
+    "react-native"
+  ],
+  "createdAt": "2015-06-15T06:50:02Z",
+  "pushedAt": "2026-12-02T21:04:20Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/9828093?v=4",
+  "readme": "Mattermost is an open-core, self-hosted collaboration platform that offers chat, workflow automation, voice calling, screen sharing, and AI integration. This repo is the primary source for core development on the Mattermost platform; it's written in Go and uses React, runs as a single Linux binary, and relies on PostgreSQL. A new compiled version is released under the MIT license every month on the 16th.",
+  "category": "mobile-desktop",
+  "categories": [
+    "mobile-desktop"
+  ],
+  "tags": [
+    "collaboration",
+    "go",
+    "mattermost",
+    "monorepo",
+    "react",
+    "react-native",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:32.897Z",
+  "updatedAt": "2026-12-02T21:07:32.897Z"
+}

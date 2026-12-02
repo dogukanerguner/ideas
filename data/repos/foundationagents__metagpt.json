@@ -1,0 +1,40 @@
+{
+  "id": "foundationagents/metagpt",
+  "owner": "FoundationAgents",
+  "name": "MetaGPT",
+  "fullName": "FoundationAgents/MetaGPT",
+  "url": "https://github.com/FoundationAgents/MetaGPT",
+  "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+  "homepage": "https://atoms.dev/",
+  "stars": 71556,
+  "forks": 9144,
+  "openIssues": 171,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "gpt",
+    "llm",
+    "metagpt",
+    "multi-agent"
+  ],
+  "createdAt": "2023-06-30T09:04:55Z",
+  "pushedAt": "2026-01-21T10:12:33Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/198047230?v=4",
+  "readme": "🚀 Feb. 19, 2025: Today we are officially launching our natural language programming product: MGX (MetaGPT X) - the world's first AI agent development team. More details on Twitter. 🚀 Feb. 17, 2025: We introduced two papers: SPO and AOT, check the code! 🚀 Jan. 22, 2025: Our paper AFlow: Automating Agentic Workflow Generation accepted for oral presentation (top 1.8%) at ICLR 2025, ranking #2 in the LLM-based Agent category.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "ai-agents",
+    "gpt",
+    "llm",
+    "metagpt",
+    "multi-agent",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:21.312Z",
+  "updatedAt": "2026-12-02T21:07:21.312Z"
+}

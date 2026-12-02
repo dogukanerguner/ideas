@@ -1,0 +1,29 @@
+{
+  "id": "stability-ai/generative-models",
+  "owner": "Stability-AI",
+  "name": "generative-models",
+  "fullName": "Stability-AI/generative-models",
+  "url": "https://github.com/Stability-AI/generative-models",
+  "description": "Generative Models by Stability AI",
+  "homepage": null,
+  "stars": 27350,
+  "forks": 3092,
+  "openIssues": 337,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2023-06-22T00:36:35Z",
+  "pushedAt": "2025-12-16T08:36:18Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/100950301?v=4",
+  "readme": "May 20, 2025 We are releasing Stable Video 4D 2.0 (SV4D 2.0), an enhanced video-to-4D diffusion model for high-fidelity novel-view video synthesis and 4D asset generation. For research purposes: SV4D 2.0 was trained to generate 48 frames (12 video frames x 4 camera views) at 576x576 resolution, given a 12-frame input video of the same size, ideally consisting of white-background images of a moving object. Compared to our previous 4D model SV4D, SV4D 2.0 can generate videos with higher fidelity, sharper details during motion, and better spatio-temporal consistency. It also generalizes much better to real-world videos. Moreover, it does not rely on refernce multi-view of the first frame…",
+  "category": "devtools",
+  "categories": [
+    "devtools"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:49.252Z",
+  "updatedAt": "2026-12-02T21:07:49.252Z"
+}

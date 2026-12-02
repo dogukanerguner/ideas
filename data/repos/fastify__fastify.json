@@ -1,0 +1,44 @@
+{
+  "id": "fastify/fastify",
+  "owner": "fastify",
+  "name": "fastify",
+  "fullName": "fastify/fastify",
+  "url": "https://github.com/fastify/fastify",
+  "description": "Fast and low overhead web framework, for Node.js",
+  "homepage": "https://www.fastify.dev",
+  "stars": 37489,
+  "forks": 3238,
+  "openIssues": 220,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "fastify",
+    "fastify-core",
+    "hacktoberfest",
+    "nodejs",
+    "performance",
+    "speed",
+    "webframework"
+  ],
+  "createdAt": "2016-09-28T19:10:14Z",
+  "pushedAt": "2026-12-01T14:54:58Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/24939410?v=4",
+  "readme": "An efficient server implies a lower cost of the infrastructure, better responsiveness under load, and happy users. How can you efficiently handle the resources of your server, knowing that you are serving the highest number of requests possible, without sacrificing security validations and handy development?",
+  "category": "backend",
+  "categories": [
+    "backend",
+    "frontend"
+  ],
+  "tags": [
+    "fastify",
+    "fastify-core",
+    "node",
+    "performance",
+    "speed",
+    "webframework",
+    "javascript"
+  ],
+  "addedAt": "2026-12-02T21:07:18.914Z",
+  "updatedAt": "2026-12-02T21:07:18.914Z"
+}

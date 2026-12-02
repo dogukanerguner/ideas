@@ -1,0 +1,214 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import RepoRow from "@/components/RepoRow";
+import { CopyButton } from "@/components/client";
+import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
+import { ago, allRepos, alternatives, fmtStars, getRepo, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
+import { SITE } from "@/lib/site";
+import { getCategory } from "@/lib/taxonomy";
+import { alternates, catL, isLang, lhref, num, t } from "@/lib/i18n";
+
+type P = PageProps<"/[lang]/r/[owner]/[repo]">;
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return allRepos().map((r) => ({ owner: r.owner, repo: r.name }));
+}
+
+export async function generateMetadata({ params }: P): Promise<Metadata> {
+  const { lang, owner, repo } = await params;
+  const r = getRepo(owner, repo);
+  if (!r || !isLang(lang)) return {};
+  const c = catL(getCategory(r.category), lang);
+  const d = t(lang).repo;
+  const title = d.metaTitle(r.name, c.short, fmtStars(r.stars));
+  const description = `${r.description || r.fullName}`.slice(0, 155) + d.metaDescTail(c.name, r.language ?? d.multiLang);
+  const path = `/r/${r.owner}/${r.name}`;
+  const image = { url: `/og/${r.owner}/${r.name}`, width: 1200, height: 630, alt: r.fullName };
+  return {
+    title,
+    description,
+    keywords: [r.name, r.fullName, ...r.tags, c.name, d.alternativesKw(r.name)],
+    alternates: alternates(lang, path, { "text/markdown": `${path}.md` }),
+    openGraph: { title: `${r.fullName} · AIRepo`, description, url: lhref(lang, path), type: "article", locale: t(lang).ogLocale, images: [image] },
+    twitter: { card: "summary_large_image", images: [image.url] },
+  };
+}
+
+export default async function RepoPage({ params }: P) {
+  const { lang, owner, repo } = await params;
+  const r = getRepo(owner, repo);
+  if (!r || !isLang(lang)) notFound();
+  const c = catL(getCategory(r.category), lang);
+  const T = t(lang);
+  const d = T.repo;
+  const L = (p: string) => lhref(lang, p);
+  const alts = alternatives(r, 6);
+  const rel = related(r, 6, new Set(alts.map((a) => a.id)));
+  const path = `/r/${r.owner}/${r.name}`;
+  const clone = `git clone https://github.com/${r.fullName}.git`;
+  const aiPrompt = d.aiPrompt(`${SITE.url}${path}.md`, r.fullName);
+  const faq = [
+    { q: d.faqWhat(r.name), a: d.faqWhatA(r.fullName, c.short, `${r.description || d.noDesc}${r.readme ? ` ${r.readme.split(/(?<=[.!?])\s/)[0]}` : ""}`) },
+    { q: d.faqWhen(r.name), a: useWhenSentence(r, lang) },
+    { q: d.faqAlt(r.name), a: alts.length ? d.faqAltA(c.name, alts.slice(0, 5).map((a) => `${a.fullName} (${fmtStars(a.stars)}★)`).join(", ")) : d.faqAltNone(c.name) },
+    { q: d.faqMaint(r.name), a: maintenanceSentence(r, lang) },
+    { q: d.faqLic(r.name), a: r.license ? d.faqLicA(r.fullName, r.license) : d.faqLicNone },
+  ];
+
+  return (
+    <main className="wrap wrap-wide">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "SoftwareSourceCode",
+              "@id": `${SITE.url}${path}#code`,
+              name: r.name,
+              description: r.description,
+              codeRepository: r.url,
+              url: `${SITE.url}${L(path)}`,
+              inLanguage: lang,
+              programmingLanguage: r.language ?? undefined,
+              license: r.license ?? undefined,
+              keywords: r.tags.join(", "),
+              dateCreated: r.createdAt,
+              dateModified: r.pushedAt,
+              author: { "@type": "Organization", name: r.owner, url: `https://github.com/${r.owner}` },
+              applicationCategory: c.name,
+              ...(r.homepage ? { sameAs: [r.homepage] } : {}),
+              interactionStatistic: [
+                { "@type": "InteractionCounter", interactionType: "https://schema.org/LikeAction", userInteractionCount: r.stars, name: "GitHub stars" },
+                { "@type": "InteractionCounter", interactionType: "https://schema.org/ShareAction", userInteractionCount: r.forks, name: "GitHub forks" },
+              ],
+            },
+            { "@type": "FAQPage", inLanguage: lang, mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "AIRepo", item: `${SITE.url}${L("/")}` },
+                { "@type": "ListItem", position: 2, name: c.name, item: `${SITE.url}${L(`/c/${c.slug}`)}` },
+                { "@type": "ListItem", position: 3, name: r.fullName, item: `${SITE.url}${L(path)}` },
+              ],
+            },
+          ],
+        }}
+      />
+      <nav className="crumbs" aria-label="Breadcrumb">
+        <Link href={L("/")}>{T.crumbs.home}</Link> <span>/</span> <Link href={L(`/c/${c.slug}`)}>{c.name}</Link> <span>/</span> <span style={{ color: "var(--text-2)" }}>{r.fullName}</span>
+      </nav>
+
+      <article className="panel">
+        <header className="detail-title">
+          <Avatar src={r.avatar} alt={d.avatar(r.owner)} lg />
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <h1>
+              <span>{r.owner}/</span>
+              {r.name}
+            </h1>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 8, alignItems: "center" }}>
+              <span className="kbd">★ {num(lang, r.stars)}</span>
+              {r.language && <span className="kbd">{r.language}</span>}
+              {r.license && <span className="kbd">{r.license}</span>}
+              {r.archived && <span className="kbd kbd-accent">{d.archivedBadge}</span>}
+              <Vibe v={r.vibe} />
+            </div>
+          </div>
+        </header>
+        <p className="lede">{r.description || d.noDesc}</p>
+
+        {r.note && (
+          <div style={{ padding: "0 18px 16px" }}>
+            <div className="note"><b>{d.curatorNote}</b> {r.note}</div>
+          </div>
+        )}
+
+        <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
+          <h2 className="h" style={{ marginBottom: 8 }}>{d.whatItIs}</h2>
+          <div className="prose" lang="en"><p>{r.readme || r.description}</p></div>
+          {d.readmeNote && <p className="muted" style={{ fontSize: 12, margin: "4px 0 0" }}>{d.readmeNote}</p>}
+          <h2 className="h" style={{ margin: "16px 0 8px" }}>{d.whenToUse}</h2>
+          <div className="prose"><p>{useWhenSentence(r, lang)}</p></div>
+        </div>
+
+        <dl className="meta" style={{ margin: 0, borderTop: "1px solid var(--line-soft)" }}>
+          <div><dt>{d.category}</dt><dd><Link href={L(`/c/${c.slug}`)}>{c.name}</Link></dd></div>
+          <div><dt>{d.alsoIn}</dt><dd>{r.categories.slice(1).map((s) => catL(getCategory(s), lang).name).join(", ") || "—"}</dd></div>
+          <div><dt>{d.starsL}</dt><dd>{num(lang, r.stars)}</dd></div>
+          <div><dt>{d.forks}</dt><dd>{num(lang, r.forks)}</dd></div>
+          <div><dt>{d.lastPush}</dt><dd title={r.pushedAt}>{ago(r.pushedAt, lang)}</dd></div>
+          <div><dt>{d.created}</dt><dd>{r.createdAt.slice(0, 10)}</dd></div>
+          <div><dt>{d.issues}</dt><dd>{num(lang, r.openIssues)}</dd></div>
+          <div><dt>{d.website}</dt><dd>{r.homepage ? <a href={r.homepage} rel="nofollow noopener" target="_blank">{r.homepage.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a> : "—"}</dd></div>
+        </dl>
+
+        <div className="panel-pad">
+          <div className="chips">
+            {r.tags.map((tg) => <Link key={tg} href={L(`/t/${tg}`)} className="chip">#{tg}</Link>)}
+          </div>
+        </div>
+
+        <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
+          <h2 className="h" style={{ marginBottom: 8 }}>{d.quick}</h2>
+          <div className="code" style={{ paddingRight: 70 }}>
+            <span className="a">$</span> {clone}
+            <CopyButton text={clone} msg={d.cloneCopied} />
+          </div>
+          <h2 className="h" style={{ margin: "16px 0 8px" }}>{d.handAi}</h2>
+          <div className="code code-wrap" style={{ paddingRight: 70 }}>
+            {aiPrompt}
+            <CopyButton text={aiPrompt} msg={d.promptCopied} />
+          </div>
+        </div>
+
+        <div className="actionbar">
+          <span className="left">
+            <CatIcon color={c.color} glyph={c.glyph} />
+            <span>{c.name}</span>
+          </span>
+          <span className="right">
+            <a className="act hide-sm" href={`${path}.md`}>Markdown <span className="kbd">.md</span></a>
+            <span className="sep hide-sm" />
+            <a className="act" href={r.url} target="_blank" rel="noopener">{d.openGh} <span className="kbd">↵</span></a>
+          </span>
+        </div>
+      </article>
+
+      {alts.length > 0 && (
+        <section className="panel stack-gap" aria-labelledby="alt-h">
+          <div className="section-title" style={{ padding: "14px 18px 4px" }}>
+            <h2 id="alt-h" className="h">{d.alts(r.name)}</h2>
+            <Link href={L(`/c/${c.slug}`)}>{d.allCat(c.name)}</Link>
+          </div>
+          <div className="panel-body">{alts.map((a) => <RepoRow key={a.id} r={a} lang={lang} />)}</div>
+        </section>
+      )}
+
+      {rel.length > 0 && (
+        <section className="panel stack-gap" aria-labelledby="rel-h">
+          <div className="section-title" style={{ padding: "14px 18px 4px" }}>
+            <h2 id="rel-h" className="h">{d.pairs}</h2>
+          </div>
+          <div className="panel-body">{rel.map((a) => <RepoRow key={a.id} r={a} lang={lang} />)}</div>
+        </section>
+      )}
+
+      <section className="panel stack-gap faq" aria-labelledby="faq-h">
+        <div className="section-title" style={{ padding: "14px 18px 4px" }}>
+          <h2 id="faq-h" className="h">{d.faq}</h2>
+        </div>
+        <div className="panel-body">
+          {faq.map((f, i) => (
+            <details key={f.q} open={i === 0}>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </main>
+  );
+}

@@ -1,0 +1,37 @@
+{
+  "id": "charmbracelet/glow",
+  "owner": "charmbracelet",
+  "name": "glow",
+  "fullName": "charmbracelet/glow",
+  "url": "https://github.com/charmbracelet/glow",
+  "description": "Render markdown on the CLI, with pizzazz! 💅🏻",
+  "homepage": null,
+  "stars": 28303,
+  "forks": 839,
+  "openIssues": 275,
+  "language": "Go",
+  "license": "MIT",
+  "topics": [
+    "cli",
+    "excitement",
+    "hacktoberfest",
+    "markdown"
+  ],
+  "createdAt": "2019-11-04T23:34:55Z",
+  "pushedAt": "2026-12-01T08:15:53Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/57376114?v=4",
+  "readme": "Glow is a terminal based markdown reader designed from the ground up to bring out the beauty—and power—of the CLI. Use it to discover markdown files, read documentation directly on the command line. Glow will find local markdown files in subdirectories or a local Git repository.",
+  "category": "cli",
+  "categories": [
+    "cli"
+  ],
+  "tags": [
+    "cli",
+    "excitement",
+    "markdown",
+    "go"
+  ],
+  "addedAt": "2026-12-02T21:07:13.089Z",
+  "updatedAt": "2026-12-02T21:07:13.089Z"
+}

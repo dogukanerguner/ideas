@@ -1,0 +1,29 @@
+{
+  "id": "guidance-ai/guidance",
+  "owner": "guidance-ai",
+  "name": "guidance",
+  "fullName": "guidance-ai/guidance",
+  "url": "https://github.com/guidance-ai/guidance",
+  "description": "A guidance language for controlling large language models.",
+  "homepage": null,
+  "stars": 21832,
+  "forks": 1216,
+  "openIssues": 358,
+  "language": "Jupyter Notebook",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2022-11-10T18:21:45Z",
+  "pushedAt": "2026-05-21T17:08:04Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/142035062?v=4",
+  "readme": "Guidance is an efficient programming paradigm for steering language models. With Guidance, you can control how output is structured and get high-quality output for your use case—while reducing latency and cost vs. conventional prompting or fine-tuning. It allows users to constrain generation (e.g. with regex and CFGs) as well as to interleave control (conditionals, loops, tool use) and generation seamlessly.",
+  "category": "llm",
+  "categories": [
+    "llm"
+  ],
+  "tags": [
+    "jupyter-notebook"
+  ],
+  "addedAt": "2026-12-02T21:07:23.460Z",
+  "updatedAt": "2026-12-02T21:07:23.460Z"
+}

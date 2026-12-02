@@ -1,0 +1,29 @@
+{
+  "id": "karpathy/nanogpt",
+  "owner": "karpathy",
+  "name": "nanoGPT",
+  "fullName": "karpathy/nanoGPT",
+  "url": "https://github.com/karpathy/nanoGPT",
+  "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+  "homepage": null,
+  "stars": 65282,
+  "forks": 11230,
+  "openIssues": 370,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2022-12-28T00:51:12Z",
+  "pushedAt": "2025-11-12T19:52:34Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
+  "readme": "Update Nov 2025 nanoGPT has a new and improved cousin called nanochat. It is very likely you meant to use/find nanochat instead. nanoGPT (this repo) is now very old and deprecated but I will leave it up for posterity. The simplest, fastest repository for training/finetuning medium-sized GPTs. It is a rewrite of minGPT that prioritizes teeth over education. Still under active development, but currently the file train.py reproduces GPT-2 (124M) on OpenWebText, running on a single 8XA100 40GB node in about 4 days of training. The code itself is plain and readable: train.py is a 300-line boilerplate training loop and model.py a 300-line GPT model definition, which can optionally load the GPT-2…",
+  "category": "llm",
+  "categories": [
+    "llm"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:28.149Z",
+  "updatedAt": "2026-12-02T21:07:28.149Z"
+}

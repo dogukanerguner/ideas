@@ -1,0 +1,53 @@
+{
+  "id": "huginn/huginn",
+  "owner": "huginn",
+  "name": "huginn",
+  "fullName": "huginn/huginn",
+  "url": "https://github.com/huginn/huginn",
+  "description": "Create agents that monitor and act on your behalf.  Your agents are standing by!",
+  "homepage": null,
+  "stars": 50687,
+  "forks": 4373,
+  "openIssues": 691,
+  "language": "Ruby",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "automation",
+    "feed",
+    "feedgenerator",
+    "huginn",
+    "monitoring",
+    "notifications",
+    "rss",
+    "scraper",
+    "webscraping"
+  ],
+  "createdAt": "2013-03-10T06:00:31Z",
+  "pushedAt": "2026-12-02T17:53:18Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/23225142?v=4",
+  "readme": "Huginn is a system for building agents that perform automated tasks for you online. They can read the web, watch for events, and take actions on your behalf. Huginn's Agents create and consume events, propagating them along a directed graph. Think of it as a hackable version of IFTTT or Zapier on your own server. You always know who has your data. You do.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents",
+    "selfhost",
+    "automation"
+  ],
+  "tags": [
+    "ai-agents",
+    "automation",
+    "feed",
+    "feedgenerator",
+    "huginn",
+    "monitoring",
+    "notifications",
+    "rss",
+    "scraper",
+    "webscraping",
+    "scraping",
+    "ruby"
+  ],
+  "addedAt": "2026-12-02T21:07:25.219Z",
+  "updatedAt": "2026-12-02T21:07:25.219Z"
+}

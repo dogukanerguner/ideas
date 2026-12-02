@@ -1,0 +1,39 @@
+{
+  "id": "python-poetry/poetry",
+  "owner": "python-poetry",
+  "name": "poetry",
+  "fullName": "python-poetry/poetry",
+  "url": "https://github.com/python-poetry/poetry",
+  "description": "Python packaging and dependency management made easy",
+  "homepage": "https://python-poetry.org",
+  "stars": 34318,
+  "forks": 2793,
+  "openIssues": 661,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "dependency-manager",
+    "package-manager",
+    "packaging",
+    "poetry",
+    "python"
+  ],
+  "createdAt": "2018-02-28T15:23:47Z",
+  "pushedAt": "2026-11-23T22:27:45Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/48722593?v=4",
+  "readme": "Poetry helps you declare, manage and install dependencies of Python projects, ensuring you have the right stack everywhere. Poetry replaces setup.py, requirements.txt, setup.cfg, MANIFEST.in and Pipfile with a simple pyproject.toml based project format. Poetry supports multiple installation methods, including a simple script found at [install.python-poetry.org]. For full installation instructions, including advanced usage of the script, alternate install methods, and CI best practices, see the full [installation documentation].",
+  "category": "devtools",
+  "categories": [
+    "devtools"
+  ],
+  "tags": [
+    "dependency-manager",
+    "package-manager",
+    "packaging",
+    "poetry",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:43.923Z",
+  "updatedAt": "2026-12-02T21:07:43.923Z"
+}

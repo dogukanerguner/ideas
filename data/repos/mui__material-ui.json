@@ -1,0 +1,40 @@
+{
+  "id": "mui/material-ui",
+  "owner": "mui",
+  "name": "material-ui",
+  "fullName": "mui/material-ui",
+  "url": "https://github.com/mui/material-ui",
+  "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+  "homepage": "https://mui.com/material-ui/",
+  "stars": 99435,
+  "forks": 32443,
+  "openIssues": 1499,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "design-system",
+    "material-design",
+    "material-ui",
+    "react",
+    "react-components"
+  ],
+  "createdAt": "2014-08-18T19:11:54Z",
+  "pushedAt": "2026-12-02T15:41:00Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/33663932?v=4",
+  "readme": "Material UI is a comprehensive library of React components that features our independent implementation of Google's Material Design system. It's trusted by some of the world's greatest product teams because it's been rigorously battle-tested through more than a decade of development by thousands of open-source contributors.",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "tags": [
+    "design-system",
+    "material-design",
+    "material-ui",
+    "react",
+    "react-components",
+    "javascript"
+  ],
+  "addedAt": "2026-12-02T21:07:36.675Z",
+  "updatedAt": "2026-12-02T21:07:36.675Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "bitwarden/server",
+  "owner": "bitwarden",
+  "name": "server",
+  "fullName": "bitwarden/server",
+  "url": "https://github.com/bitwarden/server",
+  "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
+  "homepage": "https://bitwarden.com",
+  "stars": 20769,
+  "forks": 1851,
+  "openIssues": 325,
+  "language": "C#",
+  "license": "Other",
+  "topics": [
+    "api",
+    "aspnet",
+    "aspnetcore",
+    "bitwarden",
+    "csharp",
+    "docker",
+    "dotnet",
+    "dotnet-core",
+    "signalr",
+    "sql",
+    "sql-server"
+  ],
+  "createdAt": "2015-11-23T23:45:33Z",
+  "pushedAt": "2026-12-02T20:21:53Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/15990069?v=4",
+  "readme": "The Bitwarden Server project contains the APIs, database, and other core infrastructure items needed for the \"backend\" of all bitwarden client applications. The server project is written in C# using .NET Core with ASP.NET Core. The database is written in T-SQL/SQL Server. The codebase can be developed, built, run, and deployed cross-platform on Windows, macOS, and Linux distributions.",
+  "category": "devops",
+  "categories": [
+    "devops",
+    "backend",
+    "database"
+  ],
+  "tags": [
+    "api",
+    "aspnet",
+    "aspnetcore",
+    "bitwarden",
+    "csharp",
+    "docker",
+    "dotnet",
+    "dotnet-core",
+    "signalr",
+    "sql",
+    "sql-server"
+  ],
+  "addedAt": "2026-12-02T21:07:12.091Z",
+  "updatedAt": "2026-12-02T21:07:12.091Z"
+}

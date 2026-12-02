@@ -1,0 +1,49 @@
+{
+  "id": "alacritty/alacritty",
+  "owner": "alacritty",
+  "name": "alacritty",
+  "fullName": "alacritty/alacritty",
+  "url": "https://github.com/alacritty/alacritty",
+  "description": "A cross-platform, OpenGL terminal emulator.",
+  "homepage": "https://alacritty.org",
+  "stars": 66452,
+  "forks": 3720,
+  "openIssues": 347,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "bsd",
+    "gpu",
+    "linux",
+    "macos",
+    "opengl",
+    "rust",
+    "terminal",
+    "terminal-emulators",
+    "vte",
+    "windows"
+  ],
+  "createdAt": "2016-02-18T05:02:30Z",
+  "pushedAt": "2026-12-01T23:19:52Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/29714349?v=4",
+  "readme": "Alacritty is a modern terminal emulator that comes with sensible defaults, but allows for extensive configuration. By integrating with other applications, rather than reimplementing their functionality, it manages to provide a flexible set of features with high performance. The supported platforms currently consist of BSD, Linux, macOS and Windows.",
+  "category": "cli",
+  "categories": [
+    "cli"
+  ],
+  "tags": [
+    "bsd",
+    "gpu",
+    "linux",
+    "macos",
+    "opengl",
+    "rust",
+    "terminal",
+    "terminal-emulators",
+    "vte",
+    "windows"
+  ],
+  "addedAt": "2026-12-02T21:07:07.953Z",
+  "updatedAt": "2026-12-02T21:07:07.953Z"
+}

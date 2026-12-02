@@ -1,0 +1,39 @@
+{
+  "id": "lmstudio-ai/lms",
+  "owner": "lmstudio-ai",
+  "name": "lms",
+  "fullName": "lmstudio-ai/lms",
+  "url": "https://github.com/lmstudio-ai/lms",
+  "description": "LM Studio CLI",
+  "homepage": "https://lms.dev",
+  "stars": 5459,
+  "forks": 480,
+  "openIssues": 351,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "llm",
+    "lmstudio",
+    "nodejs",
+    "typescript"
+  ],
+  "createdAt": "2024-04-15T15:04:41Z",
+  "pushedAt": "2026-11-27T18:11:18Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/133744619?v=4",
+  "readme": "If you have trouble running the command, try running npx lmstudio install-cli to add it to path. To check if the bootstrapping was successful, run the following in a 👉 new terminal window 👈: lms status - To check the status of LM Studio. lms server start - To start the local API server. lms server stop - To stop the local API server. lms ls - To list all downloaded models. lms ls --json - To list all downloaded models in machine-readable JSON format. lms ls --decision - To list only downloaded decision models. lms ps - To list all loaded models available for inferencing. lms ps --json - To list all loaded models available for inferencing in machine-readable JSON format. lms load - To load…",
+  "category": "cli",
+  "categories": [
+    "cli",
+    "llm"
+  ],
+  "tags": [
+    "llm",
+    "lmstudio",
+    "node",
+    "typescript",
+    "cli"
+  ],
+  "addedAt": "2026-12-02T21:07:31.588Z",
+  "updatedAt": "2026-12-02T21:07:31.588Z"
+}

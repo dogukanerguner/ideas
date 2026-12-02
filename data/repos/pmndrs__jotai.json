@@ -1,0 +1,39 @@
+{
+  "id": "pmndrs/jotai",
+  "owner": "pmndrs",
+  "name": "jotai",
+  "fullName": "pmndrs/jotai",
+  "url": "https://github.com/pmndrs/jotai",
+  "description": "👻 Primitive and flexible state management for React",
+  "homepage": "https://jotai.org",
+  "stars": 21399,
+  "forks": 733,
+  "openIssues": 1,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "atomic",
+    "hacktoberfest",
+    "management",
+    "react",
+    "state"
+  ],
+  "createdAt": "2020-08-11T23:15:36Z",
+  "pushedAt": "2026-12-01T12:39:01Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/45790596?v=4",
+  "readme": "Jotai scales from a simple useState replacement to an enterprise TypeScript application. Minimal core API (2kb) Many utilities and extensions No string keys (compared to Recoil) An atom represents a piece of state. All you need is to specify an initial value, which can be primitive values like strings and numbers, objects, and arrays. You can create as many primitive atoms as you want.",
+  "category": "frontend",
+  "categories": [
+    "frontend"
+  ],
+  "tags": [
+    "atomic",
+    "management",
+    "react",
+    "state",
+    "typescript"
+  ],
+  "addedAt": "2026-12-02T21:07:42.819Z",
+  "updatedAt": "2026-12-02T21:07:42.819Z"
+}

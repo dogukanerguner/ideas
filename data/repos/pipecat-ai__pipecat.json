@@ -1,0 +1,44 @@
+{
+  "id": "pipecat-ai/pipecat",
+  "owner": "pipecat-ai",
+  "name": "pipecat",
+  "fullName": "pipecat-ai/pipecat",
+  "url": "https://github.com/pipecat-ai/pipecat",
+  "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
+  "homepage": "https://pipecat.ai",
+  "stars": 17567,
+  "forks": 3234,
+  "openIssues": 601,
+  "language": "Python",
+  "license": "BSD-2-Clause",
+  "topics": [
+    "ai",
+    "chatbot-framework",
+    "chatbots",
+    "real-time",
+    "voice",
+    "voice-assistant"
+  ],
+  "createdAt": "2023-12-27T12:59:00Z",
+  "pushedAt": "2026-12-02T20:40:40Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/169612734?v=4",
+  "readme": "Pipecat is an open-source Python framework for building real-time voice and multimodal conversational agents. Build a single voice agent or a full multi-agent system where specialists hand off, fan out in parallel, and coordinate over a shared bus, locally or distributed across processes and machines. Orchestrate audio and video, AI services, transports, and conversation pipelines effortlessly, so you can focus on what makes your agents unique.",
+  "category": "genmedia",
+  "categories": [
+    "genmedia",
+    "ai-agents"
+  ],
+  "tags": [
+    "ai",
+    "chatbot-framework",
+    "chatbots",
+    "real-time",
+    "voice",
+    "voice-assistant",
+    "realtime",
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:41.847Z",
+  "updatedAt": "2026-12-02T21:07:41.847Z"
+}

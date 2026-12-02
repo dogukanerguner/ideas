@@ -1,0 +1,52 @@
+{
+  "id": "ory/kratos",
+  "owner": "ory",
+  "name": "kratos",
+  "fullName": "ory/kratos",
+  "url": "https://github.com/ory/kratos",
+  "description": "Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Firebase with better UX and DX. Passkeys, Social Sign In, OIDC, Magic Link, Multi-Factor Auth, SMS, SAML, TOTP, and more. Runs everywhere, runs best on Ory Network.",
+  "homepage": "https://www.ory.com/?utm_source=github&utm_medium=banner&utm_campaign=kratos",
+  "stars": 14016,
+  "forks": 1224,
+  "openIssues": 242,
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "hacktoberfest",
+    "identity",
+    "identity-management",
+    "login",
+    "profile-management",
+    "registration",
+    "user",
+    "user-management",
+    "user-profile",
+    "user-profiles",
+    "users"
+  ],
+  "createdAt": "2018-05-29T16:09:37Z",
+  "pushedAt": "2026-07-29T09:30:37Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/25334553?v=4",
+  "readme": "Ory Kratos is an API first identity and user management system for cloud native applications. It centralizes login, registration, recovery, verification, and profile management flows so your services consume them instead of reimplementing them. What is Ory Kratos? Why Ory Kratos Migrating from Auth0, Okta, and similar providers Deployment options Use Ory Kratos on the Ory Network Self-host Ory Kratos Quickstart Who is using it?",
+  "category": "auth-payments",
+  "categories": [
+    "auth-payments"
+  ],
+  "tags": [
+    "identity",
+    "identity-management",
+    "login",
+    "profile-management",
+    "registration",
+    "user",
+    "user-management",
+    "user-profile",
+    "user-profiles",
+    "users",
+    "go",
+    "auth"
+  ],
+  "addedAt": "2026-12-02T21:07:40.712Z",
+  "updatedAt": "2026-12-02T21:07:40.712Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "animate-css/animate.css",
+  "owner": "animate-css",
+  "name": "animate.css",
+  "fullName": "animate-css/animate.css",
+  "url": "https://github.com/animate-css/animate.css",
+  "description": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.",
+  "homepage": "https://animate.style/",
+  "stars": 83094,
+  "forks": 15980,
+  "openIssues": 97,
+  "language": "CSS",
+  "license": "Other",
+  "topics": [
+    "animation",
+    "css",
+    "css-animations",
+    "stylesheets"
+  ],
+  "createdAt": "2011-10-12T10:07:38Z",
+  "pushedAt": "2024-07-29T19:34:21Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/64791939?v=4",
+  "readme": "Animate.css supports the prefers-reduced-motion media query so that users with motion sensitivity can opt out of animations. On supported platforms (currently all the majors browsers and OS), users can select \"reduce motion\" on their operating system preferences and it will turn off CSS transitions for them without any further work required.",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "tags": [
+    "animation",
+    "css",
+    "css-animations",
+    "stylesheets"
+  ],
+  "addedAt": "2026-12-02T21:07:09.410Z",
+  "updatedAt": "2026-12-02T21:07:09.410Z"
+}

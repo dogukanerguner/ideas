@@ -1,0 +1,35 @@
+{
+  "id": "elastic/elasticsearch",
+  "owner": "elastic",
+  "name": "elasticsearch",
+  "fullName": "elastic/elasticsearch",
+  "url": "https://github.com/elastic/elasticsearch",
+  "description": "Free and Open Source, Distributed, RESTful Search Engine",
+  "homepage": "https://www.elastic.co/products/elasticsearch",
+  "stars": 78933,
+  "forks": 26134,
+  "openIssues": 6738,
+  "language": "Java",
+  "license": "Other",
+  "topics": [
+    "elasticsearch",
+    "java",
+    "search-engine"
+  ],
+  "createdAt": "2010-02-08T13:20:56Z",
+  "pushedAt": "2026-12-02T21:05:35Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/6764390?v=4",
+  "readme": "Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more.",
+  "category": "rag",
+  "categories": [
+    "rag"
+  ],
+  "tags": [
+    "elasticsearch",
+    "java",
+    "search-engine"
+  ],
+  "addedAt": "2026-12-02T21:07:17.954Z",
+  "updatedAt": "2026-12-02T21:07:17.954Z"
+}

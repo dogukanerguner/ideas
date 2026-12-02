@@ -1,0 +1,44 @@
+{
+  "id": "ant-design/ant-design",
+  "owner": "ant-design",
+  "name": "ant-design",
+  "fullName": "ant-design/ant-design",
+  "url": "https://github.com/ant-design/ant-design",
+  "description": "An enterprise-class UI design language and React UI library",
+  "homepage": "https://ant.design",
+  "stars": 100463,
+  "forks": 54605,
+  "openIssues": 1171,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ant-design",
+    "antd",
+    "design-systems",
+    "react",
+    "typescript",
+    "ui-kit",
+    "ui-library"
+  ],
+  "createdAt": "2015-04-24T15:37:24Z",
+  "pushedAt": "2026-12-02T02:26:23Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/12101536?v=4",
+  "readme": "![CI status][github-action-url] ![codecov][codecov-url] ![NPM version][npm-url] ![NPM downloads][download-url] ![][bundlephobia-url] ![][jsdelivr-url] ![Follow Twitter][twitter-url] ![dumi][dumi-url] ![FOSSA Status][fossa-url] ![Issues need help][help-wanted-url] ![LFX Active Contributors][lfx-url]",
+  "category": "ui",
+  "categories": [
+    "ui",
+    "frontend"
+  ],
+  "tags": [
+    "ant-design",
+    "antd",
+    "design-systems",
+    "react",
+    "typescript",
+    "ui-kit",
+    "ui-library"
+  ],
+  "addedAt": "2026-12-02T21:07:09.587Z",
+  "updatedAt": "2026-12-02T21:07:09.587Z"
+}

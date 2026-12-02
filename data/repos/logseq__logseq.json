@@ -1,0 +1,52 @@
+{
+  "id": "logseq/logseq",
+  "owner": "logseq",
+  "name": "logseq",
+  "fullName": "logseq/logseq",
+  "url": "https://github.com/logseq/logseq",
+  "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
+  "homepage": "https://logseq.com",
+  "stars": 45779,
+  "forks": 2889,
+  "openIssues": 934,
+  "language": "Clojure",
+  "license": "AGPL-3.0",
+  "topics": [
+    "clojure",
+    "clojurescript",
+    "git",
+    "graph",
+    "knowledge-base",
+    "knowledge-graph",
+    "local-first",
+    "markdown",
+    "note-taking",
+    "org-mode",
+    "pkm"
+  ],
+  "createdAt": "2020-05-23T00:06:06Z",
+  "pushedAt": "2026-12-02T21:07:20Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/63385289?v=4",
+  "readme": "A privacy-first, open-source platform for knowledge management and collaboration 🚀 Database Version 🤔 Why Logseq? 👀 How can I use it? 📚 Learn more 🫶 Support Logseq Development 💡 Feature requests 🔌 Plugin API 🌟 Contributing to Logseq 🛠️ Setting Up a Development Environment ✨ Inspiration 🙏 Thank You",
+  "category": "learning",
+  "categories": [
+    "learning"
+  ],
+  "tags": [
+    "clojure",
+    "clojurescript",
+    "git",
+    "graph",
+    "knowledge-base",
+    "knowledge-graph",
+    "local-first",
+    "markdown",
+    "note-taking",
+    "org-mode",
+    "pkm",
+    "privacy"
+  ],
+  "addedAt": "2026-12-02T21:07:31.929Z",
+  "updatedAt": "2026-12-02T21:07:31.929Z"
+}

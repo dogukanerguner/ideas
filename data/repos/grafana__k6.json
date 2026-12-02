@@ -1,0 +1,45 @@
+{
+  "id": "grafana/k6",
+  "owner": "grafana",
+  "name": "k6",
+  "fullName": "grafana/k6",
+  "url": "https://github.com/grafana/k6",
+  "description": "A modern load testing tool, using Go and JavaScript",
+  "homepage": "https://grafana.com/oss/k6/",
+  "stars": 32461,
+  "forks": 1756,
+  "openIssues": 777,
+  "language": "Go",
+  "license": "AGPL-3.0",
+  "topics": [
+    "es6",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "javascript",
+    "k6",
+    "load-generator",
+    "load-testing",
+    "performance"
+  ],
+  "createdAt": "2016-03-21T15:30:24Z",
+  "pushedAt": "2026-12-01T00:01:44Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
+  "readme": "Like unit testing, for performance Modern load testing for developers and testers in the DevOps era. k6 is a modern load-testing tool, built on our years of experience in the performance and testing industries. It's built to be powerful, extensible, and full-featured. The key design goal is to provide the best developer experience.",
+  "category": "testing",
+  "categories": [
+    "testing"
+  ],
+  "tags": [
+    "es6",
+    "go",
+    "javascript",
+    "k6",
+    "load-generator",
+    "load-testing",
+    "performance"
+  ],
+  "addedAt": "2026-12-02T21:07:23.107Z",
+  "updatedAt": "2026-12-02T21:07:23.107Z"
+}

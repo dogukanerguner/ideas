@@ -1,0 +1,29 @@
+{
+  "id": "black-forest-labs/flux",
+  "owner": "black-forest-labs",
+  "name": "flux",
+  "fullName": "black-forest-labs/flux",
+  "url": "https://github.com/black-forest-labs/flux",
+  "description": "Official inference repo for FLUX.1 models",
+  "homepage": null,
+  "stars": 26093,
+  "forks": 1937,
+  "openIssues": 222,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "createdAt": "2024-08-01T09:04:19Z",
+  "pushedAt": "2025-07-31T13:58:55Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/164064024?v=4",
+  "readme": "This repo contains minimal inference code to run image generation & editing with our Flux open-weight models. If you would like to install the repository with TensorRT support, you currently need to install a PyTorch image from NVIDIA instead. First install enroot, next follow the steps below:",
+  "category": "llm",
+  "categories": [
+    "llm"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-02T21:07:12.040Z",
+  "updatedAt": "2026-12-02T21:07:12.040Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tmux/tmux",
+  "owner": "tmux",
+  "name": "tmux",
+  "fullName": "tmux/tmux",
+  "url": "https://github.com/tmux/tmux",
+  "description": "tmux source code",
+  "homepage": null,
+  "stars": 50748,
+  "forks": 3057,
+  "openIssues": 31,
+  "language": "C",
+  "license": "ISC",
+  "topics": [],
+  "createdAt": "2015-06-03T23:32:55Z",
+  "pushedAt": "2026-12-02T18:34:32Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/12054114?v=4",
+  "readme": "tmux is a terminal multiplexer: it enables a number of terminals to be created, accessed, and controlled from a single screen. tmux may be detached from a screen and continue running in the background, then later reattached. This release runs on OpenBSD, FreeBSD, NetBSD, Linux, macOS and Solaris.",
+  "category": "devtools",
+  "categories": [
+    "devtools"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T21:07:53.812Z",
+  "updatedAt": "2026-12-02T21:07:53.812Z"
+}

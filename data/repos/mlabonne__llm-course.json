@@ -1,0 +1,39 @@
+{
+  "id": "mlabonne/llm-course",
+  "owner": "mlabonne",
+  "name": "llm-course",
+  "fullName": "mlabonne/llm-course",
+  "url": "https://github.com/mlabonne/llm-course",
+  "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
+  "homepage": "https://mlabonne.github.io/blog/",
+  "stars": 85410,
+  "forks": 9924,
+  "openIssues": 92,
+  "language": null,
+  "license": "Apache-2.0",
+  "topics": [
+    "course",
+    "large-language-models",
+    "llm",
+    "machine-learning",
+    "roadmap"
+  ],
+  "createdAt": "2023-06-17T22:16:25Z",
+  "pushedAt": "2026-02-05T13:09:26Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/81252890?v=4",
+  "readme": "𝕏 Follow me on X • 🤗 Hugging Face • 💻 Blog • 📙 LLM Engineer's Handbook 1. 🧩 LLM Fundamentals is optional and covers fundamental knowledge about mathematics, Python, and neural networks. 2. 🧑‍🔬 The LLM Scientist focuses on building the best possible LLMs using the latest techniques. 3. 👷 The LLM Engineer focuses on creating LLM-based applications and deploying them.",
+  "category": "llm",
+  "categories": [
+    "llm",
+    "learning"
+  ],
+  "tags": [
+    "course",
+    "llm",
+    "machine-learning",
+    "roadmap"
+  ],
+  "addedAt": "2026-12-02T21:07:35.730Z",
+  "updatedAt": "2026-12-02T21:07:35.730Z"
+}

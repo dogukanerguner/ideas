@@ -1,0 +1,47 @@
+{
+  "id": "dandavison/delta",
+  "owner": "dandavison",
+  "name": "delta",
+  "fullName": "dandavison/delta",
+  "url": "https://github.com/dandavison/delta",
+  "description": "A syntax-highlighting interface for git, diff, blame, and grep/ripgrep",
+  "homepage": "https://dandavison.github.io/delta/",
+  "stars": 33012,
+  "forks": 787,
+  "openIssues": 496,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "color-themes",
+    "delta",
+    "diff",
+    "git",
+    "git-delta",
+    "pager",
+    "rust",
+    "syntax-highlighter",
+    "tui"
+  ],
+  "createdAt": "2019-06-24T15:00:13Z",
+  "pushedAt": "2026-11-30T16:03:22Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/52205?v=4",
+  "readme": "Install it (the package is called \"git-delta\" in most package managers, but the executable is just delta) and add this to your ~/.gitconfig: Alternatively, delta can be used as a TUI based on gitu, with many keybindings for exploring git diff, git show, and git log views, the ability to stage directly from delta-rendered diffs (including side-by-side), reorder and fixup commits in your native log view, and all of gitu's other git operations (commit, push, pull, rebase, etc). This is a much more powerful way to use delta:",
+  "category": "cli",
+  "categories": [
+    "cli"
+  ],
+  "tags": [
+    "color-themes",
+    "delta",
+    "diff",
+    "git",
+    "git-delta",
+    "pager",
+    "rust",
+    "syntax-highlighter",
+    "tui"
+  ],
+  "addedAt": "2026-12-02T21:07:15.993Z",
+  "updatedAt": "2026-12-02T21:07:15.993Z"
+}

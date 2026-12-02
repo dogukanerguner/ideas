@@ -1,6 +1,7 @@
 import index from "../data/index.json";
 import { CATEGORIES, getCategory } from "./taxonomy.ts";
 import type { Doc, Repo } from "./types.ts";
+import { agoL, catL, num, t, type Lang } from "./i18n.ts";
 
 const DAY = 86_400_000;
 const NOW = Date.now();
@@ -95,23 +96,20 @@ export function fmtStars(n: number): string {
   return n >= 1000 ? `${(n / 1000).toFixed(n >= 100_000 ? 0 : 1).replace(/\.0$/, "")}k` : String(n);
 }
 
-export function ago(iso: string): string {
-  const d = daysSince(iso);
-  if (d === 0) return "today";
-  if (d === 1) return "yesterday";
-  if (d < 30) return `${d} days ago`;
-  if (d < 365) return `${Math.round(d / 30)} months ago`;
-  return `${(d / 365).toFixed(1).replace(/\.0$/, "")} years ago`;
+export function ago(iso: string, lang: Lang = "en"): string {
+  return agoL(lang, daysSince(iso));
 }
 
-export function useWhenSentence(r: RepoV): string {
-  const c = getCategory(r.category);
-  return `Reach for ${r.name} when ${c.useWhen}${r.language ? ` — it's written in ${r.language}` : ""}${r.tags.length ? ` and fits stacks tagged ${r.tags.filter((t) => t !== (r.language ?? "").toLowerCase()).slice(0, 4).join(", ")}` : ""}.`;
+export function useWhenSentence(r: RepoV, lang: Lang = "en"): string {
+  const c = catL(getCategory(r.category), lang);
+  const tags = r.tags.filter((t) => t !== (r.language ?? "").toLowerCase()).slice(0, 4).join(", ");
+  return t(lang).repo.useWhen(r.name, c.useWhen, r.language, tags);
 }
 
-export function maintenanceSentence(r: RepoV): string {
-  if (r.archived) return `${r.fullName} is archived on GitHub, so it no longer receives updates.`;
-  const d = daysSince(r.pushedAt);
-  const status = d <= 30 ? "very actively maintained" : d <= 180 ? "actively maintained" : d <= 365 ? "maintained, but updates are slowing" : "quiet — no recent pushes";
-  return `${r.fullName} looks ${status}: the last push was ${ago(r.pushedAt)} (${r.pushedAt.slice(0, 10)}), with ${r.stars.toLocaleString("en-US")} stars and ${r.openIssues.toLocaleString("en-US")} open issues.`;
+export function maintenanceSentence(r: RepoV, lang: Lang = "en"): string {
+  const d = t(lang).repo;
+  if (r.archived) return d.archived(r.fullName);
+  const days = daysSince(r.pushedAt);
+  const status = d.status[days <= 30 ? 0 : days <= 180 ? 1 : days <= 365 ? 2 : 3];
+  return d.maint(r.fullName, status, ago(r.pushedAt, lang), r.pushedAt.slice(0, 10), num(lang, r.stars), num(lang, r.openIssues));
 }

@@ -1,0 +1,32 @@
+{
+  "id": "airbnb/lottie-web",
+  "owner": "airbnb",
+  "name": "lottie-web",
+  "fullName": "airbnb/lottie-web",
+  "url": "https://github.com/airbnb/lottie-web",
+  "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
+  "homepage": null,
+  "stars": 32778,
+  "forks": 3008,
+  "openIssues": 863,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2015-02-20T21:02:59Z",
+  "pushedAt": "2025-09-01T09:01:31Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/698437?v=4",
+  "readme": "Lottie is a mobile library for Web, and iOS that parses Adobe After Effects animations exported as json with Bodymovin and renders them natively on mobile! For the first time, designers can create and ship beautiful animations without an engineer painstakingly recreating it by hand. They say a picture is worth 1,000 words so here are 13,000:",
+  "category": "mobile-desktop",
+  "categories": [
+    "mobile-desktop"
+  ],
+  "tags": [
+    "react",
+    "mobile",
+    "animation",
+    "javascript"
+  ],
+  "addedAt": "2026-12-02T21:07:08.467Z",
+  "updatedAt": "2026-12-02T21:07:08.467Z"
+}
