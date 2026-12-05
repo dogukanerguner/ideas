@@ -6,16 +6,16 @@
   "url": "https://github.com/jqlang/jq",
   "description": "Command-line JSON processor",
   "homepage": "https://jqlang.org",
-  "stars": 36550,
-  "forks": 2259,
-  "openIssues": 492,
+  "stars": 36617,
+  "forks": 2268,
+  "openIssues": 475,
   "language": "C",
   "license": "Other",
   "topics": [
     "jq"
   ],
   "createdAt": "2012-07-18T19:57:25Z",
-  "pushedAt": "2026-12-01T06:35:03Z",
+  "pushedAt": "2026-12-05T13:56:15Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/104800540?v=4",
   "readme": "jq is a lightweight and flexible command-line JSON processor akin to sed,awk,grep, and friends for JSON data. It's written in portable C and has zero runtime dependencies, allowing you to easily slice, filter, map, and transform structured data. Download the latest releases from the GitHub release page. The platform-specific assets are standalone executables, not archives. On macOS and Linux, rename the downloaded file to jq and make it executable with chmod +x jq.",
@@ -28,5 +28,5 @@
     "cli"
   ],
   "addedAt": "2026-12-02T21:08:11.864Z",
-  "updatedAt": "2026-12-02T21:08:11.864Z"
+  "updatedAt": "2026-12-05T15:06:17.791Z"
 }

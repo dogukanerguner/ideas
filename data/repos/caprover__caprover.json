@@ -6,9 +6,9 @@
   "url": "https://github.com/caprover/caprover",
   "description": "Scalable PaaS (automated Docker+nginx) - aka Heroku on Steroids",
   "homepage": "https://CapRover.com",
-  "stars": 15208,
-  "forks": 1019,
-  "openIssues": 178,
+  "stars": 15205,
+  "forks": 1020,
+  "openIssues": 173,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -33,7 +33,7 @@
     "webserver"
   ],
   "createdAt": "2017-10-25T05:00:43Z",
-  "pushedAt": "2026-11-30T07:01:08Z",
+  "pushedAt": "2026-12-04T06:17:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/46361891?v=4",
   "readme": "Easiest app/database deployment platform and webserver package for your NodeJS, Python, PHP, Ruby, Go applications. CapRover is an extremely easy to use app/database deployment & web server manager for your NodeJS, Python, PHP, ASP.NET, Ruby, MariaDB, MySQL, MongoDB, Postgres, WordPress (and etc...) applications!",
@@ -58,5 +58,5 @@
     "paas"
   ],
   "addedAt": "2026-11-11T17:41:44.820Z",
-  "updatedAt": "2026-11-30T15:37:06.007Z"
+  "updatedAt": "2026-12-05T15:05:54.543Z"
 }

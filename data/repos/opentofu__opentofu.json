@@ -6,14 +6,14 @@
   "url": "https://github.com/opentofu/opentofu",
   "description": "OpenTofu lets you declaratively manage your cloud infrastructure.",
   "homepage": "https://opentofu.org",
-  "stars": 31067,
-  "forks": 1457,
-  "openIssues": 391,
+  "stars": 31087,
+  "forks": 1461,
+  "openIssues": 389,
   "language": "Go",
   "license": "MPL-2.0",
   "topics": [],
   "createdAt": "2023-08-16T20:01:36Z",
-  "pushedAt": "2026-12-02T20:29:53Z",
+  "pushedAt": "2026-12-04T18:10:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/142061836?v=4",
   "readme": "OpenTofu is an OSS tool for building, changing, and versioning infrastructure safely and efficiently. OpenTofu can manage existing and popular service providers as well as custom in-house solutions. Have a question? Post it in GitHub Discussions Open a GitHub issue Join us in the #opentofu channel on the CNCF Slack! Want to contribute? Please read the Contribution Guide. Recurring Events Community Meetings on Wednesdays at 12:30 UTC (calendar) Technical Steering Committee Meetings every other Tuesday at 4pm UTC (calendar)",
@@ -25,5 +25,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:39.747Z",
-  "updatedAt": "2026-12-02T21:07:39.747Z"
+  "updatedAt": "2026-12-05T15:06:36.034Z"
 }

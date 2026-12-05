@@ -6,9 +6,9 @@
   "url": "https://github.com/biomejs/biome",
   "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
   "homepage": "https://biomejs.dev",
-  "stars": 26272,
-  "forks": 1538,
-  "openIssues": 565,
+  "stars": 26357,
+  "forks": 1546,
+  "openIssues": 552,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -23,10 +23,10 @@
     "web"
   ],
   "createdAt": "2023-07-27T20:30:22Z",
-  "pushedAt": "2026-11-30T14:25:37Z",
+  "pushedAt": "2026-12-05T13:42:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/140182603?v=4",
-  "readme": "Biome is a performant toolchain for web projects, it aims to provide developer tools to maintain the health of said projects.",
+  "readme": "Biome is a performant toolchain for web projects, it aims to provide developer tools to maintain the health of said projects. Biome is a fast formatter for JavaScript, TypeScript, JSX, JSON, CSS, GraphQL, HTML, Markdown, YAML, and SCSS that scores 97% compatibility with Prettier.",
   "category": "testing",
   "categories": [
     "testing"
@@ -46,5 +46,5 @@
     "rust"
   ],
   "addedAt": "2026-11-11T17:41:54.614Z",
-  "updatedAt": "2026-11-30T15:37:04.679Z"
+  "updatedAt": "2026-12-05T15:05:52.310Z"
 }

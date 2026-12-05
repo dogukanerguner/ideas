@@ -4,14 +4,15 @@
   "name": "encore",
   "fullName": "encoredev/encore",
   "url": "https://github.com/encoredev/encore",
-  "description": "The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.",
+  "description": "Encore lets AI agents ship to production safely, at scale, in your own cloud.",
   "homepage": "https://encore.dev",
-  "stars": 12765,
-  "forks": 664,
+  "stars": 12780,
+  "forks": 665,
   "openIssues": 161,
   "language": "Go",
   "license": "MPL-2.0",
   "topics": [
+    "agents",
     "aws",
     "backend",
     "cloud",
@@ -23,23 +24,28 @@
     "encore",
     "gcp",
     "go",
-    "golang",
     "infrastructure-as-code",
     "infrastructure-automation",
     "microservices",
+    "python",
+    "rust",
     "serverless",
+    "software-factory",
     "typescript"
   ],
   "createdAt": "2021-02-17T16:33:24Z",
-  "pushedAt": "2026-12-02T09:46:44Z",
+  "pushedAt": "2026-12-05T13:08:41Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/50438175?v=4",
   "readme": "Encore helps developers and AI coding agents build and deploy backend applications without having to manually set up and manage infrastructure. Encore combines an open source SDK, CLI, and cloud platform into one workflow for building and deploying apps. Import what you need from the SDK directly into your application to define services and infrastructure. Run your app and infrastructure locally with the CLI to test changes end to end. Then push to your repo, and the platform sets up the matching resources in your cloud (AWS or Google Cloud) and deploys your app.",
   "category": "devops",
   "categories": [
-    "devops"
+    "devops",
+    "ai-agents",
+    "backend"
   ],
   "tags": [
+    "ai-agents",
     "aws",
     "backend",
     "cloud",
@@ -52,9 +58,8 @@
     "gcp",
     "go",
     "infrastructure-as-code",
-    "infrastructure-automation",
-    "microservices"
+    "infrastructure-automation"
   ],
   "addedAt": "2026-12-02T21:07:17.694Z",
-  "updatedAt": "2026-12-02T21:07:17.694Z"
+  "updatedAt": "2026-12-05T15:06:04.835Z"
 }

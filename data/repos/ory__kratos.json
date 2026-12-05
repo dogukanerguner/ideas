@@ -6,9 +6,9 @@
   "url": "https://github.com/ory/kratos",
   "description": "Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Firebase with better UX and DX. Passkeys, Social Sign In, OIDC, Magic Link, Multi-Factor Auth, SMS, SAML, TOTP, and more. Runs everywhere, runs best on Ory Network.",
   "homepage": "https://www.ory.com/?utm_source=github&utm_medium=banner&utm_campaign=kratos",
-  "stars": 14016,
-  "forks": 1224,
-  "openIssues": 242,
+  "stars": 14028,
+  "forks": 1225,
+  "openIssues": 243,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -48,5 +48,5 @@
     "auth"
   ],
   "addedAt": "2026-12-02T21:07:40.712Z",
-  "updatedAt": "2026-12-02T21:07:40.712Z"
+  "updatedAt": "2026-12-05T15:06:36.596Z"
 }

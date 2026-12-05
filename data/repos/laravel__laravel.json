@@ -6,9 +6,9 @@
   "url": "https://github.com/laravel/laravel",
   "description": "Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things.",
   "homepage": "https://laravel.com",
-  "stars": 85495,
-  "forks": 25311,
-  "openIssues": 31,
+  "stars": 85562,
+  "forks": 25301,
+  "openIssues": 33,
   "language": "Blade",
   "license": null,
   "topics": [
@@ -33,5 +33,5 @@
     "blade"
   ],
   "addedAt": "2026-12-02T21:07:30.425Z",
-  "updatedAt": "2026-12-02T21:07:30.425Z"
+  "updatedAt": "2026-12-05T15:06:21.596Z"
 }

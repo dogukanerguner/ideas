@@ -6,9 +6,9 @@
   "url": "https://github.com/FlowiseAI/Flowise",
   "description": "Build AI Agents, Visually",
   "homepage": "https://flowiseai.com",
-  "stars": 55603,
-  "forks": 25100,
-  "openIssues": 1031,
+  "stars": 55601,
+  "forks": 25084,
+  "openIssues": 1029,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -56,5 +56,5 @@
     "rag"
   ],
   "addedAt": "2026-11-11T17:41:50.645Z",
-  "updatedAt": "2026-11-30T15:37:14.284Z"
+  "updatedAt": "2026-12-05T15:06:07.482Z"
 }

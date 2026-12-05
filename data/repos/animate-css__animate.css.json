@@ -6,9 +6,9 @@
   "url": "https://github.com/animate-css/animate.css",
   "description": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.",
   "homepage": "https://animate.style/",
-  "stars": 83094,
-  "forks": 15980,
-  "openIssues": 97,
+  "stars": 83101,
+  "forks": 15972,
+  "openIssues": 96,
   "language": "CSS",
   "license": "Other",
   "topics": [
@@ -33,5 +33,5 @@
     "stylesheets"
   ],
   "addedAt": "2026-12-02T21:07:09.410Z",
-  "updatedAt": "2026-12-02T21:07:09.410Z"
+  "updatedAt": "2026-12-05T15:05:48.074Z"
 }

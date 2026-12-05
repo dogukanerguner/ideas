@@ -6,9 +6,9 @@
   "url": "https://github.com/siyuan-note/siyuan",
   "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
   "homepage": "https://b3log.org/siyuan",
-  "stars": 47506,
-  "forks": 3149,
-  "openIssues": 5,
+  "stars": 47543,
+  "forks": 3152,
+  "openIssues": 6,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,7 +25,7 @@
     "workspace"
   ],
   "createdAt": "2020-08-30T09:21:35Z",
-  "pushedAt": "2026-12-02T18:42:07Z",
+  "pushedAt": "2026-12-05T15:00:51Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/70468694?v=4",
   "readme": "💡 Introduction 🔮 Features 🏗️ Architecture and Ecosystem 🗺️ Roadmap 🚀 Download Setup App Market Installation Package Package Manager Docker Hosting Kubernetes Hosting Unraid Hosting TrueNAS Hosting Test Channels ⌨️ Command-line Interface 🏘️ Community 🛠️ Development Guide ❓ FAQ How does SiYuan store data? Does it support data synchronization through a third-party sync disk? Is SiYuan open source? How to upgrade to a new version? What if some blocks (such as paragraph blocks in list items) cannot find the block icon? What should I do if the data repo key is lost? Do I need to pay for it? 🙏 Acknowledgement Contributors",
@@ -50,5 +50,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:47.954Z",
-  "updatedAt": "2026-12-02T21:07:47.954Z"
+  "updatedAt": "2026-12-05T15:06:47.708Z"
 }

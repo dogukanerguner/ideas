@@ -6,8 +6,8 @@
   "url": "https://github.com/alpinejs/alpine",
   "description": "A rugged, minimal framework for composing JavaScript behavior in your markup.",
   "homepage": "https://alpinejs.dev",
-  "stars": 32056,
-  "forks": 1537,
+  "stars": 32065,
+  "forks": 1524,
   "openIssues": 44,
   "language": "HTML",
   "license": "MIT",
@@ -25,5 +25,5 @@
     "html"
   ],
   "addedAt": "2026-12-02T21:07:08.937Z",
-  "updatedAt": "2026-12-02T21:07:08.937Z"
+  "updatedAt": "2026-12-05T15:05:47.619Z"
 }

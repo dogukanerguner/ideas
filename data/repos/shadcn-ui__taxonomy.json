@@ -6,7 +6,7 @@
   "url": "https://github.com/shadcn-ui/taxonomy",
   "description": "An open source application built using the new router, server components and everything new in Next.js 13.",
   "homepage": null,
-  "stars": 19283,
+  "stars": 19282,
   "forks": 2747,
   "openIssues": 215,
   "language": "TypeScript",
@@ -40,5 +40,5 @@
     "vercel"
   ],
   "addedAt": "2026-12-02T21:07:47.147Z",
-  "updatedAt": "2026-12-02T21:07:47.147Z"
+  "updatedAt": "2026-12-05T15:06:46.965Z"
 }

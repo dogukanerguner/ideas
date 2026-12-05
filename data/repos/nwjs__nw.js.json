@@ -8,7 +8,7 @@
   "homepage": "https://nwjs.io",
   "stars": 41139,
   "forks": 3845,
-  "openIssues": 914,
+  "openIssues": 919,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -37,5 +37,5 @@
     "web-application-framework"
   ],
   "addedAt": "2026-12-02T21:08:12.427Z",
-  "updatedAt": "2026-12-02T21:08:12.427Z"
+  "updatedAt": "2026-12-05T15:06:33.503Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/microsoft/ML-For-Beginners",
   "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
   "homepage": null,
-  "stars": 92587,
-  "forks": 23013,
+  "stars": 92633,
+  "forks": 23022,
   "openIssues": 34,
   "language": "Jupyter Notebook",
   "license": "MIT",
@@ -48,5 +48,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-12-02T21:07:34.480Z",
-  "updatedAt": "2026-12-02T21:07:34.480Z"
+  "updatedAt": "2026-12-05T15:06:26.837Z"
 }

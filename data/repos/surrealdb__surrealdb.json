@@ -6,9 +6,9 @@
   "url": "https://github.com/surrealdb/surrealdb",
   "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web",
   "homepage": "https://surrealdb.com",
-  "stars": 33389,
-  "forks": 1421,
-  "openIssues": 449,
+  "stars": 33403,
+  "forks": 1423,
+  "openIssues": 454,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -32,7 +32,7 @@
     "web"
   ],
   "createdAt": "2021-12-09T15:03:29Z",
-  "pushedAt": "2026-11-17T13:20:44Z",
+  "pushedAt": "2026-12-04T11:01:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/10982346?v=4",
   "readme": "SurrealDB is a multi-model database built in Rust designed to unify multiple data models into a single engine. SurrealDB combines document, graph, relational, time-series, geospatial and key-value data types with powerful search and retrieval functionalities (full-text, vector, hybrid) and real-time and event-driven capabilities, enabling developers to build powerful applications faster and more efficiently. SurrealDB can also be used as a backend-as-a-service given its support for end user authentication. Given that it’s a single Rust binary, SurrealDB can run embedded (in‐app), in the browser (via WebAssembly), in the edge, self-hosted as single backend node, or in a distributed cluster in the cloud.",
@@ -58,5 +58,5 @@
     "serverless"
   ],
   "addedAt": "2026-12-02T21:07:50.581Z",
-  "updatedAt": "2026-12-02T21:07:50.581Z"
+  "updatedAt": "2026-12-05T15:06:50.735Z"
 }

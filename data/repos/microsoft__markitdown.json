@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/markitdown",
   "description": "Python tool for converting files and office documents to Markdown.",
   "homepage": null,
-  "stars": 199497,
-  "forks": 15181,
-  "openIssues": 860,
+  "stars": 199888,
+  "forks": 15234,
+  "openIssues": 869,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,10 +21,10 @@
     "pdf"
   ],
   "createdAt": "2024-11-13T19:56:40Z",
-  "pushedAt": "2026-12-02T08:04:43Z",
+  "pushedAt": "2026-12-03T04:59:30Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-  "readme": "[!IMPORTANT] MarkItDown performs I/O with the privileges of the current process. Like open() or requests.get(), it will access resources that the process itself can access. Sanitize your inputs in untrusted environments, and call the narrowest convert function needed for your use case (e.g., convertstream(), or convert_local()). See the Security Considerations section of the documentation for more information.",
+  "readme": "[!IMPORTANT] MarkItDown performs I/O with the privileges of the current process. Like open() or requests.get(), it will access resources that the process itself can access. Sanitize your inputs in untrusted environments, and call the narrowest convert_* function needed for your use case (e.g., convert_stream(), or convert_local()). See the Security Considerations section of the documentation for more information.",
   "category": "llm",
   "categories": [
     "llm",
@@ -41,5 +41,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:34.194Z",
-  "updatedAt": "2026-12-02T21:07:34.194Z"
+  "updatedAt": "2026-12-05T15:06:26.775Z"
 }

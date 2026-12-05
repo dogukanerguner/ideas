@@ -6,9 +6,9 @@
   "url": "https://github.com/valkey-io/valkey",
   "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
   "homepage": "https://valkey.io",
-  "stars": 27968,
-  "forks": 1522,
-  "openIssues": 1113,
+  "stars": 28016,
+  "forks": 1533,
+  "openIssues": 1120,
   "language": "C",
   "license": "BSD-3-Clause",
   "topics": [
@@ -22,7 +22,7 @@
     "valkey-client"
   ],
   "createdAt": "2024-03-22T00:42:17Z",
-  "pushedAt": "2026-12-02T21:03:46Z",
+  "pushedAt": "2026-12-05T09:47:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/164458127?v=4",
   "readme": "This project was forked from the open source Redis project right before the transition to their new source available licenses. This README is just a fast quick start document. More details can be found under valkey.io Valkey is a high-performance data structure server that primarily serves key/value workloads. It supports a wide range of native structures and an extensible plugin system for adding new data structures and access patterns.",
@@ -42,5 +42,5 @@
     "realtime"
   ],
   "addedAt": "2026-12-02T21:07:54.910Z",
-  "updatedAt": "2026-12-02T21:07:54.910Z"
+  "updatedAt": "2026-12-05T15:06:57.983Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/glanceapp/glance",
   "description": "A self-hosted dashboard that puts all your feeds in one place",
   "homepage": null,
-  "stars": 38469,
-  "forks": 1540,
-  "openIssues": 325,
+  "stars": 38501,
+  "forks": 1541,
+  "openIssues": 326,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -53,5 +53,5 @@
     "youtube"
   ],
   "addedAt": "2026-12-02T21:07:22.229Z",
-  "updatedAt": "2026-12-02T21:07:22.229Z"
+  "updatedAt": "2026-12-05T15:06:10.670Z"
 }

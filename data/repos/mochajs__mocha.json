@@ -7,8 +7,8 @@
   "description": "☕️ Classic, reliable, trusted test framework for Node.js and the browser",
   "homepage": "https://mochajs.org",
   "stars": 22908,
-  "forks": 3300,
-  "openIssues": 252,
+  "forks": 3287,
+  "openIssues": 254,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -26,7 +26,7 @@
     "testing-tools"
   ],
   "createdAt": "2011-03-07T18:44:25Z",
-  "pushedAt": "2026-12-02T17:34:41Z",
+  "pushedAt": "2026-12-05T01:05:27Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/8770005?v=4",
   "readme": "☕️ Classic, reliable, trusted test framework for Node.js and the browser ☕️ Documentation Release Notes / History / Changes Code of Conduct Contributing Development Discord (ask questions here!) Issue Tracker Become a backer and show your support to our open source project on our site.",
@@ -48,5 +48,5 @@
     "testing-tools"
   ],
   "addedAt": "2026-12-02T21:08:12.423Z",
-  "updatedAt": "2026-12-02T21:08:12.423Z"
+  "updatedAt": "2026-12-05T15:06:28.622Z"
 }

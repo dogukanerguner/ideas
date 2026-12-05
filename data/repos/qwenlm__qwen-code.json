@@ -6,9 +6,9 @@
   "url": "https://github.com/QwenLM/qwen-code",
   "description": "An open-source AI coding agent that lives in your terminal.",
   "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
-  "stars": 31098,
-  "forks": 3600,
-  "openIssues": 2640,
+  "stars": 31131,
+  "forks": 3610,
+  "openIssues": 2623,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -26,7 +26,7 @@
     "typescript"
   ],
   "createdAt": "2025-06-26T01:37:46Z",
-  "pushedAt": "2026-12-02T20:36:00Z",
+  "pushedAt": "2026-12-05T15:04:23Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/141221163?v=4",
   "readme": "The open-source AI coding agent for your terminal, editor, desktop, browser, and chat. Agentic out of the box — Auto-Memory, Skills, SubAgents, and MCP work from the first session. Agent Teams, Agent Arena, and Dynamic Workflows are built in too — experimental or opt-in, as noted in Capabilities. Open-source, inside and out — The framework and the Qwen models are open-source. They evolve together. No vendor lock-in. Multi-protocol — Supports OpenAI, Anthropic, Gemini, and Qwen APIs. Any third-party provider or local model (Ollama / vLLM). Switch at runtime. Beyond the terminal — IDE plugins, Desktop app, Web UI, SDKs, and chat integrations (Telegram / DingTalk / WeChat / WeCom / Feishu and more).",
@@ -49,5 +49,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:44.009Z",
-  "updatedAt": "2026-12-02T21:07:44.009Z"
+  "updatedAt": "2026-12-05T15:06:42.652Z"
 }

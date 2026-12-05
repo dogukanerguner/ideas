@@ -6,7 +6,7 @@
   "url": "https://github.com/localstack/localstack",
   "description": "💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline",
   "homepage": "https://localstack.cloud",
-  "stars": 65099,
+  "stars": 65096,
   "forks": 4834,
   "openIssues": 0,
   "language": "Python",
@@ -40,5 +40,5 @@
     "serverless"
   ],
   "addedAt": "2026-12-02T21:07:31.567Z",
-  "updatedAt": "2026-12-02T21:07:31.567Z"
+  "updatedAt": "2026-12-05T15:06:23.074Z"
 }

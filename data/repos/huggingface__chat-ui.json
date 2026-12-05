@@ -6,9 +6,9 @@
   "url": "https://github.com/huggingface/chat-ui",
   "description": "The open source codebase powering HuggingChat",
   "homepage": "https://huggingface.co/chat",
-  "stars": 11073,
-  "forks": 1733,
-  "openIssues": 340,
+  "stars": 11069,
+  "forks": 1734,
+  "openIssues": 341,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -23,10 +23,10 @@
     "typescript"
   ],
   "createdAt": "2023-02-17T15:31:50Z",
-  "pushedAt": "2026-12-02T20:18:30Z",
+  "pushedAt": "2026-12-05T13:22:06Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-  "readme": "A chat interface for LLMs. It is a SvelteKit app and it powers the HuggingChat app on hf.co/chat. 0. Quickstart 1. Database Options 2. Launch 3. Optional Docker Image 4. Extra parameters 5. ML Intern 6. Building [!NOTE] Chat UI only supports OpenAI-compatible APIs via OPENAIBASEURL and the /models endpoint. Provider-specific integrations (legacy MODELS env var, GGUF discovery, embeddings, web-search helpers, etc.) are removed, but any service that speaks the OpenAI protocol (llama.cpp server, Ollama, OpenRouter, etc.) will work by default.",
+  "readme": "A chat interface for LLMs. It is a SvelteKit app and it powers the HuggingChat app on hf.co/chat. 0. Quickstart 1. Database Options 2. Launch 3. Optional Docker Image 4. Extra parameters 5. ML Intern 6. Building [!NOTE] Chat UI only supports OpenAI-compatible APIs via OPENAI_BASE_URL and the /models endpoint. Provider-specific integrations (legacy MODELS env var, GGUF discovery, embeddings, web-search helpers, etc.) are removed, but any service that speaks the OpenAI protocol (llama.cpp server, Ollama, OpenRouter, etc.) will work by default.",
   "category": "llm",
   "categories": [
     "llm"
@@ -43,5 +43,5 @@
     "openai"
   ],
   "addedAt": "2026-12-02T21:07:24.486Z",
-  "updatedAt": "2026-12-02T21:07:24.486Z"
+  "updatedAt": "2026-12-05T15:06:14.103Z"
 }

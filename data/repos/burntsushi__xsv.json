@@ -6,7 +6,7 @@
   "url": "https://github.com/BurntSushi/xsv",
   "description": "A fast CSV command line toolkit written in Rust.",
   "homepage": null,
-  "stars": 10814,
+  "stars": 10850,
   "forks": 528,
   "openIssues": 164,
   "language": "Rust",
@@ -32,5 +32,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:12.993Z",
-  "updatedAt": "2026-12-02T21:07:12.993Z"
+  "updatedAt": "2026-12-05T15:05:54.040Z"
 }

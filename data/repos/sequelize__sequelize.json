@@ -6,7 +6,7 @@
   "url": "https://github.com/sequelize/sequelize",
   "description": "Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with JSON and JSONB support), MySQL, MariaDB, SQLite, MS SQL Server, Snowflake, Oracle DB, DB2 and DB2 for IBM i.",
   "homepage": "https://sequelize.org/",
-  "stars": 30353,
+  "stars": 30354,
   "forks": 4396,
   "openIssues": 1137,
   "language": "TypeScript",
@@ -57,5 +57,5 @@
     "snowflakedb"
   ],
   "addedAt": "2026-12-02T21:07:46.902Z",
-  "updatedAt": "2026-12-02T21:07:46.902Z"
+  "updatedAt": "2026-12-05T15:06:46.547Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/jina-ai/reader",
   "description": "Convert any URL to an LLM-friendly input with a simple prefix https://r.jina.ai/",
   "homepage": "https://jina.ai/reader",
-  "stars": 12300,
+  "stars": 12311,
   "forks": 904,
-  "openIssues": 57,
+  "openIssues": 55,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -30,5 +30,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:27.236Z",
-  "updatedAt": "2026-12-02T21:07:27.236Z"
+  "updatedAt": "2026-12-05T15:06:17.638Z"
 }

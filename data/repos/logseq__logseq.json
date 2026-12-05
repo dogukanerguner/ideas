@@ -6,9 +6,9 @@
   "url": "https://github.com/logseq/logseq",
   "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
   "homepage": "https://logseq.com",
-  "stars": 45779,
-  "forks": 2889,
-  "openIssues": 934,
+  "stars": 45794,
+  "forks": 2894,
+  "openIssues": 940,
   "language": "Clojure",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,7 +25,7 @@
     "pkm"
   ],
   "createdAt": "2020-05-23T00:06:06Z",
-  "pushedAt": "2026-12-02T21:07:20Z",
+  "pushedAt": "2026-12-05T14:54:56Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/63385289?v=4",
   "readme": "A privacy-first, open-source platform for knowledge management and collaboration 🚀 Database Version 🤔 Why Logseq? 👀 How can I use it? 📚 Learn more 🫶 Support Logseq Development 💡 Feature requests 🔌 Plugin API 🌟 Contributing to Logseq 🛠️ Setting Up a Development Environment ✨ Inspiration 🙏 Thank You",
@@ -48,5 +48,5 @@
     "privacy"
   ],
   "addedAt": "2026-12-02T21:07:31.929Z",
-  "updatedAt": "2026-12-02T21:07:31.929Z"
+  "updatedAt": "2026-12-05T15:06:23.223Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/yjs/yjs",
   "description": "Shared data types for building collaborative software",
   "homepage": "https://docs.yjs.dev",
-  "stars": 23133,
-  "forks": 830,
-  "openIssues": 169,
+  "stars": 23142,
+  "forks": 834,
+  "openIssues": 174,
   "language": "JavaScript",
   "license": "Other",
   "topics": [
@@ -27,7 +27,7 @@
   "pushedAt": "2026-11-23T14:20:00Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/45042178?v=4",
-  "readme": "Yjs is a CRDT implementation that exposes its internal data structure as shared types. Shared types are common data types like Map or Array with superpowers: changes are automatically distributed to other peers and merged without merge conflicts. Yjs is network agnostic (p2p!), supports many existing **rich text editors, offline editing, version snapshots, undo/redo** and shared cursors. It scales well with an unlimited number of users and is well suited for even large documents.",
+  "readme": "Yjs is a CRDT implementation that exposes its internal data structure as shared types. Shared types are common data types like Map or Array with superpowers: changes are automatically distributed to other peers and merged without merge conflicts. Yjs is network agnostic (p2p!), supports many existing rich text editors, offline editing, version snapshots, undo/redo and shared cursors. It scales well with an unlimited number of users and is well suited for even large documents.",
   "category": "ui",
   "categories": [
     "ui",
@@ -48,5 +48,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:57.299Z",
-  "updatedAt": "2026-12-02T21:07:57.299Z"
+  "updatedAt": "2026-12-05T15:07:28.917Z"
 }

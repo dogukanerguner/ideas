@@ -6,9 +6,9 @@
   "url": "https://github.com/directus/directus",
   "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
   "homepage": "https://directus.com",
-  "stars": 38768,
-  "forks": 4992,
-  "openIssues": 357,
+  "stars": 38852,
+  "forks": 4993,
+  "openIssues": 338,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -34,7 +34,7 @@
     "vue"
   ],
   "createdAt": "2012-12-12T01:35:36Z",
-  "pushedAt": "2026-11-30T15:19:27Z",
+  "pushedAt": "2026-12-05T14:44:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/15967950?v=4",
   "readme": "Connect any SQL database and get instant REST and GraphQL APIs, a visual management Studio, and a native MCP server for AI agents. [!NOTE] Free for most organizations. Under $5M annual revenue and 50 employees? Directus is completely free. Apply for an Open Innovation Grant license and get a key in minutes. Learn more about our license.",
@@ -60,5 +60,5 @@
     "node"
   ],
   "addedAt": "2026-11-11T17:41:46.908Z",
-  "updatedAt": "2026-11-30T15:37:09.702Z"
+  "updatedAt": "2026-12-05T15:06:00.670Z"
 }

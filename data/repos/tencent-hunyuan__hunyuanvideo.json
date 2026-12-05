@@ -6,8 +6,8 @@
   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
   "description": "HunyuanVideo: A Systematic Framework For Large Video Generation Model",
   "homepage": "https://aivideo.hunyuan.tencent.com",
-  "stars": 12867,
-  "forks": 1419,
+  "stars": 12874,
+  "forks": 1422,
   "openIssues": 188,
   "language": "Python",
   "license": "Other",
@@ -32,5 +32,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:52.771Z",
-  "updatedAt": "2026-12-02T21:07:52.771Z"
+  "updatedAt": "2026-12-05T15:06:53.949Z"
 }

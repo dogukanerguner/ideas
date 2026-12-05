@@ -6,9 +6,9 @@
   "url": "https://github.com/facebookresearch/audiocraft",
   "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
   "homepage": null,
-  "stars": 23992,
+  "stars": 24001,
   "forks": 2730,
-  "openIssues": 403,
+  "openIssues": 402,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-12-02T21:07:18.699Z",
-  "updatedAt": "2026-12-02T21:07:18.699Z"
+  "updatedAt": "2026-12-05T15:06:06.245Z"
 }

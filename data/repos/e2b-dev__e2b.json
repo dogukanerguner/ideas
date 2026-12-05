@@ -6,9 +6,9 @@
   "url": "https://github.com/e2b-dev/E2B",
   "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
   "homepage": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=e2b",
-  "stars": 15074,
-  "forks": 1196,
-  "openIssues": 145,
+  "stars": 15139,
+  "forks": 1197,
+  "openIssues": 122,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -32,7 +32,7 @@
     "typescript"
   ],
   "createdAt": "2023-03-04T13:41:18Z",
-  "pushedAt": "2026-11-30T13:18:11Z",
+  "pushedAt": "2026-12-04T16:18:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/129434473?v=4",
   "readme": "E2B is an open-source infrastructure that allows you to run AI-generated code in secure isolated sandboxes in the cloud. To start and control sandboxes, use our JavaScript SDK or Python SDK. 1. Sign up to E2B here. 2. Get your API key here. 3. Set environment variable with your API key",
@@ -58,5 +58,5 @@
     "react"
   ],
   "addedAt": "2026-11-11T17:42:00.162Z",
-  "updatedAt": "2026-11-30T15:37:11.124Z"
+  "updatedAt": "2026-12-05T15:06:03.106Z"
 }

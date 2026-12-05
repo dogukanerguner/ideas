@@ -6,9 +6,9 @@
   "url": "https://github.com/mlc-ai/mlc-llm",
   "description": "Universal LLM Deployment Engine with ML Compilation",
   "homepage": "https://llm.mlc.ai/",
-  "stars": 23494,
-  "forks": 2186,
-  "openIssues": 371,
+  "stars": 23508,
+  "forks": 2189,
+  "openIssues": 374,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,5 +34,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:35.629Z",
-  "updatedAt": "2026-12-02T21:07:35.629Z"
+  "updatedAt": "2026-12-05T15:06:28.616Z"
 }

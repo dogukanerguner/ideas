@@ -6,7 +6,7 @@
   "url": "https://github.com/pinecone-io/canopy",
   "description": "Retrieval Augmented Generation (RAG) framework and context engine powered by Pinecone",
   "homepage": "https://www.pinecone.io/",
-  "stars": 1030,
+  "stars": 1031,
   "forks": 129,
   "openIssues": 29,
   "language": "Python",
@@ -34,5 +34,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:41.831Z",
-  "updatedAt": "2026-12-02T21:07:41.831Z"
+  "updatedAt": "2026-12-05T15:06:38.372Z"
 }

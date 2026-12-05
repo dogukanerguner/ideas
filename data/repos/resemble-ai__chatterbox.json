@@ -6,9 +6,9 @@
   "url": "https://github.com/resemble-ai/chatterbox",
   "description": "SoTA open-source TTS",
   "homepage": "https://resemble-ai.github.io/chatterbox_demopage/",
-  "stars": 28367,
-  "forks": 3819,
-  "openIssues": 390,
+  "stars": 28481,
+  "forks": 3834,
+  "openIssues": 392,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:45.851Z",
-  "updatedAt": "2026-12-02T21:07:45.851Z"
+  "updatedAt": "2026-12-05T15:06:44.964Z"
 }

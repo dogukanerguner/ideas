@@ -6,8 +6,8 @@
   "url": "https://github.com/kurbaitaev/ghost-editor",
   "description": "Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 19 styles.",
   "homepage": "https://ghost-editor.dev",
-  "stars": 959,
-  "forks": 174,
+  "stars": 1129,
+  "forks": 194,
   "openIssues": 5,
   "language": "Python",
   "license": "MIT",
@@ -34,7 +34,7 @@
     "youtube-shorts"
   ],
   "createdAt": "2026-09-24T02:02:11Z",
-  "pushedAt": "2026-11-29T07:45:51Z",
+  "pushedAt": "2026-12-01T04:02:05Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/191476036?v=4",
   "readme": "Three minutes of you stumbling through a script in. A 30-second reel that looks paid-for out. Open-source AI video editor for Claude Code. A skill that edits talking-head reels in 19 styles and renders on your Mac. green: the 19 styles in the repo today · orange: coming soon · purple: lab, tried on my own reels",
@@ -60,5 +60,5 @@
     "short-form-video"
   ],
   "addedAt": "2026-11-11T19:12:36.169Z",
-  "updatedAt": "2026-11-30T15:37:20.248Z"
+  "updatedAt": "2026-12-05T15:06:20.237Z"
 }

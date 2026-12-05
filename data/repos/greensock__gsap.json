@@ -6,8 +6,8 @@
   "url": "https://github.com/greensock/GSAP",
   "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
   "homepage": "https://gsap.com",
-  "stars": 31698,
-  "forks": 2523,
+  "stars": 31848,
+  "forks": 2533,
   "openIssues": 12,
   "language": "JavaScript",
   "license": null,
@@ -47,5 +47,5 @@
     "web-animations"
   ],
   "addedAt": "2026-12-02T21:07:23.117Z",
-  "updatedAt": "2026-12-02T21:07:23.117Z"
+  "updatedAt": "2026-12-05T15:06:12.208Z"
 }

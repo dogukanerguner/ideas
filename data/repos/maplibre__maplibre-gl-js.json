@@ -6,9 +6,9 @@
   "url": "https://github.com/maplibre/maplibre-gl-js",
   "description": "MapLibre GL JS - Interactive vector tile maps in the browser",
   "homepage": "https://maplibre.org/maplibre-gl-js/docs/",
-  "stars": 12238,
-  "forks": 1377,
-  "openIssues": 306,
+  "stars": 12254,
+  "forks": 1385,
+  "openIssues": 299,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -20,7 +20,7 @@
     "webgl2"
   ],
   "createdAt": "2020-12-08T22:42:56Z",
-  "pushedAt": "2026-12-02T16:38:06Z",
+  "pushedAt": "2026-12-04T22:34:09Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/75709127?v=4",
   "readme": "MapLibre GL JS is an open-source library for publishing maps on your websites or webview based apps. Fast displaying of maps is possible thanks to GPU-accelerated vector tile rendering. It originated as an open-source fork of mapbox-gl-js, before their switch to a non-OSS license in December 2020. The library's initial versions (1.x) were intended to be a drop-in replacement for the Mapbox’s OSS version (1.x) with additional functionality, but have evolved a lot since then.",
@@ -36,5 +36,5 @@
     "webgl2"
   ],
   "addedAt": "2026-12-02T21:07:32.451Z",
-  "updatedAt": "2026-12-02T21:07:32.451Z"
+  "updatedAt": "2026-12-05T15:06:24.769Z"
 }

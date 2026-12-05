@@ -6,9 +6,9 @@
   "url": "https://github.com/cockroachdb/cockroach",
   "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
   "homepage": "https://www.cockroachlabs.com",
-  "stars": 32656,
-  "forks": 4181,
-  "openIssues": 7713,
+  "stars": 32658,
+  "forks": 4184,
+  "openIssues": 7699,
   "language": "Go",
   "license": "Other",
   "topics": [
@@ -20,7 +20,7 @@
     "sql"
   ],
   "createdAt": "2014-02-06T00:18:47Z",
-  "pushedAt": "2026-12-02T20:27:33Z",
+  "pushedAt": "2026-12-03T01:09:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6748139?v=4",
   "readme": "CockroachDB is a cloud-native distributed SQL database designed to build, scale, and manage modern, data-intensive applications. What is CockroachDB? Docs Starting with Cockroach Cloud Starting with CockroachDB Client Drivers Deployment Need Help? Contributing Design Comparison with Other Databases See Also",
@@ -36,5 +36,5 @@
     "sql"
   ],
   "addedAt": "2026-12-02T21:07:15.216Z",
-  "updatedAt": "2026-12-02T21:07:15.216Z"
+  "updatedAt": "2026-12-05T15:05:57.742Z"
 }

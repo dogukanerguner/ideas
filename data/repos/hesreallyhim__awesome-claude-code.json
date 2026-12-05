@@ -6,9 +6,9 @@
   "url": "https://github.com/hesreallyhim/awesome-claude-code",
   "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
   "homepage": null,
-  "stars": 59098,
-  "forks": 5035,
-  "openIssues": 1366,
+  "stars": 59420,
+  "forks": 5053,
+  "openIssues": 1454,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -33,7 +33,7 @@
     "llm"
   ],
   "createdAt": "2025-04-19T20:55:59Z",
-  "pushedAt": "2026-11-30T15:07:06Z",
+  "pushedAt": "2026-12-05T15:05:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/172150522?v=4",
   "readme": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC. A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins. Suitable for beginners and veterans, with an emphasis on code quality, security, and originality.",
@@ -59,5 +59,5 @@
     "coding-agent"
   ],
   "addedAt": "2026-11-11T17:41:56.766Z",
-  "updatedAt": "2026-11-30T15:37:17.023Z"
+  "updatedAt": "2026-12-05T15:06:13.100Z"
 }

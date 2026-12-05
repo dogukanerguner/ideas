@@ -6,7 +6,7 @@
   "url": "https://github.com/huggingface/text-generation-inference",
   "description": "Large Language Model Text Generation Inference",
   "homepage": "http://hf.co/docs/text-generation-inference",
-  "stars": 10876,
+  "stars": 10874,
   "forks": 1293,
   "openIssues": 324,
   "language": "Python",
@@ -45,5 +45,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:24.765Z",
-  "updatedAt": "2026-12-02T21:07:24.765Z"
+  "updatedAt": "2026-12-05T15:06:14.328Z"
 }

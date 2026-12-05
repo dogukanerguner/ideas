@@ -6,9 +6,9 @@
   "url": "https://github.com/denoland/deno",
   "description": "A modern runtime for JavaScript and TypeScript.",
   "homepage": "https://deno.com",
-  "stars": 109054,
-  "forks": 6664,
-  "openIssues": 1776,
+  "stars": 109126,
+  "forks": 6749,
+  "openIssues": 1795,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -18,10 +18,10 @@
     "typescript"
   ],
   "createdAt": "2018-05-15T01:34:26Z",
-  "pushedAt": "2026-11-30T13:53:42Z",
+  "pushedAt": "2026-12-04T09:09:05Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/42048915?v=4",
-  "readme": "Deno (/ˈdiːnoʊ/, pronounced dee-no) is a JavaScript, TypeScript, and WebAssembly runtime with secure defaults and a great developer experience. It's built on V8, Rust, and Tokio.",
+  "readme": "Deno (/ˈdiːnoʊ/, pronounced dee-no) is a JavaScript, TypeScript, and WebAssembly runtime with secure defaults and a great developer experience. It's built on V8, Rust, and Tokio. Install the Deno runtime on your system using one of the commands below. Note that there are a number of ways to install Deno - a comprehensive list of installation options can be found here.",
   "category": "backend",
   "categories": [
     "backend"
@@ -33,5 +33,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:39.650Z",
-  "updatedAt": "2026-11-30T15:37:09.164Z"
+  "updatedAt": "2026-12-05T15:06:00.523Z"
 }

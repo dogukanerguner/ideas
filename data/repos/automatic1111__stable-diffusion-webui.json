@@ -7,7 +7,7 @@
   "description": "Stable Diffusion web UI",
   "homepage": null,
   "stars": 165410,
-  "forks": 30974,
+  "forks": 30972,
   "openIssues": 2511,
   "language": "Python",
   "license": "AGPL-3.0",
@@ -55,5 +55,5 @@
     "unstable"
   ],
   "addedAt": "2026-11-11T17:41:57.788Z",
-  "updatedAt": "2026-11-30T15:37:04.086Z"
+  "updatedAt": "2026-12-05T15:05:51.192Z"
 }

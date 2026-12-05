@@ -7,8 +7,8 @@
   "description": "The official, opinionated, batteries-included toolset for efficient Redux development",
   "homepage": "https://redux.js.org/toolkit",
   "stars": 11248,
-  "forks": 1463,
-  "openIssues": 247,
+  "forks": 1455,
+  "openIssues": 253,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:44.949Z",
-  "updatedAt": "2026-12-02T21:07:44.949Z"
+  "updatedAt": "2026-12-05T15:06:44.198Z"
 }

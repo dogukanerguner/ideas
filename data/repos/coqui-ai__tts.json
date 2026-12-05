@@ -6,8 +6,8 @@
   "url": "https://github.com/coqui-ai/TTS",
   "description": "🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production",
   "homepage": "http://coqui.ai",
-  "stars": 46288,
-  "forks": 6163,
+  "stars": 46315,
+  "forks": 6169,
   "openIssues": 3,
   "language": "Python",
   "license": "MPL-2.0",
@@ -58,5 +58,5 @@
     "tts-model"
   ],
   "addedAt": "2026-11-11T17:41:58.448Z",
-  "updatedAt": "2026-11-30T15:37:08.327Z"
+  "updatedAt": "2026-12-05T15:05:58.952Z"
 }

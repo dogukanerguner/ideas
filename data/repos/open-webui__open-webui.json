@@ -6,9 +6,9 @@
   "url": "https://github.com/open-webui/open-webui",
   "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
   "homepage": "https://openwebui.com",
-  "stars": 159874,
-  "forks": 23198,
-  "openIssues": 357,
+  "stars": 160291,
+  "forks": 23256,
+  "openIssues": 303,
   "language": "Svelte",
   "license": "Other",
   "topics": [
@@ -29,7 +29,7 @@
     "webui"
   ],
   "createdAt": "2023-10-06T22:08:27Z",
-  "pushedAt": "2026-11-30T14:48:50Z",
+  "pushedAt": "2026-12-05T05:14:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/158137808?v=4",
   "readme": "Open WebUI is a home for AI : an extensible, easy-to-use, self-hosted platform built to run entirely offline. Connect local models through Ollama, use OpenAI-compatible APIs for local and cloud models, or add agents through Agent Client Protocol (ACP) . See the Docker installation guide for setup instructions and configuration options.",
@@ -54,5 +54,5 @@
     "webui"
   ],
   "addedAt": "2026-11-11T17:41:28.551Z",
-  "updatedAt": "2026-11-30T15:37:27.372Z"
+  "updatedAt": "2026-12-05T15:06:34.275Z"
 }

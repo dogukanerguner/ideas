@@ -6,9 +6,9 @@
   "url": "https://github.com/clerk/javascript",
   "description": "Official JavaScript repository for Clerk authentication",
   "homepage": "https://clerk.com",
-  "stars": 1787,
+  "stars": 1789,
   "forks": 497,
-  "openIssues": 170,
+  "openIssues": 166,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,7 +31,7 @@
     "vue"
   ],
   "createdAt": "2021-12-14T16:53:48Z",
-  "pushedAt": "2026-12-02T21:02:07Z",
+  "pushedAt": "2026-12-05T13:57:23Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/49538330?v=4",
   "readme": "Clerk helps developers build user management. We provide streamlined user experiences for your users to sign up, sign in, and manage their profile. This repository contains all the Clerk JavaScript SDKs under the @clerk namespace. Would you like to work on Open Source software and help maintain this repository? Apply today!",
@@ -57,5 +57,5 @@
     "react-router"
   ],
   "addedAt": "2026-12-02T21:07:14.586Z",
-  "updatedAt": "2026-12-02T21:07:14.586Z"
+  "updatedAt": "2026-12-05T15:05:56.833Z"
 }

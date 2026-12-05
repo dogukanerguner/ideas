@@ -6,9 +6,9 @@
   "url": "https://github.com/lancedb/lancedb",
   "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
   "homepage": "https://lancedb.com/docs",
-  "stars": 12027,
-  "forks": 1210,
-  "openIssues": 557,
+  "stars": 12044,
+  "forks": 1219,
+  "openIssues": 556,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -22,7 +22,7 @@
     "vector-database"
   ],
   "createdAt": "2023-02-28T01:15:17Z",
-  "pushedAt": "2026-12-02T21:06:43Z",
+  "pushedAt": "2026-12-05T13:14:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/108903835?v=4",
   "readme": "How to Install ✦ Detailed Documentation ✦ Tutorials and Recipes ✦ Contributors LanceDB is designed for fast, scalable, and production-ready vector search. It is built on top of the Lance columnar format. You can store, index, and search over petabytes of multimodal data and vectors with ease. LanceDB is a central location where developers can build, train and analyze their AI workloads.",
@@ -41,5 +41,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:30.143Z",
-  "updatedAt": "2026-12-02T21:07:30.143Z"
+  "updatedAt": "2026-12-05T15:06:20.757Z"
 }

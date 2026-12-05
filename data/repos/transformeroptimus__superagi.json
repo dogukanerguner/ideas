@@ -6,8 +6,8 @@
   "url": "https://github.com/TransformerOptimus/SuperAGI",
   "description": "<⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably.",
   "homepage": "https://superagi.com/",
-  "stars": 17756,
-  "forks": 2226,
+  "stars": 17764,
+  "forks": 2228,
   "openIssues": 271,
   "language": "Python",
   "license": "MIT",
@@ -53,5 +53,5 @@
     "superagi"
   ],
   "addedAt": "2026-12-02T21:08:13.841Z",
-  "updatedAt": "2026-12-02T21:08:13.841Z"
+  "updatedAt": "2026-12-05T15:06:55.518Z"
 }

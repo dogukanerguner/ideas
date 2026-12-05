@@ -6,8 +6,8 @@
   "url": "https://github.com/stanford-oval/storm",
   "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
   "homepage": "http://storm.genie.stanford.edu",
-  "stars": 32000,
-  "forks": 3028,
+  "stars": 32011,
+  "forks": 3029,
   "openIssues": 126,
   "language": "Python",
   "license": "MIT",
@@ -45,5 +45,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:08:13.476Z",
-  "updatedAt": "2026-12-02T21:08:13.476Z"
+  "updatedAt": "2026-12-05T15:06:49.073Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/swc-project/swc",
   "description": "Rust-based platform for the Web",
   "homepage": "https://swc.rs",
-  "stars": 34225,
-  "forks": 1671,
-  "openIssues": 380,
+  "stars": 34226,
+  "forks": 1661,
+  "openIssues": 368,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -25,7 +25,7 @@
     "typescript-parser"
   ],
   "createdAt": "2017-12-22T11:40:14Z",
-  "pushedAt": "2026-12-02T13:26:14Z",
+  "pushedAt": "2026-12-05T10:34:55Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/26715726?v=4",
   "readme": "SWC (stands for Speedy Web Compiler) is a super-fast TypeScript / JavaScript compiler written in Rust. It's a library for Rust and JavaScript at the same time. If you are using SWC from Rust, see rustdoc and for most users, your entry point for using the library will be parser.",
@@ -47,5 +47,5 @@
     "typescript-parser"
   ],
   "addedAt": "2026-12-02T21:07:50.684Z",
-  "updatedAt": "2026-12-02T21:07:50.684Z"
+  "updatedAt": "2026-12-05T15:06:51.490Z"
 }

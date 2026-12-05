@@ -6,9 +6,9 @@
   "url": "https://github.com/goauthentik/authentik",
   "description": "The authentication glue you need.",
   "homepage": "https://goauthentik.io",
-  "stars": 26550,
-  "forks": 2158,
-  "openIssues": 961,
+  "stars": 26569,
+  "forks": 2162,
+  "openIssues": 1001,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -31,7 +31,7 @@
     "sso"
   ],
   "createdAt": "2019-12-30T09:19:48Z",
-  "pushedAt": "2026-12-02T19:06:22Z",
+  "pushedAt": "2026-12-05T13:08:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/82976448?v=4",
   "readme": "authentik is an open-source Identity Provider (IdP) for modern SSO. It supports SAML, OAuth2/OIDC, LDAP, RADIUS, and more, designed for self-hosting from small labs to large production clusters. Our enterprise offering is available for organizations to securely replace existing IdPs such as Okta, Auth0, Entra ID, and Ping Identity for robust, large-scale identity management.",
@@ -56,5 +56,5 @@
     "saml-idp"
   ],
   "addedAt": "2026-12-02T21:07:22.431Z",
-  "updatedAt": "2026-12-02T21:07:22.431Z"
+  "updatedAt": "2026-12-05T15:06:10.817Z"
 }

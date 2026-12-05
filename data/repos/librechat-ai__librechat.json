@@ -6,9 +6,9 @@
   "url": "https://github.com/LibreChat-AI/LibreChat",
   "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
   "homepage": "https://librechat.ai/",
-  "stars": 47768,
-  "forks": 9863,
-  "openIssues": 1106,
+  "stars": 47859,
+  "forks": 9871,
+  "openIssues": 1024,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "skills"
   ],
   "createdAt": "2023-02-12T01:06:52Z",
-  "pushedAt": "2026-12-02T21:05:33Z",
+  "pushedAt": "2026-12-05T15:00:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/169401942?v=4",
   "readme": "Chat Projects: Organize conversations with shared instructions and reference files. Account protection: Register passkeys, change your email, and manage stronger account security controls. Agent Channels (beta): Connect Agents to Slack with linked accounts, approvals, and feedback. Background Responses: Save, review, cancel, and recover Agent API responses independently of a chat connection. SDK-backed Agents (experimental): Register local or remote runtimes with authorized host-tool access. Tools and prompts: Use MCP Apps, deferred Tool Search, clearer approvals, and Langfuse prompts in the catalog and Agent instructions. BYOM (highly experimental): Enroll personal machines, select…",
@@ -61,5 +61,5 @@
     "multi-agent"
   ],
   "addedAt": "2026-12-02T21:07:16.652Z",
-  "updatedAt": "2026-12-02T21:07:16.652Z"
+  "updatedAt": "2026-12-05T15:06:22.364Z"
 }

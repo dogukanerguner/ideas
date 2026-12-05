@@ -6,9 +6,9 @@
   "url": "https://github.com/vendurehq/vendure",
   "description": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
   "homepage": "https://www.vendure.io",
-  "stars": 8632,
-  "forks": 1569,
-  "openIssues": 209,
+  "stars": 8636,
+  "forks": 1573,
+  "openIssues": 223,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -27,7 +27,7 @@
     "shopping-cart"
   ],
   "createdAt": "2018-06-11T14:29:20Z",
-  "pushedAt": "2026-12-02T21:05:41Z",
+  "pushedAt": "2026-12-05T15:04:21Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/39629390?v=4",
   "readme": "Vendure is a commerce backend that engineering teams can change at the core. Model the catalog, orders, pricing, promotions and customers the way your business works, and serve B2B, D2C, marketplace and omnichannel sales from one GraphQL API. Model your business, no forks required: Extend or override any part of the system through stable plugin contracts and service overrides. Add custom entities, pricing logic, and workflows, and change core behaviour without patching it. One backend, every channel: A single extensible core serves any frontend through a GraphQL API, across D2C, B2B, marketplace, and omnichannel. No stitching together separate commerce services. One TypeScript stack:…",
@@ -53,5 +53,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:55.574Z",
-  "updatedAt": "2026-12-02T21:07:55.574Z"
+  "updatedAt": "2026-12-05T15:06:57.978Z"
 }

@@ -6,14 +6,14 @@
   "url": "https://github.com/zubair-trabzada/geo-seo-claude",
   "description": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community",
   "homepage": "https://www.skool.com/aiworkshop",
-  "stars": 12029,
-  "forks": 1795,
-  "openIssues": 32,
+  "stars": 12137,
+  "forks": 1806,
+  "openIssues": 33,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "createdAt": "2026-02-18T09:01:07Z",
-  "pushedAt": "2026-11-30T06:39:48Z",
+  "pushedAt": "2026-12-05T06:27:47Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/13802400?v=4",
   "readme": "GEO-first, SEO-supported. Optimize websites for AI-powered search engines (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews) while maintaining traditional SEO foundations. AI search is eating traditional search. This tool optimizes for where traffic is going, not where it was.",
@@ -30,5 +30,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T06:35:36.238Z",
-  "updatedAt": "2026-11-30T15:37:42.142Z"
+  "updatedAt": "2026-12-05T15:07:02.821Z"
 }

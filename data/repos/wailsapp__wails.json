@@ -6,9 +6,9 @@
   "url": "https://github.com/wailsapp/wails",
   "description": "Create beautiful applications using Go",
   "homepage": "https://wails.io",
-  "stars": 37229,
-  "forks": 1949,
-  "openIssues": 427,
+  "stars": 37273,
+  "forks": 1958,
+  "openIssues": 440,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -25,7 +25,7 @@
     "windows"
   ],
   "createdAt": "2018-12-15T23:14:06Z",
-  "pushedAt": "2026-11-30T00:19:10Z",
+  "pushedAt": "2026-12-05T00:56:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/39746503?v=4",
   "readme": "The traditional method of providing web interfaces to Go programs is via a built-in web server. Wails offers a different approach: it provides the ability to wrap both Go code and a web frontend into a single binary. Tools are provided to make this easy for you by handling project creation, compilation and bundling. All you have to do is get creative!",
@@ -48,5 +48,5 @@
     "desktop"
   ],
   "addedAt": "2026-11-11T17:41:54.242Z",
-  "updatedAt": "2026-11-30T15:37:40.237Z"
+  "updatedAt": "2026-12-05T15:07:00.101Z"
 }

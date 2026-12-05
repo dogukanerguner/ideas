@@ -6,7 +6,7 @@
   "url": "https://github.com/railwayapp/nixpacks",
   "description": "App source + Nix packages + Docker = Image",
   "homepage": "https://nixpacks.com",
-  "stars": 3560,
+  "stars": 3561,
   "forks": 322,
   "openIssues": 97,
   "language": "Rust",
@@ -37,5 +37,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:45.043Z",
-  "updatedAt": "2026-12-02T21:07:45.043Z"
+  "updatedAt": "2026-12-05T15:06:43.393Z"
 }

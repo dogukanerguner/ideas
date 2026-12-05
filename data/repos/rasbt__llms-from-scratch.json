@@ -6,9 +6,9 @@
   "url": "https://github.com/rasbt/LLMs-from-scratch",
   "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
   "homepage": "https://amzn.to/4fqvn0D",
-  "stars": 109467,
-  "forks": 16912,
-  "openIssues": 13,
+  "stars": 109587,
+  "forks": 16930,
+  "openIssues": 15,
   "language": "Jupyter Notebook",
   "license": "Other",
   "topics": [
@@ -33,7 +33,7 @@
     "transformers"
   ],
   "createdAt": "2023-07-23T18:15:57Z",
-  "pushedAt": "2026-11-26T15:25:17Z",
+  "pushedAt": "2026-12-05T03:45:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/5618407?v=4",
   "readme": "This repository contains the code for developing, pretraining, and finetuning a GPT-like LLM and is the official code repository for the book Build a Large Language Model (From Scratch). In Build a Large Language Model (From Scratch), you'll learn and understand how large language models (LLMs) work from the inside out by coding them from the ground up, step by step. In this book, I'll guide you through creating your own LLM, explaining each stage with clear text, diagrams, and examples.",
@@ -58,5 +58,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:44.737Z",
-  "updatedAt": "2026-12-02T21:07:44.737Z"
+  "updatedAt": "2026-12-05T15:06:43.303Z"
 }

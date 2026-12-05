@@ -6,9 +6,9 @@
   "url": "https://github.com/practical-tutorials/project-based-learning",
   "description": "Curated list of project-based tutorials",
   "homepage": null,
-  "stars": 290887,
-  "forks": 36888,
-  "openIssues": 213,
+  "stars": 291057,
+  "forks": 36913,
+  "openIssues": 217,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -41,5 +41,5 @@
     "webdevelopment"
   ],
   "addedAt": "2026-12-02T21:07:43.045Z",
-  "updatedAt": "2026-12-02T21:07:43.045Z"
+  "updatedAt": "2026-12-05T15:06:40.549Z"
 }

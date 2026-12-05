@@ -6,9 +6,9 @@
   "url": "https://github.com/fastapi/fastapi",
   "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
   "homepage": "https://fastapi.tiangolo.com/",
-  "stars": 105111,
-  "forks": 10420,
-  "openIssues": 47,
+  "stars": 105262,
+  "forks": 10417,
+  "openIssues": 44,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -28,10 +28,10 @@
     "websockets"
   ],
   "createdAt": "2018-12-08T08:21:47Z",
-  "pushedAt": "2026-11-24T11:14:37Z",
+  "pushedAt": "2026-12-05T12:53:01Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/156354296?v=4",
-  "readme": "FastAPI framework, high performance, easy to learn, fast to code, ready for production FastAPI is a modern, fast (high-performance), web framework for building APIs with Python based on standard Python type hints. Fast: Very high performance, on par with NodeJS and Go** (thanks to Starlette and Pydantic). One of the fastest Python frameworks available. Fast to code: Increase the speed to develop features by about 200% to 300%. Fewer bugs: Reduce about 40% of human (developer) induced errors. Intuitive**: Great editor support. Completion everywhere. Less time debugging. Easy**: Designed to be easy to use and learn. Less time reading docs. Short**: Minimize code duplication. Multiple features…",
+  "readme": "FastAPI framework, high performance, easy to learn, fast to code, ready for production FastAPI is a modern, fast (high-performance), web framework for building APIs with Python based on standard Python type hints. Fast: Very high performance, on par with NodeJS and Go (thanks to Starlette and Pydantic). One of the fastest Python frameworks available. Fast to code: Increase the speed to develop features by about 200% to 300%. * Fewer bugs: Reduce about 40% of human (developer) induced errors. * Intuitive: Great editor support. Completion everywhere. Less time debugging. Easy: Designed to be easy to use and learn. Less time reading docs. Short: Minimize code duplication. Multiple features…",
   "category": "backend",
   "categories": [
     "backend"
@@ -53,5 +53,5 @@
     "websockets"
   ],
   "addedAt": "2026-11-11T17:41:39.099Z",
-  "updatedAt": "2026-11-30T15:37:13.490Z"
+  "updatedAt": "2026-12-05T15:06:06.414Z"
 }

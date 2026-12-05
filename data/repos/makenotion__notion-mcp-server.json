@@ -6,9 +6,9 @@
   "url": "https://github.com/makenotion/notion-mcp-server",
   "description": "Official Notion MCP Server",
   "homepage": null,
-  "stars": 4738,
+  "stars": 4739,
   "forks": 656,
-  "openIssues": 220,
+  "openIssues": 221,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
@@ -26,5 +26,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:32.473Z",
-  "updatedAt": "2026-12-02T21:07:32.473Z"
+  "updatedAt": "2026-12-05T15:06:24.459Z"
 }

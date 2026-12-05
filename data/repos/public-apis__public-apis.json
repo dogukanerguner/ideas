@@ -6,9 +6,9 @@
   "url": "https://github.com/public-apis/public-apis",
   "description": "A collective list of free APIs",
   "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-  "stars": 502215,
-  "forks": 56601,
-  "openIssues": 3044,
+  "stars": 503060,
+  "forks": 56844,
+  "openIssues": 3248,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -27,10 +27,10 @@
     "software"
   ],
   "createdAt": "2016-03-20T23:49:42Z",
-  "pushedAt": "2026-11-30T03:49:51Z",
+  "pushedAt": "2026-12-04T22:04:24Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/51121562?v=4",
-  "readme": "APILayer unified suite allows you to integrate production-grade REST APIs using One Account, One Dashboard, and One API key. Whether you need to geocode an address, validate an email, fetch a flight, pull stock market data, or scrape a search result. Fork our official APILayer Postman Collection and get started in under 60 seconds.",
+  "readme": "One free API key for IP geolocation, email validation, flight data, stock prices and web search. Get your free API key · Try it in Postman · Join our Discord Featured APIs: IPstack · Marketstack · Aviationstack · Weatherstack · Positionstack · Mailboxlayer · Numverify · Fixer · Serpstack",
   "category": "learning",
   "categories": [
     "learning",
@@ -50,5 +50,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:56.874Z",
-  "updatedAt": "2026-11-30T15:37:31.473Z"
+  "updatedAt": "2026-12-05T15:06:41.875Z"
 }

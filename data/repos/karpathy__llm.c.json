@@ -6,8 +6,8 @@
   "url": "https://github.com/karpathy/llm.c",
   "description": "LLM training in simple, raw C/CUDA",
   "homepage": null,
-  "stars": 31603,
-  "forks": 3846,
+  "stars": 31622,
+  "forks": 3848,
   "openIssues": 236,
   "language": "Cuda",
   "license": "MIT",
@@ -16,7 +16,7 @@
   "pushedAt": "2025-06-26T17:03:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
-  "readme": "LLMs in simple, pure C/CUDA with no need for 245MB of PyTorch or 107MB of cPython. Current focus is on pretraining, in particular reproducing the GPT-2 and GPT-3 miniseries, along with a parallel PyTorch reference implementation in traingpt2.py. You'll recognize this file as a slightly tweaked nanoGPT, an earlier project of mine. Currently, llm.c is a bit faster than PyTorch Nightly (by about 7%). In addition to the bleeding edge mainline code in traingpt2.cu, we have a simple reference CPU fp32 implementation in 1,000 lines of clean code in one file traingpt2.c. I'd like this repo to only maintain C and CUDA code. Ports to other languages or repos are very welcome, but should be done in…",
+  "readme": "LLMs in simple, pure C/CUDA with no need for 245MB of PyTorch or 107MB of cPython. Current focus is on pretraining, in particular reproducing the GPT-2 and GPT-3 miniseries, along with a parallel PyTorch reference implementation in train_gpt2.py. You'll recognize this file as a slightly tweaked nanoGPT, an earlier project of mine. Currently, llm.c is a bit faster than PyTorch Nightly (by about 7%). In addition to the bleeding edge mainline code in train_gpt2.cu, we have a simple reference CPU fp32 implementation in ~1,000 lines of clean code in one file train_gpt2.c. I'd like this repo to only maintain C and CUDA code. Ports to other languages or repos are very welcome, but should be done…",
   "category": "llm",
   "categories": [
     "llm"
@@ -26,5 +26,5 @@
     "cuda"
   ],
   "addedAt": "2026-12-02T21:07:28.138Z",
-  "updatedAt": "2026-12-02T21:07:28.138Z"
+  "updatedAt": "2026-12-05T15:06:18.711Z"
 }

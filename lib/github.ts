@@ -57,7 +57,11 @@ export function cleanReadme(md: string): { excerpt: string; text: string } {
     .replace(/^\s*\[[^\]]+\]:\s*\S+.*$/gm, " ")
     .replace(/&nbsp;|&amp;|&#\d+;/g, " ")
     .replace(/`([^`]+)`/g, "$1")
-    .replace(/[*_~]{1,3}([^*_~\n]+)[*_~]{1,3}/g, "$1");
+    // emphasis: match the same delimiter on both sides; never eat snake_case underscores (node_modules)
+    .replace(/(\*{2,3})([^*]{1,400}?)\1/g, "$2")
+    .replace(/\*(?=\S)([^*\n]+?)\*/g, "$1")
+    .replace(/(^|[^\w])(_{1,3})(?=\S)([^_\n]+?)\2(?!\w)/g, "$1$3")
+    .replace(/~~([^~\n]+)~~/g, "$1");
   const text = t.replace(/\s+/g, " ").trim();
   const paras = t
     .split(/\n\s*\n/)

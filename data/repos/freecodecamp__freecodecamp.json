@@ -6,9 +6,9 @@
   "url": "https://github.com/freeCodeCamp/freeCodeCamp",
   "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
   "homepage": "https://contribute.freecodecamp.org",
-  "stars": 459871,
-  "forks": 47357,
-  "openIssues": 147,
+  "stars": 459942,
+  "forks": 47375,
+  "openIssues": 140,
   "language": "TypeScript",
   "license": "BSD-3-Clause",
   "topics": [
@@ -29,7 +29,7 @@
     "teachers"
   ],
   "createdAt": "2014-12-24T17:49:19Z",
-  "pushedAt": "2026-12-02T16:51:59Z",
+  "pushedAt": "2026-12-04T21:21:57Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/9892522?v=4",
   "readme": "freeCodeCamp.org is a friendly community where you can learn to code for free. It is run by a donor-supported 501(c)(3) charity to help millions of busy adults transition into tech. Our community has already helped more than 100,000 people get their first developer job.",
@@ -54,5 +54,5 @@
     "react"
   ],
   "addedAt": "2026-12-02T21:07:20.264Z",
-  "updatedAt": "2026-12-02T21:07:20.264Z"
+  "updatedAt": "2026-12-05T15:06:08.026Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/oraios/serena",
   "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
   "homepage": "https://oraios.github.io/serena",
-  "stars": 31912,
-  "forks": 2185,
-  "openIssues": 158,
+  "stars": 31986,
+  "forks": 2193,
+  "openIssues": 168,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -26,10 +26,10 @@
     "vibe-coding"
   ],
   "createdAt": "2025-03-23T22:35:24Z",
-  "pushedAt": "2026-11-27T15:52:21Z",
+  "pushedAt": "2026-12-04T10:19:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/181485370?v=4",
-  "readme": "Serena provides essential semantic code retrieval, editing, refactoring and debugging tools** that are akin to an IDE's capabilities, operating at the symbol level and exploiting relational structure. It integrates with any client/LLM via the model context protocol (MCP**).",
+  "readme": "Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that are akin to an IDE's capabilities, operating at the symbol level and exploiting relational structure. It integrates with any client/LLM via the model context protocol (MCP).",
   "category": "ai-coding",
   "categories": [
     "ai-coding",
@@ -51,5 +51,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:39.925Z",
-  "updatedAt": "2026-12-02T21:07:39.925Z"
+  "updatedAt": "2026-12-05T15:06:36.572Z"
 }

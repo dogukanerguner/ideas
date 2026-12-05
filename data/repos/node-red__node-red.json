@@ -6,9 +6,9 @@
   "url": "https://github.com/node-red/node-red",
   "description": "Low-code programming for event-driven applications",
   "homepage": "http://nodered.org",
-  "stars": 23915,
-  "forks": 3980,
-  "openIssues": 371,
+  "stars": 23937,
+  "forks": 3988,
+  "openIssues": 378,
   "language": "JavaScript",
   "license": "Apache-2.0",
   "topics": [
@@ -23,7 +23,7 @@
   "pushedAt": "2026-11-24T17:20:02Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/5375661?v=4",
-  "readme": "Check out https://nodered.org/docs/getting-started/ for full instructions on getting started. [!NOTE] More documentation can be found here. For further help, or general discussion, please join the Node-RED Forum or Node-RED Slack.",
+  "readme": "Check out https://nodered.org/docs/getting-started/ for full instructions on getting started. [!NOTE] More documentation can be found here. For further help, or general discussion, please join the Node-RED Forum or Node-RED Slack. Documentation ↗ About ↗ Installation ↗ Node-RED Library ↗ Custom Nodes & Integrations ↗ Shared Flows ↗ Node Collections ↗ Development Contributing Copyright and license",
   "category": "automation",
   "categories": [
     "automation"
@@ -37,5 +37,5 @@
     "visual-programming"
   ],
   "addedAt": "2026-12-02T21:07:38.189Z",
-  "updatedAt": "2026-12-02T21:07:38.189Z"
+  "updatedAt": "2026-12-05T15:06:32.811Z"
 }

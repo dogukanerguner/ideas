@@ -6,9 +6,9 @@
   "url": "https://github.com/langchain-ai/langgraph",
   "description": "Build resilient agents.",
   "homepage": "https://docs.langchain.com/oss/python/langgraph/",
-  "stars": 45620,
-  "forks": 7900,
-  "openIssues": 509,
+  "stars": 45871,
+  "forks": 7950,
+  "openIssues": 530,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,7 +32,7 @@
     "rag"
   ],
   "createdAt": "2023-08-09T18:33:12Z",
-  "pushedAt": "2026-11-30T14:59:51Z",
+  "pushedAt": "2026-12-04T22:46:06Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
   "readme": "Trusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents. [!TIP] If you're looking to quickly build agents, check out Deep Agents — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks.",
@@ -57,5 +57,5 @@
     "pydantic"
   ],
   "addedAt": "2026-11-11T17:41:21.547Z",
-  "updatedAt": "2026-11-30T15:37:20.661Z"
+  "updatedAt": "2026-12-05T15:06:21.295Z"
 }

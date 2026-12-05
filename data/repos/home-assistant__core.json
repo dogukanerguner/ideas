@@ -6,9 +6,9 @@
   "url": "https://github.com/home-assistant/core",
   "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
   "homepage": "https://www.home-assistant.io",
-  "stars": 92685,
-  "forks": 39428,
-  "openIssues": 3802,
+  "stars": 92727,
+  "forks": 39469,
+  "openIssues": 3923,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -22,10 +22,10 @@
     "raspberry-pi"
   ],
   "createdAt": "2013-09-17T07:29:48Z",
-  "pushedAt": "2026-12-02T21:05:53Z",
+  "pushedAt": "2026-12-05T14:04:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/13844975?v=4",
-  "readme": "Open source home automation that puts local control and privacy first. Powered by a worldwide community of tinkerers and DIY enthusiasts. Perfect to run on a Raspberry Pi or a local server. Check out home-assistant.io __ for a demo , installation instructions , tutorials and documentation .",
+  "readme": "Open source home automation that puts local control and privacy first. Powered by a worldwide community of tinkerers and DIY enthusiasts. Perfect to run on a Raspberry Pi or a local server. Check out home-assistant.io __ for a demo , installation instructions , tutorials __ and documentation __.",
   "category": "automation",
   "categories": [
     "automation"
@@ -41,5 +41,5 @@
     "privacy"
   ],
   "addedAt": "2026-12-02T21:07:24.258Z",
-  "updatedAt": "2026-12-02T21:07:24.258Z"
+  "updatedAt": "2026-12-05T15:06:13.471Z"
 }

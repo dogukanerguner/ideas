@@ -6,9 +6,9 @@
   "url": "https://github.com/mifi/lossless-cut",
   "description": "The swiss army knife of lossless video/audio editing",
   "homepage": "https://losslesscut.app/",
-  "stars": 46638,
-  "forks": 2391,
-  "openIssues": 197,
+  "stars": 46743,
+  "forks": 2408,
+  "openIssues": 206,
   "language": "TypeScript",
   "license": "GPL-2.0",
   "topics": [
@@ -46,5 +46,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:34.958Z",
-  "updatedAt": "2026-12-02T21:07:34.958Z"
+  "updatedAt": "2026-12-05T15:06:27.575Z"
 }

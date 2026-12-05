@@ -6,9 +6,9 @@
   "url": "https://github.com/getsentry/sentry",
   "description": "Developer-first error tracking and performance monitoring",
   "homepage": "https://sentry.io",
-  "stars": 45902,
-  "forks": 4996,
-  "openIssues": 2282,
+  "stars": 45939,
+  "forks": 5004,
+  "openIssues": 2328,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -29,7 +29,7 @@
     "tag-production"
   ],
   "createdAt": "2010-08-30T22:06:41Z",
-  "pushedAt": "2026-11-30T15:36:54Z",
+  "pushedAt": "2026-12-05T10:44:22Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/1396951?v=4",
   "readme": "Sentry is the debugging platform that helps every developer detect, trace, and fix issues. Code breaks, fix it faster. Documentation Discussions (Bugs, feature requests, general questions) Discord Contributing Bug Tracker Code Transifex (Translate Sentry\\!)",
@@ -55,5 +55,5 @@
     "tag-production"
   ],
   "addedAt": "2026-11-11T17:41:46.371Z",
-  "updatedAt": "2026-11-30T15:37:14.935Z"
+  "updatedAt": "2026-12-05T15:06:09.096Z"
 }

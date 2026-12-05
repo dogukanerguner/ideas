@@ -6,9 +6,9 @@
   "url": "https://github.com/mswjs/msw",
   "description": "The industry standard for API mocking in JavaScript.",
   "homepage": "https://mswjs.io",
-  "stars": 18370,
+  "stars": 18373,
   "forks": 655,
-  "openIssues": 16,
+  "openIssues": 15,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,7 +25,7 @@
     "service-worker"
   ],
   "createdAt": "2018-11-13T14:58:44Z",
-  "pushedAt": "2026-11-26T01:12:42Z",
+  "pushedAt": "2026-12-05T01:12:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/64637271?v=4",
   "readme": "Mock Service Worker The industry standard for API mocking in JavaScript. Seamless. A dedicated layer of requests interception at your disposal. Keep your application's code and tests unaware of whether something is mocked or not. Deviation-free. Request the same production resources and test the actual behavior of your app. Augment an existing API, or design it as you go when there is none. Familiar & Powerful. Use Express-like routing syntax to intercept requests. Use parameters, wildcards, and regular expressions to match requests, and respond with necessary status codes, headers, cookies, delays, or completely custom resolvers.",
@@ -50,5 +50,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:36.661Z",
-  "updatedAt": "2026-12-02T21:07:36.661Z"
+  "updatedAt": "2026-12-05T15:06:30.271Z"
 }

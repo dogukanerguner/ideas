@@ -6,7 +6,7 @@
   "url": "https://github.com/hpcaitech/Open-Sora",
   "description": "Open-Sora: Democratizing Efficient Video Production for All",
   "homepage": "https://hpcaitech.github.io/Open-Sora/",
-  "stars": 29978,
+  "stars": 29976,
   "forks": 3117,
   "openIssues": 16,
   "language": "Python",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:24.381Z",
-  "updatedAt": "2026-12-02T21:07:24.381Z"
+  "updatedAt": "2026-12-05T15:06:13.849Z"
 }

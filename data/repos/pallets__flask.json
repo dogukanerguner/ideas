@@ -6,8 +6,8 @@
   "url": "https://github.com/pallets/flask",
   "description": "The Python micro framework for building web applications.",
   "homepage": "https://flask.palletsprojects.com",
-  "stars": 75411,
-  "forks": 17325,
+  "stars": 74730,
+  "forks": 17338,
   "openIssues": 4,
   "language": "Python",
   "license": "BSD-3-Clause",
@@ -40,5 +40,5 @@
     "wsgi"
   ],
   "addedAt": "2026-12-02T21:07:40.617Z",
-  "updatedAt": "2026-12-02T21:07:40.617Z"
+  "updatedAt": "2026-12-05T15:06:37.156Z"
 }

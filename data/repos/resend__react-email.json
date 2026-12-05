@@ -6,9 +6,9 @@
   "url": "https://github.com/resend/react-email",
   "description": "💌 Build and send emails using React",
   "homepage": "https://react.email",
-  "stars": 20022,
-  "forks": 1124,
-  "openIssues": 43,
+  "stars": 20038,
+  "forks": 1126,
+  "openIssues": 49,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -16,7 +16,7 @@
     "hacktoberfest"
   ],
   "createdAt": "2022-09-19T19:24:54Z",
-  "pushedAt": "2026-11-27T10:27:56Z",
+  "pushedAt": "2026-12-04T21:31:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/109384852?v=4",
   "readme": "React Email The next generation of writing emails. High-quality, unstyled components for creating emails. A collection of high-quality, unstyled components for creating beautiful emails using React and TypeScript. It reduces the pain of coding responsive emails with dark mode support. It also takes care of inconsistencies between Gmail, Outlook, and other email clients for you.",
@@ -32,6 +32,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:48.529Z",
-  "updatedAt": "2026-11-30T15:37:33.026Z",
+  "updatedAt": "2026-12-05T15:06:44.972Z",
   "manualCategory": true
 }

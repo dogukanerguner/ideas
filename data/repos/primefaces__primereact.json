@@ -7,7 +7,7 @@
   "description": "The Most Complete React UI Component Library",
   "homepage": "https://primereact.org",
   "stars": 8309,
-  "forks": 1234,
+  "forks": 1233,
   "openIssues": 320,
   "language": "CSS",
   "license": "MIT",
@@ -33,7 +33,7 @@
     "ui-components"
   ],
   "createdAt": "2016-12-16T15:56:27Z",
-  "pushedAt": "2026-11-23T20:18:18Z",
+  "pushedAt": "2026-12-03T14:03:24Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/3494069?v=4",
   "readme": "[!WARNING] This repository is no longer under active development and receives security fixes only. PrimeReact continues as part of PrimeUI. Issues here are read-only. Bug reports and feature requests belong at PrimeUI; for security vulnerabilities, see SECURITY.md.",
@@ -58,5 +58,5 @@
     "responsive-components"
   ],
   "addedAt": "2026-12-02T21:07:43.864Z",
-  "updatedAt": "2026-12-02T21:07:43.864Z"
+  "updatedAt": "2026-12-05T15:06:41.331Z"
 }

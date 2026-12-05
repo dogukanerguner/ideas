@@ -6,8 +6,8 @@
   "url": "https://github.com/git/git",
   "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
   "homepage": null,
-  "stars": 64608,
-  "forks": 28722,
+  "stars": 64632,
+  "forks": 28731,
   "openIssues": 426,
   "language": "C",
   "license": "Other",
@@ -29,5 +29,5 @@
     "shell"
   ],
   "addedAt": "2026-12-02T21:07:21.543Z",
-  "updatedAt": "2026-12-02T21:07:21.543Z"
+  "updatedAt": "2026-12-05T15:06:09.906Z"
 }

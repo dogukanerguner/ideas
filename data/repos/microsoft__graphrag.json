@@ -6,8 +6,8 @@
   "url": "https://github.com/microsoft/graphrag",
   "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
   "homepage": "https://microsoft.github.io/graphrag/",
-  "stars": 36809,
-  "forks": 3905,
+  "stars": 36845,
+  "forks": 3911,
   "openIssues": 70,
   "language": "Python",
   "license": "MIT",
@@ -40,5 +40,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:34.118Z",
-  "updatedAt": "2026-12-02T21:07:34.118Z"
+  "updatedAt": "2026-12-05T15:06:26.655Z"
 }

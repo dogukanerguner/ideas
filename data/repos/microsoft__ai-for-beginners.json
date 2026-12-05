@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/AI-For-Beginners",
   "description": "12 Weeks, 24 Lessons, AI for All!",
   "homepage": null,
-  "stars": 71518,
-  "forks": 13963,
-  "openIssues": 13,
+  "stars": 71577,
+  "forks": 13993,
+  "openIssues": 14,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [
@@ -24,7 +24,7 @@
     "rnn"
   ],
   "createdAt": "2021-03-03T16:27:36Z",
-  "pushedAt": "2026-11-15T19:46:34Z",
+  "pushedAt": "2026-12-03T03:05:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "Explore the world of Artificial Intelligence (AI) with our 12-week, 24-lesson curriculum! It includes practical lessons, quizzes, and labs. The curriculum is beginner-friendly and covers tools like TensorFlow and PyTorch, as well as ethics in AI Prefer to Clone Locally? This repository includes 50+ language translations which significantly increases the download size. To clone without translations, use sparse checkout: Bash / macOS / Linux: CMD (Windows): This gives you everything you need to complete the course with a much faster download.",
@@ -45,5 +45,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-12-02T21:07:33.553Z",
-  "updatedAt": "2026-12-02T21:07:33.553Z"
+  "updatedAt": "2026-12-05T15:06:26.121Z"
 }

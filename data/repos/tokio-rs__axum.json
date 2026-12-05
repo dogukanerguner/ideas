@@ -6,9 +6,9 @@
   "url": "https://github.com/tokio-rs/axum",
   "description": "HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity",
   "homepage": null,
-  "stars": 28114,
-  "forks": 1583,
-  "openIssues": 108,
+  "stars": 28175,
+  "forks": 1589,
+  "openIssues": 105,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -17,7 +17,7 @@
     "rust"
   ],
   "createdAt": "2021-05-30T09:22:25Z",
-  "pushedAt": "2026-11-30T21:51:31Z",
+  "pushedAt": "2026-12-03T22:29:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/20248544?v=4",
   "readme": "axum is an HTTP routing and request-handling library that focuses on ergonomics and modularity. More information about this crate can be found in the crate documentation. Route requests to handlers with a macro free API. Declaratively parse requests using extractors. Simple and predictable error handling model. Generate responses with minimal boilerplate. Take full advantage of the [tower] and [tower-http] ecosystem of middleware, services, and utilities.",
@@ -31,5 +31,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:53.965Z",
-  "updatedAt": "2026-12-02T21:07:53.965Z"
+  "updatedAt": "2026-12-05T15:06:54.845Z"
 }

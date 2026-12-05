@@ -6,8 +6,8 @@
   "url": "https://github.com/airbnb/lottie-web",
   "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
   "homepage": null,
-  "stars": 32778,
-  "forks": 3008,
+  "stars": 32812,
+  "forks": 3013,
   "openIssues": 863,
   "language": "JavaScript",
   "license": "MIT",
@@ -28,5 +28,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:08.467Z",
-  "updatedAt": "2026-12-02T21:07:08.467Z"
+  "updatedAt": "2026-12-05T15:05:47.306Z"
 }

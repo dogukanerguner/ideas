@@ -6,14 +6,14 @@
   "url": "https://github.com/stanfordnlp/dspy",
   "description": "DSPy: The framework for programming—not prompting—language models",
   "homepage": "https://dspy.ai",
-  "stars": 39350,
-  "forks": 3580,
-  "openIssues": 876,
+  "stars": 39379,
+  "forks": 3584,
+  "openIssues": 883,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "createdAt": "2023-01-09T21:01:51Z",
-  "pushedAt": "2026-12-02T17:30:10Z",
+  "pushedAt": "2026-12-03T14:10:41Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/3046006?v=4",
   "readme": "DSPy is the framework for programming—rather than prompting—language models. It allows you to iterate fast on building modular AI systems and offers algorithms for optimizing their prompts and weights, whether you're building simple classifiers, sophisticated RAG pipelines, or Agent loops.",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:49.269Z",
-  "updatedAt": "2026-12-02T21:07:49.269Z"
+  "updatedAt": "2026-12-05T15:06:49.153Z"
 }

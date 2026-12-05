@@ -6,8 +6,8 @@
   "url": "https://github.com/shadcn-ui/ui",
   "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
   "homepage": "https://ui.shadcn.com",
-  "stars": 129521,
-  "forks": 11429,
+  "stars": 130012,
+  "forks": 11492,
   "openIssues": 1744,
   "language": "TypeScript",
   "license": "MIT",
@@ -31,7 +31,7 @@
     "vite"
   ],
   "createdAt": "2023-01-04T12:43:27Z",
-  "pushedAt": "2026-11-30T12:42:44Z",
+  "pushedAt": "2026-12-05T09:29:38Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/139895814?v=4",
   "readme": "A set of beautifully designed components that you can customize, extend, and build on. Start here then make it your own. Open Source. Open Code. Use this to build your own component library.",
@@ -56,5 +56,5 @@
     "tailwind"
   ],
   "addedAt": "2026-11-11T17:40:58.937Z",
-  "updatedAt": "2026-11-30T15:37:33.643Z"
+  "updatedAt": "2026-12-05T15:06:46.872Z"
 }

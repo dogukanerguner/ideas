@@ -6,14 +6,14 @@
   "url": "https://github.com/supabase/postgres",
   "description": "PostgreSQL with extensions and Supabase stuff",
   "homepage": "https://supabase.com",
-  "stars": 1809,
+  "stars": 1811,
   "forks": 288,
-  "openIssues": 112,
+  "openIssues": 104,
   "language": "Nix",
   "license": "PostgreSQL",
   "topics": [],
   "createdAt": "2020-04-10T08:02:57Z",
-  "pushedAt": "2026-12-02T20:59:15Z",
+  "pushedAt": "2026-12-04T22:19:48Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/54469796?v=4",
   "readme": "This guide covers getting up and running with Supabase Postgres. After reading this guide, you will understand: What Supabase Postgres provides and why you might want to use it How the project is organized and what each directory contains How to build and run Postgres with extensions locally The basics of working with the extension ecosystem",
@@ -26,5 +26,5 @@
     "nix"
   ],
   "addedAt": "2026-12-02T21:07:50.463Z",
-  "updatedAt": "2026-12-02T21:07:50.463Z"
+  "updatedAt": "2026-12-05T15:06:50.688Z"
 }

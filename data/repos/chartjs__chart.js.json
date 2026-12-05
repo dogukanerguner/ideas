@@ -6,9 +6,9 @@
   "url": "https://github.com/chartjs/Chart.js",
   "description": "Simple HTML5 Charts using the <canvas> tag",
   "homepage": "https://www.chartjs.org/",
-  "stars": 67856,
-  "forks": 11974,
-  "openIssues": 502,
+  "stars": 67860,
+  "forks": 11977,
+  "openIssues": 507,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -38,5 +38,5 @@
     "charts"
   ],
   "addedAt": "2026-12-02T21:07:13.980Z",
-  "updatedAt": "2026-12-02T21:07:13.980Z"
+  "updatedAt": "2026-12-05T15:05:56.107Z"
 }

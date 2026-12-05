@@ -6,8 +6,8 @@
   "url": "https://github.com/ixartz/SaaS-Boilerplate",
   "description": "🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, Roles & Permissions, i18n, Landing Page, DB, Logging, Testing",
   "homepage": "https://react-saas.com/",
-  "stars": 7498,
-  "forks": 1338,
+  "stars": 7502,
+  "forks": 1335,
   "openIssues": 3,
   "language": "TypeScript",
   "license": "MIT",
@@ -34,7 +34,7 @@
     "typescript"
   ],
   "createdAt": "2024-03-29T19:25:52Z",
-  "pushedAt": "2026-11-27T21:17:39Z",
+  "pushedAt": "2026-12-01T14:10:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/5209935?v=4",
   "readme": "🚀 SaaS Boilerplate is a powerful and fully customizable template to kickstart your SaaS applications. Built with Next.js and Tailwind CSS, and the modular UI components of Shadcn UI. This Next.js SaaS Template helps you to quickly build and launch SaaS with minimal effort.",
@@ -59,5 +59,5 @@
     "starter-kit"
   ],
   "addedAt": "2026-11-11T17:41:43.287Z",
-  "updatedAt": "2026-11-30T15:37:18.272Z"
+  "updatedAt": "2026-12-05T15:06:16.062Z"
 }

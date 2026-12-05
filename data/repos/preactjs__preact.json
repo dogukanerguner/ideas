@@ -6,9 +6,9 @@
   "url": "https://github.com/preactjs/preact",
   "description": "⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.",
   "homepage": "https://preactjs.com",
-  "stars": 39036,
-  "forks": 2502,
-  "openIssues": 43,
+  "stars": 39041,
+  "forks": 2496,
+  "openIssues": 42,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "virtual-dom"
   ],
   "createdAt": "2015-09-11T02:40:18Z",
-  "pushedAt": "2026-12-02T18:17:11Z",
+  "pushedAt": "2026-12-05T04:47:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/26872990?v=4",
   "readme": "Familiar React API & patterns: ES6 Class, hooks, and Functional Components Extensive React compatibility via a simple [preact/compat] alias Everything you need: JSX, VDOM , [DevTools], HMR , SSR . Highly optimized diff algorithm and seamless hydration from Server Side Rendering Supports all modern browsers Transparent asynchronous rendering with a pluggable scheduler",
@@ -41,5 +41,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:42.834Z",
-  "updatedAt": "2026-12-02T21:07:42.834Z"
+  "updatedAt": "2026-12-05T15:06:40.725Z"
 }

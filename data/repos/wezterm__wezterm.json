@@ -6,9 +6,9 @@
   "url": "https://github.com/wezterm/wezterm",
   "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
   "homepage": "https://wezterm.org/",
-  "stars": 29782,
-  "forks": 1941,
-  "openIssues": 2007,
+  "stars": 29813,
+  "forks": 1952,
+  "openIssues": 2013,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -20,7 +20,7 @@
     "terminal-emulators"
   ],
   "createdAt": "2018-02-07T05:35:46Z",
-  "pushedAt": "2026-11-30T10:35:54Z",
+  "pushedAt": "2026-12-04T06:47:08Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/198158019?v=4",
   "readme": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust This is a spare time project, so please bear with me. There are a couple of channels for support: You can use the GitHub issue tracker to see if someone else has a similar issue, or to file a new one. Start or join a thread in our GitHub Discussions; if you have general questions or want to chat with other wezterm users, you're welcome here! There is a Matrix room via Element.io for (potentially!) real time discussions.",
@@ -37,5 +37,5 @@
     "terminal-emulators"
   ],
   "addedAt": "2026-12-02T21:07:57.105Z",
-  "updatedAt": "2026-12-02T21:07:57.105Z"
+  "updatedAt": "2026-12-05T15:07:00.900Z"
 }

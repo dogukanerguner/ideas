@@ -6,14 +6,14 @@
   "url": "https://github.com/vuejs/core",
   "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
   "homepage": "https://vuejs.org/",
-  "stars": 55165,
-  "forks": 9312,
-  "openIssues": 989,
+  "stars": 55283,
+  "forks": 9314,
+  "openIssues": 955,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "createdAt": "2018-06-12T13:49:36Z",
-  "pushedAt": "2026-11-30T08:39:47Z",
+  "pushedAt": "2026-12-05T06:58:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6128107?v=4",
   "readme": "Vue.js is an MIT-licensed open source project with its ongoing development made possible entirely by the support of these awesome backers. If you'd like to join them, please consider sponsoring Vue's development. For questions and support please use the official forum or community chat. The issue list of this repo is exclusively for bug reports and feature requests.",
@@ -27,5 +27,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:37.460Z",
-  "updatedAt": "2026-11-30T15:37:40.743Z"
+  "updatedAt": "2026-12-05T15:06:59.699Z"
 }

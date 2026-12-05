@@ -6,9 +6,9 @@
   "url": "https://github.com/TanStack/router",
   "description": "🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).",
   "homepage": "https://tanstack.com/router",
-  "stars": 15428,
-  "forks": 1955,
-  "openIssues": 877,
+  "stars": 15457,
+  "forks": 1960,
+  "openIssues": 898,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -30,7 +30,7 @@
     "url"
   ],
   "createdAt": "2019-01-14T13:54:39Z",
-  "pushedAt": "2026-12-02T19:27:18Z",
+  "pushedAt": "2026-12-05T15:02:21Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/72518640?v=4",
   "readme": "We welcome issues and pull requests! Participate in GitHub discussions Chat with the community on Discord See CONTRIBUTING.md for setup instructions We're looking for TanStack Router & Start Partners to join our mission! Partner with us to push the boundaries of TanStack Router & Start and build amazing things together.",
@@ -55,5 +55,5 @@
     "typesafe"
   ],
   "addedAt": "2026-12-02T21:07:51.777Z",
-  "updatedAt": "2026-12-02T21:08:14.530Z"
+  "updatedAt": "2026-12-05T15:06:52.814Z"
 }

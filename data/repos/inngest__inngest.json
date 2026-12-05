@@ -6,9 +6,9 @@
   "url": "https://github.com/inngest/inngest",
   "description": "The leading workflow orchestration platform.  Run stateful step functions and AI workflows on serverless, servers, or the edge.",
   "homepage": "https://www.inngest.com/docs",
-  "stars": 6096,
-  "forks": 407,
-  "openIssues": 268,
+  "stars": 6101,
+  "forks": 408,
+  "openIssues": 263,
   "language": "Go",
   "license": "Other",
   "topics": [
@@ -22,7 +22,7 @@
     "workflows"
   ],
   "createdAt": "2021-06-07T18:26:33Z",
-  "pushedAt": "2026-12-02T20:46:33Z",
+  "pushedAt": "2026-12-05T09:21:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/78935958?v=4",
   "readme": "Inngest's durable functions replace queues, state management, and scheduling to enable any developer to write reliable step functions faster without touching infrastructure. 1. Write durable functions using any of our language SDKs 2. Run the Inngest Dev Server for a complete local development experience, with production parity. 3. Deploy your functions to your own infrastructure 4. Sync your application's functions with the Inngest Platform or a self-hosted Inngest server. 5. Inngest invokes your functions securely via HTTPS whenever triggering events are received.",
@@ -43,5 +43,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:25.760Z",
-  "updatedAt": "2026-12-02T21:07:25.760Z"
+  "updatedAt": "2026-12-05T15:06:15.663Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/Mintplex-Labs/anything-llm",
   "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
   "homepage": "https://anythingllm.com",
-  "stars": 68859,
-  "forks": 7801,
-  "openIssues": 378,
+  "stars": 68927,
+  "forks": 7820,
+  "openIssues": 422,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -56,5 +56,5 @@
     "self-hosted-ai"
   ],
   "addedAt": "2026-12-02T21:07:35.068Z",
-  "updatedAt": "2026-12-02T21:07:35.068Z"
+  "updatedAt": "2026-12-05T15:06:28.421Z"
 }

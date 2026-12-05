@@ -6,9 +6,9 @@
   "url": "https://github.com/charmbracelet/glow",
   "description": "Render markdown on the CLI, with pizzazz! 💅🏻",
   "homepage": null,
-  "stars": 28303,
-  "forks": 839,
-  "openIssues": 275,
+  "stars": 28360,
+  "forks": 844,
+  "openIssues": 283,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -33,5 +33,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:13.089Z",
-  "updatedAt": "2026-12-02T21:07:13.089Z"
+  "updatedAt": "2026-12-05T15:05:55.183Z"
 }

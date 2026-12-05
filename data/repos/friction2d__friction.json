@@ -6,8 +6,8 @@
   "url": "https://github.com/friction2d/friction",
   "description": "Friction Graphics",
   "homepage": "https://friction.graphics",
-  "stars": 2139,
-  "forks": 113,
+  "stars": 2149,
+  "forks": 116,
   "openIssues": 177,
   "language": "C++",
   "license": "GPL-3.0",
@@ -30,7 +30,7 @@
     "windows"
   ],
   "createdAt": "2023-03-02T13:39:54Z",
-  "pushedAt": "2026-11-24T20:35:33Z",
+  "pushedAt": "2026-12-04T20:26:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/131986185?v=4",
   "readme": "Friction is a powerful and versatile motion graphics application that allows you to create vector and raster animations for web and video. See https://friction.graphics/documentation for generic documentation. This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, version 3.",
@@ -56,5 +56,5 @@
     "vector-graphics"
   ],
   "addedAt": "2026-11-11T19:00:04.289Z",
-  "updatedAt": "2026-11-30T15:37:14.826Z"
+  "updatedAt": "2026-12-05T15:06:08.364Z"
 }

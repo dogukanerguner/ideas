@@ -6,7 +6,7 @@
   "url": "https://github.com/testing-library/react-testing-library",
   "description": "🐐 Simple and complete React DOM testing utilities that encourage good testing practices.",
   "homepage": "https://testing-library.com/react",
-  "stars": 19698,
+  "stars": 19706,
   "forks": 1169,
   "openIssues": 87,
   "language": "JavaScript",
@@ -20,7 +20,7 @@
   "pushedAt": "2026-08-27T17:40:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/49996085?v=4",
-  "readme": "Simple and complete React DOM testing utilities that encourage good testing practices.",
+  "readme": "Simple and complete React DOM testing utilities that encourage good testing practices. The problem The solution Installation Suppressing unnecessary warnings on React DOM 16.8 Examples Basic Example Complex Example More Examples Hooks Guiding Principles Docs Issues 🐛 Bugs 💡 Feature Requests ❓ Questions Contributors LICENSE",
   "category": "testing",
   "categories": [
     "testing"
@@ -31,5 +31,5 @@
     "testing"
   ],
   "addedAt": "2026-12-02T21:07:53.039Z",
-  "updatedAt": "2026-12-02T21:07:53.039Z"
+  "updatedAt": "2026-12-05T15:06:54.096Z"
 }

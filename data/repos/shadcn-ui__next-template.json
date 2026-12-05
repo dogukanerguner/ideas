@@ -7,7 +7,7 @@
   "description": "A Next.js 13 template for building apps with Radix UI and Tailwind CSS.",
   "homepage": "https://template.shadcn.com",
   "stars": 1494,
-  "forks": 250,
+  "forks": 251,
   "openIssues": 20,
   "language": "TypeScript",
   "license": null,
@@ -34,5 +34,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:47.076Z",
-  "updatedAt": "2026-12-02T21:07:47.076Z"
+  "updatedAt": "2026-12-05T15:06:46.561Z"
 }

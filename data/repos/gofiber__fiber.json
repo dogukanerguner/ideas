@@ -6,8 +6,8 @@
   "url": "https://github.com/gofiber/fiber",
   "description": "⚡️ Express inspired web framework written in Go",
   "homepage": "https://gofiber.io",
-  "stars": 40387,
-  "forks": 2248,
+  "stars": 40415,
+  "forks": 2280,
   "openIssues": 23,
   "language": "Go",
   "license": "MIT",
@@ -29,7 +29,7 @@
     "web"
   ],
   "createdAt": "2020-01-16T03:59:20Z",
-  "pushedAt": "2026-12-02T16:46:51Z",
+  "pushedAt": "2026-12-05T03:58:02Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/59947262?v=4",
   "readme": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. Tool Sponsors - supporting Fiber with free IDE licenses and AI credits",
@@ -53,5 +53,5 @@
     "web"
   ],
   "addedAt": "2026-12-02T21:07:22.653Z",
-  "updatedAt": "2026-12-02T21:07:22.653Z"
+  "updatedAt": "2026-12-05T15:06:10.838Z"
 }

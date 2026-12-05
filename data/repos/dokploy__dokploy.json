@@ -6,9 +6,9 @@
   "url": "https://github.com/Dokploy/dokploy",
   "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
   "homepage": "https://dokploy.com/",
-  "stars": 38855,
-  "forks": 3213,
-  "openIssues": 821,
+  "stars": 38909,
+  "forks": 3230,
+  "openIssues": 820,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -27,19 +27,19 @@
     "mysql",
     "nextjs",
     "postgresql",
+    "railway",
     "self-hosted",
     "vps"
   ],
   "createdAt": "2024-04-19T07:49:30Z",
-  "pushedAt": "2026-12-02T16:39:27Z",
+  "pushedAt": "2026-12-04T15:46:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/156882017?v=4",
-  "readme": "Dokploy is a free, self-hostable Platform as a Service (PaaS) that simplifies the deployment and management of applications and databases. Applications: Deploy any type of application (Node.js, PHP, Python, Go, Ruby, etc.). Databases: Create and manage databases with support for MySQL, PostgreSQL, MongoDB, MariaDB, libsql, and Redis. Backups: Automate backups for databases to an external storage destination. Docker Compose: Native support for Docker Compose to manage complex applications. Multi Node: Scale applications to multiple nodes using Docker Swarm to manage the cluster. Templates: Deploy open-source templates (Plausible, Pocketbase, Calcom, etc.) with a single click +600 Templates.…",
+  "readme": "Dokploy is a free, self-hostable Platform as a Service (PaaS) that simplifies the deployment and management of applications, databases, and servers, for your team and for your AI agents. Applications: Deploy any type of application (Node.js, PHP, Python, Go, Ruby, etc.) using Nixpacks, Railpack, Heroku or Paketo Buildpacks, a Dockerfile, or as a static site. Git & Image Sources: Deploy from GitHub, GitLab, Bitbucket, Gitea, any Git repository, a Docker image, or a drag-and-drop upload, with automatic deploys on push. Preview Deployments: Get an isolated preview deployment for every GitHub pull request. Rollbacks: Roll back an application to a previous deployment in one click. Databases:…",
   "category": "devops",
   "categories": [
     "devops",
-    "selfhost",
-    "database"
+    "selfhost"
   ],
   "tags": [
     "ai-agents",
@@ -58,5 +58,5 @@
     "nextjs"
   ],
   "addedAt": "2026-12-02T21:07:16.623Z",
-  "updatedAt": "2026-12-02T21:07:16.623Z"
+  "updatedAt": "2026-12-05T15:06:02.094Z"
 }

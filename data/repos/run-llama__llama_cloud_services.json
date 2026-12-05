@@ -6,8 +6,8 @@
   "url": "https://github.com/run-llama/llama_cloud_services",
   "description": "Knowledge Agents and Management in the Cloud",
   "homepage": "https://cloud.llamaindex.ai",
-  "stars": 4271,
-  "forks": 459,
+  "stars": 4270,
+  "forks": 458,
   "openIssues": 365,
   "language": "TypeScript",
   "license": "MIT",
@@ -55,5 +55,5 @@
     "pptx"
   ],
   "addedAt": "2026-12-02T21:07:46.478Z",
-  "updatedAt": "2026-12-02T21:07:46.478Z"
+  "updatedAt": "2026-12-05T15:06:45.727Z"
 }

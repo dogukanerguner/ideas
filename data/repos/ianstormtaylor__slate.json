@@ -6,9 +6,9 @@
   "url": "https://github.com/ianstormtaylor/slate",
   "description": "A completely customizable framework for building rich text editors. (Currently in beta.)",
   "homepage": "http://slatejs.org",
-  "stars": 31754,
-  "forks": 3307,
-  "openIssues": 11,
+  "stars": 31758,
+  "forks": 3308,
+  "openIssues": 14,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -22,7 +22,7 @@
     "text-editor"
   ],
   "createdAt": "2016-06-18T01:52:42Z",
-  "pushedAt": "2026-12-01T14:47:20Z",
+  "pushedAt": "2026-12-04T00:32:06Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/311752?v=4",
   "readme": "Slate lets you build rich, intuitive editors like those in Medium, Dropbox Paper or Google Docs—which are becoming table stakes for applications on the web—without your codebase getting mired in complexity. It can do this because all of its logic is implemented with a series of plugins, so you aren't ever constrained by what is or isn't in \"core\". You can think of it like a pluggable implementation of contenteditable built on top of React. It was inspired by libraries like Draft.js, Prosemirror and Quill.",
@@ -43,5 +43,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:25.437Z",
-  "updatedAt": "2026-12-02T21:07:25.437Z"
+  "updatedAt": "2026-12-05T15:06:14.879Z"
 }

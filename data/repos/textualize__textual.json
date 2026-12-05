@@ -6,8 +6,8 @@
   "url": "https://github.com/Textualize/textual",
   "description": "The lean application framework for Python.  Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser.",
   "homepage": "https://textual.textualize.io/",
-  "stars": 37812,
-  "forks": 1563,
+  "stars": 37851,
+  "forks": 1558,
   "openIssues": 424,
   "language": "Python",
   "license": "MIT",
@@ -37,5 +37,5 @@
     "tui"
   ],
   "addedAt": "2026-12-02T21:07:52.951Z",
-  "updatedAt": "2026-12-02T21:07:52.951Z"
+  "updatedAt": "2026-12-05T15:06:54.125Z"
 }

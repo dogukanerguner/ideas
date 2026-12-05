@@ -6,9 +6,9 @@
   "url": "https://github.com/ohmyzsh/ohmyzsh",
   "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
   "homepage": "https://ohmyz.sh",
-  "stars": 191092,
-  "forks": 27040,
-  "openIssues": 108,
+  "stars": 191140,
+  "forks": 27038,
+  "openIssues": 89,
   "language": "Shell",
   "license": "MIT",
   "topics": [
@@ -29,7 +29,7 @@
     "zsh-configuration"
   ],
   "createdAt": "2009-08-28T18:15:37Z",
-  "pushedAt": "2026-12-02T18:30:08Z",
+  "pushedAt": "2026-12-04T20:28:46Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/22552083?v=4",
   "readme": "Oh My Zsh is an open source, community-driven framework for managing your zsh configuration. Oh My Zsh will not make you a 10x developer...but you may feel like one. Once installed, your terminal shell will become the talk of the town or your money back! With each keystroke in your command prompt, you'll take advantage of the hundreds of powerful plugins and beautiful themes. Strangers will come up to you in cafés and ask you, \"that is amazing! are you some sort of genius?\"",
@@ -54,5 +54,5 @@
     "zsh"
   ],
   "addedAt": "2026-12-02T21:08:12.408Z",
-  "updatedAt": "2026-12-02T21:08:12.408Z"
+  "updatedAt": "2026-12-05T15:06:34.102Z"
 }

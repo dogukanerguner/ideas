@@ -6,9 +6,9 @@
   "url": "https://github.com/ratatui/ratatui",
   "description": "A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs",
   "homepage": "https://ratatui.rs",
-  "stars": 23498,
+  "stars": 23516,
   "forks": 839,
-  "openIssues": 172,
+  "openIssues": 171,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -24,7 +24,7 @@
   "pushedAt": "2026-11-30T18:14:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/125200832?v=4",
-  "readme": "Quickstart Documentation Templates Built with Ratatui Contributing Acknowledgements License \\ \\ [Ratatui Website] · [Docs] · [Widget Examples] · [App Examples] · [Changelog] \\ [Breaking Changes] · [Contributing] · [Report a bug] · [Request a Feature]",
+  "readme": "Quickstart Documentation Templates Built with Ratatui Contributing Acknowledgements License \\ \\ [Ratatui Website] · [Docs] · [Widget Examples] · [App Examples] · [Changelog] \\ [Breaking Changes] · [Contributing] · [Report a bug] · [Request a Feature] Ratatui (ˌræ.təˈtu.i) is a Rust crate for cooking up terminal user interfaces (TUIs). It provides a simple and flexible way to create text-based user interfaces in the terminal, which can be used for command-line applications, dashboards, and other interactive console programs.",
   "category": "cli",
   "categories": [
     "cli"
@@ -39,5 +39,5 @@
     "widgets"
   ],
   "addedAt": "2026-12-02T21:07:44.972Z",
-  "updatedAt": "2026-12-02T21:07:44.972Z"
+  "updatedAt": "2026-12-05T15:06:43.427Z"
 }

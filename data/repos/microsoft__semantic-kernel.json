@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/semantic-kernel",
   "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
   "homepage": "https://aka.ms/semantic-kernel",
-  "stars": 28827,
-  "forks": 4906,
-  "openIssues": 422,
+  "stars": 28838,
+  "forks": 4909,
+  "openIssues": 434,
   "language": "C#",
   "license": "MIT",
   "topics": [
@@ -19,7 +19,7 @@
     "sdk"
   ],
   "createdAt": "2023-02-27T17:39:42Z",
-  "pushedAt": "2026-12-02T08:54:36Z",
+  "pushedAt": "2026-12-04T20:16:11Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "[!IMPORTANT] Semantic Kernel is now Microsoft Agent Framework! Microsoft Agent Framework (MAF) is the enterprise‑ready successor to Semantic Kernel. Microsoft Agent Framework is now available at version 1.0 as a production-ready release: stable APIs, and a commitment to long-term support. Whether you're building a single assistant or orchestrating a fleet of specialized agents, Microsoft Agent Framework 1.0 gives you enterprise-grade multi-agent orchestration, multi-provider model support, and cross-runtime interoperability via A2A and MCP. Learn more about Semantic Kernel and Agent Framework here: Semantic Kernel and Microsoft Agent Framework on the Agent Framework blog, and try out the…",
@@ -36,5 +36,5 @@
     "csharp"
   ],
   "addedAt": "2026-12-02T21:07:34.710Z",
-  "updatedAt": "2026-12-02T21:07:34.710Z"
+  "updatedAt": "2026-12-05T15:06:27.477Z"
 }

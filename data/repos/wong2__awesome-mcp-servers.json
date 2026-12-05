@@ -7,7 +7,7 @@
   "description": "A curated list of Model Context Protocol (MCP) servers",
   "homepage": "https://mcpservers.org",
   "stars": 4422,
-  "forks": 2399,
+  "forks": 2425,
   "openIssues": 34,
   "language": null,
   "license": "MIT",
@@ -26,5 +26,5 @@
     "mcp"
   ],
   "addedAt": "2026-12-02T21:07:56.660Z",
-  "updatedAt": "2026-12-02T21:07:56.660Z"
+  "updatedAt": "2026-12-05T15:07:01.263Z"
 }

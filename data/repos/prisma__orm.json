@@ -6,9 +6,9 @@
   "url": "https://github.com/prisma/orm",
   "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
   "homepage": "https://www.prisma.io",
-  "stars": 47812,
-  "forks": 2636,
-  "openIssues": 2754,
+  "stars": 47823,
+  "forks": 2661,
+  "openIssues": 2765,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "typescript"
   ],
   "createdAt": "2019-06-20T13:33:47Z",
-  "pushedAt": "2026-11-30T15:37:09Z",
+  "pushedAt": "2026-12-05T06:00:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/17219288?v=4",
   "readme": "Using Prisma 7? It is maintained for eighteen months after release 8.0; supported versions says what that covers. Its source lives on the v7 branch of this repository and its docs at prisma.io/docs/orm/v7. Prisma 8 is a release candidate. Release 8.0 is expected in the next four to eight weeks. Until then a release candidate may include breaking changes, and every release ships with an upgrade recipe that the prisma-8 skill applies for you. The candidate is a complete implementation we stand behind: we treat bugs in it as urgent, and the risk you take on is a feature that is not built yet rather than churn. The feature scoreboard names every gap. New projects should start here. Existing…",
@@ -59,5 +59,5 @@
     "prisma-client"
   ],
   "addedAt": "2026-11-11T17:41:41.174Z",
-  "updatedAt": "2026-11-30T15:37:30.804Z"
+  "updatedAt": "2026-12-05T15:06:41.430Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/ant-design/ant-design",
   "description": "An enterprise-class UI design language and React UI library",
   "homepage": "https://ant.design",
-  "stars": 100463,
-  "forks": 54605,
-  "openIssues": 1171,
+  "stars": 100499,
+  "forks": 54599,
+  "openIssues": 1177,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,10 +21,10 @@
     "ui-library"
   ],
   "createdAt": "2015-04-24T15:37:24Z",
-  "pushedAt": "2026-12-02T02:26:23Z",
+  "pushedAt": "2026-12-05T10:07:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/12101536?v=4",
-  "readme": "",
+  "readme": "🌈 Enterprise-class UI designed for web applications. 📦 A set of high-quality React components out of the box. 🛡 Written in TypeScript with predictable static types. ⚙️ Whole package of design resources and development tools. 🌍 Internationalization support for dozens of languages. 🎨 Powerful theme customization based on CSS-in-JS.",
   "category": "ui",
   "categories": [
     "ui",
@@ -40,5 +40,5 @@
     "ui-library"
   ],
   "addedAt": "2026-12-02T21:07:09.587Z",
-  "updatedAt": "2026-12-02T21:07:09.587Z"
+  "updatedAt": "2026-12-05T15:05:48.622Z"
 }

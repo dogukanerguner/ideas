@@ -6,9 +6,9 @@
   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
   "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
   "homepage": "https://www.theunwindai.com",
-  "stars": 146361,
-  "forks": 21566,
-  "openIssues": 23,
+  "stars": 146951,
+  "forks": 21692,
+  "openIssues": 24,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -18,7 +18,7 @@
     "rag"
   ],
   "createdAt": "2024-04-29T05:30:25Z",
-  "pushedAt": "2026-11-29T20:52:57Z",
+  "pushedAt": "2026-12-05T06:13:02Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/31396011?v=4",
   "readme": "100+ open-source AI agents, agent skills, and RAG apps. Hand-built, tested end-to-end, Apache-2.0. Works with Claude, Gemini, GPT, DeepSeek, Llama, Qwen and other open-source models. Step-by-step tutorials on Unwind AI · Quick start · Browse all templates Give your coding agent new abilities. One command to install, plain English to use. Every skill ships real code and passes a security + eval CI gate. Works with Claude Code, Codex, Cursor, and other coding agents. Browse all skills →",
@@ -35,6 +35,6 @@
     "rag"
   ],
   "addedAt": "2026-11-11T17:41:56.529Z",
-  "updatedAt": "2026-11-30T15:37:33.821Z",
+  "updatedAt": "2026-12-05T15:06:47.291Z",
   "manualCategory": true
 }

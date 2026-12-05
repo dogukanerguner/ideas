@@ -6,9 +6,9 @@
   "url": "https://github.com/img2threejs/img2threejs",
   "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
   "homepage": "https://img2threejs.io",
-  "stars": 22167,
-  "forks": 1880,
-  "openIssues": 129,
+  "stars": 22752,
+  "forks": 1930,
+  "openIssues": 131,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -24,7 +24,7 @@
     "webgl"
   ],
   "createdAt": "2026-07-15T02:58:39Z",
-  "pushedAt": "2026-11-30T08:00:43Z",
+  "pushedAt": "2026-12-01T08:50:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/309001690?v=4",
   "readme": "Rebuild the object in a reference image as a code-only, procedural Three.js model. Quality-gated, animation-ready, and deliberately token-efficient — reconstruction-by-code, not photogrammetry, mesh extraction, or downloaded art packs. Reference images reconstructed in code as animation-ready Three.js models, running live in the browser.",
@@ -49,5 +49,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T18:14:17.741Z",
-  "updatedAt": "2026-11-30T15:37:17.908Z"
+  "updatedAt": "2026-12-05T15:06:15.083Z"
 }

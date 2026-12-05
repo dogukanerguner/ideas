@@ -6,8 +6,8 @@
   "url": "https://github.com/d3/d3",
   "description": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
   "homepage": "https://d3js.org",
-  "stars": 114074,
-  "forks": 22652,
+  "stars": 114069,
+  "forks": 22657,
   "openIssues": 27,
   "language": "Shell",
   "license": "ISC",
@@ -38,5 +38,5 @@
     "shell"
   ],
   "addedAt": "2026-12-02T21:07:15.379Z",
-  "updatedAt": "2026-12-02T21:07:15.379Z"
+  "updatedAt": "2026-12-05T15:05:59.255Z"
 }

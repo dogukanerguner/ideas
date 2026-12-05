@@ -6,9 +6,9 @@
   "url": "https://github.com/floating-ui/floating-ui",
   "description": "A JavaScript library to position floating elements and create interactions for them.",
   "homepage": "https://floating-ui.com",
-  "stars": 32904,
-  "forks": 1752,
-  "openIssues": 101,
+  "stars": 32916,
+  "forks": 1753,
+  "openIssues": 103,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -43,5 +43,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:19.755Z",
-  "updatedAt": "2026-12-02T21:07:19.755Z"
+  "updatedAt": "2026-12-05T15:06:07.190Z"
 }

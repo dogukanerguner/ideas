@@ -6,9 +6,9 @@
   "url": "https://github.com/angular/angular",
   "description": "Deliver web apps with confidence 🚀",
   "homepage": "https://angular.dev",
-  "stars": 101713,
-  "forks": 28058,
-  "openIssues": 980,
+  "stars": 101732,
+  "forks": 28060,
+  "openIssues": 987,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "web-performance"
   ],
   "createdAt": "2014-09-18T16:12:01Z",
-  "pushedAt": "2026-12-02T20:18:04Z",
+  "pushedAt": "2026-12-04T23:56:49Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/139426?v=4",
   "readme": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Get started with Angular, learn the fundamentals and explore advanced topics on our documentation website. Angular Elements Server Side Rendering Schematics Lazy Loading Animations",
@@ -40,5 +40,5 @@
     "web-performance"
   ],
   "addedAt": "2026-12-02T21:07:09.494Z",
-  "updatedAt": "2026-12-02T21:07:09.494Z"
+  "updatedAt": "2026-12-05T15:05:47.808Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/vercel/next.js",
   "description": "The React Framework",
   "homepage": "https://nextjs.org",
-  "stars": 143857,
-  "forks": 32655,
-  "openIssues": 4165,
+  "stars": 143961,
+  "forks": 32680,
+  "openIssues": 4187,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -28,7 +28,7 @@
     "vercel"
   ],
   "createdAt": "2016-10-05T23:32:51Z",
-  "pushedAt": "2026-11-30T15:31:01Z",
+  "pushedAt": "2026-12-05T14:49:49Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
   "readme": "Used by some of the world's largest companies, Next.js enables you to create full-stack web applications by extending the latest React features, and integrating powerful Rust-based JavaScript tooling for the fastest builds. Visit our Learn Next.js course to get started with Next.js. Visit the Next.js Showcase to see more sites built with Next.js.",
@@ -53,5 +53,5 @@
     "vercel"
   ],
   "addedAt": "2026-11-11T17:41:37.005Z",
-  "updatedAt": "2026-11-30T15:37:39.586Z"
+  "updatedAt": "2026-12-05T15:06:58.657Z"
 }

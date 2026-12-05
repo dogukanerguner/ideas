@@ -6,9 +6,9 @@
   "url": "https://github.com/strapi/strapi",
   "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
   "homepage": "https://strapi.io",
-  "stars": 73604,
-  "forks": 9971,
-  "openIssues": 578,
+  "stars": 73669,
+  "forks": 9976,
+  "openIssues": 582,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -33,7 +33,7 @@
     "typescript"
   ],
   "createdAt": "2015-09-30T15:34:48Z",
-  "pushedAt": "2026-11-30T15:36:03Z",
+  "pushedAt": "2026-12-05T13:24:22Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/19872173?v=4",
   "readme": "Open-source headless CMS, self-hosted or Cloud you're in control. The leading open-source headless CMS, 100% JavaScript/TypeScript, flexible and fully customizable. Docs · Strapi Cloud · Roadmap · Discord · Discussions Strapi is an open-source, self-hosted headless CMS that lets developers build content APIs fast while giving content creators a friendly editing interface. Define your content models and Strapi generates a full API, ready to consume from any frontend, mobile app, or IoT device.",
@@ -58,5 +58,5 @@
     "posgresql"
   ],
   "addedAt": "2026-11-11T17:41:47.482Z",
-  "updatedAt": "2026-11-30T15:37:34.789Z"
+  "updatedAt": "2026-12-05T15:06:49.933Z"
 }
