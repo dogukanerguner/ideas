@@ -21,7 +21,7 @@
   "pushedAt": "2026-11-17T09:38:48Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
-  "readme": "![PyPI][pypi-url] ![MIT licensed][mit-url] ![Python Version][python-url] ![Documentation][docs-url] ![Protocol][protocol-url] ![Specification][spec-url] It has a Get started guide, What's new in v2, the API reference, and the migration guide. The Model Context Protocol lets you build servers that expose data and functionality to LLM applications in a secure, standardized way. Think of it like a web API, but designed for LLM interactions. With this SDK you can:",
+  "readme": "It has a Get started guide, What's new in v2, the API reference, and the migration guide. The Model Context Protocol lets you build servers that expose data and functionality to LLM applications in a secure, standardized way. Think of it like a web API, but designed for LLM interactions. With this SDK you can:",
   "category": "mcp",
   "categories": [
     "mcp"

@@ -24,7 +24,7 @@
   "pushedAt": "2026-11-30T18:14:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/125200832?v=4",
-  "readme": "Quickstart Documentation Templates Built with Ratatui Contributing Acknowledgements License [![Crate Badge]][Crate] [![Repo Badge]][Repo] [![Docs Badge]][Docs] [![License Badge]][License] \\ [![CI Badge]][CI] [![Deps Badge]][Deps] [![Codecov Badge]][Codecov] [![Sponsors Badge]][Sponsors] \\ [Ratatui Website] · [Docs] · [Widget Examples] · [App Examples] · [Changelog] \\ [Breaking Changes] · [Contributing] · [Report a bug] · [Request a Feature]",
+  "readme": "Quickstart Documentation Templates Built with Ratatui Contributing Acknowledgements License \\ \\ [Ratatui Website] · [Docs] · [Widget Examples] · [App Examples] · [Changelog] \\ [Breaking Changes] · [Contributing] · [Report a bug] · [Request a Feature]",
   "category": "cli",
   "categories": [
     "cli"

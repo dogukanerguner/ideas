@@ -23,7 +23,7 @@
   "pushedAt": "2026-11-24T17:20:02Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/5375661?v=4",
-  "readme": "![Nodes][link-nodes] ![Flows][link-flows] ![Collections][link-collections] Check out https://nodered.org/docs/getting-started/ for full instructions on getting started. [!NOTE] More documentation can be found here. For further help, or general discussion, please join the Node-RED Forum or Node-RED Slack.",
+  "readme": "Check out https://nodered.org/docs/getting-started/ for full instructions on getting started. [!NOTE] More documentation can be found here. For further help, or general discussion, please join the Node-RED Forum or Node-RED Slack.",
   "category": "automation",
   "categories": [
     "automation"

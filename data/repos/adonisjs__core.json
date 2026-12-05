@@ -25,7 +25,7 @@
   "pushedAt": "2026-11-30T08:40:55Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/13810373?v=4",
-  "readme": "Fullstack MVC framework for Node.js AdonisJs is a fullstack Web framework with focus on ergonomics and speed . It takes care of much of the Web development hassles, offering you a clean and stable API to build Web apps and micro services. [![gh-workflow-image]][gh-workflow-url] [![npm-image]][npm-url] ![][typescript-image] [![license-image]][license-url]",
+  "readme": "Fullstack MVC framework for Node.js AdonisJs is a fullstack Web framework with focus on ergonomics and speed . It takes care of much of the Web development hassles, offering you a clean and stable API to build Web apps and micro services.",
   "category": "backend",
   "categories": [
     "backend"

@@ -27,7 +27,7 @@
   "pushedAt": "2026-11-30T15:30:50Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/131470832?v=4",
-  "readme": "Add super-agents to the chats your team already uses. They take on work by themselves and get better every week. English · 简体中文 · Official Site · Changelog · Documents · Blog · Feedback ![][github-release-link] ![][docker-release-link] ![][vercel-link] ![][discord-link] ![][codecov-link] ![][github-action-test-link] ![][github-action-release-link] ![][github-releasedate-link] ![][github-contributors-link] ![][github-forks-link] ![][github-stars-link] ![][github-issues-link] ![][github-license-link]",
+  "readme": "Add super-agents to the chats your team already uses. They take on work by themselves and get better every week. English · 简体中文 · Official Site · Changelog · Documents · Blog · Feedback",
   "category": "llm",
   "categories": [
     "llm",

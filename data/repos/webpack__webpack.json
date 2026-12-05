@@ -33,7 +33,7 @@
   "pushedAt": "2026-12-02T20:11:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/2105791?v=4",
-  "readme": "![node][node-url] ![builds1][builds1-url] ![dependency-review][dependency-review-url] ![OpenSSF Scorecard][scorecard-url] ![OpenSSF Best Practices][best-practices-url] ![coverage][cover-url] Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset.",
+  "readme": "Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset.",
   "category": "frontend",
   "categories": [
     "frontend"

@@ -37,7 +37,7 @@
   "pushedAt": "2026-11-30T05:37:14Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/1777663?v=4",
-  "readme": "![crates.io][crates.io] ![Downloads][releases] ![Built with Nix][builtwithnix] It remembers which directories you use most frequently, so you can \"jump\" to them in just a few keystrokes. zoxide works on all major shells. zoxide runs on most major platforms. If your platform isn't listed below, please open an issue.",
+  "readme": "It remembers which directories you use most frequently, so you can \"jump\" to them in just a few keystrokes. zoxide works on all major shells. zoxide runs on most major platforms. If your platform isn't listed below, please open an issue.",
   "category": "cli",
   "categories": [
     "cli"

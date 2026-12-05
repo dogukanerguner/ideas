@@ -24,7 +24,7 @@
   "pushedAt": "2026-12-02T02:26:23Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/12101536?v=4",
-  "readme": "![CI status][github-action-url] ![codecov][codecov-url] ![NPM version][npm-url] ![NPM downloads][download-url] ![][bundlephobia-url] ![][jsdelivr-url] ![Follow Twitter][twitter-url] ![dumi][dumi-url] ![FOSSA Status][fossa-url] ![Issues need help][help-wanted-url] ![LFX Active Contributors][lfx-url]",
+  "readme": "",
   "category": "ui",
   "categories": [
     "ui",

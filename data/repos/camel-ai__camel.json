@@ -26,7 +26,7 @@
   "pushedAt": "2026-11-30T17:40:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/134388954?v=4",
-  "readme": "![Documentation][docs-url] ![Discord][discord-url] ![X][x-url] ![Reddit][reddit-url] ![Wechat][wechat-url] ![Hugging Face][huggingface-url] ![Star][star-url] ![Package License][package-license-url] ![PyPI Download][package-download-url] ![][join-us] 🐫 CAMEL is an open-source community dedicated to finding the scaling laws of agents. We believe that studying these agents on a large scale offers valuable insights into their behaviors, capabilities, and potential risks. To facilitate research in this field, we implement and support various types of agents, tasks, prompts, models, and simulated environments.",
+  "readme": "🐫 CAMEL is an open-source community dedicated to finding the scaling laws of agents. We believe that studying these agents on a large scale offers valuable insights into their behaviors, capabilities, and potential risks. To facilitate research in this field, we implement and support various types of agents, tasks, prompts, models, and simulated environments.",
   "category": "ai-agents",
   "categories": [
     "ai-agents"

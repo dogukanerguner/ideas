@@ -20,7 +20,7 @@
   "pushedAt": "2026-08-27T17:40:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/49996085?v=4",
-  "readme": "Simple and complete React DOM testing utilities that encourage good testing practices. ![Build Status][build] ![Code Coverage][coverage] ![version][package] ![downloads][npmtrends] ![MIT License][license] ![All Contributors](#contributors) ![PRs Welcome][prs] ![Code of Conduct][coc] ![Discord][discord]",
+  "readme": "Simple and complete React DOM testing utilities that encourage good testing practices.",
   "category": "testing",
   "categories": [
     "testing"

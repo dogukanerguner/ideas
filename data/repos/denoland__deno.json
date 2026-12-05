@@ -21,7 +21,7 @@
   "pushedAt": "2026-11-30T13:53:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/42048915?v=4",
-  "readme": "![Twitter badge][Twitter link] ![Bluesky badge][Bluesky link] ![Discord badge][Discord link] ![YouTube badge][YouTube link] Deno (/ˈdiːnoʊ/, pronounced dee-no) is a JavaScript, TypeScript, and WebAssembly runtime with secure defaults and a great developer experience. It's built on V8, Rust, and Tokio.",
+  "readme": "Deno (/ˈdiːnoʊ/, pronounced dee-no) is a JavaScript, TypeScript, and WebAssembly runtime with secure defaults and a great developer experience. It's built on V8, Rust, and Tokio.",
   "category": "backend",
   "categories": [
     "backend"

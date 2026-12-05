@@ -37,7 +37,7 @@
   "pushedAt": "2026-12-02T20:22:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/7366472?v=4",
-  "readme": "![Build status][github-actions-url] ![Matrix chat][matrix-url] ![Merged PRs][prs-merged-url] ![GitHub contributors][contributors-url] ![license][license-url] ![Mastodon][mastodon-url] The tldr-pages project is a collection of community-maintained help pages for command-line tools, that aims to be a simpler, more approachable complement to traditional man pages.",
+  "readme": "The tldr-pages project is a collection of community-maintained help pages for command-line tools, that aims to be a simpler, more approachable complement to traditional man pages.",
   "category": "cli",
   "categories": [
     "cli"

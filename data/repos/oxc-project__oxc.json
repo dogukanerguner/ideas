@@ -24,7 +24,7 @@
   "pushedAt": "2026-12-02T21:01:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/149946238?v=4",
-  "readme": "![Discord chat][discord-url] ![Playground][playground-url] ![Website][website-url] The Oxidation Compiler is a collection of high-performance tools for JavaScript and TypeScript written in Rust. Oxc is part of VoidZero's vision for a unified, high-performance toolchain for JavaScript. It powers Rolldown ([Vite]'s bundler) and enables the next generation of ultra-fast development tools that work seamlessly together.",
+  "readme": "The Oxidation Compiler is a collection of high-performance tools for JavaScript and TypeScript written in Rust. Oxc is part of VoidZero's vision for a unified, high-performance toolchain for JavaScript. It powers Rolldown ([Vite]'s bundler) and enables the next generation of ultra-fast development tools that work seamlessly together.",
   "category": "testing",
   "categories": [
     "testing",

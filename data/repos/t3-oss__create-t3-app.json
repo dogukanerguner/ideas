@@ -29,7 +29,7 @@
   "pushedAt": "2025-12-13T10:39:23Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/108266839?v=4",
-  "readme": "![PRs-Welcome][contribute-url] ![NPM version][npm-url] ![Downloads][npm-url] The \"T3 Stack\" is a web development stack made by Theo focused on simplicity, modularity, and full-stack typesafety. It consists of: Kind of? create-t3-app is a CLI built by seasoned T3 Stack devs to streamline the setup of a modular T3 Stack app. This means each piece is optional, and the \"template\" is generated based on your specific needs.",
+  "readme": "The \"T3 Stack\" is a web development stack made by Theo focused on simplicity, modularity, and full-stack typesafety. It consists of: Kind of? create-t3-app is a CLI built by seasoned T3 Stack devs to streamline the setup of a modular T3 Stack app. This means each piece is optional, and the \"template\" is generated based on your specific needs.",
   "category": "starters",
   "categories": [
     "starters"

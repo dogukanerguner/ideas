@@ -49,6 +49,9 @@ export function cleanReadme(md: string): { excerpt: string; text: string } {
     .replace(/<[^>]+>/g, " ")
     .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
     .replace(/\[!\[[^\]]*\]\([^)]*\)\]\([^)]*\)/g, " ")
+    // reference-style badges: [![alt][img]][link], [![alt](src)][link], ![alt][img]
+    .replace(/\[\s*!\[[^\]]*\](\[[^\]]*\]|\([^)]*\))?\s*\]\[[^\]]*\]/g, " ")
+    .replace(/!\[[^\]]*\](\[[^\]]*\])?/g, " ")
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
     .replace(/\[([^\]]+)\]\[[^\]]*\]/g, "$1")
     .replace(/^\s*\[[^\]]+\]:\s*\S+.*$/gm, " ")
