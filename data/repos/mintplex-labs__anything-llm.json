@@ -6,9 +6,9 @@
   "url": "https://github.com/Mintplex-Labs/anything-llm",
   "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
   "homepage": "https://anythingllm.com",
-  "stars": 68927,
-  "forks": 7820,
-  "openIssues": 422,
+  "stars": 68983,
+  "forks": 7830,
+  "openIssues": 349,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -29,7 +29,7 @@
     "vector-database"
   ],
   "createdAt": "2023-06-04T02:29:14Z",
-  "pushedAt": "2026-11-24T21:12:02Z",
+  "pushedAt": "2026-12-06T07:59:48Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/134426827?v=4",
   "readme": "AnythingLLM: The all-in-one AI app you were looking for. Chat with your docs, use AI Agents, hyper-configurable, multi-user, & no frustrating setup required. Chat with your docs. Automate complex workflows with AI Agents. Hyper-configurable, multi-user ready, battle-tested—and runs locally by default with zero setup friction.",
@@ -56,5 +56,5 @@
     "self-hosted-ai"
   ],
   "addedAt": "2026-12-02T21:07:35.068Z",
-  "updatedAt": "2026-12-05T15:06:28.421Z"
+  "updatedAt": "2026-12-07T15:33:56.942Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/xyflow/xyflow",
   "description": "React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow.dev) and Vue (https://vueflow.dev). Ready out-of-the-box and infinitely customizable.",
   "homepage": "https://xyflow.com",
-  "stars": 39296,
-  "forks": 2617,
-  "openIssues": 120,
+  "stars": 39307,
+  "forks": 2620,
+  "openIssues": 119,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -27,7 +27,7 @@
     "workflow"
   ],
   "createdAt": "2019-07-15T14:47:30Z",
-  "pushedAt": "2026-12-03T10:38:33Z",
+  "pushedAt": "2026-12-07T12:40:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/7106853?v=4",
   "readme": "Powerful open source libraries for building node-based UIs with React, Svelte and Vue. Ready out-of-the-box and infinitely customizable. The xyflow repository is the home of several packages: React Flow @xyflow/react packages/react Svelte Flow @xyflow/svelte packages/svelte Vue Flow @xyflow/vue packages/vue Shared helper library @xyflow/system packages/system React Flow 11 (legacy package) reactflow v11 branch",
@@ -52,6 +52,6 @@
     "workflow"
   ],
   "addedAt": "2026-11-11T17:41:35.364Z",
-  "updatedAt": "2026-12-05T15:07:01.698Z",
+  "updatedAt": "2026-12-07T15:34:20.542Z",
   "manualCategory": true
 }

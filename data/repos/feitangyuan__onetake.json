@@ -6,8 +6,8 @@
   "url": "https://github.com/feitangyuan/onetake",
   "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
   "homepage": "https://onetakemotion.com",
-  "stars": 4850,
-  "forks": 360,
+  "stars": 4962,
+  "forks": 369,
   "openIssues": 11,
   "language": "Python",
   "license": "Other",
@@ -43,5 +43,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T19:09:40.372Z",
-  "updatedAt": "2026-12-05T15:06:06.613Z"
+  "updatedAt": "2026-12-07T15:33:42.267Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/elysiajs/elysia",
   "description": "Ergonomic Framework for Humans",
   "homepage": "https://elysiajs.com",
-  "stars": 19499,
-  "forks": 625,
-  "openIssues": 419,
+  "stars": 19526,
+  "forks": 626,
+  "openIssues": 422,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "web"
   ],
   "createdAt": "2022-12-04T12:53:30Z",
-  "pushedAt": "2026-12-04T09:18:55Z",
+  "pushedAt": "2026-12-06T00:30:53Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/119793569?v=4",
   "readme": "TypeScript with End-to-End Type Safety, type integrity, and exceptional developer experience. Supercharged by Bun.",
@@ -37,5 +37,5 @@
     "web"
   ],
   "addedAt": "2026-11-11T17:41:39.101Z",
-  "updatedAt": "2026-12-05T15:06:04.098Z"
+  "updatedAt": "2026-12-07T15:33:40.597Z"
 }

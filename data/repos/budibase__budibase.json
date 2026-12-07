@@ -6,9 +6,9 @@
   "url": "https://github.com/Budibase/budibase",
   "description": "AI agents, automations and apps that run your operations. Model agnostic.",
   "homepage": "https://budibase.com",
-  "stars": 28459,
+  "stars": 28466,
   "forks": 2236,
-  "openIssues": 305,
+  "openIssues": 299,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -34,7 +34,7 @@
     "workflow-engine"
   ],
   "createdAt": "2019-06-07T11:03:41Z",
-  "pushedAt": "2026-12-04T17:14:46Z",
+  "pushedAt": "2026-12-07T15:27:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/45009727?v=4",
   "readme": "Budibase is an open-source operations platform that saves engineers 100s of hours building Agents, Apps and Automations, securely. Get started - we host (Budibase Cloud) · Get started - you host (Docker, K8s, DO) · Docs · Feature request · Report a bug · Support: Discussions",
@@ -59,5 +59,5 @@
     "requests"
   ],
   "addedAt": "2026-11-11T17:41:50.178Z",
-  "updatedAt": "2026-12-05T15:05:53.503Z"
+  "updatedAt": "2026-12-07T15:33:33.925Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/neutralinojs/neutralinojs",
   "description": "Portable and lightweight cross-platform desktop application development framework",
   "homepage": "https://neutralino.js.org",
-  "stars": 8705,
-  "forks": 560,
-  "openIssues": 147,
+  "stars": 8708,
+  "forks": 562,
+  "openIssues": 150,
   "language": "C",
   "license": "Other",
   "topics": [
@@ -25,7 +25,7 @@
     "neutralinojs"
   ],
   "createdAt": "2018-06-23T03:30:41Z",
-  "pushedAt": "2026-12-05T00:25:31Z",
+  "pushedAt": "2026-12-07T00:27:59Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/36976817?v=4",
   "readme": "Neutralinojs is a lightweight and portable desktop application development framework. It lets you develop lightweight cross-platform desktop applications using JavaScript, HTML and CSS. Apps built with Neutralinojs can run on Linux, macOS, Windows, Web, and Chrome. Also, you can extend Neutralinojs with any programming language (via extensions IPC) and use Neutralinojs as a part of any source file (via child processes IPC).",
@@ -47,5 +47,5 @@
     "desktop"
   ],
   "addedAt": "2026-12-02T21:07:37.648Z",
-  "updatedAt": "2026-12-05T15:06:31.825Z"
+  "updatedAt": "2026-12-07T15:33:59.461Z"
 }

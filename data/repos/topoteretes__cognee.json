@@ -6,9 +6,9 @@
   "url": "https://github.com/topoteretes/cognee",
   "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
   "homepage": "https://www.cognee.ai",
-  "stars": 33853,
-  "forks": 3604,
-  "openIssues": 1168,
+  "stars": 33879,
+  "forks": 3603,
+  "openIssues": 1166,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -33,7 +33,7 @@
     "vector-database"
   ],
   "createdAt": "2023-08-16T16:16:33Z",
-  "pushedAt": "2026-12-04T20:26:58Z",
+  "pushedAt": "2026-12-07T14:43:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/125468716?v=4",
   "readme": "Demo . Docs . Learn More · Join Discord · Join r/AIMemory . Community Plugins & Add-ons Cognee is a free open-source AI memory platform that gives AI agents persistent long-term memory across sessions. Turn documents, code, and conversations into a self-hosted knowledge graph your agents can search and reuse.",
@@ -59,5 +59,5 @@
     "knowledge"
   ],
   "addedAt": "2026-12-02T21:07:53.932Z",
-  "updatedAt": "2026-12-05T15:06:55.555Z"
+  "updatedAt": "2026-12-07T15:34:15.990Z"
 }

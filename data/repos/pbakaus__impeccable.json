@@ -6,9 +6,9 @@
   "url": "https://github.com/pbakaus/impeccable",
   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
   "homepage": "https://impeccable.style",
-  "stars": 122342,
-  "forks": 7456,
-  "openIssues": 74,
+  "stars": 123371,
+  "forks": 7528,
+  "openIssues": 80,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -19,7 +19,7 @@
     "slop"
   ],
   "createdAt": "2025-11-16T01:52:04Z",
-  "pushedAt": "2026-12-05T12:42:59Z",
+  "pushedAt": "2026-12-07T13:18:46Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
   "readme": "The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit. Reload your coding tool, then run /impeccable init in your agent ($impeccable init on Codex).",
@@ -37,5 +37,5 @@
     "rust"
   ],
   "addedAt": "2026-11-11T18:35:39.690Z",
-  "updatedAt": "2026-12-05T15:06:37.326Z"
+  "updatedAt": "2026-12-07T15:34:03.459Z"
 }

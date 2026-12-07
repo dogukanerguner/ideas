@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/markitdown",
   "description": "Python tool for converting files and office documents to Markdown.",
   "homepage": null,
-  "stars": 199888,
-  "forks": 15234,
-  "openIssues": 869,
+  "stars": 200222,
+  "forks": 15277,
+  "openIssues": 893,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -41,5 +41,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:34.194Z",
-  "updatedAt": "2026-12-05T15:06:26.775Z"
+  "updatedAt": "2026-12-07T15:33:56.024Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/pencil2d/pencil",
   "description": "Pencil2D is an easy, intuitive tool to make 2D hand-drawn animations. Pencil2D is open source and cross-platform.",
   "homepage": "http://pencil2d.org",
-  "stars": 1943,
-  "forks": 347,
+  "stars": 1945,
+  "forks": 348,
   "openIssues": 208,
   "language": "C++",
   "license": "GPL-2.0",
@@ -51,5 +51,5 @@
     "cpp"
   ],
   "addedAt": "2026-11-11T19:05:06.597Z",
-  "updatedAt": "2026-12-05T15:06:37.644Z"
+  "updatedAt": "2026-12-07T15:34:03.476Z"
 }

@@ -6,7 +6,7 @@
   "url": "https://github.com/boxyhq/saas-starter-kit",
   "description": "🔥 Enterprise SaaS Starter Kit - Kickstart your enterprise app development with the Next.js SaaS boilerplate 🚀",
   "homepage": "https://boxyhq.com/blog/enterprise-ready-saas-starter-kit",
-  "stars": 4973,
+  "stars": 4972,
   "forks": 1248,
   "openIssues": 51,
   "language": "TypeScript",
@@ -56,5 +56,5 @@
     "starter-template"
   ],
   "addedAt": "2026-11-11T17:41:44.291Z",
-  "updatedAt": "2026-12-05T15:05:53.215Z"
+  "updatedAt": "2026-12-07T15:33:33.457Z"
 }

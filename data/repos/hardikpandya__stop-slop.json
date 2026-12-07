@@ -6,8 +6,8 @@
   "url": "https://github.com/hardikpandya/stop-slop",
   "description": "A skill file for removing AI tells from prose",
   "homepage": null,
-  "stars": 19441,
-  "forks": 1436,
+  "stars": 19478,
+  "forks": 1439,
   "openIssues": 59,
   "language": null,
   "license": "MIT",
@@ -23,5 +23,5 @@
   ],
   "tags": [],
   "addedAt": "2026-11-11T18:41:16.311Z",
-  "updatedAt": "2026-12-05T15:06:12.434Z"
+  "updatedAt": "2026-12-07T15:33:45.983Z"
 }

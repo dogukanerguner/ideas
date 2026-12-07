@@ -6,8 +6,8 @@
   "url": "https://github.com/labstack/echo",
   "description": "High performance, minimalist Go web framework",
   "homepage": "https://echo.labstack.com",
-  "stars": 32905,
-  "forks": 2878,
+  "stars": 32939,
+  "forks": 2859,
   "openIssues": 100,
   "language": "Go",
   "license": "MIT",
@@ -51,5 +51,5 @@
     "websocket"
   ],
   "addedAt": "2026-12-02T21:07:29.714Z",
-  "updatedAt": "2026-12-05T15:06:20.762Z"
+  "updatedAt": "2026-12-07T15:33:51.917Z"
 }

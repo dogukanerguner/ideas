@@ -6,9 +6,9 @@
   "url": "https://github.com/vuetifyjs/vuetify",
   "description": "🐉 Vue Component Framework",
   "homepage": "https://vuetifyjs.com",
-  "stars": 41049,
-  "forks": 7108,
-  "openIssues": 312,
+  "stars": 41051,
+  "forks": 7106,
+  "openIssues": 291,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -33,7 +33,7 @@
     "vuetifyjs"
   ],
   "createdAt": "2016-09-12T00:39:35Z",
-  "pushedAt": "2026-12-05T11:52:34Z",
+  "pushedAt": "2026-12-07T14:56:38Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/22138497?v=4",
   "readme": "Getting started with Vuetify is easy. To create a new project, choose your package manager and run one of the following commands: For more information on how to get started, such as using Nuxt or Laravel, check out the official Installation guide. Vuetify is a MIT licensed project that is developed and maintained by the Core Team. Sponsor Vuetify and receive some awesome perks and support Open Source Software at the same time! 🎉",
@@ -58,5 +58,5 @@
     "vue-components"
   ],
   "addedAt": "2026-12-02T21:07:55.929Z",
-  "updatedAt": "2026-12-05T15:07:00.112Z"
+  "updatedAt": "2026-12-07T15:34:19.327Z"
 }

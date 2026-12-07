@@ -6,9 +6,9 @@
   "url": "https://github.com/modelcontextprotocol/rust-sdk",
   "description": "The official Rust SDK for the Model Context Protocol",
   "homepage": "https://docs.rs/rmcp",
-  "stars": 4196,
-  "forks": 750,
-  "openIssues": 90,
+  "stars": 4208,
+  "forks": 752,
+  "openIssues": 94,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -18,7 +18,7 @@
     "rust"
   ],
   "createdAt": "2025-02-18T10:55:26Z",
-  "pushedAt": "2026-12-03T23:48:53Z",
+  "pushedAt": "2026-12-06T15:16:27Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
   "readme": "An official Rust Model Context Protocol SDK implementation with tokio async runtime. Migrating to 3.x? See the migration guide for breaking changes and upgrade instructions. rmcp: The core crate providing the RMCP protocol implementation - see rmcp rmcp-macros: A procedural macro crate for generating RMCP tool implementations - see rmcp-macros",
@@ -32,5 +32,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:36.201Z",
-  "updatedAt": "2026-12-05T15:06:29.445Z"
+  "updatedAt": "2026-12-07T15:33:57.796Z"
 }

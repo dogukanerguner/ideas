@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/playwright-mcp",
   "description": "Playwright MCP server",
   "homepage": "https://www.npmjs.com/package/@playwright/mcp",
-  "stars": 40554,
-  "forks": 3538,
-  "openIssues": 0,
+  "stars": 40657,
+  "forks": 3551,
+  "openIssues": 2,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -16,7 +16,7 @@
     "playwright"
   ],
   "createdAt": "2025-03-21T17:48:36Z",
-  "pushedAt": "2026-12-01T22:33:59Z",
+  "pushedAt": "2026-12-07T14:13:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright. This server enables LLMs to interact with web pages through structured accessibility snapshots, bypassing the need for screenshots or visually-tuned models. This package provides MCP interface into Playwright. If you are using a coding agent, you might benefit from using the CLI+SKILLS instead.",
@@ -30,5 +30,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:26.231Z",
-  "updatedAt": "2026-12-05T15:06:27.086Z"
+  "updatedAt": "2026-12-07T15:33:56.063Z"
 }

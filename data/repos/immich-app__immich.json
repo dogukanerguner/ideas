@@ -6,9 +6,9 @@
   "url": "https://github.com/immich-app/immich",
   "description": "High performance self-hosted photo and video management solution.",
   "homepage": "https://immich.app",
-  "stars": 120892,
-  "forks": 7777,
-  "openIssues": 639,
+  "stars": 121038,
+  "forks": 7789,
+  "openIssues": 640,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -30,7 +30,7 @@
     "videos"
   ],
   "createdAt": "2022-02-03T15:56:27Z",
-  "pushedAt": "2026-12-04T18:24:01Z",
+  "pushedAt": "2026-12-07T15:10:05Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/109746326?v=4",
   "readme": "[!WARNING] ⚠️ Always follow 3-2-1 backup plan for your precious photos and videos! [!NOTE] You can find the main documentation, including installation guides, at https://immich.app/. Documentation About Installation Roadmap Demo Features Translations Contributing",
@@ -56,5 +56,5 @@
     "sveltekit"
   ],
   "addedAt": "2026-12-02T21:07:25.522Z",
-  "updatedAt": "2026-12-05T15:06:15.380Z"
+  "updatedAt": "2026-12-07T15:33:48.085Z"
 }

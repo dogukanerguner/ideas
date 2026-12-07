@@ -6,9 +6,9 @@
   "url": "https://github.com/hummingbot/hummingbot",
   "description": "Open source software that helps you create and deploy high-frequency crypto trading bots",
   "homepage": "https://hummingbot.org",
-  "stars": 21518,
-  "forks": 5193,
-  "openIssues": 193,
+  "stars": 21533,
+  "forks": 5199,
+  "openIssues": 197,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -33,7 +33,7 @@
     "trading-stategy"
   ],
   "createdAt": "2019-04-02T21:41:52Z",
-  "pushedAt": "2026-12-04T23:47:04Z",
+  "pushedAt": "2026-12-07T13:19:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/88165212?v=4",
   "readme": "Hummingbot is an open-source framework that helps you design and deploy automated trading strategies, or bots, that can run on many centralized or decentralized exchanges. Over the past year, Hummingbot users have generated over $34 billion in trading volume across 140+ unique trading venues.",
@@ -58,5 +58,5 @@
     "orderbook"
   ],
   "addedAt": "2026-11-11T18:58:03.179Z",
-  "updatedAt": "2026-12-05T15:06:14.860Z"
+  "updatedAt": "2026-12-07T15:33:47.695Z"
 }

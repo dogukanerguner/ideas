@@ -6,9 +6,9 @@
   "url": "https://github.com/modelcontextprotocol/inspector",
   "description": "Deterministic testing tools for MCP servers",
   "homepage": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
-  "stars": 11427,
-  "forks": 1600,
-  "openIssues": 41,
+  "stars": 11442,
+  "forks": 1603,
+  "openIssues": 43,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -39,5 +39,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:25.181Z",
-  "updatedAt": "2026-12-05T15:06:29.307Z"
+  "updatedAt": "2026-12-07T15:33:57.605Z"
 }

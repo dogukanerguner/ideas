@@ -6,9 +6,9 @@
   "url": "https://github.com/janhq/jan",
   "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
   "homepage": "https://jan.ai/",
-  "stars": 46450,
-  "forks": 3330,
-  "openIssues": 591,
+  "stars": 46499,
+  "forks": 3345,
+  "openIssues": 595,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -44,5 +44,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:26.444Z",
-  "updatedAt": "2026-12-05T15:06:16.761Z"
+  "updatedAt": "2026-12-07T15:33:48.968Z"
 }

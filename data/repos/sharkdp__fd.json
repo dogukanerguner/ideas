@@ -6,9 +6,9 @@
   "url": "https://github.com/sharkdp/fd",
   "description": "A simple, fast and user-friendly alternative to 'find'",
   "homepage": null,
-  "stars": 45420,
-  "forks": 1414,
-  "openIssues": 201,
+  "stars": 45458,
+  "forks": 1402,
+  "openIssues": 196,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -23,7 +23,7 @@
     "tool"
   ],
   "createdAt": "2017-05-09T21:27:10Z",
-  "pushedAt": "2026-12-04T18:20:58Z",
+  "pushedAt": "2026-12-06T08:34:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/4209276?v=4",
   "readme": "fd is a program to find entries in your filesystem. It is a simple, fast and user-friendly alternative to find. While it does not aim to support all of find's powerful functionality, it provides sensible (opinionated) defaults for a majority of use cases. Intuitive syntax: fd PATTERN instead of find -iname 'PATTERN'. Regular expression (default) and glob-based patterns. Very fast due to parallelized directory traversal. Uses colors to highlight different file types (same as ls). Supports parallel command execution Smart case: the search is case-insensitive by default. It switches to case-sensitive if the pattern contains an uppercase character\\*. Ignores hidden directories and files, by…",
@@ -42,5 +42,5 @@
     "open-source-alternative"
   ],
   "addedAt": "2026-12-02T21:07:47.251Z",
-  "updatedAt": "2026-12-05T15:06:47.311Z"
+  "updatedAt": "2026-12-07T15:34:10.348Z"
 }

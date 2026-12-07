@@ -6,9 +6,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-  "stars": 14420,
-  "forks": 1125,
-  "openIssues": 12,
+  "stars": 14930,
+  "forks": 1154,
+  "openIssues": 14,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "whisper"
   ],
   "createdAt": "2026-09-03T14:33:38Z",
-  "pushedAt": "2026-12-05T08:04:35Z",
+  "pushedAt": "2026-12-07T01:13:54Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
   "readme": "Give your coding agent a video editor. Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output. No cloud · No API keys · Python standard library What you install and what it touches Use cases, end to end: a vertical short with captions · a podcast as an audiogram · cleaning a phone clip · a cut-down of a long recording · one master, several platforms · a talk from two cameras",
@@ -61,5 +61,5 @@
     "subtitles"
   ],
   "addedAt": "2026-11-11T19:12:57.580Z",
-  "updatedAt": "2026-12-05T15:06:18.681Z"
+  "updatedAt": "2026-12-07T15:33:50.290Z"
 }

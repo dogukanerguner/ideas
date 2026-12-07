@@ -6,8 +6,8 @@
   "url": "https://github.com/fastapi/fastapi",
   "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
   "homepage": "https://fastapi.tiangolo.com/",
-  "stars": 105262,
-  "forks": 10417,
+  "stars": 105325,
+  "forks": 10412,
   "openIssues": 44,
   "language": "Python",
   "license": "MIT",
@@ -53,5 +53,5 @@
     "websockets"
   ],
   "addedAt": "2026-11-11T17:41:39.099Z",
-  "updatedAt": "2026-12-05T15:06:06.414Z"
+  "updatedAt": "2026-12-07T15:33:42.030Z"
 }

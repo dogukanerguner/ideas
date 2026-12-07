@@ -6,9 +6,9 @@
   "url": "https://github.com/huginn/huginn",
   "description": "Create agents that monitor and act on your behalf.  Your agents are standing by!",
   "homepage": null,
-  "stars": 50714,
-  "forks": 4377,
-  "openIssues": 698,
+  "stars": 50731,
+  "forks": 4379,
+  "openIssues": 699,
   "language": "Ruby",
   "license": "MIT",
   "topics": [
@@ -24,7 +24,7 @@
     "webscraping"
   ],
   "createdAt": "2013-03-10T06:00:31Z",
-  "pushedAt": "2026-12-05T01:07:41Z",
+  "pushedAt": "2026-12-07T05:06:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/23225142?v=4",
   "readme": "Huginn is a system for building agents that perform automated tasks for you online. They can read the web, watch for events, and take actions on your behalf. Huginn's Agents create and consume events, propagating them along a directed graph. Think of it as a hackable version of IFTTT or Zapier on your own server. You always know who has your data. You do.",
@@ -49,5 +49,5 @@
     "ruby"
   ],
   "addedAt": "2026-12-02T21:07:25.219Z",
-  "updatedAt": "2026-12-05T15:06:14.894Z"
+  "updatedAt": "2026-12-07T15:33:47.686Z"
 }

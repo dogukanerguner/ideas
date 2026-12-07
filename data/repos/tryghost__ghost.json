@@ -6,9 +6,9 @@
   "url": "https://github.com/TryGhost/Ghost",
   "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
   "homepage": "https://ghost.org",
-  "stars": 55981,
+  "stars": 55991,
   "forks": 12084,
-  "openIssues": 315,
+  "openIssues": 312,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -22,7 +22,7 @@
     "web-application"
   ],
   "createdAt": "2013-05-04T11:09:13Z",
-  "pushedAt": "2026-12-05T15:02:58Z",
+  "pushedAt": "2026-12-07T15:29:03Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/2178663?v=4",
   "readme": "[!NOTE] Love open source? We're hiring! Ghost is looking staff engineers to join the team and work with us full-time The easiest way to get a production instance deployed is with our official Ghost(Pro) managed service. It takes about 2 minutes to launch a new site with worldwide CDN, backups, security and maintenance all done for you.",
@@ -43,5 +43,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:54.174Z",
-  "updatedAt": "2026-12-05T15:06:56.285Z"
+  "updatedAt": "2026-12-07T15:34:16.670Z"
 }

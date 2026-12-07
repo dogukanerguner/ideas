@@ -6,7 +6,7 @@
   "url": "https://github.com/encoredev/encore",
   "description": "Encore lets AI agents ship to production safely, at scale, in your own cloud.",
   "homepage": "https://encore.dev",
-  "stars": 12780,
+  "stars": 12783,
   "forks": 665,
   "openIssues": 161,
   "language": "Go",
@@ -61,5 +61,5 @@
     "infrastructure-automation"
   ],
   "addedAt": "2026-12-02T21:07:17.694Z",
-  "updatedAt": "2026-12-05T15:06:04.835Z"
+  "updatedAt": "2026-12-07T15:33:40.838Z"
 }

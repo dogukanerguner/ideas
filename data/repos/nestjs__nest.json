@@ -6,9 +6,9 @@
   "url": "https://github.com/nestjs/nest",
   "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
   "homepage": "https://nestjs.com",
-  "stars": 77305,
-  "forks": 8656,
-  "openIssues": 43,
+  "stars": 77310,
+  "forks": 8657,
+  "openIssues": 48,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -27,7 +27,7 @@
     "websockets"
   ],
   "createdAt": "2017-02-04T20:12:52Z",
-  "pushedAt": "2026-12-05T09:02:06Z",
+  "pushedAt": "2026-12-07T07:40:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/28507035?v=4",
   "readme": "A progressive Node.js framework for building efficient and scalable server-side applications, from a small API in one file to enterprise-grade systems. Nest is a TypeScript framework for building backends on Node.js, from a small API in one file to an enterprise-grade system with many teams. It gives an application modules, dependency injection, and one place each for validation, authentication and error handling, so a project keeps its shape as it grows.",
@@ -50,5 +50,5 @@
     "websockets"
   ],
   "addedAt": "2026-12-02T21:07:37.144Z",
-  "updatedAt": "2026-12-05T15:06:31.595Z"
+  "updatedAt": "2026-12-07T15:33:59.361Z"
 }

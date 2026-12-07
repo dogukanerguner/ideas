@@ -6,8 +6,8 @@
   "url": "https://github.com/pi-hole/pi-hole",
   "description": "A black hole for Internet advertisements",
   "homepage": "https://pi-hole.net",
-  "stars": 62362,
-  "forks": 3410,
+  "stars": 62565,
+  "forks": 3425,
   "openIssues": 44,
   "language": "Shell",
   "license": "Other",
@@ -47,5 +47,5 @@
     "shell"
   ],
   "addedAt": "2026-12-02T21:07:41.788Z",
-  "updatedAt": "2026-12-05T15:06:38.094Z"
+  "updatedAt": "2026-12-07T15:34:03.999Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/SWE-agent/SWE-agent",
   "description": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]",
   "homepage": "https://swe-agent.com",
-  "stars": 20922,
+  "stars": 20936,
   "forks": 2293,
-  "openIssues": 188,
+  "openIssues": 189,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -40,5 +40,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:50.679Z",
-  "updatedAt": "2026-12-05T15:06:51.519Z"
+  "updatedAt": "2026-12-07T15:34:13.280Z"
 }

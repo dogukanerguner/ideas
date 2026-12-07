@@ -6,9 +6,9 @@
   "url": "https://github.com/ratatui/ratatui",
   "description": "A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs",
   "homepage": "https://ratatui.rs",
-  "stars": 23516,
+  "stars": 23538,
   "forks": 839,
-  "openIssues": 171,
+  "openIssues": 175,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -39,5 +39,5 @@
     "widgets"
   ],
   "addedAt": "2026-12-02T21:07:44.972Z",
-  "updatedAt": "2026-12-05T15:06:43.427Z"
+  "updatedAt": "2026-12-07T15:34:07.694Z"
 }

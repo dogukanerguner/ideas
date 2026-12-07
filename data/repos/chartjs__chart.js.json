@@ -6,9 +6,9 @@
   "url": "https://github.com/chartjs/Chart.js",
   "description": "Simple HTML5 Charts using the <canvas> tag",
   "homepage": "https://www.chartjs.org/",
-  "stars": 67860,
-  "forks": 11977,
-  "openIssues": 507,
+  "stars": 67863,
+  "forks": 11981,
+  "openIssues": 503,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "javascript"
   ],
   "createdAt": "2013-03-17T23:56:36Z",
-  "pushedAt": "2026-11-29T16:47:58Z",
+  "pushedAt": "2026-12-06T18:07:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/10342521?v=4",
   "readme": "Introduction Getting Started General Configuration Charts Axes Developers Popular Extensions Samples In case you are looking for an older version of the docs, you will have to specify the specific version in the url like this: https://www.chartjs.org/docs/2.9.4/",
@@ -38,5 +38,5 @@
     "charts"
   ],
   "addedAt": "2026-12-02T21:07:13.980Z",
-  "updatedAt": "2026-12-05T15:05:56.107Z"
+  "updatedAt": "2026-12-07T15:33:34.975Z"
 }

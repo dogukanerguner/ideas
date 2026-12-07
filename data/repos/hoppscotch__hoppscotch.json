@@ -6,9 +6,9 @@
   "url": "https://github.com/hoppscotch/hoppscotch",
   "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
   "homepage": "https://hoppscotch.io",
-  "stars": 81045,
-  "forks": 6288,
-  "openIssues": 955,
+  "stars": 81058,
+  "forks": 6293,
+  "openIssues": 952,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -58,5 +58,5 @@
     "testing-tools"
   ],
   "addedAt": "2026-11-11T17:41:49.009Z",
-  "updatedAt": "2026-12-05T15:06:13.787Z"
+  "updatedAt": "2026-12-07T15:33:46.925Z"
 }

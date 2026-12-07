@@ -6,9 +6,9 @@
   "url": "https://github.com/gatsbyjs/gatsby",
   "description": "React-based framework with performance, scalability, and security built in.",
   "homepage": "https://www.gatsbyjs.com",
-  "stars": 55915,
-  "forks": 10058,
-  "openIssues": 462,
+  "stars": 55913,
+  "forks": 10059,
+  "openIssues": 464,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -40,5 +40,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:20.601Z",
-  "updatedAt": "2026-12-05T15:06:08.845Z"
+  "updatedAt": "2026-12-07T15:33:43.735Z"
 }

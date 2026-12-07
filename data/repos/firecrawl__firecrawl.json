@@ -6,9 +6,9 @@
   "url": "https://github.com/firecrawl/firecrawl",
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
   "homepage": "https://firecrawl.dev",
-  "stars": 217070,
-  "forks": 11634,
-  "openIssues": 882,
+  "stars": 217865,
+  "forks": 11607,
+  "openIssues": 909,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -33,7 +33,7 @@
     "webscraping"
   ],
   "createdAt": "2024-04-15T21:02:29Z",
-  "pushedAt": "2026-12-05T13:02:39Z",
+  "pushedAt": "2026-12-06T23:37:49Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
   "readme": "Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.",
@@ -58,5 +58,5 @@
     "web-data-extraction"
   ],
   "addedAt": "2026-11-11T17:41:31.714Z",
-  "updatedAt": "2026-12-05T15:06:07.255Z"
+  "updatedAt": "2026-12-07T15:33:42.648Z"
 }

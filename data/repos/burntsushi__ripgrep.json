@@ -6,9 +6,9 @@
   "url": "https://github.com/BurntSushi/ripgrep",
   "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
   "homepage": null,
-  "stars": 70800,
-  "forks": 3492,
-  "openIssues": 89,
+  "stars": 70890,
+  "forks": 3481,
+  "openIssues": 93,
   "language": "Rust",
   "license": "Unlicense",
   "topics": [
@@ -43,5 +43,5 @@
     "search"
   ],
   "addedAt": "2026-11-11T17:41:50.966Z",
-  "updatedAt": "2026-12-05T15:05:53.902Z"
+  "updatedAt": "2026-12-07T15:33:33.866Z"
 }

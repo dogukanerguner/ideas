@@ -6,9 +6,9 @@
   "url": "https://github.com/atuinsh/atuin",
   "description": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
   "homepage": "https://atuin.sh",
-  "stars": 32881,
-  "forks": 1080,
-  "openIssues": 355,
+  "stars": 32934,
+  "forks": 1085,
+  "openIssues": 365,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -25,7 +25,7 @@
     "zsh"
   ],
   "createdAt": "2020-10-04T23:01:58Z",
-  "pushedAt": "2026-12-05T12:09:02Z",
+  "pushedAt": "2026-12-07T12:04:41Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/122059230?v=4",
   "readme": "Atuin gives you, and your agents, a history of everything that happened in your terminal. Shell history: Atuin replaces your shell history with a SQLite database that records exit codes, working directories, hosts and durations. Hit Ctrl + R and find any command you've ever run, on any machine.",
@@ -49,5 +49,5 @@
     "claude"
   ],
   "addedAt": "2026-11-11T17:41:52.745Z",
-  "updatedAt": "2026-12-05T15:05:51.266Z"
+  "updatedAt": "2026-12-07T15:33:32.247Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/jwasham/coding-interview-university",
   "description": "A complete computer science study plan to become a software engineer.",
   "homepage": null,
-  "stars": 365406,
-  "forks": 85326,
+  "stars": 365455,
+  "forks": 85358,
   "openIssues": 29,
   "language": null,
   "license": "CC-BY-SA-4.0",
@@ -49,5 +49,5 @@
     "study-plan"
   ],
   "addedAt": "2026-12-02T21:07:27.729Z",
-  "updatedAt": "2026-12-05T15:06:18.505Z"
+  "updatedAt": "2026-12-07T15:33:50.189Z"
 }

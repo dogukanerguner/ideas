@@ -6,9 +6,9 @@
   "url": "https://github.com/medusajs/medusa",
   "description": "The world's most flexible commerce platform for agents and developers",
   "homepage": "https://medusajs.com",
-  "stars": 37648,
-  "forks": 5600,
-  "openIssues": 138,
+  "stars": 37678,
+  "forks": 5608,
+  "openIssues": 147,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -25,7 +25,7 @@
     "typescript"
   ],
   "createdAt": "2020-01-18T13:39:04Z",
-  "pushedAt": "2026-12-05T10:08:03Z",
+  "pushedAt": "2026-12-07T14:43:57Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/62591822?v=4",
   "readme": "Medusa is an open-source commerce platform with a built-in framework for customization. Use it to build B2B or DTC stores, marketplaces, distributor platforms, PoS systems, and other applications that need commerce primitives such as products, carts, orders, and payments, without reinventing core commerce logic.",
@@ -47,5 +47,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:33.106Z",
-  "updatedAt": "2026-12-05T15:06:25.329Z"
+  "updatedAt": "2026-12-07T15:33:54.982Z"
 }

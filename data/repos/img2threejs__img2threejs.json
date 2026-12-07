@@ -6,9 +6,9 @@
   "url": "https://github.com/img2threejs/img2threejs",
   "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
   "homepage": "https://img2threejs.io",
-  "stars": 22752,
-  "forks": 1930,
-  "openIssues": 131,
+  "stars": 22846,
+  "forks": 1946,
+  "openIssues": 132,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -49,5 +49,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T18:14:17.741Z",
-  "updatedAt": "2026-12-05T15:06:15.083Z"
+  "updatedAt": "2026-12-07T15:33:47.864Z"
 }

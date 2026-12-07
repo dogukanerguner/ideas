@@ -6,9 +6,9 @@
   "url": "https://github.com/PrefectHQ/prefect",
   "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
   "homepage": "https://prefect.io",
-  "stars": 24287,
-  "forks": 2702,
-  "openIssues": 834,
+  "stars": 24298,
+  "forks": 2705,
+  "openIssues": 854,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -28,7 +28,7 @@
     "workflow-engine"
   ],
   "createdAt": "2018-06-29T21:59:26Z",
-  "pushedAt": "2026-12-05T08:10:37Z",
+  "pushedAt": "2026-12-07T15:34:03Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/39270919?v=4",
   "readme": "Prefect is a workflow orchestration framework for building data pipelines in Python. It's the simplest way to elevate a script into a production workflow. With Prefect, you can build resilient, dynamic data pipelines that react to the world around them and recover from unexpected changes.",
@@ -54,5 +54,5 @@
     "workflow-engine"
   ],
   "addedAt": "2026-12-02T21:07:42.925Z",
-  "updatedAt": "2026-12-05T15:06:40.908Z"
+  "updatedAt": "2026-12-07T15:34:06.410Z"
 }

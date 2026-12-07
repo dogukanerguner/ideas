@@ -6,9 +6,9 @@
   "url": "https://github.com/effekseer/Effekseer",
   "description": "",
   "homepage": null,
-  "stars": 2352,
-  "forks": 372,
-  "openIssues": 90,
+  "stars": 2389,
+  "forks": 382,
+  "openIssues": 91,
   "language": "C",
   "license": "MIT",
   "topics": [
@@ -35,5 +35,5 @@
     "particle-effects"
   ],
   "addedAt": "2026-11-11T19:00:32.930Z",
-  "updatedAt": "2026-12-05T15:06:03.317Z"
+  "updatedAt": "2026-12-07T15:33:40.077Z"
 }

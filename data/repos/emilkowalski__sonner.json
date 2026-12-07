@@ -6,8 +6,8 @@
   "url": "https://github.com/emilkowalski/sonner",
   "description": "An opinionated toast component for React.",
   "homepage": "https://sonner.emilkowal.ski",
-  "stars": 13444,
-  "forks": 502,
+  "stars": 13459,
+  "forks": 503,
   "openIssues": 97,
   "language": "TypeScript",
   "license": "MIT",
@@ -32,5 +32,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:35.497Z",
-  "updatedAt": "2026-12-05T15:06:03.999Z"
+  "updatedAt": "2026-12-07T15:33:40.744Z"
 }

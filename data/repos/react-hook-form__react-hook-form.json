@@ -6,9 +6,9 @@
   "url": "https://github.com/react-hook-form/react-hook-form",
   "description": "📋 React Hooks for form state management and validation (Web + React Native)",
   "homepage": "https://react-hook-form.com",
-  "stars": 44935,
-  "forks": 2541,
-  "openIssues": 8,
+  "stars": 44936,
+  "forks": 2545,
+  "openIssues": 4,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "validation"
   ],
   "createdAt": "2019-03-05T23:47:10Z",
-  "pushedAt": "2026-12-05T10:03:56Z",
+  "pushedAt": "2026-12-06T10:37:00Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/53986236?v=4",
   "readme": "Built with performance, UX and DX in mind Embraces native HTML form validation Out of the box integration with UI libraries Small size and no dependencies Supports Yup, Zod, AJV, Superstruct, Joi and others We’re incredibly grateful to these kind and generous sponsors for their support!",
@@ -44,5 +44,5 @@
     "validation"
   ],
   "addedAt": "2026-11-11T17:41:36.672Z",
-  "updatedAt": "2026-12-05T15:06:43.543Z"
+  "updatedAt": "2026-12-07T15:34:07.751Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/567-labs/instructor",
   "description": "structured outputs for llms",
   "homepage": "https://python.useinstructor.com/",
-  "stars": 14167,
-  "forks": 1442,
-  "openIssues": 125,
+  "stars": 14173,
+  "forks": 1449,
+  "openIssues": 134,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -38,5 +38,5 @@
     "llm"
   ],
   "addedAt": "2026-12-02T21:07:26.101Z",
-  "updatedAt": "2026-12-05T15:05:45.777Z"
+  "updatedAt": "2026-12-07T15:33:28.604Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/chroma-core/chroma",
   "description": "Search infrastructure for AI",
   "homepage": "https://www.trychroma.com/",
-  "stars": 29829,
-  "forks": 2649,
-  "openIssues": 1015,
+  "stars": 29841,
+  "forks": 2651,
+  "openIssues": 1023,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -38,6 +38,6 @@
     "rust-lang"
   ],
   "addedAt": "2026-11-11T17:41:30.243Z",
-  "updatedAt": "2026-12-05T15:05:56.307Z",
+  "updatedAt": "2026-12-07T15:33:35.559Z",
   "manualCategory": true
 }

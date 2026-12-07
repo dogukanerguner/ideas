@@ -6,9 +6,9 @@
   "url": "https://github.com/mswjs/msw",
   "description": "The industry standard for API mocking in JavaScript.",
   "homepage": "https://mswjs.io",
-  "stars": 18373,
-  "forks": 655,
-  "openIssues": 15,
+  "stars": 18380,
+  "forks": 656,
+  "openIssues": 16,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -50,5 +50,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:36.661Z",
-  "updatedAt": "2026-12-05T15:06:30.271Z"
+  "updatedAt": "2026-12-07T15:33:58.351Z"
 }

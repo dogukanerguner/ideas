@@ -6,9 +6,9 @@
   "url": "https://github.com/mitmproxy/mitmproxy",
   "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
   "homepage": "https://mitmproxy.org",
-  "stars": 47343,
-  "forks": 5052,
-  "openIssues": 579,
+  "stars": 47375,
+  "forks": 5057,
+  "openIssues": 583,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -47,5 +47,5 @@
     "websocket"
   ],
   "addedAt": "2026-12-02T21:07:35.166Z",
-  "updatedAt": "2026-12-05T15:06:28.440Z"
+  "updatedAt": "2026-12-07T15:33:57.185Z"
 }

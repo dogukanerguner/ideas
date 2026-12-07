@@ -6,9 +6,9 @@
   "url": "https://github.com/zitadel/zitadel",
   "description": "ZITADEL - Identity infrastructure, simplified for you.",
   "homepage": "https://zitadel.com",
-  "stars": 15721,
-  "forks": 1467,
-  "openIssues": 1434,
+  "stars": 15733,
+  "forks": 1472,
+  "openIssues": 1444,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -31,7 +31,7 @@
     "user"
   ],
   "createdAt": "2020-03-16T13:51:31Z",
-  "pushedAt": "2026-12-05T05:12:29Z",
+  "pushedAt": "2026-12-07T12:27:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/70011121?v=4",
   "readme": "ZITADEL is an open-source identity and access management platform built for teams that need more than basic auth. Whether you're securing a SaaS product, building a B2B platform, or self-hosting a production IAM stack — ZITADEL gives you everything out of the box: SSO, MFA, Passkeys, OIDC, SAML, SCIM, and a battle-tested multi-tenancy model.",
@@ -56,5 +56,5 @@
     "saml"
   ],
   "addedAt": "2026-12-02T21:07:57.514Z",
-  "updatedAt": "2026-12-05T15:07:02.806Z"
+  "updatedAt": "2026-12-07T15:34:21.330Z"
 }

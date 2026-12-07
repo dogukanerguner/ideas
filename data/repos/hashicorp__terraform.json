@@ -6,9 +6,9 @@
   "url": "https://github.com/hashicorp/terraform",
   "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
   "homepage": "http://developer.hashicorp.com/terraform",
-  "stars": 50501,
-  "forks": 10609,
-  "openIssues": 1940,
+  "stars": 50516,
+  "forks": 10612,
+  "openIssues": 1942,
   "language": "Go",
   "license": "Other",
   "topics": [
@@ -19,7 +19,7 @@
     "terraform"
   ],
   "createdAt": "2014-03-13T22:25:48Z",
-  "pushedAt": "2026-12-03T20:03:59Z",
+  "pushedAt": "2026-12-07T14:13:24Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/761456?v=4",
   "readme": "Website: https://developer.hashicorp.com/terraform Forums: HashiCorp Discuss Documentation: https://developer.hashicorp.com/terraform/docs Tutorials: HashiCorp's Learn Platform Certification Exam: HashiCorp Certified: Terraform Associate Terraform is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing and popular service providers as well as custom in-house solutions.",
@@ -36,5 +36,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:23.492Z",
-  "updatedAt": "2026-12-05T15:06:12.491Z"
+  "updatedAt": "2026-12-07T15:33:46.149Z"
 }

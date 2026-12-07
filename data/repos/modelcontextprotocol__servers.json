@@ -6,9 +6,9 @@
   "url": "https://github.com/modelcontextprotocol/servers",
   "description": "Model Context Protocol Reference Servers",
   "homepage": "https://modelcontextprotocol.io",
-  "stars": 92555,
-  "forks": 12034,
-  "openIssues": 29,
+  "stars": 92623,
+  "forks": 12050,
+  "openIssues": 37,
   "language": "TypeScript",
   "license": "Other",
   "topics": [],
@@ -26,5 +26,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:24.941Z",
-  "updatedAt": "2026-12-05T15:06:29.388Z"
+  "updatedAt": "2026-12-07T15:33:57.755Z"
 }

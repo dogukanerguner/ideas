@@ -6,9 +6,9 @@
   "url": "https://github.com/dragonflydb/dragonfly",
   "description": "A modern replacement for Redis and Memcached",
   "homepage": "https://www.dragonflydb.io/",
-  "stars": 32022,
-  "forks": 1306,
-  "openIssues": 181,
+  "stars": 32047,
+  "forks": 1304,
+  "openIssues": 179,
   "language": "C++",
   "license": "Other",
   "topics": [
@@ -29,7 +29,7 @@
     "vector-search"
   ],
   "createdAt": "2021-12-11T10:00:42Z",
-  "pushedAt": "2026-12-05T08:43:41Z",
+  "pushedAt": "2026-12-07T15:27:51Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/104819355?v=4",
   "readme": "Before moving on, please consider giving us a GitHub star ⭐️. Thank you! Website • Docs • Quick Start • Community Slack • Dragonfly User Conference • Join the Dragonfly Community GitHub Discussions • GitHub Issues • Contributing • AI Agents Guide • Dragonfly Cloud",
@@ -54,5 +54,5 @@
     "valkey"
   ],
   "addedAt": "2026-12-02T21:07:17.124Z",
-  "updatedAt": "2026-12-05T15:06:02.417Z"
+  "updatedAt": "2026-12-07T15:33:39.301Z"
 }

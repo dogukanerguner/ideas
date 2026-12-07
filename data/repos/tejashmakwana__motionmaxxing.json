@@ -6,8 +6,8 @@
   "url": "https://github.com/Tejashmakwana/motionmaxxing",
   "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
   "homepage": null,
-  "stars": 2002,
-  "forks": 202,
+  "stars": 2025,
+  "forks": 204,
   "openIssues": 5,
   "language": "JavaScript",
   "license": "Apache-2.0",
@@ -44,5 +44,5 @@
     "javascript"
   ],
   "addedAt": "2026-11-13T08:43:09.237Z",
-  "updatedAt": "2026-12-05T15:06:53.171Z"
+  "updatedAt": "2026-12-07T15:34:14.475Z"
 }

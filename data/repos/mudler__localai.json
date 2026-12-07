@@ -6,9 +6,9 @@
   "url": "https://github.com/mudler/LocalAI",
   "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
   "homepage": "https://localai.io",
-  "stars": 50707,
+  "stars": 50734,
   "forks": 4674,
-  "openIssues": 125,
+  "openIssues": 143,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -31,7 +31,7 @@
     "tts"
   ],
   "createdAt": "2023-03-18T22:58:02Z",
-  "pushedAt": "2026-12-05T14:13:38Z",
+  "pushedAt": "2026-12-07T15:32:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/2420543?v=4",
   "readme": "LocalAI runs open models for chat, images, speech and video on your own machines. The API speaks the OpenAI and Anthropic formats. Your team gets chats, files and documents on top, and the assistant can write and run code. It runs on a laptop, a server, in a container or on Kubernetes, and a distributed mode spreads models over several machines. No GPU needed, though a GPU makes it faster.",
@@ -57,6 +57,6 @@
     "rerank"
   ],
   "addedAt": "2026-11-11T17:41:28.932Z",
-  "updatedAt": "2026-12-05T15:06:30.188Z",
+  "updatedAt": "2026-12-07T15:33:58.325Z",
   "manualCategory": true
 }

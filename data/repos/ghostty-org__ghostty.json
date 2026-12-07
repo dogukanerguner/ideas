@@ -6,14 +6,14 @@
   "url": "https://github.com/ghostty-org/ghostty",
   "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
   "homepage": "https://ghostty.org",
-  "stars": 64896,
-  "forks": 4015,
-  "openIssues": 281,
+  "stars": 65007,
+  "forks": 4030,
+  "openIssues": 296,
   "language": "Zig",
   "license": "MIT",
   "topics": [],
   "createdAt": "2022-03-29T17:38:26Z",
-  "pushedAt": "2026-12-05T14:31:04Z",
+  "pushedAt": "2026-12-07T15:09:23Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/169223740?v=4",
   "readme": "Ghostty is a terminal emulator that differentiates itself by being fast, feature-rich, and native. While there are many excellent terminal emulators available, they all force you to choose between speed, features, or native UIs. Ghostty provides all three. libghostty is a cross-platform, zero-dependency C and Zig library for building terminal emulators or utilizing terminal functionality (such as style parsing). Anyone can use libghostty to build a terminal emulator or embed a terminal into their own applications. See Ghostling for a minimal complete project example or the examples directory for smaller examples of using libghostty in C and Zig.",
@@ -26,5 +26,5 @@
     "zig"
   ],
   "addedAt": "2026-12-02T21:07:21.325Z",
-  "updatedAt": "2026-12-05T15:06:09.790Z"
+  "updatedAt": "2026-12-07T15:33:44.343Z"
 }

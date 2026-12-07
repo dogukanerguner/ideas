@@ -6,9 +6,9 @@
   "url": "https://github.com/SeleniumHQ/selenium",
   "description": "A browser automation framework and ecosystem.",
   "homepage": "https://selenium.dev",
-  "stars": 34622,
-  "forks": 8741,
-  "openIssues": 196,
+  "stars": 34624,
+  "forks": 8743,
+  "openIssues": 200,
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [
@@ -22,7 +22,7 @@
     "webdriver"
   ],
   "createdAt": "2013-01-14T21:40:56Z",
-  "pushedAt": "2026-12-05T01:34:17Z",
+  "pushedAt": "2026-12-07T14:01:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/983927?v=4",
   "readme": "Contributing • Installing • Building • Developing • Testing • Documenting • Releasing Selenium is an umbrella project encapsulating a variety of tools and libraries enabling web browser automation. Selenium specifically provides an infrastructure for the W3C WebDriver specification — a platform and language-neutral coding interface compatible with all major web browsers.",
@@ -43,5 +43,5 @@
     "browser-automation"
   ],
   "addedAt": "2026-12-02T21:08:13.376Z",
-  "updatedAt": "2026-12-05T15:06:46.094Z"
+  "updatedAt": "2026-12-07T15:34:09.777Z"
 }

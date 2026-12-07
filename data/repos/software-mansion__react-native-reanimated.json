@@ -6,8 +6,8 @@
   "url": "https://github.com/software-mansion/react-native-reanimated",
   "description": "React Native's Animated library reimplemented",
   "homepage": "http://docs.swmansion.com/react-native-reanimated/",
-  "stars": 11123,
-  "forks": 1577,
+  "stars": 11127,
+  "forks": 1576,
   "openIssues": 418,
   "language": "TypeScript",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "worklets"
   ],
   "createdAt": "2018-04-25T06:35:29Z",
-  "pushedAt": "2026-12-04T23:23:09Z",
+  "pushedAt": "2026-12-07T15:19:24Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/56880679?v=4",
   "readme": "React Native Reanimated — a library for creating smooth animations and interactions in React Native, React Native Worklets — a library that enables multi-threaded JavaScript execution in React Native applications. Reanimated 4 is here! Check out our documentation page for more information",
@@ -43,5 +43,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:48.055Z",
-  "updatedAt": "2026-12-05T15:06:48.064Z"
+  "updatedAt": "2026-12-07T15:34:10.924Z"
 }

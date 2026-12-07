@@ -6,8 +6,8 @@
   "url": "https://github.com/karpathy/llm.c",
   "description": "LLM training in simple, raw C/CUDA",
   "homepage": null,
-  "stars": 31622,
-  "forks": 3848,
+  "stars": 31638,
+  "forks": 3849,
   "openIssues": 236,
   "language": "Cuda",
   "license": "MIT",
@@ -26,5 +26,5 @@
     "cuda"
   ],
   "addedAt": "2026-12-02T21:07:28.138Z",
-  "updatedAt": "2026-12-05T15:06:18.711Z"
+  "updatedAt": "2026-12-07T15:33:50.725Z"
 }

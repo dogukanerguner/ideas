@@ -6,7 +6,7 @@
   "url": "https://github.com/RVC-Boss/GPT-SoVITS",
   "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
   "homepage": null,
-  "stars": 137,
+  "stars": 154,
   "forks": 18,
   "openIssues": 1,
   "language": null,
@@ -23,5 +23,5 @@
   ],
   "tags": [],
   "addedAt": "2026-12-02T21:07:45.994Z",
-  "updatedAt": "2026-12-05T15:06:45.934Z"
+  "updatedAt": "2026-12-07T15:34:09.532Z"
 }

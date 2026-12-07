@@ -6,9 +6,9 @@
   "url": "https://github.com/charmbracelet/vhs",
   "description": "Your CLI home video recorder 📼",
   "homepage": null,
-  "stars": 21554,
-  "forks": 507,
-  "openIssues": 165,
+  "stars": 21609,
+  "forks": 513,
+  "openIssues": 166,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -41,5 +41,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:13.633Z",
-  "updatedAt": "2026-12-05T15:05:55.602Z"
+  "updatedAt": "2026-12-07T15:33:35.026Z"
 }

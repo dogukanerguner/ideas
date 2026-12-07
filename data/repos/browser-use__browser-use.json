@@ -6,9 +6,9 @@
   "url": "https://github.com/browser-use/browser-use",
   "description": "Browser Use: open source browser agent infrastructure",
   "homepage": "https://browser-use.com",
-  "stars": 122801,
-  "forks": 13757,
-  "openIssues": 587,
+  "stars": 122965,
+  "forks": 13778,
+  "openIssues": 591,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -31,7 +31,7 @@
     "web-scraping"
   ],
   "createdAt": "2024-10-31T16:00:56Z",
-  "pushedAt": "2026-12-05T07:34:12Z",
+  "pushedAt": "2026-12-07T15:00:32Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/192012301?v=4",
   "readme": "The open-source browser agent. Give it a task and the model does it in a real browser by writing Python: one persistent REPL, the browser-harness helpers and raw Chrome DevTools Protocol (CDP). Runs on any LLM, locally or on Browser Use Cloud. MIT licensed. Find an available slot, pick a date and time, handle the CAPTCHA, and book a driving test.",
@@ -56,5 +56,5 @@
     "remote-browser"
   ],
   "addedAt": "2026-11-11T17:41:22.983Z",
-  "updatedAt": "2026-12-05T15:05:53.357Z"
+  "updatedAt": "2026-12-07T15:33:33.480Z"
 }

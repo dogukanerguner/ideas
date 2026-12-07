@@ -6,7 +6,7 @@
   "url": "https://github.com/SWivid/F5-TTS",
   "description": "Official code for \"F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching\"",
   "homepage": "https://arxiv.org/abs/2410.06885",
-  "stars": 15723,
+  "stars": 15733,
   "forks": 2305,
   "openIssues": 72,
   "language": "Python",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:51.456Z",
-  "updatedAt": "2026-12-05T15:06:51.508Z"
+  "updatedAt": "2026-12-07T15:34:13.402Z"
 }

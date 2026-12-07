@@ -6,9 +6,9 @@
   "url": "https://github.com/charmbracelet/crush",
   "description": "Glamourous agentic coding for all 💘",
   "homepage": "https://crush.charm.land",
-  "stars": 29276,
-  "forks": 2425,
-  "openIssues": 596,
+  "stars": 29292,
+  "forks": 2429,
+  "openIssues": 601,
   "language": "Go",
   "license": "Other",
   "topics": [
@@ -18,7 +18,7 @@
     "ravishing"
   ],
   "createdAt": "2025-05-21T12:14:57Z",
-  "pushedAt": "2026-12-05T07:28:27Z",
+  "pushedAt": "2026-12-07T15:04:32Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/57376114?v=4",
   "readme": "Your new coding bestie, now available in your favourite terminal. Your tools, your code, and your workflows, wired into your LLM of choice. 终端里的编程新搭档， 无缝接入你的工具、代码与工作流，全面兼容主流 LLM 模型。 Multi-Model: choose from a wide range of LLMs or add your own via OpenAI- or Anthropic-compatible APIs Flexible: switch LLMs mid-session while preserving context Session-Based: maintain multiple work sessions and contexts per project LSP-Enhanced: Crush uses LSPs for additional context, just like you do Extensible: add capabilities via MCPs (http, stdio, and sse) Channel-Ready: MCP servers can push real-time events into your session via Claude Channels — CI failures, webhooks, and more, acting on them without…",
@@ -36,5 +36,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:13.080Z",
-  "updatedAt": "2026-12-05T15:05:55.077Z"
+  "updatedAt": "2026-12-07T15:33:34.662Z"
 }

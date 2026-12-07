@@ -4,11 +4,11 @@
   "name": "rea",
   "fullName": "morluto/rea",
   "url": "https://github.com/morluto/rea",
-  "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+  "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
   "homepage": "https://rea.tools",
-  "stars": 490169,
-  "forks": 118426,
-  "openIssues": 1232,
+  "stars": 492202,
+  "forks": 118736,
+  "openIssues": 1281,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "typescript"
   ],
   "createdAt": "2026-04-14T00:51:32Z",
-  "pushedAt": "2026-12-05T15:02:49Z",
+  "pushedAt": "2026-12-07T15:30:44Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
   "readme": "See a feature you like. Understand how it works, down to the binary level. Ask your coding agent about an app, a game or a website. REA lets it look inside, explain how a feature works, show the evidence, and build a version for your project. REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it.",
@@ -61,5 +61,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T09:01:18.433Z",
-  "updatedAt": "2026-12-05T15:06:29.867Z"
+  "updatedAt": "2026-12-07T15:33:58.170Z"
 }

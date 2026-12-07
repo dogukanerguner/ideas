@@ -6,9 +6,9 @@
   "url": "https://github.com/yjs/yjs",
   "description": "Shared data types for building collaborative software",
   "homepage": "https://docs.yjs.dev",
-  "stars": 23142,
+  "stars": 23149,
   "forks": 834,
-  "openIssues": 174,
+  "openIssues": 175,
   "language": "JavaScript",
   "license": "Other",
   "topics": [
@@ -48,5 +48,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:57.299Z",
-  "updatedAt": "2026-12-05T15:07:28.917Z"
+  "updatedAt": "2026-12-07T15:34:20.778Z"
 }

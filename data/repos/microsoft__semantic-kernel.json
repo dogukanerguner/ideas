@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/semantic-kernel",
   "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
   "homepage": "https://aka.ms/semantic-kernel",
-  "stars": 28838,
-  "forks": 4909,
-  "openIssues": 434,
+  "stars": 28849,
+  "forks": 4911,
+  "openIssues": 443,
   "language": "C#",
   "license": "MIT",
   "topics": [
@@ -36,5 +36,5 @@
     "csharp"
   ],
   "addedAt": "2026-12-02T21:07:34.710Z",
-  "updatedAt": "2026-12-05T15:06:27.477Z"
+  "updatedAt": "2026-12-07T15:33:56.595Z"
 }

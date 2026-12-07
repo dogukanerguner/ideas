@@ -6,9 +6,9 @@
   "url": "https://github.com/flutter/flutter",
   "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
   "homepage": "https://flutter.dev",
-  "stars": 181611,
-  "forks": 32000,
-  "openIssues": 13679,
+  "stars": 181661,
+  "forks": 31999,
+  "openIssues": 13715,
   "language": "Dart",
   "license": "BSD-3-Clause",
   "topics": [
@@ -33,7 +33,7 @@
     "windows"
   ],
   "createdAt": "2015-03-06T22:54:58Z",
-  "pushedAt": "2026-12-05T14:33:43Z",
+  "pushedAt": "2026-12-07T15:29:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14101776?v=4",
   "readme": "Flutter is Google's SDK for crafting beautiful, fast user experiences for mobile, web, and desktop from a single codebase. Flutter works with existing code, is used by developers and organizations around the world, and is free and open source. Install Flutter Flutter documentation Development wiki Contributing to Flutter",
@@ -58,5 +58,5 @@
     "mobile"
   ],
   "addedAt": "2026-11-11T17:41:53.731Z",
-  "updatedAt": "2026-12-05T15:06:07.443Z"
+  "updatedAt": "2026-12-07T15:33:42.931Z"
 }

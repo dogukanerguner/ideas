@@ -6,9 +6,9 @@
   "url": "https://github.com/outline/outline",
   "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
   "homepage": "https://www.getoutline.com",
-  "stars": 41484,
-  "forks": 3701,
-  "openIssues": 54,
+  "stars": 41493,
+  "forks": 3705,
+  "openIssues": 59,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -21,7 +21,7 @@
     "wiki"
   ],
   "createdAt": "2016-05-22T21:31:47Z",
-  "pushedAt": "2026-12-05T14:55:11Z",
+  "pushedAt": "2026-12-07T15:31:26Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/1765001?v=4",
   "readme": "A fast, collaborative, knowledge base for your team built using React and Node.js. Try out Outline using our hosted version at www.getoutline.com . This is the source code that runs Outline and all the associated services. If you want to use Outline then you don't need to run this code, A hosted version of the app is offered at getoutline.com. You can also find documentation on using Outline in our guide.",
@@ -42,5 +42,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:40.720Z",
-  "updatedAt": "2026-12-05T15:06:36.554Z"
+  "updatedAt": "2026-12-07T15:34:02.909Z"
 }

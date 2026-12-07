@@ -6,8 +6,8 @@
   "url": "https://github.com/letta-ai/letta",
   "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
   "homepage": "https://docs.letta.com/",
-  "stars": 25656,
-  "forks": 2704,
+  "stars": 25676,
+  "forks": 2705,
   "openIssues": 1,
   "language": null,
   "license": "Apache-2.0",
@@ -32,5 +32,5 @@
     "llm"
   ],
   "addedAt": "2026-12-02T21:07:30.632Z",
-  "updatedAt": "2026-12-05T15:06:22.161Z"
+  "updatedAt": "2026-12-07T15:33:52.947Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
   "description": "Stable Diffusion web UI",
   "homepage": null,
-  "stars": 165410,
-  "forks": 30972,
+  "stars": 165413,
+  "forks": 30961,
   "openIssues": 2511,
   "language": "Python",
   "license": "AGPL-3.0",
@@ -55,5 +55,5 @@
     "unstable"
   ],
   "addedAt": "2026-11-11T17:41:57.788Z",
-  "updatedAt": "2026-12-05T15:05:51.192Z"
+  "updatedAt": "2026-12-07T15:33:32.319Z"
 }

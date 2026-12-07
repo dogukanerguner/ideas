@@ -6,9 +6,9 @@
   "url": "https://github.com/nilbuild/developer-roadmap",
   "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
   "homepage": "https://roadmap.sh",
-  "stars": 373343,
-  "forks": 45669,
-  "openIssues": 3,
+  "stars": 373437,
+  "forks": 45776,
+  "openIssues": 5,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -57,5 +57,5 @@
     "qa-roadmap"
   ],
   "addedAt": "2026-11-11T17:41:56.698Z",
-  "updatedAt": "2026-12-05T15:06:32.608Z"
+  "updatedAt": "2026-12-07T15:33:59.992Z"
 }

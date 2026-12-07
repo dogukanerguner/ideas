@@ -6,8 +6,8 @@
   "url": "https://github.com/iart-ai/motion-skills",
   "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
   "homepage": "https://www.iart.ai/skills",
-  "stars": 2666,
-  "forks": 292,
+  "stars": 2741,
+  "forks": 306,
   "openIssues": 2,
   "language": "HTML",
   "license": "MIT",
@@ -61,5 +61,5 @@
     "mcp"
   ],
   "addedAt": "2026-11-11T19:13:57.958Z",
-  "updatedAt": "2026-12-05T15:06:14.996Z"
+  "updatedAt": "2026-12-07T15:33:47.881Z"
 }

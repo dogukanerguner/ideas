@@ -6,9 +6,9 @@
   "url": "https://github.com/argoproj/argo-cd",
   "description": "Declarative Continuous Deployment for Kubernetes",
   "homepage": "https://argo-cd.readthedocs.io",
-  "stars": 24758,
-  "forks": 8167,
-  "openIssues": 4535,
+  "stars": 24765,
+  "forks": 8175,
+  "openIssues": 4532,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -30,7 +30,7 @@
     "pipeline"
   ],
   "createdAt": "2018-02-09T11:12:01Z",
-  "pushedAt": "2026-12-05T12:49:41Z",
+  "pushedAt": "2026-12-07T14:18:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/30269780?v=4",
   "readme": "Argo CD is a declarative GitOps continuous delivery tool for Kubernetes. 1. Application definitions, configurations, and environments should be declarative and version controlled. 1. Application deployment and lifecycle management should be automated, auditable, and easy to understand.",
@@ -55,5 +55,5 @@
     "kustomize"
   ],
   "addedAt": "2026-12-02T21:07:10.722Z",
-  "updatedAt": "2026-12-05T15:05:50.396Z"
+  "updatedAt": "2026-12-07T15:33:31.692Z"
 }

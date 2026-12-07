@@ -6,9 +6,9 @@
   "url": "https://github.com/modelcontextprotocol/python-sdk",
   "description": "The official Python SDK for Model Context Protocol servers and clients",
   "homepage": "https://py.sdk.modelcontextprotocol.io/",
-  "stars": 25065,
-  "forks": 4207,
-  "openIssues": 465,
+  "stars": 25087,
+  "forks": 4217,
+  "openIssues": 474,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,5 +32,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:25.043Z",
-  "updatedAt": "2026-12-05T15:06:29.223Z"
+  "updatedAt": "2026-12-07T15:33:57.674Z"
 }

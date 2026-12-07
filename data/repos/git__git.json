@@ -6,9 +6,9 @@
   "url": "https://github.com/git/git",
   "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
   "homepage": null,
-  "stars": 64632,
-  "forks": 28731,
-  "openIssues": 426,
+  "stars": 64659,
+  "forks": 28743,
+  "openIssues": 424,
   "language": "C",
   "license": "Other",
   "topics": [
@@ -17,7 +17,7 @@
     "shell"
   ],
   "createdAt": "2008-07-23T14:21:26Z",
-  "pushedAt": "2026-11-30T16:49:03Z",
+  "pushedAt": "2026-12-07T06:14:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/18133?v=4",
   "readme": "Git is a fast, scalable, distributed revision control system with an unusually rich command set that provides both high-level operations and full access to internals. Git is an Open Source project covered by the GNU General Public License version 2 (some parts of it are under different licenses, compatible with the GPLv2). It was originally written by Linus Torvalds with help of a group of hackers around the net.",
@@ -29,5 +29,5 @@
     "shell"
   ],
   "addedAt": "2026-12-02T21:07:21.543Z",
-  "updatedAt": "2026-12-05T15:06:09.906Z"
+  "updatedAt": "2026-12-07T15:33:44.649Z"
 }

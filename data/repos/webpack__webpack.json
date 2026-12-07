@@ -6,9 +6,9 @@
   "url": "https://github.com/webpack/webpack",
   "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
   "homepage": "https://webpack.js.org",
-  "stars": 66032,
-  "forks": 9672,
-  "openIssues": 106,
+  "stars": 66030,
+  "forks": 9646,
+  "openIssues": 103,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -30,7 +30,7 @@
     "webpack"
   ],
   "createdAt": "2012-03-10T10:08:14Z",
-  "pushedAt": "2026-12-05T15:02:49Z",
+  "pushedAt": "2026-12-07T15:28:02Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/2105791?v=4",
   "readme": "Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset. Install Introduction Concepts Contributing Support Current project members TSC (Technical Steering Committee) Maintenance Sponsoring Premium Partners Gold Sponsors Silver Sponsors Bronze Sponsors Backers Special Thanks",
@@ -55,5 +55,5 @@
     "web"
   ],
   "addedAt": "2026-12-02T21:07:56.632Z",
-  "updatedAt": "2026-12-05T15:07:00.946Z"
+  "updatedAt": "2026-12-07T15:34:19.925Z"
 }

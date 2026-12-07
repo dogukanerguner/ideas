@@ -6,9 +6,9 @@
   "url": "https://github.com/vespa-engine/vespa",
   "description": "The AI search platform",
   "homepage": "https://vespa.ai",
-  "stars": 7208,
+  "stars": 7210,
   "forks": 756,
-  "openIssues": 273,
+  "openIssues": 297,
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [
@@ -28,7 +28,7 @@
     "vespa"
   ],
   "createdAt": "2016-06-03T20:54:20Z",
-  "pushedAt": "2026-12-05T07:28:03Z",
+  "pushedAt": "2026-12-07T15:33:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/29299694?v=4",
   "readme": "Search, make inferences in and organize vectors, tensors, text and structured data, at serving time and any scale. This repository contains all the code required to build and run all of Vespa yourself, and where you can see all development as it happens. All the content in this repository is licensed under the Apache 2.0 license.",
@@ -52,5 +52,5 @@
     "vespa"
   ],
   "addedAt": "2026-12-02T21:07:55.808Z",
-  "updatedAt": "2026-12-05T15:06:59.043Z"
+  "updatedAt": "2026-12-07T15:34:18.639Z"
 }

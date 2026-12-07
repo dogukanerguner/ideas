@@ -6,8 +6,8 @@
   "url": "https://github.com/perseval-BLR/NeuralScreen",
   "description": "DLSS 5 NR on your whole Windows desktop, in real time with Boost, FG, etc. RTX 30/40/50, 12 languages, user presets, recording with audio, one-window mode.",
   "homepage": "https://youtu.be/TNDkG8KPf5w",
-  "stars": 1453,
-  "forks": 80,
+  "stars": 1464,
+  "forks": 83,
   "openIssues": 6,
   "language": "Python",
   "license": "Other",
@@ -58,5 +58,5 @@
     "neuralscreen"
   ],
   "addedAt": "2026-11-12T09:15:28.805Z",
-  "updatedAt": "2026-12-05T15:07:28.903Z"
+  "updatedAt": "2026-12-07T15:34:03.746Z"
 }

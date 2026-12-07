@@ -6,9 +6,9 @@
   "url": "https://github.com/e2b-dev/awesome-ai-agents",
   "description": "A list of AI autonomous agents",
   "homepage": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=awesome-ai-agents",
-  "stars": 31206,
-  "forks": 3939,
-  "openIssues": 1417,
+  "stars": 31235,
+  "forks": 3969,
+  "openIssues": 1445,
   "language": null,
   "license": "Other",
   "topics": [
@@ -27,7 +27,7 @@
     "python"
   ],
   "createdAt": "2023-06-19T00:20:06Z",
-  "pushedAt": "2026-08-21T18:52:45Z",
+  "pushedAt": "2026-12-05T18:29:00Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/129434473?v=4",
   "readme": "Welcome to our list of AI agents. We structured the list into two parts: Open source projects Closed-source projects and companies To filter the products by categories and use-cases, see the 🌟 web version of this list. 🌟 The list is done according to our best knowledge, although definitely not comprehensive. Check out also the Awesome List of SDKs for AI Agents . Discussion and feedback appreciated! :heart:",
@@ -51,6 +51,6 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:56.456Z",
-  "updatedAt": "2026-12-05T15:06:03.074Z",
+  "updatedAt": "2026-12-07T15:33:39.759Z",
   "manualCategory": true
 }

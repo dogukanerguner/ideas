@@ -6,9 +6,9 @@
   "url": "https://github.com/appwrite/appwrite",
   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
   "homepage": "https://appwrite.io",
-  "stars": 58867,
-  "forks": 5925,
-  "openIssues": 633,
+  "stars": 58922,
+  "forks": 5927,
+  "openIssues": 655,
   "language": "TypeScript",
   "license": "BSD-3-Clause",
   "topics": [
@@ -34,7 +34,7 @@
     "web"
   ],
   "createdAt": "2019-04-08T16:36:25Z",
-  "pushedAt": "2026-12-05T14:36:19Z",
+  "pushedAt": "2026-12-07T15:31:50Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/25003669?v=4",
   "readme": "Appwrite The open-source cloud for agents and developers. Appwrite is an MCP and agent-first platform for building and scaling apps. Give your agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in one place. Appwrite is an MCP and agent-first, open-source platform for building and scaling apps. MCP is included, so coding agents can operate on a live Appwrite project. Appwrite is available as a managed cloud platform and can also be self-hosted on infrastructure you control.",
@@ -60,6 +60,6 @@
     "react-native"
   ],
   "addedAt": "2026-11-11T17:41:41.147Z",
-  "updatedAt": "2026-12-05T15:05:50.259Z",
+  "updatedAt": "2026-12-07T15:33:31.597Z",
   "manualCategory": true
 }

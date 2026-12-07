@@ -6,9 +6,9 @@
   "url": "https://github.com/f/prompts.chat",
   "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
   "homepage": "https://prompts.chat",
-  "stars": 179315,
-  "forks": 22797,
-  "openIssues": 101,
+  "stars": 179415,
+  "forks": 22804,
+  "openIssues": 102,
   "language": "MDX",
   "license": "Other",
   "topics": [
@@ -32,7 +32,7 @@
     "typescript"
   ],
   "createdAt": "2022-12-05T13:54:13Z",
-  "pushedAt": "2026-12-05T07:14:18Z",
+  "pushedAt": "2026-12-07T07:01:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/196477?v=4",
   "readme": "The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host 🏆 Featured in Forbes · 🎓 Referenced by Harvard , Columbia · 📄 40+ academic citations · ❤️ Most liked dataset on Hugging Face ⭐ 143k+ GitHub stars · 🏅 GitHub Staff Pick · 🚀 First prompt library (Dec 2022)",
@@ -57,5 +57,5 @@
     "prompts"
   ],
   "addedAt": "2026-11-11T17:41:55.663Z",
-  "updatedAt": "2026-12-05T15:06:05.728Z"
+  "updatedAt": "2026-12-07T15:33:41.818Z"
 }

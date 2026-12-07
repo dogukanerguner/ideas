@@ -6,9 +6,9 @@
   "url": "https://github.com/exo-explore/exo",
   "description": "Run frontier AI locally.",
   "homepage": null,
-  "stars": 48700,
-  "forks": 3641,
-  "openIssues": 481,
+  "stars": 48718,
+  "forks": 3644,
+  "openIssues": 484,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:18.246Z",
-  "updatedAt": "2026-12-05T15:06:05.571Z"
+  "updatedAt": "2026-12-07T15:33:41.462Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/activepieces/activepieces",
   "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
   "homepage": "https://www.activepieces.com",
-  "stars": 25892,
-  "forks": 4589,
-  "openIssues": 955,
+  "stars": 25933,
+  "forks": 4611,
+  "openIssues": 907,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -27,7 +27,7 @@
     "workflows"
   ],
   "createdAt": "2022-12-03T02:52:46Z",
-  "pushedAt": "2026-12-05T14:11:50Z",
+  "pushedAt": "2026-12-07T14:28:53Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/99494700?v=4",
   "readme": "All-in-one AI automation designed to be extensible through a type-safe pieces framework written in TypeScript. When you contribute pieces to Activepieces they become automatically available as MCP servers that you can use with LLMs through Claude Desktop, Cursor or Windsurf!",
@@ -53,5 +53,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:50.119Z",
-  "updatedAt": "2026-12-05T15:05:45.796Z"
+  "updatedAt": "2026-12-07T15:33:28.616Z"
 }

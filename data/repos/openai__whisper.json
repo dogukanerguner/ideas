@@ -6,9 +6,9 @@
   "url": "https://github.com/openai/whisper",
   "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
   "homepage": null,
-  "stars": 114225,
-  "forks": 13832,
-  "openIssues": 191,
+  "stars": 114366,
+  "forks": 13848,
+  "openIssues": 194,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:57.953Z",
-  "updatedAt": "2026-12-05T15:06:35.132Z"
+  "updatedAt": "2026-12-07T15:34:01.827Z"
 }

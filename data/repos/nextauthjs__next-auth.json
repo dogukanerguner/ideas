@@ -7,8 +7,8 @@
   "description": "Authentication for the Web.",
   "homepage": "https://authjs.dev",
   "stars": 28390,
-  "forks": 4028,
-  "openIssues": 611,
+  "forks": 4027,
+  "openIssues": 612,
   "language": "TypeScript",
   "license": "ISC",
   "topics": [
@@ -57,5 +57,5 @@
     "remix-auth"
   ],
   "addedAt": "2026-11-11T17:41:42.187Z",
-  "updatedAt": "2026-12-05T15:06:31.896Z"
+  "updatedAt": "2026-12-07T15:33:59.486Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/apache/echarts",
   "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
   "homepage": "https://echarts.apache.org",
-  "stars": 67875,
-  "forks": 19875,
-  "openIssues": 1480,
+  "stars": 67894,
+  "forks": 19870,
+  "openIssues": 1479,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -23,7 +23,7 @@
     "visualization"
   ],
   "createdAt": "2013-04-03T03:18:59Z",
-  "pushedAt": "2026-12-05T12:00:28Z",
+  "pushedAt": "2026-12-05T21:28:01Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/47359?v=4",
   "readme": "Apache ECharts is a free, powerful charting and visualization library offering easy ways to add intuitive, interactive, and highly customizable charts to your commercial products. It is written in pure JavaScript and based on zrender , which is a whole new lightweight canvas library.",
@@ -44,5 +44,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:10.369Z",
-  "updatedAt": "2026-12-05T15:05:49.669Z"
+  "updatedAt": "2026-12-07T15:33:31.244Z"
 }

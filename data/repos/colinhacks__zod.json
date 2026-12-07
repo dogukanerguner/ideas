@@ -6,9 +6,9 @@
   "url": "https://github.com/colinhacks/zod",
   "description": "TypeScript-first schema validation with static type inference",
   "homepage": "https://zod.dev",
-  "stars": 44627,
-  "forks": 2413,
-  "openIssues": 138,
+  "stars": 44648,
+  "forks": 2420,
+  "openIssues": 139,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -37,6 +37,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:36.481Z",
-  "updatedAt": "2026-12-05T15:05:58.071Z",
+  "updatedAt": "2026-12-07T15:33:36.746Z",
   "manualCategory": true
 }

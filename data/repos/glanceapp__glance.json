@@ -6,8 +6,8 @@
   "url": "https://github.com/glanceapp/glance",
   "description": "A self-hosted dashboard that puts all your feeds in one place",
   "homepage": null,
-  "stars": 38501,
-  "forks": 1541,
+  "stars": 38524,
+  "forks": 1545,
   "openIssues": 326,
   "language": "Go",
   "license": "AGPL-3.0",
@@ -28,7 +28,7 @@
     "youtube"
   ],
   "createdAt": "2024-04-27T18:55:38Z",
-  "pushedAt": "2026-11-29T21:54:07Z",
+  "pushedAt": "2026-12-07T05:33:28Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/159397742?v=4",
   "readme": "A lightweight, highly customizable dashboard that displays your feeds in a beautiful, streamlined interface RSS feeds Subreddit posts Hacker News posts Weather forecasts YouTube channel uploads Twitch channels Market prices Docker containers status Server stats Custom widgets and many more...",
@@ -53,5 +53,5 @@
     "youtube"
   ],
   "addedAt": "2026-12-02T21:07:22.229Z",
-  "updatedAt": "2026-12-05T15:06:10.670Z"
+  "updatedAt": "2026-12-07T15:33:44.865Z"
 }

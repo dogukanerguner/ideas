@@ -6,9 +6,9 @@
   "url": "https://github.com/obsproject/obs-studio",
   "description": "OBS Studio - Free and open source software for live streaming and screen recording",
   "homepage": "https://obsproject.com",
-  "stars": 80541,
-  "forks": 11476,
-  "openIssues": 1226,
+  "stars": 80663,
+  "forks": 11505,
+  "openIssues": 1228,
   "language": "C",
   "license": "GPL-2.0",
   "topics": [
@@ -46,5 +46,5 @@
     "youtube-live"
   ],
   "addedAt": "2026-12-02T21:07:38.647Z",
-  "updatedAt": "2026-12-05T15:06:33.951Z"
+  "updatedAt": "2026-12-07T15:34:00.950Z"
 }

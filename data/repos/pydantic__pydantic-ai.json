@@ -6,9 +6,9 @@
   "url": "https://github.com/pydantic/pydantic-ai",
   "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
   "homepage": "https://pydantic.dev/pydantic-ai",
-  "stars": 21548,
-  "forks": 3386,
-  "openIssues": 2443,
+  "stars": 21576,
+  "forks": 3401,
+  "openIssues": 2481,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "python"
   ],
   "createdAt": "2024-06-21T15:55:04Z",
-  "pushedAt": "2026-12-05T15:02:08Z",
+  "pushedAt": "2026-12-07T15:33:47Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/110818415?v=4",
   "readme": "Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end. Pydantic AI is the Python AI SDK: a typed, extensible agent loop with every model a string swap away, and another one to fall back to when a provider fails. The same agent runs everywhere you need it: behind a web frontend, in the terminal, on a voice call, on a durable background queue, in GitHub Actions, or as a plain object you call run() on. Image generation and embeddings come in the same box.",
@@ -42,5 +42,5 @@
     "realtime"
   ],
   "addedAt": "2026-11-11T17:41:22.807Z",
-  "updatedAt": "2026-12-05T15:06:42.414Z"
+  "updatedAt": "2026-12-07T15:34:06.957Z"
 }

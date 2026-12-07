@@ -6,9 +6,9 @@
   "url": "https://github.com/OpenMontageInc/OpenMontage",
   "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
   "homepage": "https://www.openmontage.video/",
-  "stars": 85666,
-  "forks": 11726,
-  "openIssues": 379,
+  "stars": 86087,
+  "forks": 11796,
+  "openIssues": 382,
   "language": "Python",
   "license": "AGPL-3.0",
   "topics": [
@@ -58,5 +58,5 @@
     "stable-diffusion"
   ],
   "addedAt": "2026-11-12T09:18:26.356Z",
-  "updatedAt": "2026-12-05T15:06:35.743Z"
+  "updatedAt": "2026-12-07T15:34:02.332Z"
 }

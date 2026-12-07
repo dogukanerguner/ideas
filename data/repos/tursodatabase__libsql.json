@@ -6,9 +6,9 @@
   "url": "https://github.com/tursodatabase/libsql",
   "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
   "homepage": "https://turso.tech/libsql",
-  "stars": 17474,
-  "forks": 575,
-  "openIssues": 516,
+  "stars": 17514,
+  "forks": 578,
+  "openIssues": 523,
   "language": "C",
   "license": "MIT",
   "topics": [
@@ -19,7 +19,7 @@
     "webassembly"
   ],
   "createdAt": "2022-09-29T18:56:16Z",
-  "pushedAt": "2026-12-04T13:13:36Z",
+  "pushedAt": "2026-12-07T10:59:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/139391156?v=4",
   "readme": "libSQL is an open source, open contribution fork of SQLite, created and maintained by Turso . libSQL Docs · libSQL Manifesto · Turso · Turso Docs · Discord · Blog Tutorials [!IMPORTANT] Turso database and libSQL are two different projects from the same team. libSQL (this repository) is an open-source fork of SQLite. It extends SQLite with features like embedded replicas and remote access, but inherits SQLite's fundamental limitations such as the single-writer model. Turso database is a SQLite-compatible database rewritten from scratch in Rust. It is not a fork of SQLite — it is a completely new implementation that goes beyond what any SQLite fork can offer, including concurrent writes and…",
@@ -36,5 +36,5 @@
     "wasm"
   ],
   "addedAt": "2026-12-02T21:07:54.578Z",
-  "updatedAt": "2026-12-05T15:06:56.476Z"
+  "updatedAt": "2026-12-07T15:34:16.665Z"
 }

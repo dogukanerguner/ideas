@@ -6,14 +6,14 @@
   "url": "https://github.com/openai/codex",
   "description": "Lightweight coding agent that runs in your terminal",
   "homepage": null,
-  "stars": 137401,
-  "forks": 21767,
-  "openIssues": 29611,
+  "stars": 137522,
+  "forks": 21773,
+  "openIssues": 29710,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [],
   "createdAt": "2025-04-13T05:37:54Z",
-  "pushedAt": "2026-12-05T14:54:13Z",
+  "pushedAt": "2026-12-07T15:26:19Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
   "readme": "Codex CLI is a coding agent from OpenAI that runs locally on your computer. If you want Codex in your code editor (VS Code, Cursor, Windsurf), install in your IDE. If you want the desktop app experience, run codex app or visit the Codex App page . If you are looking for the cloud-based agent from OpenAI, Codex Web , go to chatgpt.com/codex .",
@@ -25,5 +25,5 @@
     "rust"
   ],
   "addedAt": "2026-11-11T17:41:27.273Z",
-  "updatedAt": "2026-12-05T15:06:34.727Z"
+  "updatedAt": "2026-12-07T15:34:01.573Z"
 }

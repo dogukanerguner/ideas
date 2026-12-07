@@ -6,9 +6,9 @@
   "url": "https://github.com/calcom/cal.diy",
   "description": "Scheduling infrastructure for absolutely everyone.",
   "homepage": "https://cal.diy",
-  "stars": 50597,
-  "forks": 15835,
-  "openIssues": 1694,
+  "stars": 50642,
+  "forks": 15846,
+  "openIssues": 1706,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -49,5 +49,5 @@
     "auth"
   ],
   "addedAt": "2026-11-11T17:41:47.955Z",
-  "updatedAt": "2026-12-05T15:05:54.207Z"
+  "updatedAt": "2026-12-07T15:33:34.091Z"
 }

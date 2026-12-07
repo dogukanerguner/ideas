@@ -6,9 +6,9 @@
   "url": "https://github.com/getlago/lago",
   "description": "Open Source Metering and Usage Based Billing API ⭐️ Consumption tracking, Subscription management, Pricing iterations, Payment orchestration & Revenue analytics",
   "homepage": "https://www.getlago.com",
-  "stars": 10966,
-  "forks": 812,
-  "openIssues": 20,
+  "stars": 10974,
+  "forks": 813,
+  "openIssues": 18,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -32,7 +32,7 @@
     "usage-based-billing"
   ],
   "createdAt": "2022-02-28T09:22:45Z",
-  "pushedAt": "2026-12-05T08:35:54Z",
+  "pushedAt": "2026-12-07T14:26:08Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/75492405?v=4",
   "readme": "Meter tokens, compute, API calls, or any product usage. Turn usage into pricing, credits, entitlements, invoices, payments, and revenue. Use Lago Direct for your own product, or Lago Embedded to power monetization for your customers. Talk to us about Lago Cloud · Build with your AI agent · Run the AI billing demo · Documentation",
@@ -57,5 +57,5 @@
     "ruby"
   ],
   "addedAt": "2026-12-02T21:08:15.466Z",
-  "updatedAt": "2026-12-05T15:06:09.093Z"
+  "updatedAt": "2026-12-07T15:33:43.899Z"
 }

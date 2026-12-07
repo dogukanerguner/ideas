@@ -6,9 +6,9 @@
   "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
   "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
   "homepage": "https://www.promptingguide.ai/",
-  "stars": 80581,
-  "forks": 8817,
-  "openIssues": 302,
+  "stars": 80627,
+  "forks": 8823,
+  "openIssues": 301,
   "language": "MDX",
   "license": "MIT",
   "topics": [
@@ -48,5 +48,5 @@
     "mdx"
   ],
   "addedAt": "2026-11-11T17:41:55.372Z",
-  "updatedAt": "2026-12-05T15:05:59.604Z"
+  "updatedAt": "2026-12-07T15:33:37.536Z"
 }

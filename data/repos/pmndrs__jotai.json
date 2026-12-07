@@ -6,9 +6,9 @@
   "url": "https://github.com/pmndrs/jotai",
   "description": "👻 Primitive and flexible state management for React",
   "homepage": "https://jotai.org",
-  "stars": 21422,
-  "forks": 737,
-  "openIssues": 1,
+  "stars": 21452,
+  "forks": 740,
+  "openIssues": 2,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -35,5 +35,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:42.819Z",
-  "updatedAt": "2026-12-05T15:06:38.909Z"
+  "updatedAt": "2026-12-07T15:34:04.583Z"
 }

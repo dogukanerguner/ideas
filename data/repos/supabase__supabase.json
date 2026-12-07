@@ -6,9 +6,9 @@
   "url": "https://github.com/supabase/supabase",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
   "homepage": "https://supabase.com",
-  "stars": 115874,
-  "forks": 15131,
-  "openIssues": 1414,
+  "stars": 115953,
+  "forks": 15144,
+  "openIssues": 1460,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,7 +33,7 @@
     "websockets"
   ],
   "createdAt": "2019-10-12T05:56:49Z",
-  "pushedAt": "2026-12-05T14:42:05Z",
+  "pushedAt": "2026-12-07T15:32:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/54469796?v=4",
   "readme": "Supabase is the Postgres development platform. We're building the features of Firebase using enterprise-grade open source tools. [x] Hosted Postgres Database. Docs [x] Authentication and Authorization. Docs [x] Auto-generated APIs. [x] REST. Docs [x] GraphQL. Docs [x] Realtime subscriptions. Docs [x] Functions. [x] Database Functions. Docs [x] Edge Functions. Docs [x] File Storage. Docs [x] AI + Vector/Embeddings Toolkit. Docs [x] Dashboard.",
@@ -59,5 +59,5 @@
     "postgrest"
   ],
   "addedAt": "2026-11-11T17:41:40.199Z",
-  "updatedAt": "2026-12-05T15:06:50.674Z"
+  "updatedAt": "2026-12-07T15:34:12.611Z"
 }

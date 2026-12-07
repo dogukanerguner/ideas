@@ -6,9 +6,9 @@
   "url": "https://github.com/Egonex-AI/Understand-Anything",
   "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
   "homepage": "https://understand-anything.com/",
-  "stars": 95525,
-  "forks": 8131,
-  "openIssues": 380,
+  "stars": 95765,
+  "forks": 8142,
+  "openIssues": 382,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -56,5 +56,5 @@
     "opencode-skills"
   ],
   "addedAt": "2026-11-11T18:40:36.170Z",
-  "updatedAt": "2026-12-05T15:06:03.295Z"
+  "updatedAt": "2026-12-07T15:33:40.199Z"
 }

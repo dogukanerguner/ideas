@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/generative-ai-for-beginners",
   "description": "21 Lessons, Get Started Building with Generative AI",
   "homepage": null,
-  "stars": 124901,
-  "forks": 67486,
-  "openIssues": 4,
+  "stars": 125011,
+  "forks": 67579,
+  "openIssues": 6,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [
@@ -28,7 +28,7 @@
     "transformers"
   ],
   "createdAt": "2023-06-19T16:28:59Z",
-  "pushedAt": "2026-12-05T09:06:35Z",
+  "pushedAt": "2026-12-07T09:12:29Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "Prefer to Clone Locally? This repository includes 50+ language translations which significantly increases the download size. To clone without translations, use sparse checkout: Bash / macOS / Linux: CMD (Windows): This gives you everything you need to complete the course with a much faster download.",
@@ -54,5 +54,5 @@
     "transformers"
   ],
   "addedAt": "2026-12-02T21:07:33.914Z",
-  "updatedAt": "2026-12-05T15:06:26.368Z"
+  "updatedAt": "2026-12-07T15:33:55.884Z"
 }

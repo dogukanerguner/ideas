@@ -6,8 +6,8 @@
   "url": "https://github.com/fastify/fastify",
   "description": "Fast and low overhead web framework, for Node.js",
   "homepage": "https://www.fastify.dev",
-  "stars": 37502,
-  "forks": 3233,
+  "stars": 37504,
+  "forks": 3226,
   "openIssues": 216,
   "language": "JavaScript",
   "license": "MIT",
@@ -21,7 +21,7 @@
     "webframework"
   ],
   "createdAt": "2016-09-28T19:10:14Z",
-  "pushedAt": "2026-12-05T10:34:29Z",
+  "pushedAt": "2026-12-07T14:24:19Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/24939410?v=4",
   "readme": "An efficient server implies a lower cost of the infrastructure, better responsiveness under load, and happy users. How can you efficiently handle the resources of your server, knowing that you are serving the highest number of requests possible, without sacrificing security validations and handy development?",
@@ -40,5 +40,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:18.914Z",
-  "updatedAt": "2026-12-05T15:06:06.431Z"
+  "updatedAt": "2026-12-07T15:33:42.020Z"
 }

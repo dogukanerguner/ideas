@@ -6,9 +6,9 @@
   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
   "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
   "homepage": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills/",
-  "stars": 13456,
-  "forks": 1423,
-  "openIssues": 15,
+  "stars": 13776,
+  "forks": 1455,
+  "openIssues": 17,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -60,5 +60,5 @@
     "kiro"
   ],
   "addedAt": "2026-11-13T15:07:11.928Z",
-  "updatedAt": "2026-12-05T15:06:08.799Z"
+  "updatedAt": "2026-12-07T15:33:43.656Z"
 }

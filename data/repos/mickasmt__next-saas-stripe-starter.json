@@ -6,8 +6,8 @@
   "url": "https://github.com/mickasmt/next-saas-stripe-starter",
   "description": "Open-source SaaS Starter with User Roles, Organizations & Admin Panel. Built using Next.js 16, Better Auth, Drizzle, Neon, Fumadocs, Shadcn/ui, Stripe, Server Actions.",
   "homepage": "https://next-saas-stripe-starter.vercel.app",
-  "stars": 3019,
-  "forks": 641,
+  "stars": 3020,
+  "forks": 640,
   "openIssues": 1,
   "language": "TypeScript",
   "license": "MIT",
@@ -57,5 +57,5 @@
     "shadcn-ui"
   ],
   "addedAt": "2026-12-02T21:07:33.376Z",
-  "updatedAt": "2026-12-05T15:06:25.850Z"
+  "updatedAt": "2026-12-07T15:33:55.480Z"
 }

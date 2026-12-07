@@ -6,9 +6,9 @@
   "url": "https://github.com/nginx/nginx",
   "description": "The official NGINX Open Source repository.",
   "homepage": "https://nginx.org/",
-  "stars": 34418,
-  "forks": 8741,
-  "openIssues": 520,
+  "stars": 34429,
+  "forks": 8681,
+  "openIssues": 524,
   "language": "C",
   "license": "BSD-2-Clause",
   "topics": [
@@ -54,5 +54,5 @@
     "udp-proxy-server"
   ],
   "addedAt": "2026-12-02T21:07:37.806Z",
-  "updatedAt": "2026-12-05T15:06:32.677Z"
+  "updatedAt": "2026-12-07T15:33:59.985Z"
 }

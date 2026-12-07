@@ -6,9 +6,9 @@
   "url": "https://github.com/QwikDev/qwik",
   "description": "Instant-loading web apps, without effort",
   "homepage": "https://qwik.dev",
-  "stars": 22076,
-  "forks": 1437,
-  "openIssues": 182,
+  "stars": 22079,
+  "forks": 1440,
+  "openIssues": 180,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "web"
   ],
   "createdAt": "2021-05-19T15:33:32Z",
-  "pushedAt": "2026-12-05T15:06:11Z",
+  "pushedAt": "2026-12-07T10:34:21Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/138123704?v=4",
   "readme": "This is the branch for Qwik v2, currently in beta. For v1, see the v1 branch. Qwik offers the fastest possible page load times - regardless of the complexity of your website. Qwik is so fast because it allows fully interactive sites to load with almost no JavaScript and pick up from where the server left off.",
@@ -33,5 +33,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:44.126Z",
-  "updatedAt": "2026-12-05T15:06:42.808Z"
+  "updatedAt": "2026-12-07T15:34:07.182Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/JuneYaooo/rea-video",
   "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
   "homepage": "https://www.reavideo.ai/",
-  "stars": 16377,
-  "forks": 2358,
+  "stars": 16950,
+  "forks": 2435,
   "openIssues": 5,
   "language": "Python",
   "license": "Apache-2.0",
@@ -32,7 +32,7 @@
     "vlm"
   ],
   "createdAt": "2026-10-29T16:15:01Z",
-  "pushedAt": "2026-12-05T03:13:17Z",
+  "pushedAt": "2026-12-07T13:38:15Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/60815510?v=4",
   "readme": "Shot by shot: was it filmed, AI-generated or coded, and how to remake it. Every breakdown is written in VIDEO.md, an open format that agents read layer by layer. ⚠️ Notice: rea-video is an open-source project. I have not launched and will not launch any cryptocurrency token. Any token using this project’s name is not affiliated with me, and I do not endorse it or accept fees from it. Please be cautious of scams.",
@@ -57,5 +57,5 @@
     "video-breakdown"
   ],
   "addedAt": "2026-11-12T08:55:12.171Z",
-  "updatedAt": "2026-12-05T15:06:17.948Z"
+  "updatedAt": "2026-12-07T15:33:50.199Z"
 }

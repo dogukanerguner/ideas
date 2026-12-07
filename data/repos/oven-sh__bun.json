@@ -6,9 +6,9 @@
   "url": "https://github.com/oven-sh/bun",
   "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
   "homepage": "https://bun.com",
-  "stars": 97247,
-  "forks": 5241,
-  "openIssues": 4557,
+  "stars": 97351,
+  "forks": 5244,
+  "openIssues": 4453,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -26,7 +26,7 @@
     "typescript"
   ],
   "createdAt": "2021-04-14T00:48:17Z",
-  "pushedAt": "2026-12-05T14:50:57Z",
+  "pushedAt": "2026-12-07T14:31:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
   "readme": "Bun is an all-in-one toolkit for JavaScript and TypeScript apps. It ships as a single executable called bun. At its core is the Bun runtime, a fast JavaScript runtime designed as a drop-in replacement for Node.js. It's written in Rust and powered by JavaScriptCore under the hood, dramatically reducing startup times and memory usage.",
@@ -51,6 +51,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:39.645Z",
-  "updatedAt": "2026-12-05T15:06:36.678Z",
+  "updatedAt": "2026-12-07T15:34:02.973Z",
   "manualCategory": true
 }

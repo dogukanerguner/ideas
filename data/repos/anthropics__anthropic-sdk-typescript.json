@@ -6,8 +6,8 @@
   "url": "https://github.com/anthropics/anthropic-sdk-typescript",
   "description": "Access to Anthropic's safety-first language model APIs in TypeScript",
   "homepage": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-  "stars": 2211,
-  "forks": 444,
+  "stars": 2212,
+  "forks": 445,
   "openIssues": 122,
   "language": "TypeScript",
   "license": "Apache-2.0",
@@ -27,5 +27,5 @@
     "llm"
   ],
   "addedAt": "2026-11-11T17:41:24.169Z",
-  "updatedAt": "2026-12-05T15:05:48.773Z"
+  "updatedAt": "2026-12-07T15:33:30.570Z"
 }

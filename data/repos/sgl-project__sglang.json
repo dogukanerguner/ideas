@@ -6,9 +6,9 @@
   "url": "https://github.com/sgl-project/sglang",
   "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
   "homepage": "https://sglang.io",
-  "stars": 39435,
-  "forks": 11173,
-  "openIssues": 8004,
+  "stars": 39512,
+  "forks": 11257,
+  "openIssues": 8034,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -32,7 +32,7 @@
     "wan"
   ],
   "createdAt": "2024-01-08T04:15:52Z",
-  "pushedAt": "2026-12-05T15:03:56Z",
+  "pushedAt": "2026-12-07T15:26:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/147780389?v=4",
   "readme": "SGLang is an open-source inference framework for large language, vision-language, and diffusion models, optimized for agentic workloads, large-scale serving, and RL rollouts. SGLang Diffusion is its built-in engine for image, video, audio, and action generation, included in this repository and the sglang Python package.",
@@ -57,5 +57,5 @@
     "qwen-image"
   ],
   "addedAt": "2026-12-02T21:07:47.024Z",
-  "updatedAt": "2026-12-05T15:06:46.520Z"
+  "updatedAt": "2026-12-07T15:34:09.904Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/openai/openai-node",
   "description": "Official JavaScript / TypeScript library for the OpenAI API",
   "homepage": "https://www.npmjs.com/package/openai",
-  "stars": 11299,
-  "forks": 1639,
-  "openIssues": 9,
+  "stars": 11306,
+  "forks": 1643,
+  "openIssues": 12,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -17,7 +17,7 @@
     "typescript"
   ],
   "createdAt": "2021-12-14T22:32:58Z",
-  "pushedAt": "2026-12-05T04:59:45Z",
+  "pushedAt": "2026-12-07T15:16:48Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
   "readme": "This library provides convenient access to the OpenAI REST API from TypeScript or JavaScript. To learn how to use the OpenAI API, check out our API Reference and Documentation. The full API of this library can be found in api.md file along with many code examples.",
@@ -31,5 +31,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:23.890Z",
-  "updatedAt": "2026-12-05T15:06:34.967Z"
+  "updatedAt": "2026-12-07T15:34:01.683Z"
 }

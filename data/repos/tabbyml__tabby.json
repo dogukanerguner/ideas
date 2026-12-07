@@ -7,7 +7,7 @@
   "description": "Self-hosted AI coding assistant",
   "homepage": "https://tabbyml.com",
   "stars": 33941,
-  "forks": 1802,
+  "forks": 1806,
   "openIssues": 354,
   "language": "Rust",
   "license": "Other",
@@ -45,5 +45,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:51.723Z",
-  "updatedAt": "2026-12-05T15:06:52.311Z"
+  "updatedAt": "2026-12-07T15:34:13.717Z"
 }

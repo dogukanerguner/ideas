@@ -6,9 +6,9 @@
   "url": "https://github.com/storybookjs/storybook",
   "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
   "homepage": "https://storybook.js.org",
-  "stars": 91894,
-  "forks": 10603,
-  "openIssues": 1885,
+  "stars": 91914,
+  "forks": 10604,
+  "openIssues": 1905,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "workshop"
   ],
   "createdAt": "2016-03-18T04:23:44Z",
-  "pushedAt": "2026-12-04T23:17:01Z",
+  "pushedAt": "2026-12-07T15:29:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/22632046?v=4",
   "readme": "Storybook is a frontend workshop for building UI components and pages in isolation. Thousands of teams use it for UI development, testing, and documentation. Find out more at storybook.js.org ! 🚀 Getting Started 🤖 AI 📒 Projects 🛠 Supported Frameworks 🔗 Addons 👥 Community 👏 Contributing 👨‍💻 Development scripts 💸 Sponsors 💵 Backers 🏅 Badges & Presentation materials 📝 License",
@@ -61,5 +61,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:49.392Z",
-  "updatedAt": "2026-12-05T15:06:49.753Z"
+  "updatedAt": "2026-12-07T15:34:12.054Z"
 }

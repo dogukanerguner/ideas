@@ -6,7 +6,7 @@
   "url": "https://github.com/jangles-byte/Pythia",
   "description": "One local API call gives your agent the entire live state of the planet — every major world event at once, plus forecasts. 40+ free keyless feeds, runs entirely on Ollama. No cloud, no cost.  Keyless live feeds into one global view and forecasts what’s likely next. No cloud, no keys, no cost.  1d,1w,1m,1y predictions by Mirofish.",
   "homepage": null,
-  "stars": 1239,
+  "stars": 1238,
   "forks": 218,
   "openIssues": 10,
   "language": "TypeScript",
@@ -27,5 +27,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T18:57:23.154Z",
-  "updatedAt": "2026-12-05T15:06:16.450Z"
+  "updatedAt": "2026-12-07T15:33:49.025Z"
 }

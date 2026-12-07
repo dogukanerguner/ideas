@@ -6,8 +6,8 @@
   "url": "https://github.com/microsoft/AI-For-Beginners",
   "description": "12 Weeks, 24 Lessons, AI for All!",
   "homepage": null,
-  "stars": 71577,
-  "forks": 13993,
+  "stars": 71647,
+  "forks": 14011,
   "openIssues": 14,
   "language": "Jupyter Notebook",
   "license": "MIT",
@@ -45,5 +45,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-12-02T21:07:33.553Z",
-  "updatedAt": "2026-12-05T15:06:26.121Z"
+  "updatedAt": "2026-12-07T15:33:55.553Z"
 }

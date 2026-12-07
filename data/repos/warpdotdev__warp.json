@@ -6,9 +6,9 @@
   "url": "https://github.com/warpdotdev/warp",
   "description": "Warp is an agentic development environment, born out of the terminal.",
   "homepage": "https://warp.dev",
-  "stars": 66217,
-  "forks": 5816,
-  "openIssues": 5638,
+  "stars": 66231,
+  "forks": 5824,
+  "openIssues": 5647,
   "language": "Rust",
   "license": "AGPL-3.0",
   "topics": [
@@ -22,7 +22,7 @@
     "zsh"
   ],
   "createdAt": "2021-07-08T18:48:08Z",
-  "pushedAt": "2026-12-05T02:26:58Z",
+  "pushedAt": "2026-12-07T14:17:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/71840468?v=4",
   "readme": "[!NOTE] OpenAI is the founding sponsor of the new, open-source Warp repository, and the new agentic management workflows are powered by GPT models. Warp is an agentic development environment, born out of the terminal. Use Warp's built-in coding agent, or bring your own CLI agent (Claude Code, Codex, Gemini CLI, and others).",
@@ -42,5 +42,5 @@
     "ai-agents"
   ],
   "addedAt": "2026-12-02T21:07:56.480Z",
-  "updatedAt": "2026-12-05T15:07:00.404Z"
+  "updatedAt": "2026-12-07T15:34:19.663Z"
 }

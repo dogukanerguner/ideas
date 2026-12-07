@@ -6,8 +6,8 @@
   "url": "https://github.com/supertokens/supertokens-core",
   "description": "Open source alternative to Auth0 / Firebase Auth / AWS Cognito",
   "homepage": "https://supertokens.com",
-  "stars": 15348,
-  "forks": 767,
+  "stars": 15347,
+  "forks": 766,
   "openIssues": 160,
   "language": "Java",
   "license": "Other",
@@ -58,5 +58,5 @@
     "passwordless-login"
   ],
   "addedAt": "2026-12-02T21:07:50.369Z",
-  "updatedAt": "2026-12-05T15:06:50.658Z"
+  "updatedAt": "2026-12-07T15:34:12.679Z"
 }

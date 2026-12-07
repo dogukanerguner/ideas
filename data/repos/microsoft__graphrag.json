@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/graphrag",
   "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
   "homepage": "https://microsoft.github.io/graphrag/",
-  "stars": 36845,
-  "forks": 3911,
-  "openIssues": 70,
+  "stars": 36946,
+  "forks": 3919,
+  "openIssues": 72,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "rag"
   ],
   "createdAt": "2024-03-27T17:57:52Z",
-  "pushedAt": "2026-12-01T13:05:24Z",
+  "pushedAt": "2026-12-07T07:49:32Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "[!WARNING] GraphRAG is a research project that explores the functional use of graphs to form a targeted context for question answering. Since our first release in July 2024 the capabilities of frontier models have changed dramatically, and our portfolio of research projects has diversified to match. This project is largely in maintenance mode, and won't be accepting new PRs or implementing new features. We'll perform bug fixes and dependency updates as appropriate, particularly to address CVEs as they arise.",
@@ -40,5 +40,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:34.118Z",
-  "updatedAt": "2026-12-05T15:06:26.655Z"
+  "updatedAt": "2026-12-07T15:33:55.875Z"
 }

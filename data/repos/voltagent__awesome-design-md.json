@@ -6,9 +6,9 @@
   "url": "https://github.com/VoltAgent/awesome-design-md",
   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
   "homepage": "https://getdesign.md/design-md-pro",
-  "stars": 134232,
-  "forks": 14718,
-  "openIssues": 303,
+  "stars": 136548,
+  "forks": 14960,
+  "openIssues": 305,
   "language": null,
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "vibecoding"
   ],
   "createdAt": "2026-03-31T16:37:01Z",
-  "pushedAt": "2026-12-02T21:06:00Z",
+  "pushedAt": "2026-12-06T17:23:54Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
   "readme": "Curated collection of DESIGN.md analysis by developer focused websites. Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs.",
@@ -43,5 +43,5 @@
     "vibecoding"
   ],
   "addedAt": "2026-11-11T18:41:29.968Z",
-  "updatedAt": "2026-12-05T15:06:59.634Z"
+  "updatedAt": "2026-12-07T15:34:19.067Z"
 }

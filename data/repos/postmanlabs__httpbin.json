@@ -6,7 +6,7 @@
   "url": "https://github.com/postmanlabs/httpbin",
   "description": "HTTP Request & Response Service, written in Python + Flask.",
   "homepage": "https://httpbin.org",
-  "stars": 13640,
+  "stars": 13637,
   "forks": 1921,
   "openIssues": 1,
   "language": "Python",
@@ -42,5 +42,5 @@
     "testing"
   ],
   "addedAt": "2026-12-02T21:07:42.837Z",
-  "updatedAt": "2026-12-05T15:06:40.673Z"
+  "updatedAt": "2026-12-07T15:34:05.506Z"
 }

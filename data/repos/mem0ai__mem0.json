@@ -6,9 +6,9 @@
   "url": "https://github.com/mem0ai/mem0",
   "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
   "homepage": "https://mem0.ai",
-  "stars": 70090,
-  "forks": 8363,
-  "openIssues": 1116,
+  "stars": 70168,
+  "forks": 8380,
+  "openIssues": 1119,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -54,6 +54,6 @@
     "openai"
   ],
   "addedAt": "2026-11-11T17:41:31.355Z",
-  "updatedAt": "2026-12-05T15:06:25.868Z",
+  "updatedAt": "2026-12-07T15:33:55.298Z",
   "manualCategory": true
 }

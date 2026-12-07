@@ -6,9 +6,9 @@
   "url": "https://github.com/chatwoot/chatwoot",
   "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
   "homepage": "https://www.chatwoot.com/help-center",
-  "stars": 41042,
-  "forks": 10008,
-  "openIssues": 1696,
+  "stars": 41133,
+  "forks": 10037,
+  "openIssues": 1691,
   "language": "Ruby",
   "license": "Other",
   "topics": [
@@ -33,7 +33,7 @@
     "zendesk"
   ],
   "createdAt": "2019-08-14T06:50:51Z",
-  "pushedAt": "2026-12-04T16:29:34Z",
+  "pushedAt": "2026-12-07T15:28:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/23416667?v=4",
   "readme": "The modern customer support platform, an open-source alternative to Intercom, Zendesk, Salesforce Service Cloud etc. Chatwoot is the modern, open-source, and self-hosted customer support platform designed to help businesses deliver exceptional customer support experience. Built for scale and flexibility, Chatwoot gives you full control over your customer data while providing powerful tools to manage conversations across channels.",
@@ -59,5 +59,5 @@
     "ruby"
   ],
   "addedAt": "2026-12-02T21:07:14.049Z",
-  "updatedAt": "2026-12-05T15:05:56.001Z"
+  "updatedAt": "2026-12-07T15:33:35.246Z"
 }

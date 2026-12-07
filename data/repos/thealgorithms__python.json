@@ -6,9 +6,9 @@
   "url": "https://github.com/TheAlgorithms/Python",
   "description": "All Algorithms implemented in Python",
   "homepage": "https://thealgorithms.github.io/Python/",
-  "stars": 226646,
-  "forks": 51375,
-  "openIssues": 183,
+  "stars": 226676,
+  "forks": 51369,
+  "openIssues": 185,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -52,5 +52,5 @@
     "sorts"
   ],
   "addedAt": "2026-12-02T21:07:53.099Z",
-  "updatedAt": "2026-12-05T15:06:54.005Z"
+  "updatedAt": "2026-12-07T15:34:15.099Z"
 }

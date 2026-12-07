@@ -6,9 +6,9 @@
   "url": "https://github.com/louislam/uptime-kuma",
   "description": "A fancy self-hosted monitoring tool",
   "homepage": "https://uptime.kuma.pet",
-  "stars": 95227,
-  "forks": 8923,
-  "openIssues": 878,
+  "stars": 95296,
+  "forks": 8930,
+  "openIssues": 882,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -26,7 +26,7 @@
     "websocket"
   ],
   "createdAt": "2021-07-03T01:02:42Z",
-  "pushedAt": "2026-12-05T09:06:27Z",
+  "pushedAt": "2026-12-07T00:04:44Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/1336778?v=4",
   "readme": "It is a temporary live demo, all data will be deleted after 10 minutes. Sponsored by Uptime Kuma Sponsors. [!WARNING] Be careful - the top result in Google, uptimekuma.co, is not our official website, we don't control the website. I recommend following the installation guide in this GitHub repo.",
@@ -49,5 +49,5 @@
     "javascript"
   ],
   "addedAt": "2026-11-11T17:41:45.856Z",
-  "updatedAt": "2026-12-05T15:06:23.509Z"
+  "updatedAt": "2026-12-07T15:33:53.770Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/edenfunf/reelmimic",
   "description": "Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex agents rebuild its pacing, shots and transitions as a new original animation.",
   "homepage": null,
-  "stars": 2052,
-  "forks": 126,
+  "stars": 2076,
+  "forks": 129,
   "openIssues": 35,
   "language": "JavaScript",
   "license": "MIT",
@@ -57,5 +57,5 @@
     "video-generation"
   ],
   "addedAt": "2026-11-11T19:15:40.178Z",
-  "updatedAt": "2026-12-05T15:06:03.091Z"
+  "updatedAt": "2026-12-07T15:33:40.019Z"
 }

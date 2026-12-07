@@ -6,9 +6,9 @@
   "url": "https://github.com/dani-garcia/vaultwarden",
   "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
   "homepage": null,
-  "stars": 72147,
-  "forks": 3619,
-  "openIssues": 67,
+  "stars": 72233,
+  "forks": 3633,
+  "openIssues": 75,
   "language": "Rust",
   "license": "AGPL-3.0",
   "topics": [
@@ -20,7 +20,7 @@
     "vaultwarden"
   ],
   "createdAt": "2018-02-17T22:40:20Z",
-  "pushedAt": "2026-12-05T12:45:24Z",
+  "pushedAt": "2026-12-06T15:52:41Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/725423?v=4",
   "readme": "An alternative server implementation of the Bitwarden Client API, written in Rust and compatible with official Bitwarden clients [disclaimer], perfect for self-hosted deployment where running the official resource-heavy service might not be ideal. %3D'svg'%5D%2F%5Blocal-name()%3D'g'%5D%5B2%5D%2F%5Blocal-name()%3D'text'%5D%5B4%5D&style=flat-square&logo=rust&label=dependencies&color=005AA4)",
@@ -37,5 +37,5 @@
     "vaultwarden"
   ],
   "addedAt": "2026-12-02T21:07:16.070Z",
-  "updatedAt": "2026-12-05T15:05:59.783Z"
+  "updatedAt": "2026-12-07T15:33:37.854Z"
 }

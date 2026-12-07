@@ -6,8 +6,8 @@
   "url": "https://github.com/alacritty/alacritty",
   "description": "A cross-platform, OpenGL terminal emulator.",
   "homepage": "https://alacritty.org",
-  "stars": 66498,
-  "forks": 3720,
+  "stars": 66535,
+  "forks": 3723,
   "openIssues": 345,
   "language": "Rust",
   "license": "Apache-2.0",
@@ -24,7 +24,7 @@
     "windows"
   ],
   "createdAt": "2016-02-18T05:02:30Z",
-  "pushedAt": "2026-12-03T00:40:46Z",
+  "pushedAt": "2026-12-06T22:37:46Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/29714349?v=4",
   "readme": "Alacritty is a modern terminal emulator that comes with sensible defaults, but allows for extensive configuration. By integrating with other applications, rather than reimplementing their functionality, it manages to provide a flexible set of features with high performance. The supported platforms currently consist of BSD, Linux, macOS and Windows.",
@@ -45,5 +45,5 @@
     "windows"
   ],
   "addedAt": "2026-12-02T21:07:07.953Z",
-  "updatedAt": "2026-12-05T15:05:47.436Z"
+  "updatedAt": "2026-12-07T15:33:29.853Z"
 }

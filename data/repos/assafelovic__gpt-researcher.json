@@ -6,9 +6,9 @@
   "url": "https://github.com/assafelovic/gpt-researcher",
   "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
   "homepage": "https://gptr.dev",
-  "stars": 31073,
-  "forks": 4302,
-  "openIssues": 51,
+  "stars": 31093,
+  "forks": 4309,
+  "openIssues": 60,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -48,5 +48,5 @@
     "webscraping"
   ],
   "addedAt": "2026-12-02T21:07:11.047Z",
-  "updatedAt": "2026-12-05T15:05:50.661Z"
+  "updatedAt": "2026-12-07T15:33:31.814Z"
 }

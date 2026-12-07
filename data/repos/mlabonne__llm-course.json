@@ -6,8 +6,8 @@
   "url": "https://github.com/mlabonne/llm-course",
   "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
   "homepage": "https://mlabonne.github.io/blog/",
-  "stars": 85493,
-  "forks": 9940,
+  "stars": 85580,
+  "forks": 9961,
   "openIssues": 92,
   "language": null,
   "license": "Apache-2.0",
@@ -35,5 +35,5 @@
     "roadmap"
   ],
   "addedAt": "2026-12-02T21:07:35.730Z",
-  "updatedAt": "2026-12-05T15:06:28.480Z"
+  "updatedAt": "2026-12-07T15:33:57.070Z"
 }

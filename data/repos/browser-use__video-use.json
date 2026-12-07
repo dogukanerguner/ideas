@@ -6,8 +6,8 @@
   "url": "https://github.com/browser-use/video-use",
   "description": "Edit videos with coding agents",
   "homepage": "https://video-use.com",
-  "stars": 31945,
-  "forks": 3707,
+  "stars": 32006,
+  "forks": 3721,
   "openIssues": 165,
   "language": "Python",
   "license": "MIT",
@@ -26,5 +26,5 @@
     "python"
   ],
   "addedAt": "2026-11-14T18:49:42.088Z",
-  "updatedAt": "2026-12-05T15:05:53.654Z"
+  "updatedAt": "2026-12-07T15:33:33.725Z"
 }

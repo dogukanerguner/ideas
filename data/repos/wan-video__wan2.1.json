@@ -6,9 +6,9 @@
   "url": "https://github.com/Wan-Video/Wan2.1",
   "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
   "homepage": "https://wan.video",
-  "stars": 17567,
-  "forks": 4166,
-  "openIssues": 397,
+  "stars": 17579,
+  "forks": 4179,
+  "openIssues": 401,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -30,5 +30,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:56.187Z",
-  "updatedAt": "2026-12-05T15:07:00.089Z"
+  "updatedAt": "2026-12-07T15:34:19.454Z"
 }

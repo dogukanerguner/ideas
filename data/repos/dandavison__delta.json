@@ -6,9 +6,9 @@
   "url": "https://github.com/dandavison/delta",
   "description": "A syntax-highlighting interface for git, diff, blame, and grep/ripgrep",
   "homepage": "https://dandavison.github.io/delta/",
-  "stars": 33079,
-  "forks": 779,
-  "openIssues": 499,
+  "stars": 33123,
+  "forks": 776,
+  "openIssues": 493,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "tui"
   ],
   "createdAt": "2019-06-24T15:00:13Z",
-  "pushedAt": "2026-12-05T02:05:00Z",
+  "pushedAt": "2026-12-07T04:03:22Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/52205?v=4",
   "readme": "Install it (the package is called \"git-delta\" in most package managers, but the executable is just delta) and add this to your ~/.gitconfig: Alternatively, delta can be used as a TUI based on gitu, with many keybindings for exploring git diff, git show, and git log views, the ability to stage directly from delta-rendered diffs (including side-by-side), reorder and fixup commits in your native log view, and all of gitu's other git operations (commit, push, pull, rebase, etc). This is a much more powerful way to use delta:",
@@ -43,5 +43,5 @@
     "tui"
   ],
   "addedAt": "2026-12-02T21:07:15.993Z",
-  "updatedAt": "2026-12-05T15:05:59.585Z"
+  "updatedAt": "2026-12-07T15:33:37.662Z"
 }

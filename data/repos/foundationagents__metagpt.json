@@ -6,9 +6,9 @@
   "url": "https://github.com/FoundationAgents/MetaGPT",
   "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
   "homepage": "https://atoms.dev/",
-  "stars": 71572,
-  "forks": 9147,
-  "openIssues": 174,
+  "stars": 71581,
+  "forks": 9148,
+  "openIssues": 177,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -36,5 +36,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:21.312Z",
-  "updatedAt": "2026-12-05T15:06:08.021Z"
+  "updatedAt": "2026-12-07T15:33:43.201Z"
 }

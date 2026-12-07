@@ -6,9 +6,9 @@
   "url": "https://github.com/jestjs/jest",
   "description": "Delightful JavaScript Testing.",
   "homepage": "https://jestjs.io",
-  "stars": 45491,
-  "forks": 6845,
-  "openIssues": 304,
+  "stars": 45486,
+  "forks": 6829,
+  "openIssues": 305,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -44,5 +44,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:27.102Z",
-  "updatedAt": "2026-12-05T15:06:17.257Z"
+  "updatedAt": "2026-12-07T15:33:49.565Z"
 }

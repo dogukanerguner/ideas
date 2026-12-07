@@ -6,8 +6,8 @@
   "url": "https://github.com/junegunn/fzf",
   "description": ":cherry_blossom: A command-line fuzzy finder",
   "homepage": "https://junegunn.github.io/fzf/",
-  "stars": 84845,
-  "forks": 3480,
+  "stars": 84941,
+  "forks": 3471,
   "openIssues": 342,
   "language": "Go",
   "license": "MIT",
@@ -45,5 +45,5 @@
     "zsh"
   ],
   "addedAt": "2026-11-11T17:41:50.950Z",
-  "updatedAt": "2026-12-05T15:06:17.883Z"
+  "updatedAt": "2026-12-07T15:33:49.967Z"
 }

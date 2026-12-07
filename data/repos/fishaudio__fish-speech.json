@@ -6,9 +6,9 @@
   "url": "https://github.com/fishaudio/fish-speech",
   "description": "SOTA Open Source TTS",
   "homepage": "https://speech.fish.audio",
-  "stars": 34035,
-  "forks": 2976,
-  "openIssues": 27,
+  "stars": 34061,
+  "forks": 2979,
+  "openIssues": 28,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -40,5 +40,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:19.774Z",
-  "updatedAt": "2026-12-05T15:06:07.266Z"
+  "updatedAt": "2026-12-07T15:33:42.595Z"
 }

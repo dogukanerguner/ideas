@@ -6,9 +6,9 @@
   "url": "https://github.com/eracle/OpenOutreach",
   "description": "Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install.",
   "homepage": "https://openoutreach.app",
-  "stars": 3951,
-  "forks": 697,
-  "openIssues": 1,
+  "stars": 3976,
+  "forks": 700,
+  "openIssues": 2,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "self-hosted"
   ],
   "createdAt": "2016-10-07T18:10:30Z",
-  "pushedAt": "2026-12-05T02:11:59Z",
+  "pushedAt": "2026-12-07T14:21:00Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/3613943?v=4",
   "readme": "Describe your product. Define your target market. The AI finds the people who fit, tells you why each one does, and emails them. Self-hosted CLI. One install, one onboarding, one command. Rather not run it yourself? Get ten leads free at openoutreach.app, each with the reason it fits.",
@@ -61,5 +61,5 @@
     "outreach"
   ],
   "addedAt": "2026-11-11T18:58:43.680Z",
-  "updatedAt": "2026-12-05T15:06:04.735Z"
+  "updatedAt": "2026-12-07T15:33:41.045Z"
 }

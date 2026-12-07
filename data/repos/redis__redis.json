@@ -6,9 +6,9 @@
   "url": "https://github.com/redis/redis",
   "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
   "homepage": "http://redis.io",
-  "stars": 77974,
-  "forks": 24987,
-  "openIssues": 3158,
+  "stars": 78024,
+  "forks": 24994,
+  "openIssues": 3188,
   "language": "C",
   "license": "Other",
   "topics": [
@@ -60,5 +60,5 @@
     "real-time"
   ],
   "addedAt": "2026-11-11T17:41:41.778Z",
-  "updatedAt": "2026-12-05T15:06:44.236Z"
+  "updatedAt": "2026-12-07T15:34:08.217Z"
 }

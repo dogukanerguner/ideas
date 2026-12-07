@@ -6,9 +6,9 @@
   "url": "https://github.com/k3s-io/k3s",
   "description": "Lightweight Kubernetes",
   "homepage": "https://k3s.io",
-  "stars": 34656,
-  "forks": 2801,
-  "openIssues": 118,
+  "stars": 34701,
+  "forks": 2804,
+  "openIssues": 121,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -16,7 +16,7 @@
     "kubernetes"
   ],
   "createdAt": "2018-05-31T01:37:46Z",
-  "pushedAt": "2026-12-04T18:18:58Z",
+  "pushedAt": "2026-12-07T09:51:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/49319725?v=4",
   "readme": "Lightweight Kubernetes. Production ready, easy to install, half the memory, all in a binary less than 100 MB. Edge IoT CI Development ARM Embedding k8s Situations where a PhD in k8s clusterology is infeasible K3s is a fully conformant production-ready Kubernetes distribution with the following changes:",
@@ -30,5 +30,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:27.604Z",
-  "updatedAt": "2026-12-05T15:06:18.510Z"
+  "updatedAt": "2026-12-07T15:33:50.176Z"
 }

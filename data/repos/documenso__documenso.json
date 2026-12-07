@@ -6,9 +6,9 @@
   "url": "https://github.com/documenso/documenso",
   "description": "The Open Source DocuSign Alternative.",
   "homepage": "https://documenso.com",
-  "stars": 16008,
-  "forks": 3569,
-  "openIssues": 265,
+  "stars": 16025,
+  "forks": 3575,
+  "openIssues": 267,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -32,7 +32,7 @@
     "typescript"
   ],
   "createdAt": "2023-03-12T16:28:56Z",
-  "pushedAt": "2026-12-04T12:53:29Z",
+  "pushedAt": "2026-12-07T13:10:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/127681099?v=4",
   "readme": "Discord · Website · Documentation · Issues · Upcoming Releases · Roadmap Signing documents digitally should be fast and easy and should be the best practice for every document signed worldwide. This is technically quite easy today, but it also introduces a new party to every signature: The signing tool providers. While this is not a problem in itself, it should make us think about how we want these providers of trust to work. Documenso aims to be the world's most trusted document-signing tool. This trust is built by empowering you to self-host Documenso and review how it works under the hood.",
@@ -57,5 +57,5 @@
     "prisma"
   ],
   "addedAt": "2026-11-11T17:41:48.100Z",
-  "updatedAt": "2026-12-05T15:06:01.553Z"
+  "updatedAt": "2026-12-07T15:33:38.622Z"
 }

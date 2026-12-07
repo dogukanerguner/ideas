@@ -6,14 +6,14 @@
   "url": "https://github.com/reduxjs/redux-toolkit",
   "description": "The official, opinionated, batteries-included toolset for efficient Redux development",
   "homepage": "https://redux.js.org/toolkit",
-  "stars": 11248,
-  "forks": 1455,
-  "openIssues": 253,
+  "stars": 11249,
+  "forks": 1438,
+  "openIssues": 257,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "createdAt": "2018-03-03T21:21:53Z",
-  "pushedAt": "2026-11-29T22:13:00Z",
+  "pushedAt": "2026-12-06T21:20:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/13142323?v=4",
   "readme": "The official, opinionated, batteries-included toolset for efficient Redux development The recommended way to start new apps with React and Redux Toolkit is by using our official Redux Toolkit + TS template for Vite, or by creating a new Next.js project using Next's with-redux template.",
@@ -25,5 +25,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:44.949Z",
-  "updatedAt": "2026-12-05T15:06:44.198Z"
+  "updatedAt": "2026-12-07T15:34:08.309Z"
 }

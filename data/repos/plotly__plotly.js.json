@@ -8,7 +8,7 @@
   "homepage": "https://plotly.com/javascript/",
   "stars": 18403,
   "forks": 2089,
-  "openIssues": 818,
+  "openIssues": 824,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "webgl"
   ],
   "createdAt": "2015-11-05T23:27:17Z",
-  "pushedAt": "2026-12-04T20:14:29Z",
+  "pushedAt": "2026-12-06T21:00:46Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/5997976?v=4",
   "readme": "Plotly.js is a standalone JavaScript data visualization library, and it also powers the Python and R modules named plotly in those respective ecosystems (referred to as Plotly.py and Plotly.R). Plotly.js can be used to produce dozens of chart types and visualizations, including statistical charts, 3D graphs, scientific charts, SVG and tile maps, financial charts and more.",
@@ -45,5 +45,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:41.890Z",
-  "updatedAt": "2026-12-05T15:06:38.987Z"
+  "updatedAt": "2026-12-07T15:34:04.452Z"
 }

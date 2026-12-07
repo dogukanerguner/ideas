@@ -6,9 +6,9 @@
   "url": "https://github.com/lynx-family/lynx",
   "description": "Empower the Web community and invite more to build across platforms.",
   "homepage": "https://lynxjs.org",
-  "stars": 15306,
-  "forks": 573,
-  "openIssues": 1439,
+  "stars": 15310,
+  "forks": 576,
+  "openIssues": 1463,
   "language": "C++",
   "license": "Apache-2.0",
   "topics": [
@@ -17,7 +17,7 @@
     "lynxjs"
   ],
   "createdAt": "2025-03-04T07:41:43Z",
-  "pushedAt": "2026-12-05T14:07:39Z",
+  "pushedAt": "2026-12-07T15:24:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/200909301?v=4",
   "readme": "About Lynx Documentation How to Use Lynx Lynx Explorer How to Contribute Discussions Credits License Lynx is a family of open-source technologies empowering developers to use their existing web skills to create truly native UIs for both mobile and web from a single codebase, featuring performance at scale and velocity. 💫 Write Once, Render Anywhere. Enjoy native rendering on Android, iOS, and Web, or pixel-perfect consistency across mobile and desktop via our custom renderer. 🌐 Web-Inspired Design. Leverage your existing knowledge of CSS and React. We designed Lynx with the web knowledge and libraries in mind. ⚡ Performance at Scale. Achieve instant launch and silky UI responsiveness via…",
@@ -32,5 +32,5 @@
     "cpp"
   ],
   "addedAt": "2026-12-02T21:07:32.189Z",
-  "updatedAt": "2026-12-05T15:06:23.977Z"
+  "updatedAt": "2026-12-07T15:33:54.352Z"
 }

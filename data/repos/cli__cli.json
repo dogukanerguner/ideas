@@ -6,9 +6,9 @@
   "url": "https://github.com/cli/cli",
   "description": "GitHub’s official command line tool",
   "homepage": "https://cli.github.com",
-  "stars": 47513,
-  "forks": 9518,
-  "openIssues": 1161,
+  "stars": 47571,
+  "forks": 9513,
+  "openIssues": 1166,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "golang"
   ],
   "createdAt": "2019-10-03T15:24:53Z",
-  "pushedAt": "2026-12-05T12:50:12Z",
+  "pushedAt": "2026-12-07T14:02:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/59704711?v=4",
   "readme": "GitHub CLI, or the gh CLI, is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. [!IMPORTANT] GitHub CLI's PGP signing key rotation for Linux package repositories is effective September 5, 2026; users experiencing package installation or update problems can find solutions in the public announcement.",
@@ -33,5 +33,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:15.031Z",
-  "updatedAt": "2026-12-05T15:05:57.170Z"
+  "updatedAt": "2026-12-07T15:33:35.810Z"
 }

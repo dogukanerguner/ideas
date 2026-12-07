@@ -6,9 +6,9 @@
   "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
   "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
   "homepage": null,
-  "stars": 145030,
-  "forks": 34593,
-  "openIssues": 161,
+  "stars": 145071,
+  "forks": 34587,
+  "openIssues": 160,
   "language": null,
   "license": "GPL-3.0",
   "topics": [
@@ -60,5 +60,5 @@
     "trae-ai"
   ],
   "addedAt": "2026-11-11T17:41:56.676Z",
-  "updatedAt": "2026-12-05T15:07:01.716Z"
+  "updatedAt": "2026-12-07T15:34:20.411Z"
 }

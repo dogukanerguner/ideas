@@ -6,7 +6,7 @@
   "url": "https://github.com/AcademySoftwareFoundation/openvdb",
   "description": "OpenVDB - Sparse volume data structure and tools",
   "homepage": "http://www.openvdb.org/",
-  "stars": 3575,
+  "stars": 3578,
   "forks": 814,
   "openIssues": 285,
   "language": "C++",
@@ -46,5 +46,5 @@
     "cpp"
   ],
   "addedAt": "2026-11-11T19:02:54.469Z",
-  "updatedAt": "2026-12-05T15:05:45.312Z"
+  "updatedAt": "2026-12-07T15:33:28.481Z"
 }

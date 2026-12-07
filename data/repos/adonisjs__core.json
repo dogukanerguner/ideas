@@ -6,8 +6,8 @@
   "url": "https://github.com/adonisjs/core",
   "description": "AdonisJS is a TypeScript-first web framework for building web apps and API servers. It comes with support for testing, modern tooling, an ecosystem of official packages, and more.",
   "homepage": "https://adonisjs.com",
-  "stars": 19200,
-  "forks": 677,
+  "stars": 19197,
+  "forks": 676,
   "openIssues": 13,
   "language": "TypeScript",
   "license": "MIT",
@@ -41,5 +41,5 @@
     "web-framework"
   ],
   "addedAt": "2026-12-02T21:07:08.464Z",
-  "updatedAt": "2026-12-05T15:05:46.574Z"
+  "updatedAt": "2026-12-07T15:33:29.206Z"
 }

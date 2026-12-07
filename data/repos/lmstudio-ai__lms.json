@@ -6,9 +6,9 @@
   "url": "https://github.com/lmstudio-ai/lms",
   "description": "LM Studio CLI",
   "homepage": "https://lms.dev",
-  "stars": 5463,
-  "forks": 483,
-  "openIssues": 351,
+  "stars": 5470,
+  "forks": 484,
+  "openIssues": 352,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -35,5 +35,5 @@
     "cli"
   ],
   "addedAt": "2026-12-02T21:07:31.588Z",
-  "updatedAt": "2026-12-05T15:06:22.911Z"
+  "updatedAt": "2026-12-07T15:33:53.350Z"
 }

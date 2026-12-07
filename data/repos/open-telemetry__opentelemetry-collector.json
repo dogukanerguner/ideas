@@ -6,9 +6,9 @@
   "url": "https://github.com/open-telemetry/opentelemetry-collector",
   "description": "OpenTelemetry Collector",
   "homepage": "https://opentelemetry.io",
-  "stars": 7833,
-  "forks": 2393,
-  "openIssues": 710,
+  "stars": 7847,
+  "forks": 2395,
+  "openIssues": 713,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -20,7 +20,7 @@
     "telemetry"
   ],
   "createdAt": "2019-05-09T19:42:55Z",
-  "pushedAt": "2026-12-04T22:32:26Z",
+  "pushedAt": "2026-12-07T15:24:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/49998002?v=4",
   "readme": "Vision &bull; Configuration &bull; Monitoring &bull; Security &bull; Package The OpenTelemetry Collector offers a vendor-agnostic implementation on how to receive, process and export telemetry data. In addition, it removes the need to run, operate and maintain multiple agents/collectors in order to support open-source telemetry data formats (e.g. Jaeger, Prometheus, etc.) to multiple open-source or commercial back-ends.",
@@ -38,5 +38,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:39.424Z",
-  "updatedAt": "2026-12-05T15:06:34.259Z"
+  "updatedAt": "2026-12-07T15:34:01.174Z"
 }

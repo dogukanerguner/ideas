@@ -6,9 +6,9 @@
   "url": "https://github.com/python-poetry/poetry",
   "description": "Python packaging and dependency management made easy",
   "homepage": "https://python-poetry.org",
-  "stars": 34310,
-  "forks": 2799,
-  "openIssues": 666,
+  "stars": 34309,
+  "forks": 2788,
+  "openIssues": 672,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -35,5 +35,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:43.923Z",
-  "updatedAt": "2026-12-05T15:06:42.573Z"
+  "updatedAt": "2026-12-07T15:34:06.968Z"
 }

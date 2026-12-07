@@ -6,9 +6,9 @@
   "url": "https://github.com/decolua/9router",
   "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
   "homepage": "https://9router.com",
-  "stars": 33167,
-  "forks": 6515,
-  "openIssues": 2940,
+  "stars": 33242,
+  "forks": 6528,
+  "openIssues": 2962,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -60,5 +60,5 @@
     "gemini-cli"
   ],
   "addedAt": "2026-11-12T13:45:30.452Z",
-  "updatedAt": "2026-12-05T15:05:59.935Z"
+  "updatedAt": "2026-12-07T15:33:37.831Z"
 }
