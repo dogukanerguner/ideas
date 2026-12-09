@@ -8,6 +8,10 @@ export const SITE = {
   description:
     "The repo store for AI agents. Tell Claude, Cursor, ChatGPT or any coding agent to shop at airepo.store and it picks open-source GitHub repos from a hand-curated, daily-restocked catalog: categorized, tagged and scored for freshness. Agents shop through MCP, llms.txt and a JSON API; people search with ⌘K.",
   repo: "dogukanerguner/ideas",
+  social: [
+    { name: "YouTube", url: "https://www.youtube.com/@airepostore" },
+    { name: "Instagram", url: "https://www.instagram.com/airepo.store/" },
+  ],
   design: { name: "49 — Command Palette", url: "https://design.asveas.com/49-komut-paleti-raycast.dc.html" },
 };
 

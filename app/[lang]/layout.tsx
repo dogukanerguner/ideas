@@ -62,7 +62,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
                 inLanguage: ["en", "tr"],
                 potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${SITE.url}${L("/stack")}?q={search_term_string}` }, "query-input": "required name=search_term_string" },
               },
-              { "@type": "Organization", "@id": `${SITE.url}/#org`, name: "asveas", url: "https://asveas.com", sameAs: [`https://github.com/${SITE.repo}`] },
+              { "@type": "Organization", "@id": `${SITE.url}/#org`, name: "asveas", url: "https://asveas.com", sameAs: [`https://github.com/${SITE.repo}`, ...SITE.social.map((x) => x.url)] },
             ],
           }}
         />
@@ -93,6 +93,9 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
             <a href="/sitemap.xml">Sitemap</a>
             <Link href={L("/brand")}>{d.nav.brand}</Link>
             <a href={`https://github.com/${SITE.repo}`}>GitHub</a>
+            {SITE.social.map((x) => (
+              <a key={x.name} href={x.url} rel="me noopener" target="_blank">{x.name}</a>
+            ))}
             <LangSwitch lang={lang} full />
           </nav>
         </footer>
