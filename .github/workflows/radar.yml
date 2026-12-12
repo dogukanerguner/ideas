@@ -24,3 +24,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/trend
           git diff --cached --quiet || (git commit -m "radar: trending AI repos $(date -u +%F)" && git pull --rebase && git push)
+      - name: Ping IndexNow once the deploy is live
+        run: sleep 180 && node scripts/indexnow.mjs / /tr /trending /tr/trending /llms.txt

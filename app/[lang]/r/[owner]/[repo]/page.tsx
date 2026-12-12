@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
+import { facts, trendFor } from "@/lib/trend";
 import { ago, allRepos, alternatives, fmtStars, getRepo, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
 import { SITE } from "@/lib/site";
 import { getCategory } from "@/lib/taxonomy";
@@ -132,6 +133,12 @@ export default async function RepoPage({ params }: P) {
           {d.readmeNote && <p className="muted" style={{ fontSize: 12, margin: "4px 0 0" }}>{d.readmeNote}</p>}
           <h2 className="h" style={{ margin: "16px 0 8px" }}>{d.whenToUse}</h2>
           <div className="prose"><p>{useWhenSentence(r, lang)}</p></div>
+          {trendFor(r.id) && (
+            <p className="prose" style={{ margin: "12px 0 0" }}>
+              <Link href={L("/trending")} style={{ color: "var(--good)" }}>{lang === "tr" ? "🔥 Yükselişte" : "🔥 Trending"}</Link>{" "}
+              {lang === "tr" ? `${r.fullName} şu an GitHub'da en hızlı yükselen yapay zekâ repoları arasında: ${facts(trendFor(r.id)!, lang).join(", ")}.` : `${r.fullName} is one of the fastest-rising AI repos on GitHub right now: ${facts(trendFor(r.id)!, lang).join(", ")}.`}
+            </p>
+          )}
         </div>
 
         <dl className="meta" style={{ margin: 0, borderTop: "1px solid var(--line-soft)" }}>

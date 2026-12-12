@@ -10,6 +10,7 @@ import { AI_PROMPT, SITE } from "@/lib/site";
 import { getCategory } from "@/lib/taxonomy";
 import { catL, isLang, lhref, t, type Lang } from "@/lib/i18n";
 import { notFound } from "next/navigation";
+import { facts, trendDate, trendHref, trending } from "@/lib/trend";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang: raw } = await params;
@@ -84,6 +85,24 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <p className="muted" style={{ margin: "10px 2px 0", fontSize: 12.5 }}>
               {d.orSay}<span className="mono" style={{ color: "var(--text)" }}>{d.saySample}</span>{d.twin1}<span className="mono">.md</span>{d.twin2}<Link href={L("/ai")} style={{ color: "var(--accent)" }}>{d.allInt}</Link>
             </p>
+          </div>
+        </section>
+
+        <section className="panel stack-gap" aria-labelledby="trend-h">
+          <div className="section-title" style={{ padding: "14px 18px 4px" }}>
+            <h2 id="trend-h" className="h">{lang === "tr" ? `GitHub'da bugün yükselen yapay zekâ repoları · ${trendDate(lang)}` : `Trending AI repos on GitHub today · ${trendDate(lang)}`}</h2>
+            <Link href={L("/trending")}>{lang === "tr" ? "Tüm liste →" : "Full list →"}</Link>
+          </div>
+          <div className="panel-body">
+            {trending(5).map((x, i) => {
+              const inner = (
+                <>
+                  <span className="row-main"><span className="row-name">{x.fullName}</span><span className="row-sub">{x.description}</span></span>
+                  <span className="row-right"><span className="mono hide-sm" style={{ color: "var(--good)" }}>{facts(x, lang)[0]}</span><span className="hide-sm mono">#{i + 1}</span></span>
+                </>
+              );
+              return x.inCatalog ? <Link key={x.id} href={L(trendHref(x))} className="row">{inner}</Link> : <a key={x.id} href={trendHref(x)} className="row" rel="noopener" target="_blank">{inner}</a>;
+            })}
           </div>
         </section>
 

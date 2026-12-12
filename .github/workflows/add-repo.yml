@@ -36,6 +36,13 @@ jobs:
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "add: repos from #${ISSUE_NUMBER}"
           git push
+      - name: Ping IndexNow
+        if: steps.add.outputs.added != ''
+        env:
+          ADDED: ${{ steps.add.outputs.added }}
+        run: |
+          paths=$(printf '%s\n' "$ADDED" | awk '{print $1}' | grep / | sed 's#^#/r/#; p; s#^/r/#/tr/r/#' | sort -u | tr '\n' ' ')
+          (sleep 150 && node scripts/indexnow.mjs $paths) || true
       - name: Reply
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
