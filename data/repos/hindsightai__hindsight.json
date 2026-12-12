@@ -1,0 +1,38 @@
+{
+  "id": "hindsightai/hindsight",
+  "owner": "hindsightai",
+  "name": "hindsight",
+  "fullName": "hindsightai/hindsight",
+  "url": "https://github.com/hindsightai/hindsight",
+  "description": "Hindsight: Agent Memory That Learns",
+  "homepage": "https://hindsight.ai/oss",
+  "stars": 71062,
+  "forks": 8783,
+  "openIssues": 213,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agentic-ai",
+    "agents",
+    "ai-memory",
+    "memory"
+  ],
+  "createdAt": "2025-10-30T11:49:48Z",
+  "pushedAt": "2026-12-11T17:32:41Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
+  "readme": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "ai-memory",
+    "memory",
+    "python"
+  ],
+  "addedAt": "2026-12-12T08:33:56.600Z",
+  "updatedAt": "2026-12-12T08:33:56.600Z"
+}
