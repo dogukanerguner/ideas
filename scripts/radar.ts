@@ -25,7 +25,7 @@ const now = Date.now();
 const today = new Date(now).toISOString().slice(0, 10);
 const KEEP_DAYS = 90;
 const AI_CATS = new Set(["ai-agents", "llm", "mcp", "ai-coding", "rag", "genmedia"]);
-const AI_RE = /\b(ai|llms?|gpt|claude|gemini|agents?|agentic|mcp|rag|embeddings?|diffusion|transformers?|inference|copilot|openai|anthropic|ollama|qwen|deepseek|llama|vlm|tts|speech|prompts?|fine-?tun\w*|multimodal|model context protocol)\b/i;
+const AI_RE = /\b(llms?|ai agents?|ai[- ]powered|generative ai|gpt|claude|gemini|agents?|agentic|mcp|rag|embeddings?|diffusion|transformers?|inference|copilot|openai|anthropic|ollama|qwen|deepseek|llama|vlm|tts|speech|prompts?|fine-?tun\w*|multimodal|model context protocol)\b/i;
 
 function token(): string {
   if (process.env.GITHUB_TOKEN) return process.env.GITHUB_TOKEN;
@@ -213,6 +213,9 @@ for (const id of ids) {
   if (ageDays <= 30) flags.push("new");
   if (m.stars >= 1500 && m.forks < m.stars * 0.01) flags.push("low-forks"); // many stars, almost no forks: possible bought stars
   if (/^awesome/i.test(m.fullName.split("/")[1])) flags.push("list");
+  // scope rule: builder-useful AI tooling. Brand-unsafe ("uncensored", NSFW) and offensive-security tools stay off the page and the queue.
+  if (/uncensored|nsfw|jailbreak|porn|deepfake/i.test(`${m.fullName} ${m.description} ${m.topics.join(" ")}`)) flags.push("brand");
+  if (/\b(hacking|red[- ]team|exploit|pentest(ing)?|malware|offensive security)\b/i.test(`${m.description} ${m.topics.join(" ")}`)) flags.push("offsec");
   items.push({
     id: m.id, fullName: m.fullName, description: m.description, stars: m.stars, forks: m.forks, language: m.language, topics: m.topics, license: m.license, homepage: m.homepage,
     createdAt: m.createdAt, ageDays, avgPerDay, d1: a?.gain ?? null, d1Since: a?.since ?? null, d7: b?.gain ?? null, d7Since: b?.since ?? null,
@@ -228,7 +231,7 @@ for (const it of top.slice(0, 15)) log(String(it.score).padStart(3), it.fullName
 // ---------- review queue ----------
 /** quality bar for proposing a repo: real traction, a README-worthy description, no warning flags */
 export function proposable(it: Item): boolean {
-  return !it.inCatalog && it.stars >= 100 && it.score >= 60 && it.description.length >= 20 && !it.flags.includes("low-forks") && !it.flags.includes("list");
+  return !it.inCatalog && it.stars >= 100 && it.score >= 60 && it.description.length >= 20 && !it.flags.some((f) => ["low-forks", "list", "brand", "offsec"].includes(f)) && AI_CATS.has(it.category);
 }
 if (process.argv.includes("--propose")) {
   const repo = process.env.GITHUB_REPOSITORY ?? SITE.repo;

@@ -19,7 +19,8 @@ export const TREND_AT: string = R.generatedAt;
 export const TRACKING_SINCE: string = R.trackingSince;
 
 /** shown publicly: has a measured velocity, no warning flags (possible bought stars, awesome-lists) */
-const shown = R.items.filter((x) => !x.flags.includes("low-forks") && !x.flags.includes("list") && (x.trendingToday || x.trendingWeek || x.d1 || x.d7 || x.avgPerDay || x.hn));
+const HIDE = ["low-forks", "list", "brand", "offsec"];
+const shown = R.items.filter((x) => !x.flags.some((f) => HIDE.includes(f)) && !/uncensored|nsfw|jailbreak/i.test(`${x.fullName} ${x.description}`) && (x.trendingToday || x.trendingWeek || x.d1 || x.d7 || x.avgPerDay || x.hn));
 
 export function trending(n = 30): TrendItem[] {
   return shown.slice(0, n);

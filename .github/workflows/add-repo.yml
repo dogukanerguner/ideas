@@ -5,9 +5,13 @@ on:
 permissions:
   contents: write
   issues: write
-concurrency: { group: catalog-write, cancel-in-progress: false }
 jobs:
   add:
+    # One group per issue: a burst of approvals must never cancel each other (GitHub keeps only one pending run per group).
+    # Parallel runs touch different data/repos files; the push step rebases and retries.
+    concurrency: { group: "add-${{ github.event.issue.number }}", cancel-in-progress: false }
+    outputs:
+      added: ${{ steps.add.outputs.added }}
     # Owner/maintainer issues are added immediately (this includes web proposals from airepo.store/add that met the
     # quality bar: they are opened by the site's token with label "auto"). Everything else, including web proposals labelled
     # "pending", waits until a maintainer applies the "approved" label.
@@ -35,14 +39,7 @@ jobs:
           git add data/repos
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "add: repos from #${ISSUE_NUMBER}"
-          git push
-      - name: Ping IndexNow
-        if: steps.add.outputs.added != ''
-        env:
-          ADDED: ${{ steps.add.outputs.added }}
-        run: |
-          paths=$(printf '%s\n' "$ADDED" | awk '{print $1}' | grep / | sed 's#^#/r/#; p; s#^/r/#/tr/r/#' | sort -u | tr '\n' ' ')
-          (sleep 150 && node scripts/indexnow.mjs $paths) || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done
       - name: Reply
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -60,3 +57,15 @@ jobs:
             gh issue edit "$ISSUE_NUMBER" --remove-label pending 2>/dev/null || true
             gh issue close "$ISSUE_NUMBER"
           fi
+  indexnow:
+    # outside any concurrency group so the wait for the deploy never holds a lock
+    needs: add
+    if: needs.add.outputs.added != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ADDED: ${{ needs.add.outputs.added }}
+        run: |
+          paths=$(printf '%s\n' "$ADDED" | awk '{print $1}' | grep / | sed 's#^#/r/#; p; s#^/r/#/tr/r/#' | sort -u | tr '\n' ' ')
+          sleep 150 && node scripts/indexnow.mjs $paths || true
