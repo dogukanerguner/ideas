@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T08:26:02.229Z",
+ "generatedAt": "2026-12-12T08:39:16.590Z",
  "trackingSince": "2026-12-12",
  "sources": [
   "github-search",
@@ -11,8 +11,8 @@
    "id": "stablyai/orca",
    "fullName": "stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 176478,
-   "forks": 11355,
+   "stars": 176504,
+   "forks": 11357,
    "language": "TypeScript",
    "topics": [
     "claude-code",
@@ -47,16 +47,16 @@
    "flags": [
     "breakout"
    ],
-   "inCatalog": false,
-   "category": "ai-coding",
+   "inCatalog": true,
+   "category": "mobile-desktop",
    "ai": true
   },
   {
    "id": "hindsightai/hindsight",
    "fullName": "hindsightai/hindsight",
    "description": "Hindsight: Agent Memory That Learns",
-   "stars": 71057,
-   "forks": 8782,
+   "stars": 71065,
+   "forks": 8783,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -83,7 +83,7 @@
    "flags": [
     "breakout"
    ],
-   "inCatalog": false,
+   "inCatalog": true,
    "category": "ai-agents",
    "ai": true
   },
@@ -91,7 +91,7 @@
    "id": "purpledoubled/locally-uncensored",
    "fullName": "PurpleDoubleD/locally-uncensored",
    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-   "stars": 8028,
+   "stars": 8031,
    "forks": 1128,
    "language": "TypeScript",
    "topics": [
@@ -127,7 +127,7 @@
    "flags": [
     "breakout"
    ],
-   "inCatalog": false,
+   "inCatalog": true,
    "category": "genmedia",
    "ai": true
   },
@@ -135,7 +135,7 @@
    "id": "langbot-app/langbot",
    "fullName": "langbot-app/LangBot",
    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-   "stars": 23357,
+   "stars": 23363,
    "forks": 2263,
    "language": "Python",
    "topics": [
@@ -171,7 +171,7 @@
    "flags": [
     "breakout"
    ],
-   "inCatalog": false,
+   "inCatalog": true,
    "category": "llm",
    "ai": true
   },
@@ -179,8 +179,8 @@
    "id": "bittersecurity/decepticon",
    "fullName": "BitterSecurity/Decepticon",
    "description": "Autonomous Hacking Agent for Red Team",
-   "stars": 11110,
-   "forks": 2031,
+   "stars": 11116,
+   "forks": 2032,
    "language": "Python",
    "topics": [
     "agent",
@@ -221,8 +221,8 @@
    "id": "koala73/worldmonitor",
    "fullName": "koala73/worldmonitor",
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "stars": 93127,
-   "forks": 14630,
+   "stars": 93134,
+   "forks": 14631,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -263,7 +263,7 @@
    "id": "arnasdon/wacrm",
    "fullName": "ArnasDon/wacrm",
    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-   "stars": 4420,
+   "stars": 4423,
    "forks": 7921,
    "language": "TypeScript",
    "topics": [
@@ -334,7 +334,7 @@
    "id": "forcedotcom/sf-skills",
    "fullName": "forcedotcom/sf-skills",
    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-   "stars": 1559,
+   "stars": 1561,
    "forks": 583,
    "language": "Python",
    "topics": [],
@@ -405,7 +405,7 @@
    "id": "wrong-nebula/sculta",
    "fullName": "wrong-nebula/sculta",
    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "stars": 18704,
+   "stars": 18713,
    "forks": 1476,
    "language": "Rust",
    "topics": [
@@ -422,7 +422,7 @@
    "homepage": null,
    "createdAt": "2026-12-02T18:09:07Z",
    "ageDays": 9,
-   "avgPerDay": 2078,
+   "avgPerDay": 2079,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -445,7 +445,7 @@
    "id": "hkuds/game-anything",
    "fullName": "HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 6309,
+   "stars": 6314,
    "forks": 589,
    "language": "JavaScript",
    "topics": [
@@ -523,7 +523,7 @@
    "id": "qwenlm/qwen-svg",
    "fullName": "QwenLM/Qwen-SVG",
    "description": "",
-   "stars": 2731,
+   "stars": 2737,
    "forks": 101,
    "language": null,
    "topics": [],
@@ -531,7 +531,7 @@
    "homepage": null,
    "createdAt": "2026-12-08T14:10:15Z",
    "ageDays": 3,
-   "avgPerDay": 910,
+   "avgPerDay": 912,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -558,8 +558,8 @@
    "id": "51bodila/all-uncensored-ai",
    "fullName": "51bodila/all-uncensored-ai",
    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 5328,
-   "forks": 526,
+   "stars": 5335,
+   "forks": 527,
    "language": "Python",
    "topics": [
     "abliterated",
@@ -579,7 +579,7 @@
    "homepage": "https://0xcodila.com/uncensored-ai/",
    "createdAt": "2026-12-10T16:25:28Z",
    "ageDays": 1,
-   "avgPerDay": 5328,
+   "avgPerDay": 5335,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -602,8 +602,8 @@
    "id": "xiaomingx/ai-money-maker-handbook",
    "fullName": "XiaomingX/ai-money-maker-handbook",
    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-   "stars": 12367,
-   "forks": 1179,
+   "stars": 12379,
+   "forks": 1180,
    "language": "CSS",
    "topics": [
     "awesome",
@@ -636,8 +636,8 @@
    "id": "pingdotgg/t3code",
    "fullName": "pingdotgg/t3code",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "stars": 97412,
-   "forks": 16550,
+   "stars": 97420,
+   "forks": 16551,
    "language": "TypeScript",
    "topics": [
     "agent-orchestration",
@@ -676,8 +676,8 @@
    "id": "rindig/icm-architect",
    "fullName": "RinDig/icm-architect",
    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "stars": 11411,
-   "forks": 1116,
+   "stars": 11413,
+   "forks": 1118,
    "language": "Python",
    "topics": [],
    "license": "MIT",
@@ -705,8 +705,8 @@
    "id": "covex-code/covex-neuron",
    "fullName": "Covex-Code/covex-neuron",
    "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-   "stars": 3460,
-   "forks": 1797,
+   "stars": 3462,
+   "forks": 1799,
    "language": "Python",
    "topics": [
     "aws-trainium",
@@ -744,7 +744,7 @@
    "id": "misakago/langcore-live2d-studio",
    "fullName": "Misakago/langcore-live2d-studio",
    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-   "stars": 2739,
+   "stars": 2743,
    "forks": 308,
    "language": "TypeScript",
    "topics": [
@@ -765,7 +765,7 @@
    "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
    "createdAt": "2026-12-09T12:17:22Z",
    "ageDays": 2,
-   "avgPerDay": 1370,
+   "avgPerDay": 1372,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -788,7 +788,7 @@
    "id": "erkamyaman/rust-anything",
    "fullName": "erkamyaman/rust-anything",
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-   "stars": 16233,
+   "stars": 16234,
    "forks": 1382,
    "language": "Rust",
    "topics": [
@@ -832,7 +832,7 @@
    "id": "magnitudedev/magnitude",
    "fullName": "magnitudedev/magnitude",
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "stars": 17823,
+   "stars": 17830,
    "forks": 1534,
    "language": "Rust",
    "topics": [],
@@ -861,7 +861,7 @@
    "id": "nexu-io/opengame",
    "fullName": "nexu-io/opengame",
    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-   "stars": 6742,
+   "stars": 6743,
    "forks": 1011,
    "language": "TypeScript",
    "topics": [
@@ -905,8 +905,8 @@
    "id": "niko1221/strata",
    "fullName": "Niko1221/Strata",
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-   "stars": 60941,
-   "forks": 7033,
+   "stars": 60953,
+   "forks": 7035,
    "language": "C++",
    "topics": [],
    "license": "MIT",
@@ -934,7 +934,7 @@
    "id": "sai2fast/zword",
    "fullName": "sai2fast/zword",
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 2562,
+   "stars": 2568,
    "forks": 316,
    "language": "Rust",
    "topics": [],
@@ -942,7 +942,7 @@
    "homepage": "https://zword.to/",
    "createdAt": "2026-12-07T06:58:03Z",
    "ageDays": 5,
-   "avgPerDay": 512,
+   "avgPerDay": 514,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -965,7 +965,7 @@
    "id": "alesha-pro/llm.asm",
    "fullName": "alesha-pro/llm.asm",
    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-   "stars": 7075,
+   "stars": 7078,
    "forks": 1044,
    "language": "Assembly",
    "topics": [
@@ -1053,7 +1053,7 @@
    "id": "xikhar/pixelcore",
    "fullName": "xikhar/pixelcore",
    "description": "An Agent Skill for making pixel art games and animations",
-   "stars": 2623,
+   "stars": 2624,
    "forks": 206,
    "language": "JavaScript",
    "topics": [],
@@ -1084,8 +1084,8 @@
    "id": "jesdga95/basalt",
    "fullName": "jesdga95/basalt",
    "description": "Local inference engine optimized for NVIDIA Blackwell",
-   "stars": 6220,
-   "forks": 1136,
+   "stars": 6221,
+   "forks": 1138,
    "language": "C++",
    "topics": [],
    "license": "MIT",
@@ -1144,7 +1144,7 @@
    "id": "el4cteo/fast-anything",
    "fullName": "EL4CTEO/fast-anything",
    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
-   "stars": 7297,
+   "stars": 7299,
    "forks": 575,
    "language": "Rust",
    "topics": [
@@ -1222,7 +1222,7 @@
    "fullName": "microsoft/FreeHand",
    "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
    "stars": 10625,
-   "forks": 813,
+   "forks": 814,
    "language": "Python",
    "topics": [
     "agent-harness",
@@ -1291,8 +1291,8 @@
    "id": "dietrichgebert/ponytail",
    "fullName": "DietrichGebert/ponytail",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 209709,
-   "forks": 12263,
+   "stars": 209720,
+   "forks": 12265,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -1331,7 +1331,7 @@
    "id": "mrnote-ai/mrnote",
    "fullName": "mrnote-ai/MRNote",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "stars": 2104,
+   "stars": 2106,
    "forks": 129,
    "language": "TypeScript",
    "topics": [
@@ -1419,8 +1419,8 @@
    "id": "usemoss/moss",
    "fullName": "usemoss/moss",
    "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
-   "stars": 4643,
-   "forks": 1805,
+   "stars": 4645,
+   "forks": 1807,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -1458,7 +1458,7 @@
    "id": "el4cteo/rust-blender-mcp",
    "fullName": "EL4CTEO/rust-blender-mcp",
    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-   "stars": 1344,
+   "stars": 1345,
    "forks": 99,
    "language": "Rust",
    "topics": [
@@ -1542,7 +1542,7 @@
    "id": "cloudflare/security-audit-skill",
    "fullName": "cloudflare/security-audit-skill",
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "stars": 85621,
+   "stars": 85634,
    "forks": 5930,
    "language": "JavaScript",
    "topics": [],
@@ -1571,7 +1571,7 @@
    "id": "mksglu/context-mode",
    "fullName": "mksglu/context-mode",
    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-   "stars": 37156,
+   "stars": 37167,
    "forks": 2506,
    "language": "JavaScript",
    "topics": [
@@ -1613,7 +1613,7 @@
    "id": "erkamyaman/sleepytoken",
    "fullName": "erkamyaman/sleepytoken",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "stars": 980,
+   "stars": 981,
    "forks": 82,
    "language": "Rust",
    "topics": [
@@ -1657,7 +1657,7 @@
    "id": "genspark-ai/genoffice",
    "fullName": "genspark-ai/genoffice",
    "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-   "stars": 14518,
+   "stars": 14523,
    "forks": 1955,
    "language": "TypeScript",
    "topics": [
@@ -1699,7 +1699,7 @@
    "id": "ink-q/agy-fast",
    "fullName": "INK-Q/agy-fast",
    "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-   "stars": 5468,
+   "stars": 5470,
    "forks": 266,
    "language": "TypeScript",
    "topics": [
@@ -1743,7 +1743,7 @@
    "id": "minimax-ai/minimax-code",
    "fullName": "MiniMax-AI/minimax-code",
    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-   "stars": 3421,
+   "stars": 3422,
    "forks": 527,
    "language": "TypeScript",
    "topics": [
@@ -1778,7 +1778,7 @@
    "id": "nvlabs/nanolize",
    "fullName": "NVlabs/nanolize",
    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-   "stars": 980,
+   "stars": 982,
    "forks": 56,
    "language": "Python",
    "topics": [
@@ -1950,7 +1950,7 @@
    "id": "xikhar/papercraft",
    "fullName": "xikhar/papercraft",
    "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-   "stars": 4452,
+   "stars": 4453,
    "forks": 424,
    "language": "JavaScript",
    "topics": [],
@@ -1981,7 +1981,7 @@
    "id": "warpdotdev/open-factory-spec",
    "fullName": "warpdotdev/open-factory-spec",
    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-   "stars": 808,
+   "stars": 813,
    "forks": 54,
    "language": null,
    "topics": [
@@ -1997,7 +1997,7 @@
    "homepage": null,
    "createdAt": "2026-12-09T22:12:08Z",
    "ageDays": 2,
-   "avgPerDay": 404,
+   "avgPerDay": 407,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -2020,7 +2020,7 @@
    "id": "voltagent/awesome-design-md",
    "fullName": "VoltAgent/awesome-design-md",
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 139339,
+   "stars": 139342,
    "forks": 15175,
    "language": null,
    "topics": [
@@ -2062,7 +2062,7 @@
    "fullName": "aporiafox/AI-Xue",
    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
    "stars": 849,
-   "forks": 106,
+   "forks": 107,
    "language": "Typst",
    "topics": [
     "ai",
@@ -2185,8 +2185,8 @@
    "id": "iamajmeena/neonclipping",
    "fullName": "iamajmeena/neonclipping",
    "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
-   "stars": 3525,
-   "forks": 258,
+   "stars": 3524,
+   "forks": 259,
    "language": "Python",
    "topics": [
     "clipping",
@@ -2361,8 +2361,8 @@
    "id": "clipy-recorder/clipy",
    "fullName": "clipy-recorder/clipy",
    "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-   "stars": 2568,
-   "forks": 4461,
+   "stars": 2570,
+   "forks": 4463,
    "language": "Rust",
    "topics": [
     "agent-readable",
@@ -2405,7 +2405,7 @@
    "id": "papapitufo/atlas",
    "fullName": "papapitufo/atlas",
    "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
-   "stars": 616,
+   "stars": 618,
    "forks": 43,
    "language": "JavaScript",
    "topics": [
@@ -2420,7 +2420,7 @@
    "homepage": null,
    "createdAt": "2026-12-07T16:42:54Z",
    "ageDays": 4,
-   "avgPerDay": 154,
+   "avgPerDay": 155,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -2443,7 +2443,7 @@
    "id": "garrytan/gstack",
    "fullName": "garrytan/gstack",
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "stars": 143681,
+   "stars": 143684,
    "forks": 21340,
    "language": "TypeScript",
    "topics": [
@@ -2509,7 +2509,7 @@
    "id": "roboterax/fast-rua",
    "fullName": "roboterax/Fast-RUA",
    "description": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
-   "stars": 576,
+   "stars": 577,
    "forks": 28,
    "language": "Python",
    "topics": [],
@@ -2609,6 +2609,51 @@
    ],
    "inCatalog": false,
    "category": "llm",
+   "ai": true
+  },
+  {
+   "id": "51bodila/awesome-chatgpt-trading",
+   "fullName": "51bodila/awesome-chatgpt-trading",
+   "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+   "stars": 457,
+   "forks": 52,
+   "language": "Python",
+   "topics": [
+    "ai-trading",
+    "algorithmic-trading",
+    "alpaca",
+    "backtesting",
+    "chatgpt",
+    "codex",
+    "learn-trading",
+    "llm",
+    "multi-agent",
+    "openai",
+    "paper-trading",
+    "python"
+   ],
+   "license": null,
+   "homepage": null,
+   "createdAt": "2026-12-11T21:31:11Z",
+   "ageDays": 1,
+   "avgPerDay": 457,
+   "d1": null,
+   "d1Since": null,
+   "d7": null,
+   "d7Since": null,
+   "trendingToday": null,
+   "trendingWeek": null,
+   "hn": null,
+   "sources": [
+    "github-search"
+   ],
+   "score": 77,
+   "flags": [
+    "new",
+    "list"
+   ],
+   "inCatalog": false,
+   "category": "learning",
    "ai": true
   },
   {
@@ -2738,7 +2783,7 @@
    "id": "juneyaooo/rea-video",
    "fullName": "JuneYaooo/rea-video",
    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-   "stars": 18296,
+   "stars": 18301,
    "forks": 2621,
    "language": "Python",
    "topics": [
@@ -2759,7 +2804,7 @@
    "homepage": "https://www.reavideo.ai/",
    "createdAt": "2026-10-29T16:15:01Z",
    "ageDays": 43,
-   "avgPerDay": 425,
+   "avgPerDay": 426,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -2772,51 +2817,6 @@
    "flags": [],
    "inCatalog": true,
    "category": "genmedia",
-   "ai": true
-  },
-  {
-   "id": "51bodila/awesome-chatgpt-trading",
-   "fullName": "51bodila/awesome-chatgpt-trading",
-   "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-   "stars": 445,
-   "forks": 51,
-   "language": "Python",
-   "topics": [
-    "ai-trading",
-    "algorithmic-trading",
-    "alpaca",
-    "backtesting",
-    "chatgpt",
-    "codex",
-    "learn-trading",
-    "llm",
-    "multi-agent",
-    "openai",
-    "paper-trading",
-    "python"
-   ],
-   "license": null,
-   "homepage": null,
-   "createdAt": "2026-12-11T21:31:11Z",
-   "ageDays": 1,
-   "avgPerDay": 445,
-   "d1": null,
-   "d1Since": null,
-   "d7": null,
-   "d7Since": null,
-   "trendingToday": null,
-   "trendingWeek": null,
-   "hn": null,
-   "sources": [
-    "github-search"
-   ],
-   "score": 76,
-   "flags": [
-    "new",
-    "list"
-   ],
-   "inCatalog": false,
-   "category": "learning",
    "ai": true
   },
   {
@@ -2954,7 +2954,7 @@
    "id": "sidharthrajaram/walle",
    "fullName": "sidharthrajaram/walle",
    "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
-   "stars": 599,
+   "stars": 600,
    "forks": 57,
    "language": "Swift",
    "topics": [
@@ -3054,7 +3054,7 @@
    "id": "ethanplusai/sellbird",
    "fullName": "ethanplusai/sellbird",
    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-   "stars": 10682,
+   "stars": 10684,
    "forks": 2129,
    "language": "Python",
    "topics": [
@@ -3244,8 +3244,8 @@
    "id": "dmtrkovalenko/fframes",
    "fullName": "dmtrKovalenko/fframes",
    "description": "programmatic video rendering framework that is actually fast",
-   "stars": 6845,
-   "forks": 228,
+   "stars": 6848,
+   "forks": 229,
    "language": "Rust",
    "topics": [
     "agentic-ai",
@@ -3278,7 +3278,7 @@
    "id": "kkkkhazix/khazix-skills",
    "fullName": "KKKKhazix/khazix-skills",
    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-   "stars": 23585,
+   "stars": 23592,
    "forks": 2505,
    "language": "Python",
    "topics": [
@@ -3402,7 +3402,7 @@
    "id": "moh4696/inkworks-skill",
    "fullName": "Moh4696/inkworks-skill",
    "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "stars": 990,
+   "stars": 991,
    "forks": 125,
    "language": "JavaScript",
    "topics": [
@@ -3440,7 +3440,7 @@
    "id": "opensetlabs/openset-llm",
    "fullName": "opensetlabs/openset-llm",
    "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-   "stars": 2935,
+   "stars": 2936,
    "forks": 368,
    "language": "Python",
    "topics": [
@@ -3485,7 +3485,7 @@
    "fullName": "scrolltide/ai-studio-skill",
    "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
    "stars": 1273,
-   "forks": 160,
+   "forks": 161,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -3572,7 +3572,7 @@
    "id": "boracomet/go-anything",
    "fullName": "boracomet/go-anything",
    "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-   "stars": 428,
+   "stars": 429,
    "forks": 33,
    "language": "Go",
    "topics": [
@@ -3616,7 +3616,7 @@
    "id": "d4vinci/scrapling",
    "fullName": "D4Vinci/Scrapling",
    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-   "stars": 109107,
+   "stars": 109108,
    "forks": 11494,
    "language": "Python",
    "topics": [
@@ -3689,7 +3689,7 @@
    "id": "infisical/infisical",
    "fullName": "Infisical/infisical",
    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "stars": 33803,
+   "stars": 33804,
    "forks": 2941,
    "language": "TypeScript",
    "topics": [
@@ -3863,7 +3863,7 @@
    "id": "thinkoffapp/tensorfold-iphone",
    "fullName": "ThinkOffApp/tensorfold-iphone",
    "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-   "stars": 306,
+   "stars": 307,
    "forks": 41,
    "language": "Swift",
    "topics": [
@@ -3951,7 +3951,7 @@
    "id": "unslothai/unsloth",
    "fullName": "unslothai/unsloth",
    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "stars": 83508,
+   "stars": 83510,
    "forks": 8035,
    "language": "Python",
    "topics": [
@@ -4287,7 +4287,7 @@
    "fullName": "jamiepine/voicebox",
    "description": "The open-source AI voice studio. Clone, dictate, create.",
    "stars": 62664,
-   "forks": 7975,
+   "forks": 7976,
    "language": "Python",
    "topics": [
     "ai",
@@ -4672,7 +4672,7 @@
    "id": "cursor/plugins",
    "fullName": "cursor/plugins",
    "description": "Cursor plugin specification and official plugins",
-   "stars": 23423,
+   "stars": 23427,
    "forks": 2771,
    "language": "TypeScript",
    "topics": [],
@@ -4701,7 +4701,7 @@
    "id": "hi-harness/hi-harness",
    "fullName": "hi-harness/hi-harness",
    "description": "Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for you.",
-   "stars": 312,
+   "stars": 313,
    "forks": 65,
    "language": "TypeScript",
    "topics": [
@@ -4853,8 +4853,8 @@
    "id": "netease-youdao/lobsterai",
    "fullName": "netease-youdao/LobsterAI",
    "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
-   "stars": 6592,
-   "forks": 1046,
+   "stars": 6594,
+   "forks": 1047,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -5205,7 +5205,7 @@
    "id": "infinitary-labs/infinitary-apps",
    "fullName": "infinitary-labs/infinitary-apps",
    "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-   "stars": 953,
+   "stars": 954,
    "forks": 167,
    "language": "TypeScript",
    "topics": [
@@ -5498,7 +5498,7 @@
    "id": "taku-os/taku-os",
    "fullName": "Taku-OS/taku-os",
    "description": "Taku OS: An Android system built for agents.",
-   "stars": 1024,
+   "stars": 1025,
    "forks": 65,
    "language": "Java",
    "topics": [],
@@ -5638,7 +5638,7 @@
    "id": "connectchats/connectchats",
    "fullName": "ConnectChats/ConnectChats",
    "description": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
-   "stars": 200,
+   "stars": 201,
    "forks": 13,
    "language": "Go",
    "topics": [
@@ -5702,6 +5702,50 @@
    "createdAt": "2026-11-23T15:36:06Z",
    "ageDays": 18,
    "avgPerDay": 30,
+   "d1": null,
+   "d1Since": null,
+   "d7": null,
+   "d7Since": null,
+   "trendingToday": null,
+   "trendingWeek": null,
+   "hn": null,
+   "sources": [
+    "github-search"
+   ],
+   "score": 65,
+   "flags": [
+    "new"
+   ],
+   "inCatalog": false,
+   "category": "ai-agents",
+   "ai": true
+  },
+  {
+   "id": "gogoymh/ontology-anything",
+   "fullName": "gogoymh/ontology-anything",
+   "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+   "stars": 149,
+   "forks": 22,
+   "language": "Rust",
+   "topics": [
+    "ai-agents",
+    "entity-extraction",
+    "grpc",
+    "information-extraction",
+    "json-ld",
+    "knowledge-graph",
+    "llm",
+    "mcp",
+    "multimodal",
+    "ontology",
+    "rag",
+    "rust"
+   ],
+   "license": "Apache-2.0",
+   "homepage": "https://goyodrive.com/",
+   "createdAt": "2026-12-06T03:33:08Z",
+   "ageDays": 6,
+   "avgPerDay": 25,
    "d1": null,
    "d1Since": null,
    "d7": null,
@@ -5827,37 +5871,6 @@
    ],
    "inCatalog": false,
    "category": "ai-coding",
-   "ai": true
-  },
-  {
-   "id": "mopmonkai/mopmonk-ds-1.0-preview",
-   "fullName": "MopMonkAI/MopMonk-DS-1.0-Preview",
-   "description": "MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash",
-   "stars": 287,
-   "forks": 54,
-   "language": null,
-   "topics": [],
-   "license": null,
-   "homepage": null,
-   "createdAt": "2026-11-28T03:18:56Z",
-   "ageDays": 14,
-   "avgPerDay": 21,
-   "d1": null,
-   "d1Since": null,
-   "d7": null,
-   "d7Since": null,
-   "trendingToday": null,
-   "trendingWeek": null,
-   "hn": null,
-   "sources": [
-    "github-search"
-   ],
-   "score": 65,
-   "flags": [
-    "new"
-   ],
-   "inCatalog": false,
-   "category": "llm",
    "ai": true
   }
  ]
