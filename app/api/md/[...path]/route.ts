@@ -2,6 +2,7 @@ import { getRepo, tagIndex } from "@/lib/data";
 import { md } from "@/lib/http";
 import { categoryMd, repoMd, tagMd } from "@/lib/md";
 import { CATEGORY_MAP } from "@/lib/taxonomy";
+import { trendingMd } from "@/lib/trend";
 
 export async function GET(_req: Request, { params }: { params: Promise<{ path: string[] }> }) {
   const { path } = await params;
@@ -12,5 +13,6 @@ export async function GET(_req: Request, { params }: { params: Promise<{ path: s
     if (r) return md(repoMd(r));
   } else if (kind === "c" && a && CATEGORY_MAP[a]) return md(categoryMd(a));
   else if (kind === "t" && a && tagIndex().has(a)) return md(tagMd(a));
+  else if (kind === "trending" && !a) return md(trendingMd(50));
   return md("# Not found\n\nSee https://airepo.store/llms.txt\n", 404);
 }

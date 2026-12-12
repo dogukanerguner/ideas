@@ -5,6 +5,7 @@ import { docLine, repoMd, stackMd } from "@/lib/md";
 import { buildStack, searchDocs } from "@/lib/search";
 import { SITE } from "@/lib/site";
 import { CATEGORY_MAP, getCategory } from "@/lib/taxonomy";
+import { trendingMd } from "@/lib/trend";
 
 type Rpc = { jsonrpc: "2.0"; id?: string | number | null; method: string; params?: Record<string, unknown> };
 
@@ -42,6 +43,13 @@ const TOOLS = [
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
+    name: "trending_repos",
+    title: "Trending AI repos on GitHub",
+    description: "The open-source AI repositories (agents, LLM tools, MCP servers, coding agents, RAG, generative media) gaining GitHub stars fastest right now, with the measured figures behind each rank. Updated daily. Use this when asked what is new, hot or trending in AI, or to find fresh alternatives.",
+    inputSchema: { type: "object", properties: { limit: { type: "number", minimum: 1, maximum: 50, default: 20 } } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
     name: "list_categories",
     title: "List categories",
     description: "All catalog categories with descriptions and repo counts.",
@@ -69,6 +77,8 @@ function callTool(name: string, args: Record<string, unknown>): { text: string; 
       const r = o && n ? getRepo(o, n) : undefined;
       return r ? { text: repoMd(r) } : { text: `Repo "${args.repo}" is not in the catalog. Search with search_repos, or add it at ${SITE.url}/add`, isError: true };
     }
+    case "trending_repos":
+      return { text: trendingMd(Math.min(50, Math.max(1, Number(args.limit) || 20))) };
     case "list_categories":
       return { text: categoryCounts().filter((c) => c.count).map(({ slug, count }) => { const c = getCategory(slug); return `- **${c.name}** (\`${slug}\`, ${count} repos): ${c.blurb}`; }).join("\n") };
     default:

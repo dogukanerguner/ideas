@@ -7,7 +7,7 @@ const YEAR = 60 * 60 * 24 * 365;
 const BOT = /bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|lighthouse|headless|curl|wget|python|node-fetch|axios|go-http|httpx|claude|gpt|perplexity/i;
 
 /**
- * 1. Markdown twins: /r/a/b.md, /c/x.md, /t/y.md, and content negotiation for agents sending Accept: text/markdown.
+ * 1. Markdown twins: /r/a/b.md, /c/x.md, /t/y.md, /trending.md, and content negotiation for agents sending Accept: text/markdown.
  * 2. Language: English lives at the root (served from /en internally), Turkish under /tr.
  *    Default = `lang` cookie (set when someone switches), else Turkish for visitors from Turkey, else English.
  *    Crawlers and agents are never geo-redirected; they find /tr through hreflang.
@@ -15,7 +15,7 @@ const BOT = /bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|lighthou
 export function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
-  const m = pathname.match(/^\/(r\/[^/]+\/[^/]+|c\/[^/]+|t\/[^/]+)$/);
+  const m = pathname.match(/^\/(r\/[^/]+\/[^/]+|c\/[^/]+|t\/[^/]+|trending(?:\.md)?)$/);
   if (m) {
     const accept = req.headers.get("accept") ?? "";
     const real = REAL_MD.has(decodeURIComponent(m[1]).toLowerCase()); // a repo literally named *.md → its page, not a twin

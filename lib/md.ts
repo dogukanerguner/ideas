@@ -3,6 +3,7 @@ import { alternatives, allRepos, ago, categoryCounts, fmtStars, GENERATED_AT, ma
 import type { StackResult } from "./search.ts";
 import { CATEGORIES, getCategory } from "./taxonomy.ts";
 import { SITE } from "./site.ts";
+import { facts, trending, TREND_AT } from "./trend.ts";
 import type { Doc } from "./types.ts";
 
 export const repoPath = (r: { owner: string; name: string }) => `/r/${r.owner}/${r.name}`;
@@ -106,7 +107,12 @@ ${allRepos().length} curated GitHub repositories in ${CATEGORIES.length} categor
 - Everything in one file: ${SITE.url}/llms-full.txt
 - JSON catalog: ${SITE.url}/api/repos
 - OpenAPI spec: ${SITE.url}/openapi.json
-- Remote MCP server (streamable HTTP): ${SITE.url}/mcp — tools: recommend_stack, search_repos, get_repo, list_categories
+- Trending AI repos on GitHub today (updated daily, ranked by measured star velocity): ${SITE.url}/trending.md · JSON: ${SITE.url}/api/trending
+- Remote MCP server (streamable HTTP): ${SITE.url}/mcp — tools: recommend_stack, search_repos, get_repo, list_categories, trending_repos
+
+## Trending now (${TREND_AT.slice(0, 10)})
+${trending(10).map((x) => `- [${x.fullName}](${x.inCatalog ? `${SITE.url}/r/${x.fullName}.md` : `https://github.com/${x.fullName}`}): ${x.description.slice(0, 140)} (${facts(x, "en").join(", ")})`).join("\n")}
+Full list: ${SITE.url}/trending.md
 
 ## Categories
 ${counts.map(({ slug, count }) => { const c = getCategory(slug); return `- [${c.name}](${SITE.url}/c/${slug}.md): ${c.blurb} (${count} repos)`; }).join("\n")}

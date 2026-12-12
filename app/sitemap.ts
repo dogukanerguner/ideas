@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { allRepos, categoryCounts, GENERATED_AT, popularTags } from "@/lib/data";
 import { lhref } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
+import { TREND_AT } from "@/lib/trend";
 
 type Entry = MetadataRoute.Sitemap[number];
 
@@ -18,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date(GENERATED_AT);
   return [
     ...both("/", { lastModified: now, changeFrequency: "daily", priority: 1 }),
+    ...both("/trending", { lastModified: new Date(TREND_AT), changeFrequency: "daily", priority: 0.9 }),
     ...["/stack", "/c", "/t", "/ai", "/add", "/brand"].flatMap((p) => both(p, { lastModified: now, changeFrequency: "weekly", priority: 0.7 })),
     ...categoryCounts().filter((c) => c.count).flatMap((c) => both(`/c/${c.slug}`, { lastModified: now, changeFrequency: "daily", priority: 0.8 })),
     ...allRepos().flatMap((r) => both(`/r/${r.owner}/${r.name}`, { lastModified: new Date(r.updatedAt), changeFrequency: "weekly", priority: 0.6 })),
