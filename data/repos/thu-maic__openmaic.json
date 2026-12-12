@@ -1,0 +1,30 @@
+{
+  "id": "thu-maic/openmaic",
+  "owner": "THU-MAIC",
+  "name": "OpenMAIC",
+  "fullName": "THU-MAIC/OpenMAIC",
+  "url": "https://github.com/THU-MAIC/OpenMAIC",
+  "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+  "homepage": null,
+  "stars": 46953,
+  "forks": 7176,
+  "openIssues": 64,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2026-03-11T10:13:16Z",
+  "pushedAt": "2026-12-12T03:43:25Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/163809488?v=4",
+  "readme": "Towards Artificial General Intelligence : 12 free lessons by Prof. Zhiyuan Liu, Tsinghua University, in OpenMAIC classrooms. Take the course → Live Demo · Quick Start · Lemonade · FunASR · Features · Use Cases · OpenClaw 2026-12-04 — v1.6.1: Workbench attachments, context-limit recovery, per-model video validation & stability fixes — adds a workbench attachment strip with thumbnails and any-file paste/drop, \"Start a new chat\" recovery when a conversation hits the context limit, and GLM-5.4 / MiniMax Flash effort controls; removes retired image models and validates Seedance and Kling video options per model (read Behavior Changes before upgrading), alongside classroom failure toasts, Pi…",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "ai-agents",
+    "typescript"
+  ],
+  "addedAt": "2026-12-12T08:47:39.313Z",
+  "updatedAt": "2026-12-12T08:47:39.313Z"
+}
