@@ -1,0 +1,30 @@
+{
+  "id": "forcedotcom/sf-skills",
+  "owner": "forcedotcom",
+  "name": "sf-skills",
+  "fullName": "forcedotcom/sf-skills",
+  "url": "https://github.com/forcedotcom/sf-skills",
+  "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+  "homepage": null,
+  "stars": 1562,
+  "forks": 583,
+  "openIssues": 105,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "createdAt": "2025-11-07T17:10:54Z",
+  "pushedAt": "2026-12-11T09:25:39Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/464563?v=4",
+  "readme": "This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest.",
+  "category": "mcp",
+  "categories": [
+    "mcp",
+    "ai-agents"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-12T08:47:36.919Z",
+  "updatedAt": "2026-12-12T08:47:36.919Z"
+}
