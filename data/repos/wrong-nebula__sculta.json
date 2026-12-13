@@ -1,0 +1,48 @@
+{
+  "id": "wrong-nebula/sculta",
+  "owner": "wrong-nebula",
+  "name": "sculta",
+  "fullName": "wrong-nebula/sculta",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+  "homepage": null,
+  "stars": 20644,
+  "forks": 1627,
+  "openIssues": 167,
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
+  ],
+  "createdAt": "2026-12-02T18:09:07Z",
+  "pushedAt": "2026-12-12T22:53:14Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+  "readme": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language (Sculta-Pipe), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.",
+  "category": "mcp",
+  "categories": [
+    "mcp",
+    "ai-agents"
+  ],
+  "tags": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step",
+    "cli",
+    "open-source-alternative"
+  ],
+  "addedAt": "2026-12-13T05:55:08.703Z",
+  "updatedAt": "2026-12-13T05:55:08.703Z"
+}
