@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import MD_NAMES from "./data/md-names.json";
+import REPO_CASE from "./data/repo-case.json";
 
 const REAL_MD = new Set((MD_NAMES as string[]).map((n) => `r/${n}`.toLowerCase()));
 const COOKIE = "lang";
@@ -14,6 +15,18 @@ const BOT = /bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|lighthou
  */
 export function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
+
+  // 0. /r/owner/name in the wrong letter case (people and LLMs often lowercase it) → 308 to the canonical casing
+  const rc = pathname.match(/^(\/tr)?\/r\/([^/]+\/[^/]+?)(\.md)?$/);
+  if (rc) {
+    const id = decodeURIComponent(rc[2]);
+    const canon = (REPO_CASE as Record<string, string>)[id.toLowerCase()];
+    if (canon && canon !== id) {
+      const url = req.nextUrl.clone();
+      url.pathname = `${rc[1] ?? ""}/r/${canon}${rc[3] ?? ""}`;
+      return NextResponse.redirect(url, 308);
+    }
+  }
 
   const m = pathname.match(/^\/(r\/[^/]+\/[^/]+|c\/[^/]+|t\/[^/]+|trending(?:\.md)?)$/);
   if (m) {
