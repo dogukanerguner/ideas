@@ -6,8 +6,8 @@
   "url": "https://github.com/wong2/awesome-mcp-servers",
   "description": "A curated list of Model Context Protocol (MCP) servers",
   "homepage": "https://mcpservers.org",
-  "stars": 4422,
-  "forks": 2466,
+  "stars": 4426,
+  "forks": 2571,
   "openIssues": 34,
   "language": null,
   "license": "MIT",
@@ -26,5 +26,5 @@
     "mcp"
   ],
   "addedAt": "2026-12-02T21:07:56.660Z",
-  "updatedAt": "2026-12-07T15:34:20.168Z"
+  "updatedAt": "2026-12-14T21:02:57.182Z"
 }

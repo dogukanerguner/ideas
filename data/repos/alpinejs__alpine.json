@@ -7,8 +7,8 @@
   "description": "A rugged, minimal framework for composing JavaScript behavior in your markup.",
   "homepage": "https://alpinejs.dev",
   "stars": 32060,
-  "forks": 1515,
-  "openIssues": 43,
+  "forks": 1485,
+  "openIssues": 52,
   "language": "HTML",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "html"
   ],
   "addedAt": "2026-12-02T21:07:08.937Z",
-  "updatedAt": "2026-12-07T15:33:29.918Z"
+  "updatedAt": "2026-12-14T21:00:49.227Z"
 }

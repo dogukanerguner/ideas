@@ -6,9 +6,9 @@
   "url": "https://github.com/jesseduffield/lazydocker",
   "description": "The lazier way to manage everything docker",
   "homepage": null,
-  "stars": 53597,
-  "forks": 1795,
-  "openIssues": 319,
+  "stars": 53596,
+  "forks": 1801,
+  "openIssues": 320,
   "language": "Go",
   "license": "MIT",
   "topics": [],
@@ -26,5 +26,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:26.733Z",
-  "updatedAt": "2026-12-07T15:33:49.384Z"
+  "updatedAt": "2026-12-14T21:01:51.186Z"
 }

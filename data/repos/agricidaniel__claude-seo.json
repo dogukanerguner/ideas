@@ -6,9 +6,9 @@
   "url": "https://github.com/AgriciDaniel/claude-seo",
   "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
   "homepage": "skool.com/ai-marketing-hub-pro",
-  "stars": 35030,
-  "forks": 4456,
-  "openIssues": 64,
+  "stars": 35834,
+  "forks": 4622,
+  "openIssues": 52,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "seo"
   ],
   "createdAt": "2026-02-07T08:17:38Z",
-  "pushedAt": "2026-12-01T02:24:56Z",
+  "pushedAt": "2026-12-13T14:50:57Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/223140489?v=4",
   "readme": "Free, open-source SEO audits inside Claude Code . Rank higher in Google and get cited by AI search. Claude SEO is a free SEO plugin for Claude Code. Give it any website and it runs a full SEO audit in 10 to 15 minutes, then hands you a clear action plan, sorted by what matters most.",
@@ -45,5 +45,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T06:35:20.335Z",
-  "updatedAt": "2026-12-07T15:33:29.258Z"
+  "updatedAt": "2026-12-14T21:00:46.470Z"
 }

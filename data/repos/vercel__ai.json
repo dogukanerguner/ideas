@@ -6,9 +6,9 @@
   "url": "https://github.com/vercel/ai",
   "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
   "homepage": "https://ai-sdk.dev",
-  "stars": 28431,
-  "forks": 5848,
-  "openIssues": 1871,
+  "stars": 28556,
+  "forks": 5919,
+  "openIssues": 1964,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -29,10 +29,10 @@
     "vue"
   ],
   "createdAt": "2023-05-23T15:04:08Z",
-  "pushedAt": "2026-12-07T15:21:55Z",
+  "pushedAt": "2026-12-14T20:19:43Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
-  "readme": "The AI SDK is a provider-agnostic TypeScript toolkit designed to help you build AI-powered applications and agents using popular UI frameworks like Next.js, React, Svelte, Vue, Angular, and runtimes like Node.js. To learn more about how to use the AI SDK, check out our API Reference and Documentation.",
+  "readme": "The AI SDK is the TypeScript library for working with AI models—whether you're building a Node.js script, a backend API, a multi-step agent, or a full-stack web app. Even if you only use a single model provider, AI SDK gives you a cleaner, safer TypeScript API than raw REST SDKs:",
   "category": "llm",
   "categories": [
     "llm",
@@ -55,5 +55,5 @@
     "vercel"
   ],
   "addedAt": "2026-11-11T17:41:23.829Z",
-  "updatedAt": "2026-12-07T15:34:18.045Z"
+  "updatedAt": "2026-12-14T21:02:52.312Z"
 }

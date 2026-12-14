@@ -6,9 +6,9 @@
   "url": "https://github.com/tailwindlabs/headlessui",
   "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
   "homepage": "https://headlessui.com",
-  "stars": 28848,
+  "stars": 28866,
   "forks": 1226,
-  "openIssues": 129,
+  "openIssues": 133,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -42,5 +42,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:51.744Z",
-  "updatedAt": "2026-12-07T15:34:13.822Z"
+  "updatedAt": "2026-12-14T21:02:43.864Z"
 }

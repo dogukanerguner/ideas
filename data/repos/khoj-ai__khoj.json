@@ -6,9 +6,9 @@
   "url": "https://github.com/khoj-ai/khoj",
   "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
   "homepage": "https://khoj.dev",
-  "stars": 38379,
-  "forks": 2583,
-  "openIssues": 182,
+  "stars": 38445,
+  "forks": 2594,
+  "openIssues": 186,
   "language": "Python",
   "license": "AGPL-3.0",
   "topics": [
@@ -60,5 +60,5 @@
     "productivity"
   ],
   "addedAt": "2026-12-02T21:07:28.669Z",
-  "updatedAt": "2026-12-07T15:33:51.154Z"
+  "updatedAt": "2026-12-14T21:01:54.836Z"
 }

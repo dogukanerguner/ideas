@@ -6,9 +6,9 @@
   "url": "https://github.com/evanw/esbuild",
   "description": "An extremely fast bundler for the web",
   "homepage": "https://esbuild.github.io/",
-  "stars": 40300,
-  "forks": 1537,
-  "openIssues": 750,
+  "stars": 40267,
+  "forks": 1504,
+  "openIssues": 756,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -48,5 +48,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:17.536Z",
-  "updatedAt": "2026-12-07T15:33:41.175Z"
+  "updatedAt": "2026-12-14T21:01:30.986Z"
 }

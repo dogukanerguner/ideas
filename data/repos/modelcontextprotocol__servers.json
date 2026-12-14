@@ -6,14 +6,14 @@
   "url": "https://github.com/modelcontextprotocol/servers",
   "description": "Model Context Protocol Reference Servers",
   "homepage": "https://modelcontextprotocol.io",
-  "stars": 92623,
-  "forks": 12050,
-  "openIssues": 37,
+  "stars": 92866,
+  "forks": 12070,
+  "openIssues": 6,
   "language": "TypeScript",
   "license": "Other",
   "topics": [],
   "createdAt": "2024-11-19T01:10:17Z",
-  "pushedAt": "2026-12-05T09:05:23Z",
+  "pushedAt": "2026-12-13T09:08:17Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
   "readme": "This repository is a collection of reference implementations for the Model Context Protocol (MCP), as well as references to community-built servers and additional resources. [!IMPORTANT] If you are looking for a list of MCP servers, you can browse published servers on the MCP Registry. The repository served by this README is dedicated to housing just the small number of reference servers maintained by the MCP steering group.",
@@ -26,5 +26,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:24.941Z",
-  "updatedAt": "2026-12-07T15:33:57.755Z"
+  "updatedAt": "2026-12-14T21:02:07.345Z"
 }

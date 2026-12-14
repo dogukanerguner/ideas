@@ -6,8 +6,8 @@
   "url": "https://github.com/anthropics/courses",
   "description": "Anthropic's educational courses",
   "homepage": null,
-  "stars": 23638,
-  "forks": 2734,
+  "stars": 23767,
+  "forks": 2786,
   "openIssues": 95,
   "language": "Jupyter Notebook",
   "license": "Other",
@@ -26,5 +26,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-11-11T17:41:57.426Z",
-  "updatedAt": "2026-12-07T15:33:30.981Z"
+  "updatedAt": "2026-12-14T21:00:54.064Z"
 }

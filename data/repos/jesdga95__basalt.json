@@ -6,14 +6,14 @@
   "url": "https://github.com/jesdga95/basalt",
   "description": "Local inference engine optimized for NVIDIA Blackwell",
   "homepage": "https://basaltllm.com",
-  "stars": 6866,
-  "forks": 1156,
-  "openIssues": 497,
+  "stars": 7084,
+  "forks": 1172,
+  "openIssues": 498,
   "language": "C++",
   "license": "MIT",
   "topics": [],
   "createdAt": "2026-10-06T22:17:02Z",
-  "pushedAt": "2026-12-14T04:55:02Z",
+  "pushedAt": "2026-12-14T21:01:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/778141?v=4",
   "readme": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com.",
@@ -25,5 +25,5 @@
     "cpp"
   ],
   "addedAt": "2026-12-14T05:47:51.351Z",
-  "updatedAt": "2026-12-14T05:47:51.351Z"
+  "updatedAt": "2026-12-14T21:01:51.382Z"
 }

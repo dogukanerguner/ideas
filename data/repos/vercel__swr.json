@@ -6,9 +6,9 @@
   "url": "https://github.com/vercel/swr",
   "description": "React Hooks for Data Fetching",
   "homepage": "https://swr.vercel.app",
-  "stars": 32492,
-  "forks": 1411,
-  "openIssues": 271,
+  "stars": 32500,
+  "forks": 1416,
+  "openIssues": 275,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -52,5 +52,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:55.590Z",
-  "updatedAt": "2026-12-07T15:34:18.436Z"
+  "updatedAt": "2026-12-14T21:02:53.309Z"
 }

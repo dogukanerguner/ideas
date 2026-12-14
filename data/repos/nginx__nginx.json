@@ -6,9 +6,9 @@
   "url": "https://github.com/nginx/nginx",
   "description": "The official NGINX Open Source repository.",
   "homepage": "https://nginx.org/",
-  "stars": 34429,
-  "forks": 8681,
-  "openIssues": 524,
+  "stars": 34505,
+  "forks": 8567,
+  "openIssues": 548,
   "language": "C",
   "license": "BSD-2-Clause",
   "topics": [
@@ -29,7 +29,7 @@
     "web-server"
   ],
   "createdAt": "2015-06-23T10:26:27Z",
-  "pushedAt": "2026-11-27T15:22:15Z",
+  "pushedAt": "2026-12-14T14:00:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/1412239?v=4",
   "readme": "NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache. NGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license.",
@@ -54,5 +54,5 @@
     "udp-proxy-server"
   ],
   "addedAt": "2026-12-02T21:07:37.806Z",
-  "updatedAt": "2026-12-07T15:33:59.985Z"
+  "updatedAt": "2026-12-14T21:02:12.032Z"
 }

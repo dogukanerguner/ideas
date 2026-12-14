@@ -6,9 +6,9 @@
   "url": "https://github.com/tursodatabase/libsql",
   "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
   "homepage": "https://turso.tech/libsql",
-  "stars": 17514,
-  "forks": 578,
-  "openIssues": 523,
+  "stars": 17484,
+  "forks": 589,
+  "openIssues": 527,
   "language": "C",
   "license": "MIT",
   "topics": [
@@ -36,5 +36,5 @@
     "wasm"
   ],
   "addedAt": "2026-12-02T21:07:54.578Z",
-  "updatedAt": "2026-12-07T15:34:16.665Z"
+  "updatedAt": "2026-12-14T21:02:49.687Z"
 }

@@ -6,14 +6,14 @@
   "url": "https://github.com/google-labs-code/design.md",
   "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
   "homepage": "https://stitch.withgoogle.com/docs/design-md/specification",
-  "stars": 29687,
-  "forks": 2403,
-  "openIssues": 51,
+  "stars": 29992,
+  "forks": 2408,
+  "openIssues": 47,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
   "createdAt": "2026-04-10T17:54:59Z",
-  "pushedAt": "2026-11-18T02:55:33Z",
+  "pushedAt": "2026-12-10T15:10:39Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
   "readme": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. A DESIGN.md file combines machine-readable design tokens (YAML front matter or interleaved YAML code blocks) with human-readable design rationale (markdown prose). Tokens give agents exact values. Prose tells them why those values exist and how to apply them.",
@@ -27,5 +27,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T18:41:53.752Z",
-  "updatedAt": "2026-12-07T15:33:45.301Z"
+  "updatedAt": "2026-12-14T21:01:41.593Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/TabbyML/tabby",
   "description": "Self-hosted AI coding assistant",
   "homepage": "https://tabbyml.com",
-  "stars": 33941,
-  "forks": 1806,
-  "openIssues": 354,
+  "stars": 33934,
+  "forks": 1804,
+  "openIssues": 355,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -24,7 +24,7 @@
   ],
   "createdAt": "2023-03-16T09:18:01Z",
   "pushedAt": "2026-06-30T20:38:02Z",
-  "archived": false,
+  "archived": true,
   "avatar": "https://avatars.githubusercontent.com/u/125617854?v=4",
   "readme": "Tabby is a self-hosted AI coding assistant, offering an open-source and on-premises alternative to GitHub Copilot. It boasts several key features: Self-contained, with no need for a DBMS or cloud service. OpenAPI interface, easy to integrate with existing infrastructure (e.g Cloud IDE). Supports consumer-grade GPUs.",
   "category": "ai-coding",
@@ -45,5 +45,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:51.723Z",
-  "updatedAt": "2026-12-07T15:34:13.717Z"
+  "updatedAt": "2026-12-14T21:02:43.188Z"
 }

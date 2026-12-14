@@ -6,14 +6,14 @@
   "url": "https://github.com/SWivid/F5-TTS",
   "description": "Official code for \"F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching\"",
   "homepage": "https://arxiv.org/abs/2410.06885",
-  "stars": 15733,
-  "forks": 2305,
+  "stars": 15755,
+  "forks": 2312,
   "openIssues": 72,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "createdAt": "2024-10-08T13:36:55Z",
-  "pushedAt": "2026-11-26T18:06:49Z",
+  "pushedAt": "2026-12-08T07:35:00Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/45333109?v=4",
   "readme": "F5-TTS: Diffusion Transformer with ConvNeXt V2, faster trained and inference. Sway Sampling: Inference-time flow step sampling strategy, greatly improves performance 2025/03/12: 🔥 F5-TTS v1 base model with better training and inference performance. Few demo. 2024/10/08: F5-TTS & E2 TTS base models on 🤗 Hugging Face, 🤖 Model Scope, 🟣 Wisemodel.",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:51.456Z",
-  "updatedAt": "2026-12-07T15:34:13.402Z"
+  "updatedAt": "2026-12-14T21:02:42.402Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/electric-sql/pglite",
   "description": "Embeddable Postgres with real-time, reactive bindings.",
   "homepage": "https://pglite.dev",
-  "stars": 16423,
-  "forks": 496,
-  "openIssues": 183,
+  "stars": 16451,
+  "forks": 501,
+  "openIssues": 188,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -17,7 +17,7 @@
     "wasm"
   ],
   "createdAt": "2024-02-19T14:37:38Z",
-  "pushedAt": "2026-12-07T15:05:14Z",
+  "pushedAt": "2026-12-14T19:09:29Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/96433696?v=4",
   "readme": "PGlite - the WASM build of Postgres from Electric . Build reactive, realtime, local-first apps directly on Postgres. PGlite is a WASM Postgres build packaged into a TypeScript client library that enables you to run Postgres in the browser, Node.js, Bun and Deno, with no need to install any other dependencies. It is only 3mb gzipped and has support for many Postgres extensions, including pgvector and PostGIS.",
@@ -33,5 +33,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:42.183Z",
-  "updatedAt": "2026-12-07T15:33:40.514Z"
+  "updatedAt": "2026-12-14T21:01:27.999Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/zarazhangrui/frontend-slides",
   "description": "Create beautiful slides on the web using a coding agent's frontend skills",
   "homepage": null,
-  "stars": 34000,
-  "forks": 2574,
-  "openIssues": 72,
+  "stars": 34492,
+  "forks": 2611,
+  "openIssues": 74,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -46,5 +46,5 @@
     "javascript"
   ],
   "addedAt": "2026-11-11T18:40:49.154Z",
-  "updatedAt": "2026-12-07T15:34:20.900Z"
+  "updatedAt": "2026-12-14T21:02:58.841Z"
 }

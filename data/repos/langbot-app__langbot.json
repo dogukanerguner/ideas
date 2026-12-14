@@ -4,11 +4,11 @@
   "name": "LangBot",
   "fullName": "langbot-app/LangBot",
   "url": "https://github.com/langbot-app/LangBot",
-  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "homepage": "https://space.langbot.app/cloud",
-  "stars": 23360,
-  "forks": 2263,
-  "openIssues": 73,
+  "stars": 24740,
+  "forks": 2396,
+  "openIssues": 89,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "wechat"
   ],
   "createdAt": "2022-12-07T08:48:02Z",
-  "pushedAt": "2026-12-12T08:28:38Z",
+  "pushedAt": "2026-12-14T19:59:14Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
   "readme": "AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open source: host it yourself or use it online.",
@@ -60,5 +60,5 @@
     "ollama"
   ],
   "addedAt": "2026-12-12T08:34:39.205Z",
-  "updatedAt": "2026-12-12T08:34:39.205Z"
+  "updatedAt": "2026-12-14T21:01:56.394Z"
 }

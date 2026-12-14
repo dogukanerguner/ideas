@@ -6,9 +6,9 @@
   "url": "https://github.com/phosphor-icons/homepage",
   "description": "The homepage of Phosphor Icons, a flexible icon family for everyone",
   "homepage": "https://phosphoricons.com",
-  "stars": 7917,
-  "forks": 231,
-  "openIssues": 529,
+  "stars": 7946,
+  "forks": 234,
+  "openIssues": 530,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -36,5 +36,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:41.779Z",
-  "updatedAt": "2026-12-07T15:34:03.891Z"
+  "updatedAt": "2026-12-14T21:02:21.224Z"
 }

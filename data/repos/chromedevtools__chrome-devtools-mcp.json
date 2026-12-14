@@ -6,11 +6,11 @@
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "description": "Chrome DevTools for coding agents",
   "homepage": "https://developer.chrome.com/docs/devtools/agents",
-  "stars": 61651,
-  "forks": 5165,
-  "openIssues": 78,
+  "stars": 63631,
+  "forks": 5043,
+  "openIssues": 0,
   "language": "TypeScript",
-  "license": "Apache-2.0",
+  "license": "BSD-3-Clause",
   "topics": [
     "browser",
     "chrome",
@@ -22,10 +22,10 @@
     "puppeteer"
   ],
   "createdAt": "2025-09-11T10:39:55Z",
-  "pushedAt": "2026-12-07T13:57:41Z",
+  "pushedAt": "2026-12-14T10:00:19Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/11260967?v=4",
-  "readme": "[!NOTE] If you are viewing this on GitHub, the source of truth has moved to DevTools Frontend (for_agents/). This GitHub repository is a read-only mirror; please submit code contributions via Chromium Gerrit. Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.",
+  "readme": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.",
   "category": "mcp",
   "categories": [
     "mcp",
@@ -42,5 +42,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:14.066Z",
-  "updatedAt": "2026-12-07T15:33:35.596Z"
+  "updatedAt": "2026-12-14T21:01:11.427Z"
 }

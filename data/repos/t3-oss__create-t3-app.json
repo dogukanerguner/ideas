@@ -6,9 +6,9 @@
   "url": "https://github.com/t3-oss/create-t3-app",
   "description": "The best way to start a full-stack, typesafe Next.js app",
   "homepage": "https://create.t3.gg",
-  "stars": 29254,
+  "stars": 29264,
   "forks": 1562,
-  "openIssues": 140,
+  "openIssues": 141,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -49,5 +49,5 @@
     "auth"
   ],
   "addedAt": "2026-11-11T17:41:43.763Z",
-  "updatedAt": "2026-12-07T15:34:13.569Z"
+  "updatedAt": "2026-12-14T21:02:43.092Z"
 }

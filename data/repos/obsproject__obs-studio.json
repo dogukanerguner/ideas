@@ -6,9 +6,9 @@
   "url": "https://github.com/obsproject/obs-studio",
   "description": "OBS Studio - Free and open source software for live streaming and screen recording",
   "homepage": "https://obsproject.com",
-  "stars": 80663,
-  "forks": 11505,
-  "openIssues": 1228,
+  "stars": 80950,
+  "forks": 11582,
+  "openIssues": 1226,
   "language": "C",
   "license": "GPL-2.0",
   "topics": [
@@ -25,7 +25,7 @@
     "youtube-live"
   ],
   "createdAt": "2013-10-01T02:40:31Z",
-  "pushedAt": "2026-12-04T01:14:03Z",
+  "pushedAt": "2026-12-14T19:10:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/7725691?v=4",
   "readme": ".. image:: https://github.com/obsproject/obs-studio/actions/workflows/push.yaml/badge.svg?branch=master :alt: OBS Studio Build Status - GitHub Actions :target: https://github.com/obsproject/obs-studio/actions/workflows/push.yaml?query=branch%3Amaster .. image:: https://badges.crowdin.net/obs-studio/localized.svg :alt: OBS Studio Translation Project Progress :target: https://crowdin.com/project/obs-studio",
@@ -46,5 +46,5 @@
     "youtube-live"
   ],
   "addedAt": "2026-12-02T21:07:38.647Z",
-  "updatedAt": "2026-12-07T15:34:00.950Z"
+  "updatedAt": "2026-12-14T21:02:14.590Z"
 }

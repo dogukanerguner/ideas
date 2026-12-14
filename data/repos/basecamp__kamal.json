@@ -6,9 +6,9 @@
   "url": "https://github.com/basecamp/kamal",
   "description": "Deploy web apps anywhere.",
   "homepage": "https://kamal-deploy.org",
-  "stars": 14797,
-  "forks": 775,
-  "openIssues": 181,
+  "stars": 14812,
+  "forks": 776,
+  "openIssues": 185,
   "language": "Ruby",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "ruby"
   ],
   "addedAt": "2026-12-02T21:07:11.915Z",
-  "updatedAt": "2026-12-07T15:33:32.804Z"
+  "updatedAt": "2026-12-14T21:01:00.320Z"
 }

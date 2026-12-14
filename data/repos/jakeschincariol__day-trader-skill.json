@@ -6,9 +6,9 @@
   "url": "https://github.com/Jakeschincariol/day-trader-skill",
   "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
   "homepage": null,
-  "stars": 11274,
-  "forks": 2730,
-  "openIssues": 84,
+  "stars": 12095,
+  "forks": 2944,
+  "openIssues": 90,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -38,5 +38,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T04:15:57.162Z",
-  "updatedAt": "2026-12-07T15:33:48.618Z"
+  "updatedAt": "2026-12-14T21:01:50.393Z"
 }

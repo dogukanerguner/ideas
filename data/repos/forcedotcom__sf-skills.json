@@ -6,9 +6,9 @@
   "url": "https://github.com/forcedotcom/sf-skills",
   "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
   "homepage": null,
-  "stars": 1562,
-  "forks": 583,
-  "openIssues": 105,
+  "stars": 1632,
+  "forks": 507,
+  "openIssues": 110,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
@@ -26,5 +26,5 @@
     "python"
   ],
   "addedAt": "2026-12-12T08:47:36.919Z",
-  "updatedAt": "2026-12-12T08:47:36.919Z"
+  "updatedAt": "2026-12-14T21:01:36.244Z"
 }

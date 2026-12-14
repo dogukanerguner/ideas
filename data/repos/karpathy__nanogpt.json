@@ -6,9 +6,9 @@
   "url": "https://github.com/karpathy/nanoGPT",
   "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
   "homepage": null,
-  "stars": 65412,
-  "forks": 11245,
-  "openIssues": 370,
+  "stars": 65591,
+  "forks": 11269,
+  "openIssues": 369,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:28.149Z",
-  "updatedAt": "2026-12-07T15:33:50.672Z"
+  "updatedAt": "2026-12-14T21:01:54.014Z"
 }

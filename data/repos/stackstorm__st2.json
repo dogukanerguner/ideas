@@ -6,8 +6,8 @@
   "url": "https://github.com/StackStorm/st2",
   "description": "StackStorm (aka \"IFTTT for Ops\") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 integration packs with 6000+ actions (see https://exchange.stackstorm.org) and ChatOps. Installer at https://docs.stackstorm.com/install/index.html",
   "homepage": "https://stackstorm.com/",
-  "stars": 6573,
-  "forks": 802,
+  "stars": 6577,
+  "forks": 805,
   "openIssues": 613,
   "language": "Python",
   "license": "Apache-2.0",
@@ -26,7 +26,7 @@
     "workflows"
   ],
   "createdAt": "2014-04-23T00:51:34Z",
-  "pushedAt": "2026-11-20T18:03:51Z",
+  "pushedAt": "2026-12-08T19:34:54Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/4969009?v=4",
   "readme": "StackStorm is a platform for integration and automation across services and tools, taking actions in response to events. Learn more at www.stackstorm.com. Install Get yourself a clean 64-bit Linux box that fits the system requirements. Run the installer script:",
@@ -51,5 +51,5 @@
     "workflow"
   ],
   "addedAt": "2026-12-02T21:08:13.329Z",
-  "updatedAt": "2026-12-07T15:34:11.596Z"
+  "updatedAt": "2026-12-14T21:02:38.992Z"
 }

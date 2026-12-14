@@ -6,9 +6,9 @@
   "url": "https://github.com/friction2d/friction",
   "description": "Friction Graphics",
   "homepage": "https://friction.graphics",
-  "stars": 2154,
-  "forks": 117,
-  "openIssues": 178,
+  "stars": 2174,
+  "forks": 118,
+  "openIssues": 177,
   "language": "C++",
   "license": "GPL-3.0",
   "topics": [
@@ -56,5 +56,5 @@
     "vector-graphics"
   ],
   "addedAt": "2026-11-11T19:00:04.289Z",
-  "updatedAt": "2026-12-07T15:33:43.576Z"
+  "updatedAt": "2026-12-14T21:01:37.417Z"
 }

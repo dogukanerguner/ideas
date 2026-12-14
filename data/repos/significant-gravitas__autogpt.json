@@ -6,9 +6,9 @@
   "url": "https://github.com/Significant-Gravitas/AutoGPT",
   "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
   "homepage": "https://agpt.co",
-  "stars": 188331,
-  "forks": 45818,
-  "openIssues": 845,
+  "stars": 188517,
+  "forks": 45789,
+  "openIssues": 827,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -34,7 +34,7 @@
     "workflow-automation"
   ],
   "createdAt": "2023-03-16T09:21:07Z",
-  "pushedAt": "2026-12-07T15:32:33Z",
+  "pushedAt": "2026-12-14T20:50:25Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/130738209?v=4",
   "readme": "Bring in specialists for content, sales, research, and recurring work. Brief them in plain English. Let Otto coordinate. Sign up for a trial · Watch the demo · Meet the Experts · Pricing · Self-host · Contribute Tell Otto what's on your plate. It brings in the right Experts, hands over the work, and keeps you up to date. Talk to a specialist directly when you want to get into the details.",
@@ -60,5 +60,5 @@
     "no-code"
   ],
   "addedAt": "2026-11-11T17:41:22.646Z",
-  "updatedAt": "2026-12-07T15:34:10.583Z"
+  "updatedAt": "2026-12-14T21:02:35.778Z"
 }

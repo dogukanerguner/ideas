@@ -6,9 +6,9 @@
   "url": "https://github.com/nextcloud/server",
   "description": "☁️ Nextcloud server, a safe home for all your data",
   "homepage": "https://nextcloud.com",
-  "stars": 37749,
-  "forks": 5448,
-  "openIssues": 2920,
+  "stars": 37856,
+  "forks": 5478,
+  "openIssues": 2928,
   "language": "PHP",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,7 +34,7 @@
     "ux"
   ],
   "createdAt": "2016-06-02T07:44:14Z",
-  "pushedAt": "2026-12-07T15:32:35Z",
+  "pushedAt": "2026-12-14T20:41:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/19211038?v=4",
   "readme": "📁 Access your Data You can store your files, contacts, calendars, and more on a server of your choosing. 🔄 Sync your Data You keep your files, contacts, calendars, and more synchronized amongst your devices. 🙌 Share your Data …by giving others access to the stuff you want them to see or to collaborate with. 🚀 Expandable with hundreds of Apps ...like Calendar, Contacts, Mail, Video Chat and all those you can discover in our App Store 🔒 Security with our encryption mechanisms, HackerOne bounty program and two-factor authentication.",
@@ -60,5 +60,5 @@
     "self-hosting"
   ],
   "addedAt": "2026-12-02T21:07:37.599Z",
-  "updatedAt": "2026-12-07T15:33:59.484Z"
+  "updatedAt": "2026-12-14T21:02:11.228Z"
 }

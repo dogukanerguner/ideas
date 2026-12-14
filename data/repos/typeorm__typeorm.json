@@ -6,9 +6,9 @@
   "url": "https://github.com/typeorm/typeorm",
   "description": "TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.",
   "homepage": "http://typeorm.io",
-  "stars": 36685,
-  "forks": 6707,
-  "openIssues": 788,
+  "stars": 36702,
+  "forks": 6720,
+  "openIssues": 812,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -52,5 +52,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:54.733Z",
-  "updatedAt": "2026-12-07T15:34:17.042Z"
+  "updatedAt": "2026-12-14T21:02:49.971Z"
 }

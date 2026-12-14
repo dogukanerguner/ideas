@@ -6,9 +6,9 @@
   "url": "https://github.com/socketio/socket.io",
   "description": "Bidirectional and low-latency communication for every platform",
   "homepage": "https://socket.io",
-  "stars": 63285,
-  "forks": 10226,
-  "openIssues": 219,
+  "stars": 63292,
+  "forks": 10206,
+  "openIssues": 223,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "websocket"
   ],
   "createdAt": "2010-03-11T18:24:48Z",
-  "pushedAt": "2026-12-03T14:54:07Z",
+  "pushedAt": "2026-12-11T15:52:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/10566080?v=4",
   "readme": "Our issues list is exclusively reserved for bug reports and feature requests. For usage questions, please use the following resources: read our documentation check our troubleshooting guide look for/ask questions on Stack Overflow create a new discussion If you think that you have found a security vulnerability in our project, please do not create an issue in this GitHub repository, but rather refer to our Security Policy.",
@@ -34,5 +34,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:41.149Z",
-  "updatedAt": "2026-12-07T15:34:10.876Z"
+  "updatedAt": "2026-12-14T21:02:36.519Z"
 }

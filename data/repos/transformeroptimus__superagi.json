@@ -7,8 +7,8 @@
   "description": "<⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably.",
   "homepage": "https://superagi.com/",
   "stars": 17765,
-  "forks": 2230,
-  "openIssues": 271,
+  "forks": 2229,
+  "openIssues": 269,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -53,5 +53,5 @@
     "superagi"
   ],
   "addedAt": "2026-12-02T21:08:13.841Z",
-  "updatedAt": "2026-12-07T15:34:16.064Z"
+  "updatedAt": "2026-12-14T21:02:48.475Z"
 }

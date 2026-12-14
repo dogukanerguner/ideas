@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/AI-For-Beginners",
   "description": "12 Weeks, 24 Lessons, AI for All!",
   "homepage": null,
-  "stars": 71647,
-  "forks": 14011,
-  "openIssues": 14,
+  "stars": 71838,
+  "forks": 14059,
+  "openIssues": 0,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [
@@ -24,10 +24,10 @@
     "rnn"
   ],
   "createdAt": "2021-03-03T16:27:36Z",
-  "pushedAt": "2026-12-03T03:05:33Z",
+  "pushedAt": "2026-12-12T18:43:53Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-  "readme": "Explore the world of Artificial Intelligence (AI) with our 12-week, 24-lesson curriculum! It includes practical lessons, quizzes, and labs. The curriculum is beginner-friendly and covers tools like TensorFlow and PyTorch, as well as ethics in AI Prefer to Clone Locally? This repository includes 50+ language translations which significantly increases the download size. To clone without translations, use sparse checkout: Bash / macOS / Linux: CMD (Windows): This gives you everything you need to complete the course with a much faster download.",
+  "readme": "Explore the world of Artificial Intelligence (AI) with our 12-week, 24-lesson curriculum! It includes practical lessons, quizzes, and labs. The curriculum is beginner-friendly and covers tools like TensorFlow and PyTorch, as well as ethics in AI Not sure where to start? The study guide helps you choose a path (new to AI, fast track, no GPU, TensorFlow or PyTorch), shows planning times for each stage, and lists common problems.",
   "category": "learning",
   "categories": [
     "learning"
@@ -45,5 +45,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-12-02T21:07:33.553Z",
-  "updatedAt": "2026-12-07T15:33:55.553Z"
+  "updatedAt": "2026-12-14T21:02:03.204Z"
 }

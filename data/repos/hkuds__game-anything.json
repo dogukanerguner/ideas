@@ -6,9 +6,9 @@
   "url": "https://github.com/HKUDS/Game-Anything",
   "description": "Game-Anything: Play Games. Learn Anything",
   "homepage": "https://agx.cool",
-  "stars": 6621,
-  "forks": 627,
-  "openIssues": 17,
+  "stars": 7352,
+  "forks": 693,
+  "openIssues": 24,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -24,7 +24,7 @@
     "rl-environment"
   ],
   "createdAt": "2026-12-06T05:12:35Z",
-  "pushedAt": "2026-12-12T16:12:21Z",
+  "pushedAt": "2026-12-14T13:39:17Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
   "readme": "Learn by Playing · Build Your Own Game · Explore GameHub · Quick Start · AI Practice Learn through play, and apply your knowledge in realistic interactive game environments. 🎮 Learn through decisions: Apply concepts directly instead of memorizing them. ⚡ Get immediate feedback: See how each choice affects the outcome. 🔁 Improve through replay: Experiment, adapt, and try different strategies. 🧠 No passive quizzes: The knowledge is embedded in the rules of the game.",
@@ -46,5 +46,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-13T05:56:00.179Z",
-  "updatedAt": "2026-12-13T05:56:00.179Z"
+  "updatedAt": "2026-12-14T21:01:45.509Z"
 }

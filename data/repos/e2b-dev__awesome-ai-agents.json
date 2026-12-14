@@ -6,9 +6,9 @@
   "url": "https://github.com/e2b-dev/awesome-ai-agents",
   "description": "A list of AI autonomous agents",
   "homepage": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=awesome-ai-agents",
-  "stars": 31235,
-  "forks": 3969,
-  "openIssues": 1445,
+  "stars": 31328,
+  "forks": 4081,
+  "openIssues": 1551,
   "language": null,
   "license": "Other",
   "topics": [
@@ -51,6 +51,6 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:56.456Z",
-  "updatedAt": "2026-12-07T15:33:39.759Z",
+  "updatedAt": "2026-12-14T21:01:25.836Z",
   "manualCategory": true
 }
