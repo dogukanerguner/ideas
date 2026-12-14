@@ -23,7 +23,7 @@ jobs:
           git config user.name "airepo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/trend
-          git diff --cached --quiet || (git commit -m "radar: trending AI repos $(date -u +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i * 5)); done))
+          git diff --cached --quiet || (git commit -m "radar: trending AI repos $(date -u +%F)" && (ok=; for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && { ok=1; break; }; sleep $((i * 5)); done; [ -n "$ok" ] || { echo "push failed"; exit 1; }))
   indexnow:
     needs: radar
     runs-on: ubuntu-latest
