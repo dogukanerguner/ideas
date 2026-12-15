@@ -5,7 +5,11 @@ const nextConfig: NextConfig = {
   experimental: { globalNotFound: true },
   // old domain → new brand domain (keeps every deep link, MCP URL and shared /r/… link working)
   async redirects() {
-    return [{ source: "/:path*", has: [{ type: "host", value: "ideas.asveas.com" }], destination: "https://airepo.store/:path*", permanent: true }];
+    return [
+      { source: "/:path*", has: [{ type: "host", value: "ideas.asveas.com" }], destination: "https://airepo.store/:path*", permanent: true },
+      // repos that moved to another owner on GitHub (old /r/ links live in posts and comments)
+      { source: "/r/kaomei/:name(stickman-video-director|explainer-video)", destination: "/r/doorlessai/:name", permanent: true },
+    ];
   },
   async rewrites() {
     return [
