@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...both("/", { lastModified: now, changeFrequency: "daily", priority: 1 }),
     ...both("/trending", { lastModified: new Date(TREND_AT), changeFrequency: "daily", priority: 0.9 }),
-    ...["/stack", "/studio", "/c", "/t", "/ai", "/add", "/brand"].flatMap((p) => both(p, { lastModified: now, changeFrequency: "weekly", priority: 0.7 })),
+    ...["/stack", "/c", "/t", "/ai", "/add", "/brand"].flatMap((p) => both(p, { lastModified: now, changeFrequency: "weekly", priority: 0.7 })),
     ...categoryCounts().filter((c) => c.count).flatMap((c) => both(`/c/${c.slug}`, { lastModified: now, changeFrequency: "daily", priority: 0.8 })),
     ...allRepos().flatMap((r) => both(`/r/${r.owner}/${r.name}`, { lastModified: new Date(r.updatedAt), changeFrequency: "weekly", priority: 0.6 })),
     ...popularTags(3).flatMap((tg) => both(`/t/${tg.tag}`, { lastModified: now, changeFrequency: "weekly", priority: 0.4 })),

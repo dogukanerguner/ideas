@@ -73,7 +73,6 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
           <nav className="nav" aria-label={d.nav.main}>
             <Link href={L("/c")} className="hide-sm">{d.nav.browse}</Link>
             <Link href={L("/trending")}>{d.nav.trending}</Link>
-            <Link href={L("/studio")}>{d.nav.studio}</Link>
             <Link href={L("/stack")} className="hide-sm">{d.nav.stack}</Link>
             <Link href={L("/add")} className="hide-sm">{d.nav.add}</Link>
             <Link href={L("/ai")}>{d.nav.ai}</Link>

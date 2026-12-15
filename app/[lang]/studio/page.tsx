@@ -25,7 +25,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/studio">):
   const { lang } = await params;
   if (!isLang(lang)) return {};
   const c = COPY[lang];
-  return { title: { absolute: c.title }, description: c.desc, alternates: alternates(lang, "/studio"), openGraph: { title: c.title, description: c.desc, type: "website", url: lhref(lang, "/studio") } };
+  // unlisted for now: no nav link, not in the sitemap, not indexed
+  return { title: { absolute: c.title }, description: c.desc, robots: { index: false, follow: false }, alternates: alternates(lang, "/studio"), openGraph: { title: c.title, description: c.desc, type: "website", url: lhref(lang, "/studio") } };
 }
 
 export default async function StudioPage({ params }: PageProps<"/[lang]/studio">) {
