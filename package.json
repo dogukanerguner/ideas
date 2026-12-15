@@ -16,9 +16,15 @@
     "index": "node scripts/build-index.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "1.21.0",
+    "@remotion/media": "4.0.542",
+    "@remotion/player": "4.0.542",
+    "@remotion/web-renderer": "4.0.542",
     "next": "16.4.6",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "remotion": "4.0.542",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
@@ -26,5 +32,7 @@
     "@types/react-dom": "^19.0.0",
     "typescript": "^5.9.0"
   },
-  "engines": { "node": ">=22.18" }
+  "engines": {
+    "node": ">=22.18"
+  }
 }

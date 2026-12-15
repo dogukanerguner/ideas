@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Komuttan videoya</title>
+</head>
+<body>
+<script type="module">
+import { ExplainerStage } from "../runtime/stage.js";
+import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "../runtime/physical-world.js";
+import { lerp, smoothstep, clamp, TAU } from "../runtime/motion.js";
+import { bindRepoPayload } from '../runtime/repo-payload.js';
+const __P = (() => { try { const r = new URLSearchParams(location.search).get("p"); if (!r) return {}; const b = r.replace(/-/g, "+").replace(/_/g, "/"); const bin = atob(b + "=".repeat((4 - b.length % 4) % 4)); return JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)))); } catch { return {}; } })();
+const __S = (v, d, n = 60) => (typeof v === "string" && v.trim() ? v.trim().slice(0, n) : d);
+
+const DUR = 7;
+const PROMPT = __S(__P.prompt, "Bu konuyu 20 saniyelik animasyonlu videoya çevir", 72);
+const PROMPT_LINES = (() => { const w = PROMPT.split(/\s+/), L = [""]; for (const x of w) { const cur = L[L.length - 1]; if ((cur + " " + x).trim().length > 24 && L.length < 3) L.push(x); else L[L.length - 1] = (cur + " " + x).trim(); } return L; })();
+const __LBL = __S(__P.label, "ajan ›", 20), __BUSY = __S(__P.busy, "render ediliyor", 22), __DONEH = __S(__P.doneHead, "render tamam", 22), __DONE = __S(__P.done, "✓ video.mp4 hazır", 24);
+const T_TYPE0 = 0.2, T_TYPE1 = 2.5, T_RET = 3.3, T_REND0 = 3.6, T_REND1 = 5.6;
+const st = new ExplainerStage({
+  id: "tr-clip-cli", title: "Komuttan videoya", duration: DUR, chapters: [], captions: [], events: []
+});
+const world = createPhysicalWorld("sunlit-concrete", { shadowSpan: 8 });
+const { scene, camera } = world;
+
+function mesh(geometry, material, parent = scene) {
+  const part = new THREE.Mesh(geometry, material);
+  part.castShadow = part.receiveShadow = true;
+  parent.add(part);
+  return part;
+}
+
+// Mill the outside edges of a solid blank. Its local XY face points toward +Z.
+function billet(w, h, d, bevel) {
+  const x = w / 2 - bevel, y = h / 2 - bevel;
+  const profile = new THREE.Shape();
+  profile.moveTo(-x, -y);
+  profile.lineTo(x, -y);
+  profile.lineTo(x, y);
+  profile.lineTo(-x, y);
+  profile.closePath();
+  const depth = d - 2 * bevel;
+  return new THREE.ExtrudeGeometry(profile, {
+    depth, bevelEnabled: true, bevelSize: bevel, bevelThickness: bevel,
+    bevelSegments: 3, steps: 1,
+  }).translate(0, 0, -depth / 2);
+}
+
+const aluminum = PhysicalMaterials.brushedMetal("#ADB2B0", 0.82, 0.31);
+const graphite = PhysicalMaterials.brushedMetal("#262A28", 0.60, 0.33);
+const orange = PhysicalMaterials.matteCeramic("#E95316");
+const ivory = PhysicalMaterials.matteCeramic("#DBD6C6");
+const body = new THREE.Group();
+body.position.y = 1.46;
+body.rotation.x = -0.97;
+scene.add(body);
+function part(w, h, d, bevel, material, x, y, z) {
+  const piece = mesh(billet(w, h, d, bevel), material, body);
+  piece.position.set(x, y, z);
+  return piece;
+}
+// The wedge base rests flat on the desk and supports the tilted instrument.
+const baseProfile = new THREE.Shape();
+baseProfile.moveTo(-1.89,0.05); baseProfile.lineTo(1.92,0.05);
+baseProfile.lineTo(1.92,2.27); baseProfile.lineTo(-1.89,0.16); baseProfile.closePath();
+const wedge = mesh(new THREE.ExtrudeGeometry(baseProfile, { depth: 6.7, bevelEnabled: false }), graphite);
+wedge.rotation.y = Math.PI / 2;
+wedge.position.x = -3.35;
+part(7.2, 4.45, 0.54, 0.12, aluminum, 0, 0, 0);
+
+// Mill the OLED opening into a separate faceplate; the glass sits below its lip.
+const plate = new THREE.Shape();
+plate.moveTo(-3.48,-2.10); plate.lineTo(3.48,-2.10); plate.lineTo(3.48,2.10); plate.lineTo(-3.48,2.10); plate.closePath();
+const windowPath = new THREE.Path();
+windowPath.moveTo(-3.04,0.06); windowPath.lineTo(-3.04,1.71);
+windowPath.lineTo(2.39,1.71); windowPath.lineTo(2.39,0.06); windowPath.closePath();
+plate.holes.push(windowPath);
+const fascia = mesh(new THREE.ExtrudeGeometry(plate, {
+  depth: 0.10, bevelEnabled: true, bevelThickness: 0.025, bevelSize: 0.025, bevelSegments: 2,
+}), aluminum, body);
+fascia.position.z = 0.275;
+part(5.52, 1.76, 0.052, 0.018, graphite, -0.325, 0.885, 0.297);
+const oled = document.createElement("canvas");
+oled.width = 1536; oled.height = 468;
+const g = oled.getContext("2d");
+const texture = new THREE.CanvasTexture(oled);
+texture.colorSpace = THREE.SRGBColorSpace;
+texture.anisotropy = world.renderer.capabilities.getMaxAnisotropy();
+const glass = mesh(new THREE.PlaneGeometry(5.39, 1.61), new THREE.MeshBasicMaterial({
+  map: texture, toneMapped: false,
+}), body);
+glass.position.set(-0.325, 0.885, 0.331);
+glass.castShadow = false;
+
+// A narrow transducer grille, countersunk fasteners and a lathe-turned encoder.
+for (let i = 0; i < 12; i++) part(0.49, 0.046, 0.035, 0.014, graphite, 2.88, 1.61-i*0.13, 0.386);
+for (const x of [-3.27, 3.27]) for (const y of [-1.88, 1.90]) {
+  const screw = mesh(new THREE.CylinderGeometry(0.064, 0.064, 0.018, 20), graphite, body);
+  screw.rotation.x = Math.PI / 2; screw.position.set(x,y,0.403);
+  const slot = part(0.073, 0.012, 0.007, 0.002, aluminum, x,y,0.414);
+  slot.rotation.z = 0.62;
+}
+const dial = mesh(new THREE.CylinderGeometry(0.56, 0.60, 0.32, 80), graphite, body);
+dial.rotation.x = Math.PI / 2; dial.position.set(2.55,-1.06,0.57);
+for (let i = 0; i < 40; i++) {
+  const a = i * TAU / 40;
+  const flute = part(0.036, 0.045, 0.22, 0.009, aluminum, 2.55+0.574*Math.cos(a), -1.06+0.574*Math.sin(a),0.56);
+  flute.rotation.z = a;
+}
+const pointer = part(0.048, 0.27, 0.025, 0.01, ivory, 2.55,-0.82,0.736);
+const keys = [];
+for (let row = 0; row < 2; row++) for (let col = 0; col < 6; col++) {
+  const x = -2.76 + col * 0.77, y = -0.60 - row * 0.74;
+  part(0.71, 0.64, 0.085, 0.032, graphite, x,y,0.41);
+  const key = part(0.62, 0.54, 0.28, 0.095, col < 4 ? orange : ivory, x,y,0.55);
+  keys.push(key);
+}
+const lastKey = keys[11];
+const legend = new THREE.Shape();
+legend.moveTo(-0.16, 0); legend.lineTo(-0.04, 0.10); legend.lineTo(-0.04, 0.035);
+legend.lineTo(0.10, 0.035); legend.lineTo(0.10, 0.15); legend.lineTo(0.15, 0.15);
+legend.lineTo(0.15, -0.02); legend.lineTo(-0.04, -0.02); legend.lineTo(-0.04, -0.085);
+legend.closePath();
+const returnGlyph = mesh(new THREE.ShapeGeometry(legend), graphite, lastKey);
+returnGlyph.position.z = 0.141;
+returnGlyph.castShadow = false;
+let lastDisplay = "";
+function paintScreen(typed, cursor, prog, done) {
+  const signature = JSON.stringify([typed, cursor, Math.round(prog * 100), done]);
+  if (signature === lastDisplay) return;
+  lastDisplay = signature;
+  g.fillStyle = "#101C1A"; g.fillRect(0,0,oled.width,oled.height);
+  g.fillStyle = "#9ECDB8"; g.font = '500 53px Menlo, monospace';
+  if (prog <= 0 && !done) {
+    g.fillText(__LBL, 65, 83, 1400);
+    g.font = '600 72px Menlo, monospace';
+    g.fillStyle = "#E7FFE8";
+    let rest = typed;
+    PROMPT_LINES.forEach((line, i) => {
+      const n = Math.max(0, Math.min(line.length, rest));
+      rest -= line.length + 1;
+      const text = line.slice(0, n);
+      const y = 210 + i * 98;
+      g.fillText(text, 65, y);
+      if (cursor && n < line.length + 1 && (rest < 0 || i === PROMPT_LINES.length - 1) && (n > 0 || i === 0)) {
+        if (rest < 0 || i === PROMPT_LINES.length - 1) g.fillRect(70 + g.measureText(text).width, y + 9, 41, 7);
+      }
+    });
+  } else {
+    g.fillText(done ? __DONEH : __BUSY, 65, 83, 1400);
+    g.strokeStyle = "#9ECDB8"; g.lineWidth = 6;
+    g.strokeRect(65, 150, 1400, 90);
+    g.fillStyle = "#E7FFE8";
+    g.fillRect(77, 162, 1376 * prog, 66);
+    g.font = '600 78px Menlo, monospace';
+    g.fillStyle = done ? "#B8FF9E" : "#E7FFE8";
+    g.fillText(done ? __DONE : Math.round(prog * 100) + "%  kare " + Math.round(prog * 210) + "/210", 65, 370);
+  }
+  texture.needsUpdate = true;
+}
+function arrange(t, portrait) {
+  const typeP = clamp((t - T_TYPE0) / (T_TYPE1 - T_TYPE0));
+  const keystroke = typeP * PROMPT.length;
+  const typed = Math.floor(keystroke);
+  const prog = clamp((t - T_REND0) / (T_REND1 - T_REND0));
+  paintScreen(typed, t < T_RET && Math.floor(t * 4) % 2 === 0, t < T_REND0 ? 0 : prog, t >= T_REND1);
+  keys.forEach((key, i) => {
+    const strike = t > T_TYPE0 && typeP < 1 && i === (typed * 7) % 11
+      ? Math.sin(Math.PI * (keystroke % 1)) : 0;
+    key.position.z = 0.55 - 0.10 * strike;
+  });
+  lastKey.position.z -= 0.11 * Math.sin(Math.PI * clamp((t - T_RET + 0.25) / 0.5));
+  const a = -0.35 + 0.70 * prog;
+  pointer.rotation.z = -a;
+  pointer.position.set(2.55 + 0.24*Math.sin(a), -1.06 + 0.24*Math.cos(a), 0.736);
+  const move = smoothstep(0.0, 5.0, t);
+  camera.position.set(lerp(portrait ? 3.6 : 4.6, 1.4, move), portrait ? 11 : 9.6, 10.4);
+  camera.lookAt(0, portrait ? 1.9 : 1.22, 0);
+  camera.fov = portrait ? 70 : 35;
+}
+
+st.start(t => {
+  st.width = st.W;
+  st.height = st.H;
+  arrange(t, st.isPortrait);
+  camera.updateProjectionMatrix();
+  world.renderToStage(st);
+  const head = t < T_RET ? "Komutu yaz" : (t < T_REND1 ? "Render ediliyor…" : "video.mp4 hazır");
+  drawMonumentType(st, {
+    text: head, x: st.safe.left, y: st.safe.top + (st.isPortrait ? 50 : 6),
+    size: st.isPortrait ? 106 : 94, maxWidth: st.safe.w, alpha: 0, color: "#14161C",
+  });
+  if (false) {
+  // Large phone-legible mirror of the prompt at the bottom of the frame.
+  const ctx = st.ctx;
+  const cardX = st.safe.left, cardW = st.safe.w;
+  const cardH = st.isPortrait ? 300 : 200;
+  const cardY = st.safe.bottom - cardH - (st.isPortrait ? 40 : 10);
+  ctx.save();
+  ctx.fillStyle = "rgba(16,28,26,0.92)";
+  ctx.beginPath(); ctx.roundRect(cardX, cardY, cardW, cardH, 28); ctx.fill();
+  ctx.restore();
+  const MONO = 'Menlo, ui-monospace, monospace';
+  const sz = st.isPortrait ? 60 : 48;
+  if (t < T_REND0) {
+    const typed = Math.floor(clamp((t - T_TYPE0) / (T_TYPE1 - T_TYPE0)) * PROMPT.length);
+    let rest = typed;
+    st.drawText("›", cardX + 36, cardY + 70 + sz * 0.1, { size: sz, weight: 700, family: MONO, color: "#9ECDB8" });
+    PROMPT_LINES.forEach((line, i) => {
+      const n = Math.max(0, Math.min(line.length, rest));
+      rest -= line.length + 1;
+      if (n > 0) st.drawText(line.slice(0, n), cardX + 36 + sz * 0.9, cardY + 70 + sz * 0.1 + i * sz * 1.35,
+        { size: sz, weight: 600, family: MONO, color: "#E7FFE8", maxWidth: cardW - 80 - sz });
+    });
+  } else {
+    const prog = clamp((t - T_REND0) / (T_REND1 - T_REND0));
+    const done = t >= T_REND1;
+    const barY = cardY + 60, barH = st.isPortrait ? 56 : 40;
+    ctx.save();
+    ctx.strokeStyle = "#9ECDB8"; ctx.lineWidth = 5;
+    ctx.strokeRect(cardX + 36, barY, cardW - 72, barH);
+    ctx.fillStyle = done ? "#B8FF9E" : "#E7FFE8";
+    ctx.fillRect(cardX + 46, barY + 10, (cardW - 92) * prog, barH - 20);
+    ctx.restore();
+    st.drawText(done ? "✓ video.mp4 hazır" : `render ${Math.round(prog * 100)}%`, cardX + cardW / 2, barY + barH + sz * 1.6,
+      { size: sz * 1.1, weight: 700, family: MONO, color: done ? "#B8FF9E" : "#E7FFE8", align: "center", maxWidth: cardW - 80 });
+  }
+  }
+});
+</script>
+</body>
+</html>

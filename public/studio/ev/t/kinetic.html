@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sadece kod</title>
+</head>
+<body>
+<script type="module">
+  import { ExplainerStage } from "../runtime/stage.js";
+  import {
+    TAU,
+    clamp,
+    Easing,
+    spring,
+    withAlpha,
+  } from "../runtime/motion.js";
+  import {
+    resolveScene,
+    drawCutTransition,
+    drawStyledCaptions,
+  } from "../runtime/cinema.js";
+const __P = (() => { try { const r = new URLSearchParams(location.search).get("p"); if (!r) return {}; const b = r.replace(/-/g, "+").replace(/_/g, "/"); const bin = atob(b + "=".repeat((4 - b.length % 4) % 4)); return JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)))); } catch { return {}; } })();
+const __S = (v, d, n = 60) => (typeof v === "string" && v.trim() ? v.trim().slice(0, n) : d);
+
+  const __PAL = [
+    { bg: "#BEF264", fg: "#09090B", slab: "#FFFFFF", accent: "#09090B", l2c: "#09090B" },
+    { bg: "#2563EB", fg: "#FFFFFF", slab: "#09090B", accent: "#BEF264", l2c: "#FFFFFF" },
+    { bg: "#09090B", fg: "#FFFFFF", slab: "#BEF264", accent: "#FB7185", l2c: "#09090B" },
+    { bg: "#FB7185", fg: "#09090B", slab: "#FFFFFF", accent: "#09090B", l2c: "#09090B" },
+  ];
+  const __B = (Array.isArray(__P.beats) && __P.beats.length ? __P.beats : [{ l1: "KAMERA", l2: "YOK." }, { l1: "VİDEO MODELİ", l2: "YOK." }, { l1: "SADECE", l2: "KOD." }]).slice(0, 4);
+  const __BEAT = Math.min(4, Math.max(1.2, Number(__P.beat) || 2));
+  const DURATION = __B.length * __BEAT + 0.4;
+  const BEATS = __B.map((b, i) => ({ start: i * __BEAT, end: i === __B.length - 1 ? DURATION : (i + 1) * __BEAT, l1: __S(b.l1, "", 18).toLocaleUpperCase(__P.lang || "tr"), l2: __S(b.l2, "", 14).toLocaleUpperCase(__P.lang || "tr"), ...__PAL[i % __PAL.length] }));
+  const C = { lime: "#BEF264", black: "#09090B", white: "#FFFFFF" };
+  const DISPLAY = 'Inter, "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif';
+
+  const stage = new ExplainerStage({
+    id: "tr-clip-launch", title: "Kamera yok. Video modeli yok. Sadece kod.",
+    duration: DURATION, fps: 30, bg: C.lime, captions: [], events: [],
+  });
+
+  function drawCornerBrackets(ctx, safe, topLimit, botLimit, color, pulse) {
+    const len = 34 + 10 * pulse;
+    ctx.save();
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 4.5;
+    [[safe.left, topLimit, 1, 1],[safe.right, topLimit, -1, 1],[safe.left, botLimit, 1, -1],[safe.right, botLimit, -1, -1]]
+      .forEach(([cx, cy, dx, dy]) => {
+        ctx.beginPath(); ctx.moveTo(cx + dx * len, cy); ctx.lineTo(cx, cy); ctx.lineTo(cx, cy + dy * len); ctx.stroke();
+      });
+    ctx.restore();
+  }
+
+  stage.start((t) => {
+    const { ctx, W, H, isPortrait, safe } = stage;
+    const { index: act, localT } = resolveScene(t, BEATS);
+    const b = BEATS[act];
+    const beatHit = Math.exp(-localT * 9.5);
+
+    ctx.save();
+    ctx.fillStyle = b.bg;
+    ctx.fillRect(0, 0, W, H);
+    const barCount = 12, stepH = H / barCount;
+    for (let i = 0; i < barCount; i++) {
+      const wave = 0.5 + 0.5 * Math.sin(t * 9.0 + i * 0.8);
+      const w = 8 + 16 * wave * (0.4 + 0.6 * beatHit);
+      ctx.fillStyle = withAlpha(b.fg, 0.12);
+      ctx.fillRect(0, i * stepH + 4, w, stepH - 8);
+      ctx.fillRect(W - w, i * stepH + 4, w, stepH - 8);
+    }
+    ctx.restore();
+
+    const camZoom = 1 + 0.032 * beatHit;
+    const camShake = beatHit > 0.35 ? 6 * beatHit : 0;
+    const fontSize = isPortrait ? 150 : 150;
+    const lineGap = Math.round(fontSize * 1.5);
+    const midY = H * 0.47;
+    const line1Y = midY - lineGap * 0.35;
+    const line2Y = line1Y + lineGap;
+    const heroCx = W * 0.5;
+    const maxHeroW = safe.w - 84;
+    const topBracketY = safe.top + (isPortrait ? 220 : 40);
+    const botBracketY = safe.bottom - (isPortrait ? 260 : 40);
+
+    stage.useCamera({ zoom: camZoom, shake: camShake, t }, () => {
+      drawCornerBrackets(ctx, safe, topBracketY, botBracketY, b.fg, beatHit);
+      const s1 = clamp(spring(localT * 2.2, { stiffness: 260, damping: 16 }), 0, 1.08);
+      const s2 = clamp(spring((localT - 0.16) * 2.2, { stiffness: 260, damping: 16 }), 0, 1.08);
+
+      ctx.save();
+      ctx.translate(heroCx, line2Y - fontSize * 0.36);
+      ctx.rotate(-0.022);
+      const slabW = (isPortrait ? safe.w * 0.70 : 760) * s2;
+      ctx.fillStyle = b.slab;
+      ctx.fillRect(-slabW * 0.5, -fontSize * 0.56, slabW, fontSize * 1.08);
+      ctx.lineWidth = 5;
+      ctx.strokeStyle = b.fg === C.white ? b.accent : C.black;
+      ctx.strokeRect(-slabW * 0.5, -fontSize * 0.56, slabW, fontSize * 1.08);
+      ctx.restore();
+
+      const display = { size: fontSize, weight: 900, family: DISPLAY, letterSpacing: -4.5,
+        align: "center", maxWidth: maxHeroW, role: "headline" };
+      stage.drawText(b.l1, heroCx, line1Y - (1 - s1) * 45, { ...display, color: b.fg });
+      stage.drawText(b.l2, heroCx, line2Y + (1 - s2) * 45, { ...display, color: b.l2c });
+
+      const barW = (isPortrait ? 560 : 760) * Easing.easeOutExpo(clamp(localT / 0.55, 0, 1));
+      ctx.fillStyle = b.accent;
+      ctx.fillRect(heroCx - barW * 0.5, line2Y + 40, barW, 12);
+    });
+
+    drawCutTransition(stage, t, BEATS.slice(1).map((b) => b.start), "shutter", { color: C.black, secondary: C.lime, window: 0.18 });
+  });
+</script>
+</body>
+</html>

@@ -80,6 +80,6 @@ export function proxy(req: NextRequest) {
 export const config = {
   // every page route; skip APIs, Next internals, machine files, OG images and anything in /public
   matcher: [
-    "/((?!api/|_next/|og/|mcp|sse|llms|openapi\\.json|robots\\.txt|sitemap\\.xml|manifest|favicon|icon|apple-icon|opengraph-image|brand/|.*\\.(?:png|svg|ico|jpg|jpeg|webp|txt|xml|json|webmanifest)$).*)",
+    "/((?!api/|_next/|og/|mcp|sse|llms|openapi\\.json|robots\\.txt|sitemap\\.xml|manifest|favicon|icon|apple-icon|opengraph-image|brand/|studio/ev/|.*\\.(?:png|svg|ico|jpg|jpeg|webp|txt|xml|json|webmanifest)$).*)",
   ],
 };
