@@ -1,0 +1,50 @@
+{
+  "id": "dietrichgebert/ponytail",
+  "owner": "DietrichGebert",
+  "name": "ponytail",
+  "fullName": "DietrichGebert/ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "homepage": "https://ponytail.dev",
+  "stars": 214117,
+  "forks": 12715,
+  "openIssues": 397,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm",
+    "prompt-engineering",
+    "yagni"
+  ],
+  "createdAt": "2026-06-12T00:52:37Z",
+  "pushedAt": "2026-12-14T17:44:57Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
+  "readme": "Ponytail 5: rebuilt from the ground up. 53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details .",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm",
+    "prompt-engineering",
+    "yagni",
+    "javascript"
+  ],
+  "addedAt": "2026-12-16T06:35:42.189Z",
+  "updatedAt": "2026-12-16T06:35:42.189Z"
+}
