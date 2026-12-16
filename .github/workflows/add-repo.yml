@@ -39,7 +39,17 @@ jobs:
           git add data/repos data/repo-case.json data/md-names.json
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "add: repos from #${ISSUE_NUMBER}"
-          ok=; for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && { ok=1; break; }; sleep $((i * 5)); done; [ -n "$ok" ] || { echo "push failed"; exit 1; }
+          # repo-case.json / md-names.json are one-line files generated from data/repos, so parallel runs always conflict
+          # on a rebase. On a rejected push: start again from origin/main, re-apply only our data/repos files, regenerate.
+          mine=$(git rev-parse HEAD); files=$(git diff --name-only HEAD~1 HEAD -- data/repos)
+          ok=; for i in 1 2 3 4 5 6; do
+            git push -q && { ok=1; break; }
+            sleep $((i * 4)); git fetch -q origin main; git reset -q --hard origin/main
+            git checkout "$mine" -- $files && node scripts/build-index.mjs >/dev/null
+            git add data/repos data/repo-case.json data/md-names.json
+            git diff --cached --quiet && { ok=1; break; }
+            git commit -q -m "add: repos from #${ISSUE_NUMBER}"
+          done; [ -n "$ok" ] || { echo "push failed"; exit 1; }
       - name: Reply
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
