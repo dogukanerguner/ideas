@@ -1,0 +1,29 @@
+{
+  "id": "cursor/plugins",
+  "owner": "cursor",
+  "name": "plugins",
+  "fullName": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "homepage": null,
+  "stars": 25743,
+  "forks": 2948,
+  "openIssues": 805,
+  "language": "TypeScript",
+  "license": null,
+  "topics": [],
+  "createdAt": "2026-01-23T01:57:42Z",
+  "pushedAt": "2026-12-16T23:48:39Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
+  "readme": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. This is a multi-plugin marketplace repository. The root .cursor-plugin/marketplace.json lists all plugins, and each plugin has its own manifest:",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "typescript"
+  ],
+  "addedAt": "2026-12-17T06:13:47.435Z",
+  "updatedAt": "2026-12-17T06:13:47.435Z"
+}
