@@ -1,0 +1,44 @@
+{
+  "id": "tielixir/blender-anything",
+  "owner": "TiElixir",
+  "name": "blender-anything",
+  "fullName": "TiElixir/blender-anything",
+  "url": "https://github.com/TiElixir/blender-anything",
+  "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+  "homepage": null,
+  "stars": 927,
+  "forks": 71,
+  "openIssues": 0,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "3d-reconstruction",
+    "agent-skills",
+    "blender",
+    "camera-tracking",
+    "claude-code",
+    "python"
+  ],
+  "createdAt": "2026-12-16T12:56:18Z",
+  "pushedAt": "2026-12-18T18:14:00Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/78042195?v=4",
+  "readme": "Give your coding agent a video of a real place. It works out where the camera was, measures the scene, rebuilds it in Blender, matches the light, and tells you what it measured and what it guessed. Four views of the same moment: the phone video, the Blender scene rebuilt from it, its wireframe, and the model in Workbench. It is ordinary geometry that you can select, edit and light again. This room was made with Claude Opus 5.5 at xhigh effort.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents",
+    "ai-coding"
+  ],
+  "tags": [
+    "3d-reconstruction",
+    "agent-skills",
+    "blender",
+    "camera-tracking",
+    "claude-code",
+    "python",
+    "claude",
+    "3d"
+  ],
+  "addedAt": "2026-12-19T07:05:54.034Z",
+  "updatedAt": "2026-12-19T07:05:54.034Z"
+}
