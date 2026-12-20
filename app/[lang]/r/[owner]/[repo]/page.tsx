@@ -5,7 +5,7 @@ import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
 import { facts, trendFor } from "@/lib/trend";
-import { ago, allRepos, alternatives, fmtStars, getRepo, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
+import { ago, allRepos, alternatives, fmtStars, getRepo, hasAlternativesPage, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
 import { SITE } from "@/lib/site";
 import { getCategory } from "@/lib/taxonomy";
 import { alternates, catL, isLang, lhref, num, t, metaText } from "@/lib/i18n";
@@ -188,7 +188,11 @@ export default async function RepoPage({ params }: P) {
         <section className="panel stack-gap" aria-labelledby="alt-h">
           <div className="section-title" style={{ padding: "14px 18px 4px" }}>
             <h2 id="alt-h" className="h">{d.alts(r.name)}</h2>
-            <Link href={L(`/c/${c.slug}`)}>{d.allCat(c.name)}</Link>
+            {hasAlternativesPage(r) ? (
+              <Link href={L(`/alternatives/${r.owner}/${r.name}`)}>{lang === "tr" ? "Tüm alternatifleri karşılaştır →" : "Compare all alternatives →"}</Link>
+            ) : (
+              <Link href={L(`/c/${c.slug}`)}>{d.allCat(c.name)}</Link>
+            )}
           </div>
           <div className="panel-body">{alts.map((a) => <RepoRow key={a.id} r={a} lang={lang} />)}</div>
         </section>

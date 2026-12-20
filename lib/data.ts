@@ -81,6 +81,62 @@ export function alternatives(r: RepoV, n = 6): RepoV[] {
   return reposInCategory(r.category).filter((x) => x.id !== r.id).slice(0, n);
 }
 
+/** tags too broad to say two repos do the same job: languages, frameworks, vendors/integrations, platforms */
+const BROAD_TAGS = new Set([
+  "typescript", "python", "javascript", "rust", "go", "node", "cpp", "c", "java", "kotlin", "swift", "ruby", "php", "csharp", "shell",
+  "ai", "llm", "generative-ai", "framework", "open-source", "developer-tools", "library", "tool",
+  "claude", "claude-code", "anthropic", "openai", "chatgpt", "codex", "gpt", "gemini", "cursor", "deepseek",
+  "react", "nextjs", "vue", "tailwindcss", "self-hosted", "docker", "macos", "linux", "windows",
+]);
+
+export type Alt = { r: RepoV; shared: string[] };
+
+const catTagFreq = new Map<string, Map<string, number>>();
+/** share of the category's repos that carry each tag ("llm" inside LLM & Inference says nothing) */
+function tagFreq(cat: string): Map<string, number> {
+  let m = catTagFreq.get(cat);
+  if (m) return m;
+  const items = repos.filter((x) => x.categories.includes(cat));
+  m = new Map();
+  for (const x of items) for (const t of x.tags) m.set(t, (m.get(t) ?? 0) + 1);
+  for (const [t, n] of m) m.set(t, n / Math.max(1, items.length));
+  catTagFreq.set(cat, m);
+  return m;
+}
+
+/**
+ * Open-source alternatives for the /alternatives page: non-archived repos filed under the same category that share
+ * at least 2 specific tags with it (no languages, vendors or generic tags, and no tag that more than a fifth of the
+ * category carries). Learning resources only count as alternatives to other learning resources.
+ * The n closest by shared-tag rarity are picked, then shown ranked by GitHub stars. Catalog data only.
+ */
+export function alternativesRanked(r: RepoV, n = 10): Alt[] {
+  const freq = tagFreq(r.category);
+  const mine = new Set(r.tags.filter((t) => !BROAD_TAGS.has(t) && (freq.get(t) ?? 0) <= 0.2));
+  const learning = r.categories.includes("learning");
+  return repos
+    .filter((x) => x.id !== r.id && !x.archived && x.categories.includes(r.category) && (learning || !x.categories.includes("learning")))
+    .map((x) => {
+      const shared = x.tags.filter((t) => mine.has(t));
+      return { r: x, shared, score: shared.reduce((s, t) => s - Math.log(freq.get(t) ?? 1), 0) };
+    })
+    .filter((a) => a.shared.length >= 2)
+    .sort((a, b) => b.score - a.score || b.r.stars - a.r.stars)
+    .slice(0, n)
+    .sort((a, b) => b.r.stars - a.r.stars)
+    .map(({ r: x, shared }) => ({ r: x, shared }));
+}
+
+let altCache: Set<string> | null = null;
+/** repos that get an /alternatives page (and a sitemap entry): at least 3 alternatives */
+export function hasAlternativesPage(r: RepoV): boolean {
+  altCache ??= new Set(repos.filter((x) => alternativesRanked(x, 3).length >= 3).map((x) => x.id));
+  return altCache.has(r.id);
+}
+export function reposWithAlternatives(): RepoV[] {
+  return repos.filter(hasAlternativesPage);
+}
+
 export function related(r: RepoV, n = 6, exclude: Set<string> = new Set()): RepoV[] {
   const tags = new Set(r.tags);
   return repos

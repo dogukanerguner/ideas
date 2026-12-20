@@ -4,6 +4,7 @@ import type { StackResult } from "./search.ts";
 import { CATEGORIES, getCategory } from "./taxonomy.ts";
 import { SITE } from "./site.ts";
 import { facts, trending, TREND_AT } from "./trend.ts";
+import { trendDay, trendDays } from "./trend-days.ts";
 import type { Doc } from "./types.ts";
 
 export const repoPath = (r: { owner: string; name: string }) => `/r/${r.owner}/${r.name}`;
@@ -104,6 +105,7 @@ ${allRepos().length} curated GitHub repositories in ${CATEGORIES.length} categor
 - Keyword search: GET ${SITE.url}/api/search?q={keywords}&category={slug}&limit=10&format=md
 - One repository: ${SITE.url}/r/{owner}/{repo}.md
 - One category: ${SITE.url}/c/{slug}.md
+- Open-source alternatives to a repository (ranked by stars): ${SITE.url}/alternatives/{owner}/{repo}
 - Everything in one file: ${SITE.url}/llms-full.txt
 - JSON catalog: ${SITE.url}/api/repos
 - OpenAPI spec: ${SITE.url}/openapi.json
@@ -113,6 +115,8 @@ ${allRepos().length} curated GitHub repositories in ${CATEGORIES.length} categor
 ## Trending now (${TREND_AT.slice(0, 10)})
 ${trending(10).map((x) => `- [${x.fullName}](${x.inCatalog ? `${SITE.url}/r/${x.fullName}.md` : `https://github.com/${x.fullName}`}): ${x.description.slice(0, 140)} (${facts(x, "en").join(", ")})`).join("\n")}
 Full list: ${SITE.url}/trending.md
+Archive of past days (each day's radar as published): ${SITE.url}/trending/archive
+${trendDays().slice(0, 7).map((d) => `- [Trending AI repos on ${d}](${SITE.url}/trending/${d})`).join("\n")}
 
 ## Categories
 ${counts.map(({ slug, count }) => { const c = getCategory(slug); return `- [${c.name}](${SITE.url}/c/${slug}.md): ${c.blurb} (${count} repos)`; }).join("\n")}
@@ -135,5 +139,7 @@ export function llmsFullTxt(): string {
       .map((r) => `### ${r.fullName}\n${r.description}\n- ${r.url} · ★${fmtStars(r.stars)} · ${r.language ?? "—"} · ${r.license ?? "—"} · vibe ${r.vibe}/100 · last push ${r.pushedAt.slice(0, 10)}\n- tags: ${r.tags.join(", ")}\n${r.readme ? `\n${r.readme}\n` : ""}`)
       .join("\n")}`;
   }).filter(Boolean);
-  return `# ${SITE.name} — full catalog\n\n> ${SITE.description}\n> ${allRepos().length} repositories · generated ${GENERATED_AT}\n\n${parts.join("\n\n")}\n`;
+  const days = trendDays();
+  const archive = days.length ? `\n\n## Trend Radar archive\n> Daily snapshots of the fastest-rising open-source AI repos on GitHub, as published each day. Index: ${SITE.url}/trending/archive\n\n${days.map((d) => { const day = trendDay(d); return `- [${d}](${SITE.url}/trending/${d})${day?.items.length ? `: ${day.items.slice(0, 5).map((x) => x.fullName).join(", ")}` : ""}`; }).join("\n")}` : "";
+  return `# ${SITE.name} — full catalog\n\n> ${SITE.description}\n> ${allRepos().length} repositories · generated ${GENERATED_AT}\n\n${parts.join("\n\n")}${archive}\n`;
 }

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { allRepos, categoryCounts, GENERATED_AT, popularTags } from "@/lib/data";
+import { allRepos, categoryCounts, GENERATED_AT, popularTags, reposWithAlternatives } from "@/lib/data";
 import { lhref } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { TREND_AT } from "@/lib/trend";
@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...["/stack", "/c", "/t", "/ai", "/add", "/brand"].flatMap((p) => both(p, { lastModified: now, changeFrequency: "weekly", priority: 0.7 })),
     ...categoryCounts().filter((c) => c.count).flatMap((c) => both(`/c/${c.slug}`, { lastModified: now, changeFrequency: "daily", priority: 0.8 })),
     ...allRepos().flatMap((r) => both(`/r/${r.owner}/${r.name}`, { lastModified: new Date(r.updatedAt), changeFrequency: "weekly", priority: 0.6 })),
+    ...reposWithAlternatives().flatMap((r) => both(`/alternatives/${r.owner}/${r.name}`, { lastModified: now, changeFrequency: "weekly", priority: 0.5 })),
     ...popularTags(5).flatMap((tg) => both(`/t/${tg.tag}`, { lastModified: now, changeFrequency: "weekly", priority: 0.4 })),
   ];
 }
