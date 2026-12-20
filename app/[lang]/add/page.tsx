@@ -3,13 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AddForm from "@/components/AddForm";
 import MyProposals from "@/components/MyProposals";
-import { alternates, isLang, lhref, t } from "@/lib/i18n";
+import { alternates, isLang, lhref, t, social } from "@/lib/i18n";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/add">): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang)) return {};
   const d = t(lang).add;
-  return { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/add") };
+  return { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/add"), ...social(lang, "/add", `${d.metaTitle} · AIRepo`, d.metaDesc) };
 }
 
 export default async function AddPage({ params, searchParams }: PageProps<"/[lang]/add">) {

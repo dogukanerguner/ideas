@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Avatar, JsonLd } from "@/components/ui";
-import { alternates, isLang, lhref, num, t, type Lang } from "@/lib/i18n";
+import { alternates, isLang, lhref, num, t, type Lang, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { catalogRepo, facts, sourceName, TRACKING_SINCE, TREND_AT, trendDate, trendHref, trending, type TrendItem } from "@/lib/trend";
 
@@ -52,11 +52,12 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/trending">
   if (!isLang(lang)) return {};
   const c = COPY[lang];
   const d = trendDate(lang);
+  const description = c.desc(trending(4).map((x) => x.fullName.split("/")[1]).join(", "));
   return {
     title: { absolute: c.title(d) },
-    description: c.desc(trending(4).map((x) => x.fullName.split("/")[1]).join(", ")),
+    description,
     alternates: alternates(lang, "/trending", { "text/markdown": "/trending.md" }),
-    openGraph: { title: c.title(d), type: "website", url: lhref(lang, "/trending") },
+    ...social(lang, "/trending", c.title(d), description),
   };
 }
 

@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import RepoRow from "@/components/RepoRow";
 import { JsonLd } from "@/components/ui";
 import { popularTags, tagIndex } from "@/lib/data";
-import { alternates, isLang, lhref, t } from "@/lib/i18n";
+import { alternates, isLang, lhref, t, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 
 type P = PageProps<"/[lang]/t/[tag]">;
@@ -19,10 +19,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const items = tagIndex().get(decodeURIComponent(tag)) ?? [];
   if (!items.length || !isLang(lang)) return {};
   const d = t(lang).tag;
+  const title = d.metaTitle(items.length, tag);
+  const description = d.metaDesc(tag, items.slice(0, 5).map((r) => r.name).join(", "));
   return {
-    title: d.metaTitle(items.length, tag),
-    description: d.metaDesc(tag, items.slice(0, 5).map((r) => r.name).join(", ")),
+    title,
+    description,
     alternates: alternates(lang, `/t/${tag}`, { "text/markdown": `/t/${tag}.md` }),
+    ...social(lang, `/t/${tag}`, `${title} · AIRepo`, description),
   };
 }
 

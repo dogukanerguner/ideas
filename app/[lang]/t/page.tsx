@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { popularTags } from "@/lib/data";
-import { alternates, isLang, lhref, t } from "@/lib/i18n";
+import { alternates, isLang, lhref, t, social } from "@/lib/i18n";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/t">): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang)) return {};
   const d = t(lang).tags;
-  return { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/t") };
+  return { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/t"), ...social(lang, "/t", `${d.metaTitle} · AIRepo`, d.metaDesc) };
 }
 
 export default async function Tags({ params }: PageProps<"/[lang]/t">) {

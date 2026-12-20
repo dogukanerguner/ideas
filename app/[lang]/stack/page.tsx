@@ -7,7 +7,7 @@ import { stackMd } from "@/lib/md";
 import { buildStack } from "@/lib/search";
 import { SITE } from "@/lib/site";
 import { getCategory } from "@/lib/taxonomy";
-import { alternates, catL, isLang, lhref, needLabel, t } from "@/lib/i18n";
+import { alternates, catL, isLang, lhref, needLabel, t, social } from "@/lib/i18n";
 import { notFound } from "next/navigation";
 
 type P = PageProps<"/[lang]/stack">;
@@ -21,7 +21,7 @@ export async function generateMetadata({ params, searchParams }: P): Promise<Met
   const d = t(lang).stack;
   return q
     ? { title: d.metaTitleQ(q.slice(0, 80)), description: d.metaDescQ(q.slice(0, 140)), robots: { index: false, follow: true }, alternates: alternates(lang, "/stack") }
-    : { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/stack") };
+    : { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/stack"), ...social(lang, "/stack", `${d.metaTitle} · AIRepo`, d.metaDesc) };
 }
 
 export default async function StackPage({ params, searchParams }: P) {

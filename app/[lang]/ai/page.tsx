@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CopyButton } from "@/components/client";
 import { AI_PROMPT, SITE } from "@/lib/site";
-import { alternates, isLang, lhref, t, type Lang } from "@/lib/i18n";
+import { alternates, isLang, lhref, t, type Lang, social } from "@/lib/i18n";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/ai">): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang)) return {};
   const d = t(lang).ai;
-  return { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/ai") };
+  return { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/ai"), ...social(lang, "/ai", `${d.metaTitle} · AIRepo`, d.metaDesc) };
 }
 
 const U = SITE.url;

@@ -4,15 +4,16 @@ import { Mark, Wordmark } from "@/components/brand/Logo";
 import Sepo from "@/components/brand/Sepo";
 import { SITE } from "@/lib/site";
 import type { IdiAccessory, IdiPose } from "@/components/brand/Idi";
-import { alternates, isLang, lhref, t } from "@/lib/i18n";
+import { alternates, isLang, lhref, t, social } from "@/lib/i18n";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/brand">): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang)) return {};
-  return lang === "tr"
-    ? { title: "Marka: logo, renkler ve maskot Sepo", description: "AIRepo, yapay zekâ ajanının repo marketi. Logo, yazı logosu, renkler ve maskot Sepo; AIRepo'ya link verirken ya da hakkında yazarken serbestçe kullanabilirsin.", alternates: alternates(lang, "/brand") }
-    : { title: "Brand — logo, colours and Sepo the mascot", description: "AIRepo is your AI agent's repo store. The logo, wordmark, colours and Sepo the mascot, free to use when you link to or write about AIRepo.", alternates: alternates(lang, "/brand") };
+  const m = lang === "tr"
+    ? { title: "Marka: logo, renkler ve maskot Sepo", description: "AIRepo, yapay zekâ ajanının repo marketi. Logo, yazı logosu, renkler ve maskot Sepo; AIRepo'ya link verirken ya da hakkında yazarken serbestçe kullanabilirsin." }
+    : { title: "Brand — logo, colours and Sepo the mascot", description: "AIRepo is your AI agent's repo store. The logo, wordmark, colours and Sepo the mascot, free to use when you link to or write about AIRepo." };
+  return { ...m, alternates: alternates(lang, "/brand"), ...social(lang, "/brand", `${m.title} · AIRepo`, m.description) };
 }
 
 const TR = {

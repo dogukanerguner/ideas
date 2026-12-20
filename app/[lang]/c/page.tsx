@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CatIcon, JsonLd } from "@/components/ui";
 import { categoryCounts, reposInCategory } from "@/lib/data";
-import { alternates, catL, isLang, lhref, t } from "@/lib/i18n";
+import { alternates, catL, isLang, lhref, t, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { getCategory } from "@/lib/taxonomy";
 
@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/c">): Prom
   const { lang } = await params;
   if (!isLang(lang)) return {};
   const d = t(lang).cats;
-  return { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/c") };
+  return { title: d.metaTitle, description: d.metaDesc, alternates: alternates(lang, "/c"), ...social(lang, "/c", `${d.metaTitle} · AIRepo`, d.metaDesc) };
 }
 
 export default async function Categories({ params }: PageProps<"/[lang]/c">) {

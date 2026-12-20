@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import RepoRow from "@/components/RepoRow";
 import { CatIcon, JsonLd } from "@/components/ui";
 import { categoryCounts, fmtStars, reposInCategory } from "@/lib/data";
-import { alternates, catL, isLang, lhref, t } from "@/lib/i18n";
+import { alternates, catL, isLang, lhref, t, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { CATEGORY_MAP } from "@/lib/taxonomy";
 
@@ -22,10 +22,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const c = catL(base, lang);
   const d = t(lang).cat;
   const items = reposInCategory(slug);
+  const title = d.metaTitle(c.name, new Date().getFullYear(), items.length);
+  const description = d.metaDesc(c.blurb, items.slice(0, 4).map((r) => r.name).join(", "));
   return {
-    title: d.metaTitle(c.name, new Date().getFullYear(), items.length),
-    description: d.metaDesc(c.blurb, items.slice(0, 4).map((r) => r.name).join(", ")),
+    title,
+    description,
     alternates: alternates(lang, `/c/${slug}`, { "text/markdown": `/c/${slug}.md` }),
+    ...social(lang, `/c/${slug}`, `${title} · AIRepo`, description),
   };
 }
 

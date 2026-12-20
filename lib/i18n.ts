@@ -32,6 +32,34 @@ export function alternates(lang: Lang, path: string, extra?: Record<string, stri
   };
 }
 
+/** Full Open Graph + Twitter block for a page. Next merges metadata shallowly, so a page that sets
+    only openGraph.title loses url/images/siteName from the layout; every indexable page uses this instead. */
+export function social(lang: Lang, path: string, title: string, description: string) {
+  const images = [{ url: `/${lang}/opengraph-image`, width: 1200, height: 630, alt: "AIRepo — your AI agent's repo store" }];
+  return {
+    openGraph: {
+      type: "website" as const,
+      siteName: "AIRepo",
+      title,
+      description,
+      url: lhref(lang, path),
+      locale: lang === "tr" ? "tr_TR" : "en_US",
+      alternateLocale: lang === "tr" ? "en_US" : "tr_TR",
+      images,
+    },
+    twitter: { card: "summary_large_image" as const, title, description, images: [images[0].url] },
+  };
+}
+
+/** Plain-text meta description: no URLs, no runs of whitespace, cut at a word boundary. */
+export function metaText(s: string, max = 155): string {
+  const clean = s.replace(/[\p{L}\w-]+:\s*https?:\/\/\S+/gu, "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").replace(/\s+([·:,.;])/g, "$1").replace(/[\s:·,;-]+$/, "").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max);
+  const sp = cut.lastIndexOf(" ");
+  return (sp > max * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s:·,;-]+$/, "") + "…";
+}
+
 export const locale = (lang: Lang) => (lang === "tr" ? "tr-TR" : "en-US");
 export const num = (lang: Lang, n: number) => n.toLocaleString(locale(lang));
 

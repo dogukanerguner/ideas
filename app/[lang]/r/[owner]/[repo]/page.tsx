@@ -8,7 +8,7 @@ import { facts, trendFor } from "@/lib/trend";
 import { ago, allRepos, alternatives, fmtStars, getRepo, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
 import { SITE } from "@/lib/site";
 import { getCategory } from "@/lib/taxonomy";
-import { alternates, catL, isLang, lhref, num, t } from "@/lib/i18n";
+import { alternates, catL, isLang, lhref, num, t, metaText } from "@/lib/i18n";
 
 type P = PageProps<"/[lang]/r/[owner]/[repo]">;
 
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const c = catL(getCategory(r.category), lang);
   const d = t(lang).repo;
   const title = d.metaTitle(r.name, c.short, fmtStars(r.stars));
-  const description = `${r.description || r.fullName}`.slice(0, 155) + d.metaDescTail(c.name, r.language ?? d.multiLang);
+  const description = metaText(r.description || r.fullName, 140) + d.metaDescTail(c.name, r.language ?? d.multiLang);
   const path = `/r/${r.owner}/${r.name}`;
   const image = { url: `/og/${r.owner}/${r.name}`, width: 1200, height: 630, alt: r.fullName };
   return {
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     keywords: [r.name, r.fullName, ...r.tags, c.name, d.alternativesKw(r.name)],
     alternates: alternates(lang, path, { "text/markdown": `${path}.md` }),
     openGraph: { title: `${r.fullName} · AIRepo`, description, url: lhref(lang, path), type: "article", locale: t(lang).ogLocale, images: [image] },
-    twitter: { card: "summary_large_image", images: [image.url] },
+    twitter: { card: "summary_large_image", title: `${r.fullName} · AIRepo`, description, images: [image.url] },
   };
 }
 
@@ -69,7 +69,7 @@ export default async function RepoPage({ params }: P) {
               "@type": "SoftwareSourceCode",
               "@id": `${SITE.url}${path}#code`,
               name: r.name,
-              description: r.description,
+              description: r.description ? metaText(r.description, 500) : undefined,
               codeRepository: r.url,
               url: `${SITE.url}${L(path)}`,
               inLanguage: lang,
