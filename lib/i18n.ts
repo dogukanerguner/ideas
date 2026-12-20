@@ -34,8 +34,8 @@ export function alternates(lang: Lang, path: string, extra?: Record<string, stri
 
 /** Full Open Graph + Twitter block for a page. Next merges metadata shallowly, so a page that sets
     only openGraph.title loses url/images/siteName from the layout; every indexable page uses this instead. */
-export function social(lang: Lang, path: string, title: string, description: string) {
-  const images = [{ url: `/${lang}/opengraph-image`, width: 1200, height: 630, alt: "AIRepo — your AI agent's repo store" }];
+export function social(lang: Lang, path: string, title: string, description: string, image?: { url: string; alt: string }) {
+  const images = [{ width: 1200, height: 630, ...(image ?? { url: `/${lang}/opengraph-image`, alt: "AIRepo — your AI agent's repo store" }) }];
   return {
     openGraph: {
       type: "website" as const,

@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title,
     description,
     alternates: alternates(lang, `/c/${slug}`, { "text/markdown": `/c/${slug}.md` }),
-    ...social(lang, `/c/${slug}`, `${title} · AIRepo`, description),
+    ...social(lang, `/c/${slug}`, `${title} · AIRepo`, description, { url: `/og/c/${slug}`, alt: c.name }),
   };
 }
 
