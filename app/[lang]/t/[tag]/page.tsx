@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title,
     description,
     alternates: alternates(lang, `/t/${tag}`, { "text/markdown": `/t/${tag}.md` }),
+    ...(items.length < 5 ? { robots: { index: false, follow: true } } : {}), // thin tag page: kept for people, left out of the index and the sitemap
     ...social(lang, `/t/${tag}`, `${title} · AIRepo`, description),
   };
 }
@@ -39,7 +40,21 @@ export default async function TagPage({ params }: P) {
   const L = (p: string) => lhref(lang, p);
   return (
     <main className="wrap wrap-wide">
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "CollectionPage", name: d.tag.collection(tag), inLanguage: lang, url: `${SITE.url}${L(`/t/${tag}`)}`, mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.slice(0, 50).map((r, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}${L(`/r/${r.owner}/${r.name}`)}`, name: r.fullName })) } }} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            { "@type": "CollectionPage", name: d.tag.collection(tag), inLanguage: lang, url: `${SITE.url}${L(`/t/${tag}`)}`, mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.slice(0, 50).map((r, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}${L(`/r/${r.owner}/${r.name}`)}`, name: r.fullName })) } },
+            {
+              "@type": "BreadcrumbList", itemListElement: [
+                { "@type": "ListItem", position: 1, name: d.crumbs.home, item: `${SITE.url}${L("/")}` },
+                { "@type": "ListItem", position: 2, name: d.crumbs.tags, item: `${SITE.url}${L("/t")}` },
+                { "@type": "ListItem", position: 3, name: `#${tag}`, item: `${SITE.url}${L(`/t/${tag}`)}` },
+              ],
+            },
+          ],
+        }}
+      />
       <nav className="crumbs"><Link href={L("/")}>{d.crumbs.home}</Link> <span>/</span> <Link href={L("/t")}>{d.crumbs.tags}</Link> <span>/</span> <span>#{tag}</span></nav>
       <section className="panel">
         <div className="panel-head"><span className="ico ico-cmd">#</span><div style={{ flex: 1 }}><h1>#{tag}</h1><div className="sub">{d.tag.sub(tag)}</div></div><span className="kbd">{items.length}</span></div>
