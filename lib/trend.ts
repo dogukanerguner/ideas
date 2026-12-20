@@ -5,6 +5,7 @@ import radar from "../data/trend/radar.json";
 import { getRepo, type RepoV } from "./data.ts";
 import { num, type Lang } from "./i18n.ts";
 import { SITE } from "./site.ts";
+import { isShown } from "./trend-filter.ts";
 
 export type TrendItem = {
   id: string; fullName: string; description: string; stars: number; forks: number; language: string | null; topics: string[]; license: string | null; homepage: string | null;
@@ -19,8 +20,7 @@ export const TREND_AT: string = R.generatedAt;
 export const TRACKING_SINCE: string = R.trackingSince;
 
 /** shown publicly: has a measured velocity, no warning flags (possible bought stars, awesome-lists) */
-const HIDE = ["low-forks", "list", "brand", "offsec"];
-const shown = R.items.filter((x) => !x.flags.some((f) => HIDE.includes(f)) && !/uncensored|nsfw|jailbreak/i.test(`${x.fullName} ${x.description}`) && (x.trendingToday || x.trendingWeek || x.d1 || x.d7 || x.avgPerDay || x.hn));
+const shown = R.items.filter(isShown);
 
 export function trending(n = 30): TrendItem[] {
   return shown.slice(0, n);
@@ -43,7 +43,7 @@ const fmtDate = (lang: Lang, iso: string) => new Date(iso).toLocaleDateString(la
 export const trendDate = (lang: Lang) => fmtDate(lang, TREND_AT);
 
 /** the measured facts behind a repo's rank, strongest first, as short phrases */
-export function facts(x: TrendItem, lang: Lang): string[] {
+export function facts(x: Pick<TrendItem, "trendingToday" | "d1" | "d7" | "d7Since" | "trendingWeek" | "ageDays" | "stars" | "hn">, lang: Lang): string[] {
   const n = (v: number) => num(lang, v);
   const tr = lang === "tr";
   const out: string[] = [];

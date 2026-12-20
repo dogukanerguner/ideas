@@ -19,6 +19,7 @@ jobs:
         with: { node-version: 24 }
       - run: node scripts/radar.ts --propose
         env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+      - run: node scripts/trend-days.ts # dated archive: data/trend/days/YYYY-MM-DD.json → /trending/YYYY-MM-DD
       - run: |
           git config user.name "airepo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -29,4 +30,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sleep 180 && node scripts/indexnow.mjs / /tr /trending /tr/trending /llms.txt || true
+      - run: sleep 180 && node scripts/indexnow.mjs / /tr /trending /tr/trending /trending/archive /tr/trending/archive "/trending/$(date -u +%F)" "/tr/trending/$(date -u +%F)" /llms.txt || true

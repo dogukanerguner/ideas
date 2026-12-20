@@ -25,6 +25,7 @@ const COPY = {
       ["Can my AI agent read this list?", () => `Yes: ${SITE.url}/trending.md (markdown), ${SITE.url}/api/trending (JSON) or the trending_repos tool on the AIRepo MCP server (${SITE.url}/mcp).`],
     ] as [string, (top: string) => string][],
     askAi: "Agents: ",
+    archive: "Past days",
   },
   tr: {
     crumb: "Yükselenler",
@@ -44,6 +45,7 @@ const COPY = {
       ["Yapay zekâ ajanım bu listeyi okuyabilir mi?", () => `Evet: ${SITE.url}/trending.md (markdown), ${SITE.url}/api/trending (JSON) ya da AIRepo MCP sunucusundaki trending_repos aracı (${SITE.url}/mcp).`],
     ] as [string, (top: string) => string][],
     askAi: "Ajanlar: ",
+    archive: "Geçmiş günler",
   },
 };
 
@@ -143,7 +145,7 @@ export default async function TrendingPage({ params }: PageProps<"/[lang]/trendi
         </div>
         <div className="actionbar">
           <span className="left">{c.askAi}<span className="mono" style={{ color: "var(--text)" }}>{SITE.url.replace("https://", "")}/trending.md</span></span>
-          <span className="right"><a className="act" href="/trending.md">Markdown <span className="kbd">.md</span></a><a className="act" href="/api/trending">JSON</a></span>
+          <span className="right"><Link className="act" href={L("/trending/archive")}>{c.archive}</Link><a className="act" href="/trending.md">Markdown <span className="kbd">.md</span></a><a className="act" href="/api/trending">JSON</a></span>
         </div>
       </section>
       <section className="panel stack-gap faq">
