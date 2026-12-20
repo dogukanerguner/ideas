@@ -20,7 +20,8 @@ export function proxy(req: NextRequest) {
   const rc = pathname.match(/^(\/tr)?\/r\/([^/]+\/[^/]+?)(\.md)?$/);
   if (rc) {
     const id = decodeURIComponent(rc[2]);
-    const canon = (REPO_CASE as Record<string, string>)[id.toLowerCase()];
+    // repo-case.json lists only names that contain capitals; every other catalog repo is all lowercase
+    const canon = (REPO_CASE as Record<string, string>)[id.toLowerCase()] ?? id.toLowerCase();
     if (canon && canon !== id) {
       const url = req.nextUrl.clone();
       url.pathname = `${rc[1] ?? ""}/r/${canon}${rc[3] ?? ""}`;
