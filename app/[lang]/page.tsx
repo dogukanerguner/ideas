@@ -5,7 +5,6 @@ import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { CatIcon, JsonLd } from "@/components/ui";
 import { allRepos, categoryCounts, GENERATED_AT, popularTags } from "@/lib/data";
-import { paletteData } from "@/lib/palette";
 import { AI_PROMPT, SITE } from "@/lib/site";
 import { getCategory } from "@/lib/taxonomy";
 import { catL, isLang, lhref, t, type Lang } from "@/lib/i18n";
@@ -19,7 +18,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   const d = t(lang).home;
   const L = (p: string) => lhref(lang, p);
   const repos = allRepos();
-  const data = paletteData(lang);
   const top = [...repos].sort((a, b) => b.vibe - a.vibe).slice(0, 12);
   const tags = popularTags(4).slice(0, 36);
   const counts = categoryCounts().filter((c) => c.count);
@@ -55,7 +53,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </ol>
         </section>
 
-        <Palette data={data} autoFocus lang={lang} />
+        <Palette autoFocus lang={lang} />
 
         <div className="stats" aria-label={d.statsLabel}>
           <span><b>{repos.length}</b> {d.repos}</span>
