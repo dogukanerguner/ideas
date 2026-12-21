@@ -6,8 +6,8 @@
   "url": "https://github.com/AdguardTeam/AdGuardHome",
   "description": "Network-wide ads & trackers blocking DNS server",
   "homepage": "https://adguard.com/adguard-home/overview.html",
-  "stars": 39298,
-  "forks": 2669,
+  "stars": 39445,
+  "forks": 2682,
   "openIssues": 1217,
   "language": "TypeScript",
   "license": "GPL-3.0",
@@ -24,7 +24,7 @@
     "privacy"
   ],
   "createdAt": "2016-07-06T10:31:47Z",
-  "pushedAt": "2026-12-14T18:23:31Z",
+  "pushedAt": "2026-12-18T14:50:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/8361145?v=4",
   "readme": "Free and open source, powerful network-wide ads & trackers blocking DNS server. AdGuard Home is a network-wide software for blocking ads and tracking. After you set it up, it'll cover ALL your home devices, and you don't need any client-side software for that. It operates as a DNS server that re-routes tracking domains to a “black hole”, thus preventing your devices from connecting to those servers. It's based on software we use for our public [AdGuard DNS] servers, and both share a lot of code.",
@@ -45,5 +45,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:08.461Z",
-  "updatedAt": "2026-12-14T21:00:43.822Z"
+  "updatedAt": "2026-12-21T11:56:10.333Z"
 }

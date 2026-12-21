@@ -7,7 +7,7 @@
   "description": "Authentication, simple and clean",
   "homepage": "https://lucia-auth.com",
   "stars": 10443,
-  "forks": 513,
+  "forks": 514,
   "openIssues": 24,
   "language": "TypeScript",
   "license": "MIT",
@@ -31,5 +31,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:42.188Z",
-  "updatedAt": "2026-12-14T21:02:00.178Z"
+  "updatedAt": "2026-12-21T11:56:38.584Z"
 }

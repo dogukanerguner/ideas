@@ -6,9 +6,9 @@
   "url": "https://github.com/svgdotjs/svg.js",
   "description": "The lightweight library for manipulating and animating SVG",
   "homepage": "https://svgjs.dev",
-  "stars": 12001,
-  "forks": 1113,
-  "openIssues": 1,
+  "stars": 12008,
+  "forks": 1117,
+  "openIssues": 2,
   "language": "JavaScript",
   "license": "Other",
   "topics": [
@@ -18,7 +18,7 @@
     "svgjs"
   ],
   "createdAt": "2012-12-15T10:26:54Z",
-  "pushedAt": "2026-12-11T19:22:22Z",
+  "pushedAt": "2026-12-17T16:23:57Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/22855482?v=4",
   "readme": "A lightweight library for manipulating and animating SVG, without any dependencies. https://cdnjs.com/libraries/svg.js https://cdn.jsdelivr.net/npm/@svgdotjs/svg.js https://unpkg.com/@svgdotjs/svg.js",
@@ -33,5 +33,5 @@
     "svgjs"
   ],
   "addedAt": "2026-11-11T19:04:32.923Z",
-  "updatedAt": "2026-12-14T21:02:41.781Z"
+  "updatedAt": "2026-12-21T11:56:59.461Z"
 }

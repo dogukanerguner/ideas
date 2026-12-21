@@ -6,9 +6,9 @@
   "url": "https://github.com/stackblitz/bolt.new",
   "description": "Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz",
   "homepage": "https://bolt.new",
-  "stars": 16632,
-  "forks": 14857,
-  "openIssues": 8178,
+  "stars": 16630,
+  "forks": 14850,
+  "openIssues": 8179,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -37,6 +37,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:27.552Z",
-  "updatedAt": "2026-12-14T21:02:38.178Z",
+  "updatedAt": "2026-12-21T11:56:57.636Z",
   "manualCategory": true
 }

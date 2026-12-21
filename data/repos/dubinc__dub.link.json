@@ -6,8 +6,8 @@
   "url": "https://github.com/dubinc/dub.link",
   "description": "The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.",
   "homepage": "https://dub.link",
-  "stars": 25307,
-  "forks": 3436,
+  "stars": 25336,
+  "forks": 3448,
   "openIssues": 67,
   "language": "TypeScript",
   "license": "Other",
@@ -25,7 +25,7 @@
     "vercel"
   ],
   "createdAt": "2022-08-27T22:15:11Z",
-  "pushedAt": "2026-12-12T05:08:27Z",
+  "pushedAt": "2026-12-17T06:26:53Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/153106492?v=4",
   "readme": "Dub Links is the modern, open-source link attribution platform for short links and conversion tracking. Our platform powers 250M+ clicks and 12M+ links monthly, and is used by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more. Next.js – framework TypeScript – language Tailwind – CSS Prisma – ORM Upstash – redis Tinybird – analytics PlanetScale – database NextAuth.js – auth BoxyHQ – SAML/SSO Turborepo – monorepo Stripe – payments Resend – emails Vercel – deployments",
@@ -48,6 +48,6 @@
     "vercel"
   ],
   "addedAt": "2026-11-11T17:41:48.887Z",
-  "updatedAt": "2026-12-14T21:01:25.463Z",
+  "updatedAt": "2026-12-21T11:56:21.778Z",
   "manualCategory": true
 }

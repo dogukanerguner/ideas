@@ -6,14 +6,14 @@
   "url": "https://github.com/QwinkleTee/fastsh",
   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
   "homepage": null,
-  "stars": 2536,
-  "forks": 169,
-  "openIssues": 45,
+  "stars": 2758,
+  "forks": 191,
+  "openIssues": 43,
   "language": "Rust",
   "license": "MIT",
   "topics": [],
   "createdAt": "2026-12-06T10:15:16Z",
-  "pushedAt": "2026-12-14T15:25:26Z",
+  "pushedAt": "2026-12-19T00:10:59Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/235264856?v=4",
   "readme": "Run AI coding agents on Windows at Linux speed — in one standalone .exe. AI coding agents are significantly slower on Windows than on Linux for two direct technical reasons: 1. Every command starts a new shell process. Each tool call launches a new PowerShell or Git Bash process from scratch. OS process creation, Windows Defender scanning, and shell startup add ~150 ms+ of delay before any command executes, repeated for every single command. 2. Agents keep waiting after a command finishes. Even when a command completes in milliseconds, if a spawned background process leaves stdout or stderr open, the agent does not receive an EOF signal. It waits until the shell hits its maximum timeout and closes (25–60 s).",
@@ -26,5 +26,5 @@
     "mcp"
   ],
   "addedAt": "2026-12-17T06:14:29.916Z",
-  "updatedAt": "2026-12-17T06:14:29.916Z"
+  "updatedAt": "2026-12-21T11:56:52.830Z"
 }

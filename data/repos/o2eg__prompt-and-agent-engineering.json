@@ -6,8 +6,8 @@
   "url": "https://github.com/O2eg/prompt-and-agent-engineering",
   "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
   "homepage": "https://o2eg.github.io/prompt-and-agent-engineering/",
-  "stars": 1219,
-  "forks": 13,
+  "stars": 1237,
+  "forks": 14,
   "openIssues": 1,
   "language": "Python",
   "license": "Apache-2.0",
@@ -47,5 +47,5 @@
     "python"
   ],
   "addedAt": "2026-12-21T07:03:42.599Z",
-  "updatedAt": "2026-12-21T07:03:42.599Z"
+  "updatedAt": "2026-12-21T11:56:45.808Z"
 }

@@ -6,12 +6,13 @@
   "url": "https://github.com/SigNoz/signoz",
   "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
   "homepage": "https://signoz.io",
-  "stars": 32844,
-  "forks": 2654,
-  "openIssues": 1697,
+  "stars": 32873,
+  "forks": 2670,
+  "openIssues": 1699,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
+    "ai-observability",
     "apm",
     "application-monitoring",
     "distributed-tracing",
@@ -27,14 +28,13 @@
     "open-source",
     "opentelemetry",
     "prometheus",
-    "react",
     "reactjs",
     "self-hosted",
     "tracing",
     "typescript"
   ],
   "createdAt": "2021-01-03T12:44:36Z",
-  "pushedAt": "2026-12-14T19:21:54Z",
+  "pushedAt": "2026-12-21T11:56:26Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76905799?v=4",
   "readme": "SigNoz is an open-source observability platform built on OpenTelemetry. We’re building an enterprise-grade alternative to fragmented monitoring stacks, with logs, metrics, traces, alerts, and dashboards in one place. Fully managed SigNoz with a 30-day free trial, no credit card required, usage-based pricing that starts at $49, and regional data hosting.",
@@ -43,6 +43,7 @@
     "selfhost"
   ],
   "tags": [
+    "ai-observability",
     "apm",
     "application-monitoring",
     "distributed-tracing",
@@ -55,9 +56,8 @@
     "nextjs",
     "observability",
     "opentelemetry",
-    "prometheus",
-    "react"
+    "prometheus"
   ],
   "addedAt": "2026-12-02T21:07:47.427Z",
-  "updatedAt": "2026-12-14T21:02:36.227Z"
+  "updatedAt": "2026-12-21T11:56:56.424Z"
 }

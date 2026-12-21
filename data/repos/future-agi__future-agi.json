@@ -6,9 +6,9 @@
   "url": "https://github.com/future-agi/future-agi",
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
   "homepage": "https://futureagi.com",
-  "stars": 3701,
+  "stars": 3715,
   "forks": 769,
-  "openIssues": 1046,
+  "openIssues": 850,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "tracing"
   ],
   "createdAt": "2026-04-23T14:11:31Z",
-  "pushedAt": "2026-12-21T07:02:17Z",
+  "pushedAt": "2026-12-21T11:56:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
   "readme": "Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable. SDKs: Python · TypeScript · Java · Go · C# · Platform SDK · Gateway SDK A better model helps every agent. But a model alone doesn't know which of last week's answers were wrong, can't test a fix before your users see it, and can't tell whether the fix broke something else. Future AGI does that work for you, in a loop around your agent.",
@@ -60,5 +60,5 @@
     "model-evaluation"
   ],
   "addedAt": "2026-12-21T07:03:44.563Z",
-  "updatedAt": "2026-12-21T07:03:44.563Z"
+  "updatedAt": "2026-12-21T11:56:26.430Z"
 }

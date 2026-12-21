@@ -6,9 +6,9 @@
   "url": "https://github.com/recharts/recharts",
   "description": "Redefined chart library built with React and D3",
   "homepage": "https://recharts.github.io",
-  "stars": 27922,
-  "forks": 2126,
-  "openIssues": 514,
+  "stars": 27948,
+  "forks": 2146,
+  "openIssues": 536,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -24,7 +24,7 @@
     "ui"
   ],
   "createdAt": "2015-08-07T06:50:27Z",
-  "pushedAt": "2026-12-14T20:57:57Z",
+  "pushedAt": "2026-12-20T17:28:09Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/13690587?v=4",
   "readme": "The main purpose of this library is to help you to write charts in React applications without any pain. Main principles of Recharts are: 1. Simply deploy with React components. 2. Native SVG support, lightweight with minimal dependencies. 3. Declarative components.",
@@ -46,5 +46,5 @@
     "charts"
   ],
   "addedAt": "2026-11-11T17:41:34.319Z",
-  "updatedAt": "2026-12-14T21:02:30.259Z"
+  "updatedAt": "2026-12-21T11:56:53.584Z"
 }

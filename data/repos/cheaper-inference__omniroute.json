@@ -4,11 +4,11 @@
   "name": "OmniRoute",
   "fullName": "cheaper-inference/OmniRoute",
   "url": "https://github.com/cheaper-inference/OmniRoute",
-  "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "homepage": "https://omniroute.online",
-  "stars": 94086,
-  "forks": 14943,
-  "openIssues": 1277,
+  "stars": 95356,
+  "forks": 15232,
+  "openIssues": 739,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,10 +34,10 @@
     "token-saver"
   ],
   "createdAt": "2026-02-13T12:38:31Z",
-  "pushedAt": "2026-12-14T18:48:14Z",
+  "pushedAt": "2026-12-21T11:54:57Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/320819803?v=4",
-  "readme": "~11.8B\\ free tokens a month. 505 providers, 76 with free access. 297 distinct free models.** OmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint endpoint. It picks a route for each request and moves to the next provider when one hits its limit. It tracks every quota, so you know what is left, and prompt compression makes each quota last longer. All of it is free and open source.",
+  "readme": "~11.8B\\ free tokens a month. 541 providers, 78 with free access. 311 distinct free models.** OmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint endpoint. It picks a route for each request and moves to the next provider when one hits its limit. It tracks every quota, so you know what is left, and prompt compression makes each quota last longer. All of it is free and open source.",
   "category": "llm",
   "categories": [
     "llm",
@@ -60,5 +60,5 @@
     "kimi"
   ],
   "addedAt": "2026-11-12T13:45:05.619Z",
-  "updatedAt": "2026-12-14T21:01:11.287Z"
+  "updatedAt": "2026-12-21T11:56:16.814Z"
 }

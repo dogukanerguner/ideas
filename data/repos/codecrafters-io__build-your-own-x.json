@@ -6,9 +6,9 @@
   "url": "https://github.com/codecrafters-io/build-your-own-x",
   "description": "Master programming by recreating your favorite technologies from scratch.",
   "homepage": "https://codecrafters.io",
-  "stars": 569206,
-  "forks": 53118,
-  "openIssues": 664,
+  "stars": 570277,
+  "forks": 53181,
+  "openIssues": 668,
   "language": "Markdown",
   "license": null,
   "topics": [
@@ -20,7 +20,7 @@
     "tutorials"
   ],
   "createdAt": "2018-05-09T12:03:18Z",
-  "pushedAt": "2026-11-19T05:32:02Z",
+  "pushedAt": "2026-12-21T10:50:25Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/58904235?v=4",
   "readme": "This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch. 3D Renderer AI Model Augmented Reality BitTorrent Client Blockchain / Cryptocurrency Bot Command-Line Tool Database Distributed Systems Docker Emulator / Virtual Machine Front-end Framework / Library Game Git Memory Allocator Network Stack Neural Network Operating System Physics Engine Processor Programming Language Regex Engine Search Engine Shell Template Engine Text Editor Visual Recognition System Voxel Engine Web Browser Web Server Uncategorized",
@@ -38,5 +38,5 @@
     "markdown"
   ],
   "addedAt": "2026-11-11T17:41:55.689Z",
-  "updatedAt": "2026-12-14T21:01:13.959Z"
+  "updatedAt": "2026-12-21T11:56:17.842Z"
 }

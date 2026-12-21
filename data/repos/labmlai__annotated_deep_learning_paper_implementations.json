@@ -6,9 +6,9 @@
   "url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
   "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
   "homepage": "https://nn.labml.ai",
-  "stars": 67852,
-  "forks": 6765,
-  "openIssues": 50,
+  "stars": 67867,
+  "forks": 6761,
+  "openIssues": 55,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -52,5 +52,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:29.605Z",
-  "updatedAt": "2026-12-14T21:01:56.075Z"
+  "updatedAt": "2026-12-21T11:56:35.433Z"
 }

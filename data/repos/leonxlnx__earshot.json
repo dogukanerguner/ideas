@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/earshot",
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
-  "stars": 7162,
-  "forks": 567,
-  "openIssues": 4,
+  "stars": 7589,
+  "forks": 620,
+  "openIssues": 5,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "sound-effects"
   ],
   "createdAt": "2026-10-15T06:52:46Z",
-  "pushedAt": "2026-11-22T00:30:14Z",
+  "pushedAt": "2026-12-19T21:49:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
   "readme": "earshot makes sound effects for a coding agent, which cannot hear them. The agent asks in words; earshot answers from a catalogue of 922 designs, most of the realistic ones recorded things rebuilt in code, and renders a new take of the best one. When the catalogue has no such thing, the answer says so plainly, and earshot build makes it from recorded parts: the agent names the parts in words, earshot finds a recording for each, lays them out as a recipe and listens to the result with its own ears (a listening model) to say how well it fits and what is still off. earshot also listens to any sound file and describes it in words and numbers.",
@@ -43,5 +43,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T04:16:47.451Z",
-  "updatedAt": "2026-12-14T21:01:58.073Z"
+  "updatedAt": "2026-12-21T11:56:36.544Z"
 }

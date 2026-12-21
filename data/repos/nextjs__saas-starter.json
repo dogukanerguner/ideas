@@ -6,9 +6,9 @@
   "url": "https://github.com/nextjs/saas-starter",
   "description": "Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.",
   "homepage": "https://next-saas-start.vercel.app",
-  "stars": 16297,
-  "forks": 2765,
-  "openIssues": 59,
+  "stars": 16298,
+  "forks": 2767,
+  "openIssues": 58,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,5 +34,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:44.000Z",
-  "updatedAt": "2026-12-14T21:02:11.754Z"
+  "updatedAt": "2026-12-21T11:56:44.489Z"
 }

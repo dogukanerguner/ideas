@@ -6,9 +6,9 @@
   "url": "https://github.com/nota-daw/nota",
   "description": "A free, open-source digital audio workstation for macOS, Windows and Linux. Record a band, build beats, perform live and mix your tracks. No subscription, no account, no feature limits.",
   "homepage": "https://nota-daw.github.io/nota-site/",
-  "stars": 978,
-  "forks": 87,
-  "openIssues": 556,
+  "stars": 1028,
+  "forks": 90,
+  "openIssues": 561,
   "language": "C#",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,7 +34,7 @@
     "vst3"
   ],
   "createdAt": "2026-08-25T14:43:31Z",
-  "pushedAt": "2026-12-14T20:50:45Z",
+  "pushedAt": "2026-12-21T11:18:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/321047962?v=4",
   "readme": "A free, open-source digital audio workstation for macOS, Windows and Linux. Record a band, build beats, perform live and mix your tracks. No subscription, no account, no feature limits. Turn a jam into a song. Launch clips and scenes in Session while recording. Your performance lands on the Arrangement timeline, ready to edit track by track. Patch the whole studio. In Modular, follow the signal from a synth to the master output. Drag a cable to send a kick to a compressor’s sidechain or modulate a filter on another track. Start with 45+ built-in instruments and effects. Load a recording into Aurora as a wavetable, play it as grains in Grain, or slice it in Sampler and send the hits to Drum…",
@@ -59,5 +59,5 @@
     "music-production"
   ],
   "addedAt": "2026-11-13T07:58:55.145Z",
-  "updatedAt": "2026-12-14T21:02:13.718Z"
+  "updatedAt": "2026-12-21T11:56:45.309Z"
 }

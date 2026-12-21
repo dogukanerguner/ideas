@@ -6,9 +6,9 @@
   "url": "https://github.com/oxc-project/oxc",
   "description": "⚓ A collection of high-performance JavaScript tools.",
   "homepage": "https://oxc.rs",
-  "stars": 23858,
-  "forks": 1524,
-  "openIssues": 1330,
+  "stars": 23952,
+  "forks": 1560,
+  "openIssues": 1325,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "typescript"
   ],
   "createdAt": "2023-02-09T05:46:51Z",
-  "pushedAt": "2026-12-14T21:00:27Z",
+  "pushedAt": "2026-12-21T11:56:07Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/149946238?v=4",
   "readme": "The Oxidation Compiler is a collection of high-performance tools for JavaScript and TypeScript written in Rust. Oxc is part of VoidZero's vision for a unified, high-performance toolchain for JavaScript. It powers Rolldown ([Vite]'s bundler) and enables the next generation of ultra-fast development tools that work seamlessly together.",
@@ -41,5 +41,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:40.878Z",
-  "updatedAt": "2026-12-14T21:02:19.244Z"
+  "updatedAt": "2026-12-21T11:56:48.301Z"
 }

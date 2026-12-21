@@ -6,9 +6,9 @@
   "url": "https://github.com/motiondivision/motion",
   "description": "A modern animation library for React and JavaScript",
   "homepage": "https://motion.dev",
-  "stars": 36539,
-  "forks": 1725,
-  "openIssues": 11,
+  "stars": 37076,
+  "forks": 1787,
+  "openIssues": 21,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "spring"
   ],
   "createdAt": "2018-11-16T09:48:38Z",
-  "pushedAt": "2026-12-14T15:13:30Z",
+  "pushedAt": "2026-12-20T12:13:33Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/84441432?v=4",
   "readme": "Simple API: First-class React, JavaScript, and Vue packages. Hybrid engine: Power of JavaScript combined with native browser APIs for 120fps, GPU-accelerated animations. Production-ready: TypeScript, extensive test suite, tree-shakable, tiny footprint. Batteries included: Gestures, springs, layout transitions, scroll-linked effects, timelines.",
@@ -38,5 +38,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:32.861Z",
-  "updatedAt": "2026-12-14T21:02:08.622Z"
+  "updatedAt": "2026-12-21T11:56:42.920Z"
 }

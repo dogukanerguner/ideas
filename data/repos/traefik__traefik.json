@@ -6,9 +6,9 @@
   "url": "https://github.com/traefik/traefik",
   "description": "The Cloud Native Application Proxy",
   "homepage": "https://traefik.io",
-  "stars": 65979,
-  "forks": 6360,
-  "openIssues": 1076,
+  "stars": 66066,
+  "forks": 6388,
+  "openIssues": 1079,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -28,7 +28,7 @@
     "traefik"
   ],
   "createdAt": "2015-09-13T19:04:02Z",
-  "pushedAt": "2026-12-14T16:30:09Z",
+  "pushedAt": "2026-12-21T10:06:06Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14280338?v=4",
   "readme": "Traefik (pronounced traffic) is a modern HTTP reverse proxy and load balancer that makes deploying microservices easy. Traefik integrates with your existing infrastructure components (Docker, Swarm mode, Kubernetes, Consul, Etcd, Rancher v2, Amazon ECS, ...) and configures itself automatically and dynamically. Pointing Traefik at your orchestrator should be the only configuration step you need.",
@@ -52,5 +52,5 @@
     "traefik"
   ],
   "addedAt": "2026-11-11T17:41:45.326Z",
-  "updatedAt": "2026-12-14T21:02:48.314Z"
+  "updatedAt": "2026-12-21T11:57:02.757Z"
 }

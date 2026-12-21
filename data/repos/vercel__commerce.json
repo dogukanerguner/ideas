@@ -6,8 +6,8 @@
   "url": "https://github.com/vercel/commerce",
   "description": "Next.js Commerce",
   "homepage": null,
-  "stars": 14299,
-  "forks": 5441,
+  "stars": 14301,
+  "forks": 5438,
   "openIssues": 1,
   "language": "TypeScript",
   "license": "MIT",
@@ -34,5 +34,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:55.169Z",
-  "updatedAt": "2026-12-14T21:02:52.134Z"
+  "updatedAt": "2026-12-21T11:57:05.067Z"
 }

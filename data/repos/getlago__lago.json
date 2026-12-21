@@ -4,11 +4,11 @@
   "name": "lago",
   "fullName": "getlago/lago",
   "url": "https://github.com/getlago/lago",
-  "description": "Open Source Metering and Usage Based Billing API ⭐️ Consumption tracking, Subscription management, Pricing iterations, Payment orchestration & Revenue analytics",
+  "description": "Billing and monetization for AI and software companies. Real-time metering, pricing, billing and invoicing on Lago Cloud, for human and AI agent customers.",
   "homepage": "https://www.getlago.com",
-  "stars": 10996,
-  "forks": 820,
-  "openIssues": 24,
+  "stars": 11018,
+  "forks": 825,
+  "openIssues": 28,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -27,12 +27,11 @@
     "pricing-data-science",
     "react",
     "ruby",
-    "self-hosted",
     "subscriptions",
     "usage-based-billing"
   ],
   "createdAt": "2022-02-28T09:22:45Z",
-  "pushedAt": "2026-12-14T09:32:27Z",
+  "pushedAt": "2026-12-21T11:49:12Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/75492405?v=4",
   "readme": "Meter tokens, compute, API calls, or any product usage. Turn usage into pricing, credits, entitlements, invoices, payments, and revenue. Use Lago Direct for your own product, or Lago Embedded to power monetization for your customers. Talk to us about Lago Cloud · Build with your AI agent · Run the AI billing demo · Documentation",
@@ -57,5 +56,5 @@
     "ruby"
   ],
   "addedAt": "2026-12-02T21:08:15.466Z",
-  "updatedAt": "2026-12-14T21:01:39.209Z"
+  "updatedAt": "2026-12-21T11:56:26.969Z"
 }

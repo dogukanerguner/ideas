@@ -6,9 +6,9 @@
   "url": "https://github.com/zellij-org/zellij",
   "description": "A terminal workspace with batteries included",
   "homepage": "https://zellij.dev",
-  "stars": 36616,
-  "forks": 1637,
-  "openIssues": 2083,
+  "stars": 36754,
+  "forks": 1653,
+  "openIssues": 2077,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -17,7 +17,7 @@
     "workspace"
   ],
   "createdAt": "2020-09-01T14:04:28Z",
-  "pushedAt": "2026-12-14T20:05:45Z",
+  "pushedAt": "2026-12-21T10:02:09Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/73778475?v=4",
   "readme": "[ Installation ] [ Screencasts & Tutorials ] [ Configuration ] [ Layouts ] [ FAQ ] SerpApi is the world's leading provider of search data, pioneering APIs that turn search engine results into structured, developer-ready information. Zellij is a workspace aimed at developers, ops-oriented people and anyone who loves the terminal. Similar programs are sometimes called \"Terminal Multiplexers\".",
@@ -32,5 +32,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:57.366Z",
-  "updatedAt": "2026-12-14T21:02:59.420Z"
+  "updatedAt": "2026-12-21T11:57:08.575Z"
 }

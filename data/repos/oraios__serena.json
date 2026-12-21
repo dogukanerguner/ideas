@@ -6,9 +6,9 @@
   "url": "https://github.com/oraios/serena",
   "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
   "homepage": "https://oraios.github.io/serena",
-  "stars": 32232,
-  "forks": 2231,
-  "openIssues": 185,
+  "stars": 32420,
+  "forks": 2242,
+  "openIssues": 192,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -25,7 +25,7 @@
     "programming"
   ],
   "createdAt": "2025-03-23T22:35:24Z",
-  "pushedAt": "2026-12-14T14:28:28Z",
+  "pushedAt": "2026-12-14T21:40:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/181485370?v=4",
   "readme": "Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that are akin to an IDE's capabilities, operating at the symbol level and exploiting relational structure. It integrates with any client/LLM via the model context protocol (MCP).",
@@ -49,5 +49,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:39.925Z",
-  "updatedAt": "2026-12-14T21:02:18.416Z"
+  "updatedAt": "2026-12-21T11:56:47.676Z"
 }

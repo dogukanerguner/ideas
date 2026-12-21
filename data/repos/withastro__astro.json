@@ -6,9 +6,9 @@
   "url": "https://github.com/withastro/astro",
   "description": "The web framework for content-driven websites.",
   "homepage": "https://astro.build",
-  "stars": 64607,
-  "forks": 3985,
-  "openIssues": 138,
+  "stars": 64776,
+  "forks": 4010,
+  "openIssues": 122,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -25,7 +25,7 @@
     "universal"
   ],
   "createdAt": "2021-03-15T17:19:47Z",
-  "pushedAt": "2026-12-14T20:48:18Z",
+  "pushedAt": "2026-12-20T16:52:55Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/44914786?v=4",
   "readme": "The recommended way to install the latest version of Astro is by running the command below: Looking for quick examples? Open a starter project right in your browser. Having trouble? Get help in the official Astro Discord or via GitHub discussions. New contributors welcome! Check out our Contributors Guide for help getting started.",
@@ -48,5 +48,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:37.671Z",
-  "updatedAt": "2026-12-14T21:02:56.823Z"
+  "updatedAt": "2026-12-21T11:57:07.487Z"
 }

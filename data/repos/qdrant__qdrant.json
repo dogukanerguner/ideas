@@ -6,9 +6,9 @@
   "url": "https://github.com/qdrant/qdrant",
   "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
   "homepage": "https://qdrant.tech",
-  "stars": 36048,
-  "forks": 2916,
-  "openIssues": 959,
+  "stars": 36120,
+  "forks": 2939,
+  "openIssues": 953,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "vector-search-engine"
   ],
   "createdAt": "2020-05-30T21:37:01Z",
-  "pushedAt": "2026-12-14T20:31:34Z",
+  "pushedAt": "2026-12-21T11:52:51Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/73504361?v=4",
   "readme": "Qdrant (read: quadrant) is a vector similarity search engine and vector database. It provides a production-ready service with a convenient API to store, search, and manage points—vectors with an additional payload. Qdrant is tailored for extended filtering support, making it useful for all sorts of neural-network or semantic-based matching, faceted search, and other applications.",
@@ -59,5 +59,5 @@
     "search"
   ],
   "addedAt": "2026-11-11T17:41:29.642Z",
-  "updatedAt": "2026-12-14T21:02:28.682Z"
+  "updatedAt": "2026-12-21T11:56:52.356Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/cinetic",
   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
   "homepage": null,
-  "stars": 3106,
-  "forks": 222,
-  "openIssues": 10,
+  "stars": 7906,
+  "forks": 516,
+  "openIssues": 24,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "remotion"
   ],
   "createdAt": "2026-09-28T22:57:22Z",
-  "pushedAt": "2026-12-16T16:54:37Z",
+  "pushedAt": "2026-12-19T21:40:49Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
   "readme": "Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.",
@@ -39,5 +39,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-18T05:56:54.144Z",
-  "updatedAt": "2026-12-18T05:56:54.144Z"
+  "updatedAt": "2026-12-21T11:56:36.533Z"
 }

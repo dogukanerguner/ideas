@@ -4,11 +4,11 @@
   "name": "DeskDive",
   "fullName": "lymvista/DeskDive",
   "url": "https://github.com/lymvista/DeskDive",
-  "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+  "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
   "homepage": "https://lymvista.github.io/DeskDive/",
-  "stars": 2449,
-  "forks": 293,
-  "openIssues": 60,
+  "stars": 4739,
+  "forks": 513,
+  "openIssues": 86,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -32,15 +32,14 @@
     "windows"
   ],
   "createdAt": "2026-12-15T09:45:49Z",
-  "pushedAt": "2026-12-18T01:08:25Z",
+  "pushedAt": "2026-12-21T05:00:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/198450792?v=4",
-  "readme": "~17 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model. Download · Quick start · Models Cost · MCP · Safety · Benchmarks · FAQ Discussions · Contributing · Governance · Security · Website · Engineering Notes Live X11 capture driving Google Chrome + Excalidraw: click-through HUD excluded from capture frames, explicit Confirm action? gate on canvas reset, 10.74 ms Stop ack, and 15.89 ms Cancel ack.",
+  "readme": "Native Rust open-source desktop control for Linux, macOS, and Windows. Any model. One ~10–14 MB binary. Instant physical takeover and local confirmation. Upgrading from v0.3? Read the v0.4.0 upgrade and architecture guide in Discussions . Live X11 capture driving Google Chrome + Excalidraw: click-through HUD excluded from frames, explicit Confirm action? gate on canvas reset, 10.74 ms Stop ack, and 15.89 ms Cancel ack.",
   "category": "llm",
   "categories": [
     "llm",
-    "mcp",
-    "ai-agents"
+    "mcp"
   ],
   "tags": [
     "codex",
@@ -59,5 +58,5 @@
     "rust"
   ],
   "addedAt": "2026-12-18T05:57:15.467Z",
-  "updatedAt": "2026-12-18T05:57:15.467Z"
+  "updatedAt": "2026-12-21T11:56:38.160Z"
 }

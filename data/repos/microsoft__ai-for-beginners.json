@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/AI-For-Beginners",
   "description": "12 Weeks, 24 Lessons, AI for All!",
   "homepage": null,
-  "stars": 71838,
-  "forks": 14059,
-  "openIssues": 0,
+  "stars": 72104,
+  "forks": 14144,
+  "openIssues": 3,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [
@@ -24,7 +24,7 @@
     "rnn"
   ],
   "createdAt": "2021-03-03T16:27:36Z",
-  "pushedAt": "2026-12-12T18:43:53Z",
+  "pushedAt": "2026-12-20T22:53:24Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "Explore the world of Artificial Intelligence (AI) with our 12-week, 24-lesson curriculum! It includes practical lessons, quizzes, and labs. The curriculum is beginner-friendly and covers tools like TensorFlow and PyTorch, as well as ethics in AI Not sure where to start? The study guide helps you choose a path (new to AI, fast track, no GPU, TensorFlow or PyTorch), shows planning times for each stage, and lists common problems.",
@@ -45,5 +45,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-12-02T21:07:33.553Z",
-  "updatedAt": "2026-12-14T21:02:03.204Z"
+  "updatedAt": "2026-12-21T11:56:39.847Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/567-labs/instructor",
   "description": "structured outputs for llms",
   "homepage": "https://python.useinstructor.com/",
-  "stars": 14191,
-  "forks": 1465,
-  "openIssues": 162,
+  "stars": 14203,
+  "forks": 1486,
+  "openIssues": 192,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "validation"
   ],
   "createdAt": "2023-06-14T10:42:23Z",
-  "pushedAt": "2026-12-13T23:56:45Z",
+  "pushedAt": "2026-12-14T22:49:08Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/152629781?v=4",
   "readme": "Define the data you need as a Pydantic model. Instructor asks your LLM for those fields and validates the response. Install Instructor and set OPENAI_API_KEY to run this example. If a response fails validation, Instructor can retry with feedback from Pydantic. Extract your first record or stream a list of records.",
@@ -38,5 +38,5 @@
     "llm"
   ],
   "addedAt": "2026-12-02T21:07:26.101Z",
-  "updatedAt": "2026-12-14T21:00:44.070Z"
+  "updatedAt": "2026-12-21T11:56:09.653Z"
 }

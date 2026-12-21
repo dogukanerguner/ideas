@@ -6,9 +6,9 @@
   "url": "https://github.com/sharkdp/bat",
   "description": "A cat(1) clone with wings.",
   "homepage": null,
-  "stars": 61800,
-  "forks": 2241,
-  "openIssues": 598,
+  "stars": 61911,
+  "forks": 2034,
+  "openIssues": 603,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -22,7 +22,7 @@
     "tool"
   ],
   "createdAt": "2018-04-21T10:52:23Z",
-  "pushedAt": "2026-12-14T18:50:13Z",
+  "pushedAt": "2026-12-19T20:45:43Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/4209276?v=4",
   "readme": "bat supports syntax highlighting for a large number of programming and markup languages: bat communicates with git to show modifications with respect to the index (see left sidebar): You can use the -A/--show-all option to show and highlight non-printable characters:",
@@ -39,5 +39,5 @@
     "tool"
   ],
   "addedAt": "2026-11-11T17:41:51.136Z",
-  "updatedAt": "2026-12-14T21:02:35.370Z"
+  "updatedAt": "2026-12-21T11:56:56.048Z"
 }

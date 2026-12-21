@@ -6,9 +6,9 @@
   "url": "https://github.com/nilbuild/developer-roadmap",
   "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
   "homepage": "https://roadmap.sh",
-  "stars": 373833,
-  "forks": 45507,
-  "openIssues": 0,
+  "stars": 374216,
+  "forks": 45571,
+  "openIssues": 9,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -32,7 +32,7 @@
     "vue-roadmap"
   ],
   "createdAt": "2017-03-15T13:45:52Z",
-  "pushedAt": "2026-12-14T12:30:38Z",
+  "pushedAt": "2026-12-18T17:30:58Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/4921183?v=4",
   "readme": "roadmap.sh Community-driven roadmaps, articles and resources for developers Roadmaps are now interactive, you can click the nodes to read more about the topics. Here is the list of available roadmaps with more being actively worked upon. Have a look at the get started page that might help you pick up a path.",
@@ -57,5 +57,5 @@
     "qa-roadmap"
   ],
   "addedAt": "2026-11-11T17:41:56.698Z",
-  "updatedAt": "2026-12-14T21:02:12.327Z"
+  "updatedAt": "2026-12-21T11:56:44.858Z"
 }

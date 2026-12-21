@@ -6,9 +6,9 @@
   "url": "https://github.com/camel-ai/camel",
   "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
   "homepage": "https://docs.camel-ai.org/",
-  "stars": 18113,
-  "forks": 2179,
-  "openIssues": 730,
+  "stars": 18148,
+  "forks": 2186,
+  "openIssues": 739,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -23,7 +23,7 @@
     "natural-language-processing"
   ],
   "createdAt": "2023-03-17T21:41:54Z",
-  "pushedAt": "2026-12-14T14:21:23Z",
+  "pushedAt": "2026-12-21T10:08:45Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/134388954?v=4",
   "readme": "🐫 CAMEL is an open-source community dedicated to finding the scaling laws of agents. We believe that studying these agents on a large scale offers valuable insights into their behaviors, capabilities, and potential risks. To facilitate research in this field, we implement and support various types of agents, tasks, prompts, models, and simulated environments.",
@@ -44,5 +44,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:12.973Z",
-  "updatedAt": "2026-12-14T21:01:06.677Z"
+  "updatedAt": "2026-12-21T11:56:15.545Z"
 }

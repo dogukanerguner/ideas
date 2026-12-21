@@ -6,9 +6,9 @@
   "url": "https://github.com/trekhleb/javascript-algorithms",
   "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
   "homepage": null,
-  "stars": 196768,
-  "forks": 30940,
-  "openIssues": 447,
+  "stars": 196762,
+  "forks": 30931,
+  "openIssues": 451,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -41,5 +41,5 @@
     "javascript-algorithms"
   ],
   "addedAt": "2026-12-02T21:07:54.104Z",
-  "updatedAt": "2026-12-14T21:02:48.515Z"
+  "updatedAt": "2026-12-21T11:57:02.742Z"
 }

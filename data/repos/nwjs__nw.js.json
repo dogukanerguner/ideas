@@ -6,9 +6,9 @@
   "url": "https://github.com/nwjs/nw.js",
   "description": "Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies.",
   "homepage": "https://nwjs.io",
-  "stars": 41141,
-  "forks": 3844,
-  "openIssues": 920,
+  "stars": 41139,
+  "forks": 3843,
+  "openIssues": 923,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "web-application-framework"
   ],
   "createdAt": "2012-01-04T06:21:10Z",
-  "pushedAt": "2026-12-14T20:57:37Z",
+  "pushedAt": "2026-12-21T00:28:12Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/10180421?v=4",
   "readme": "NW.js is an app runtime based on Chromium and node.js. You can write native apps in HTML and JavaScript with NW.js. It also lets you call Node.js modules directly from the DOM and enables a new way of writing native applications with all Web technologies. Building a Cross-platform Desktop App with NW.js Creating Desktop Applications With node-webkit WebApp to DesktopApp with node-webkit (slides) Essay on the history and internals of the project",
@@ -37,5 +37,5 @@
     "web-application-framework"
   ],
   "addedAt": "2026-12-02T21:08:12.427Z",
-  "updatedAt": "2026-12-14T21:02:14.125Z"
+  "updatedAt": "2026-12-21T11:56:45.933Z"
 }

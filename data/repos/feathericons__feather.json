@@ -6,9 +6,9 @@
   "url": "https://github.com/feathericons/feather",
   "description": "Simply beautiful open-source icons",
   "homepage": "https://feathericons.com",
-  "stars": 26045,
-  "forks": 1279,
-  "openIssues": 506,
+  "stars": 26044,
+  "forks": 1278,
+  "openIssues": 505,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -31,5 +31,5 @@
     "svg"
   ],
   "addedAt": "2026-12-02T21:07:19.463Z",
-  "updatedAt": "2026-12-14T21:01:33.185Z"
+  "updatedAt": "2026-12-21T11:56:24.769Z"
 }

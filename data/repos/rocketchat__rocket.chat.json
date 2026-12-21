@@ -6,9 +6,9 @@
   "url": "https://github.com/RocketChat/Rocket.Chat",
   "description": "Open-source, secure collaboration for defense and government.",
   "homepage": "https://rocketchat.com",
-  "stars": 46580,
-  "forks": 14251,
-  "openIssues": 4661,
+  "stars": 46697,
+  "forks": 14318,
+  "openIssues": 4717,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -25,7 +25,7 @@
     "webrtc"
   ],
   "createdAt": "2015-05-19T07:36:09Z",
-  "pushedAt": "2026-12-14T21:01:47Z",
+  "pushedAt": "2026-12-21T11:52:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/12508788?v=4",
   "readme": "Rocket.Chat is an open-source, secure, fully customizable communications platform developed in TypeScript for organizations with high standards of data protection. We are the ultimate solution for team communications, enabling real-time conversations between colleagues, with other companies, and with your customers or citizens, regardless of how they connect with you. The result is an increase in productivity and user satisfaction rates.",
@@ -49,5 +49,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:45.871Z",
-  "updatedAt": "2026-12-14T21:02:32.280Z"
+  "updatedAt": "2026-12-21T11:56:54.588Z"
 }

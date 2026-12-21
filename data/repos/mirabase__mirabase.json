@@ -6,9 +6,9 @@
   "url": "https://github.com/mirabase/mirabase",
   "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
   "homepage": "https://mirabase.io",
-  "stars": 918,
-  "forks": 37,
-  "openIssues": 85,
+  "stars": 1047,
+  "forks": 52,
+  "openIssues": 111,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,7 +34,7 @@
     "versioning"
   ],
   "createdAt": "2026-12-07T09:34:39Z",
-  "pushedAt": "2026-12-20T09:10:33Z",
+  "pushedAt": "2026-12-21T05:55:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/358597430?v=4",
   "readme": "Mirabase is an open-source context system for AI agents: everything you need to give your agents better context. Its Context Compiler turns versioned files, searchable knowledge and long-term memory into one cited context pack per task, within a token budget, coherent across your agent network. Claude Code, Codex, Cursor and any other MCP client share a Space, and applications reach it through the REST API or the TypeScript, Python and Go SDKs, each with its own permissions. Mirabase is licensed under Apache-2.0: self-host it, or use Mirabase Cloud, which runs the same engine and API.",
@@ -61,5 +61,5 @@
     "postgres"
   ],
   "addedAt": "2026-12-20T09:12:14.707Z",
-  "updatedAt": "2026-12-20T09:12:14.707Z"
+  "updatedAt": "2026-12-21T11:56:41.541Z"
 }

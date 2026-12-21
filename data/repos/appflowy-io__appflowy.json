@@ -6,9 +6,9 @@
   "url": "https://github.com/AppFlowy-IO/AppFlowy",
   "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
   "homepage": "https://appflowy.com",
-  "stars": 80442,
-  "forks": 6489,
-  "openIssues": 807,
+  "stars": 80729,
+  "forks": 6522,
+  "openIssues": 814,
   "language": "Dart",
   "license": "AGPL-3.0",
   "topics": [
@@ -50,5 +50,5 @@
     "dart"
   ],
   "addedAt": "2026-12-02T21:07:10.463Z",
-  "updatedAt": "2026-12-14T21:00:56.144Z"
+  "updatedAt": "2026-12-21T11:56:12.638Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/google-labs-code/design.md",
   "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
   "homepage": "https://stitch.withgoogle.com/docs/design-md/specification",
-  "stars": 29992,
-  "forks": 2408,
-  "openIssues": 47,
+  "stars": 30142,
+  "forks": 2390,
+  "openIssues": 50,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
@@ -27,5 +27,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T18:41:53.752Z",
-  "updatedAt": "2026-12-14T21:01:41.593Z"
+  "updatedAt": "2026-12-21T11:56:28.565Z"
 }

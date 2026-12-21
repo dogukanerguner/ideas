@@ -6,17 +6,17 @@
   "url": "https://github.com/Niko1221/Strata",
   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
   "homepage": null,
-  "stars": 63427,
-  "forks": 7103,
-  "openIssues": 2696,
+  "stars": 67123,
+  "forks": 7510,
+  "openIssues": 3167,
   "language": "C++",
   "license": "MIT",
   "topics": [],
   "createdAt": "2026-09-24T16:40:20Z",
-  "pushedAt": "2026-12-14T10:37:42Z",
+  "pushedAt": "2026-12-20T23:42:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
-  "readme": "Run powerful AI on your own computer. Chat, code and work with images, locally. Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed. We recommend ISTA-DASLab first, then Unsloth and other providers, where a compatible model fits.",
+  "readme": "Run powerful AI on your own computer. Chat, code and work with images, locally. Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed. Starts on an 8 GiB graphics card with RAM or SSD overflow, and runs faster with more memory.",
   "category": "llm",
   "categories": [
     "llm"
@@ -25,5 +25,5 @@
     "cpp"
   ],
   "addedAt": "2026-12-13T05:55:43.576Z",
-  "updatedAt": "2026-12-14T21:02:12.259Z"
+  "updatedAt": "2026-12-21T11:56:44.765Z"
 }

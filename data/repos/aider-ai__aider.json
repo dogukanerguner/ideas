@@ -6,9 +6,9 @@
   "url": "https://github.com/Aider-AI/aider",
   "description": "aider is AI pair programming in your terminal",
   "homepage": "https://aider.chat/",
-  "stars": 50471,
-  "forks": 5181,
-  "openIssues": 2049,
+  "stars": 50561,
+  "forks": 5198,
+  "openIssues": 2075,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -54,6 +54,6 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:26.466Z",
-  "updatedAt": "2026-12-14T21:00:48.709Z",
+  "updatedAt": "2026-12-21T11:56:10.858Z",
   "manualCategory": true
 }

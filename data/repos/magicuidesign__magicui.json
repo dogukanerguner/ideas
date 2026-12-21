@@ -6,9 +6,9 @@
   "url": "https://github.com/magicuidesign/magicui",
   "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
   "homepage": "https://magicui.design",
-  "stars": 24207,
-  "forks": 1365,
-  "openIssues": 14,
+  "stars": 24393,
+  "forks": 1381,
+  "openIssues": 4,
   "language": "MDX",
   "license": "MIT",
   "topics": [
@@ -21,10 +21,10 @@
     "typescript"
   ],
   "createdAt": "2023-06-26T19:17:10Z",
-  "pushedAt": "2026-12-14T15:22:04Z",
+  "pushedAt": "2026-12-20T23:46:28Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/166878038?v=4",
-  "readme": "Visit our contributing guide to learn how to contribute. It only takes ~5 minutes to add your own!",
+  "readme": "MCP Server — Connect Cursor, Claude Code, Codex, Gemini CLI, VS Code, Windsurf, and more to the Magic UI registry. Agent Skill (skills/magic-ui) — Installable skill with component selection heuristics and integration checks for AI coding agents. llms.txt — LLM-friendly index of Magic UI docs, components, and examples.",
   "category": "ui",
   "categories": [
     "ui"
@@ -40,5 +40,5 @@
     "mdx"
   ],
   "addedAt": "2026-11-11T17:41:32.849Z",
-  "updatedAt": "2026-12-14T21:02:00.518Z"
+  "updatedAt": "2026-12-21T11:56:38.284Z"
 }

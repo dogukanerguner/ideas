@@ -6,9 +6,9 @@
   "url": "https://github.com/dagster-io/dagster",
   "description": "An orchestration platform for the development, production, and observation of data assets.",
   "homepage": "https://dagster.io",
-  "stars": 16549,
-  "forks": 2486,
-  "openIssues": 2608,
+  "stars": 16569,
+  "forks": 2505,
+  "openIssues": 2630,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -29,7 +29,7 @@
     "workflow-automation"
   ],
   "createdAt": "2018-04-30T16:30:04Z",
-  "pushedAt": "2026-12-14T19:30:59Z",
+  "pushedAt": "2026-12-18T23:04:26Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/40032576?v=4",
   "readme": "Dagster is a cloud-native data pipeline orchestrator for the whole development lifecycle, with integrated lineage and observability, a declarative programming model, and best-in-class testability. It is designed for developing and maintaining data assets, such as tables, data sets, machine learning models, and reports.",
@@ -54,5 +54,5 @@
     "workflow"
   ],
   "addedAt": "2026-12-02T21:07:15.668Z",
-  "updatedAt": "2026-12-14T21:01:18.202Z"
+  "updatedAt": "2026-12-21T11:56:19.082Z"
 }

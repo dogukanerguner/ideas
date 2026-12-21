@@ -6,8 +6,8 @@
   "url": "https://github.com/black-forest-labs/flux",
   "description": "Official inference repo for FLUX.1 models",
   "homepage": null,
-  "stars": 26106,
-  "forks": 1942,
+  "stars": 26111,
+  "forks": 1939,
   "openIssues": 223,
   "language": "Python",
   "license": "Apache-2.0",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:12.040Z",
-  "updatedAt": "2026-12-14T21:01:02.565Z"
+  "updatedAt": "2026-12-21T11:56:14.428Z"
 }

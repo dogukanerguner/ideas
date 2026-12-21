@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/sleepytoken",
   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
   "homepage": null,
-  "stars": 1608,
-  "forks": 159,
-  "openIssues": 95,
+  "stars": 2395,
+  "forks": 223,
+  "openIssues": 14,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -28,7 +28,7 @@
     "tokens"
   ],
   "createdAt": "2026-12-08T11:07:44Z",
-  "pushedAt": "2026-12-14T20:46:12Z",
+  "pushedAt": "2026-12-21T07:15:31Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
   "readme": "You sleep. Your agents don't. Your AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked. Install · Releases · Agents · Idea sources · Safety Made in Türkiye 🇹🇷 by erKam Yaman · ❤️ Sponsor me",
@@ -55,5 +55,5 @@
     "tokens"
   ],
   "addedAt": "2026-12-15T06:57:42.054Z",
-  "updatedAt": "2026-12-15T06:57:42.054Z"
+  "updatedAt": "2026-12-21T11:56:23.651Z"
 }

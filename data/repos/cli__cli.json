@@ -6,9 +6,9 @@
   "url": "https://github.com/cli/cli",
   "description": "GitHub’s official command line tool",
   "homepage": "https://cli.github.com",
-  "stars": 47564,
-  "forks": 9514,
-  "openIssues": 1171,
+  "stars": 47676,
+  "forks": 9537,
+  "openIssues": 1181,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -18,10 +18,10 @@
     "golang"
   ],
   "createdAt": "2019-10-03T15:24:53Z",
-  "pushedAt": "2026-12-14T20:15:51Z",
+  "pushedAt": "2026-12-18T16:53:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/59704711?v=4",
-  "readme": "GitHub CLI, or the gh CLI, is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. [!IMPORTANT] GitHub CLI's PGP signing key rotation for Linux package repositories is effective September 5, 2026; users experiencing package installation or update problems can find solutions in the public announcement.",
+  "readme": "GitHub CLI, or the gh CLI, is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. [!IMPORTANT] Starting with v2.108.0, gh auth login defaults to expiring tokens that GitHub CLI refreshes automatically; users experiencing authentication or Git credential problems can find solutions in the public announcement.",
   "category": "cli",
   "categories": [
     "cli"
@@ -33,5 +33,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:15.031Z",
-  "updatedAt": "2026-12-14T21:01:11.780Z"
+  "updatedAt": "2026-12-21T11:56:17.272Z"
 }

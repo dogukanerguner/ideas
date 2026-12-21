@@ -7,7 +7,7 @@
   "description": "The Most Complete React UI Component Library",
   "homepage": "https://primereact.org",
   "stars": 8310,
-  "forks": 1232,
+  "forks": 1231,
   "openIssues": 309,
   "language": "CSS",
   "license": "MIT",
@@ -58,5 +58,5 @@
     "responsive-components"
   ],
   "addedAt": "2026-12-02T21:07:43.864Z",
-  "updatedAt": "2026-12-14T21:02:26.324Z"
+  "updatedAt": "2026-12-21T11:56:51.212Z"
 }

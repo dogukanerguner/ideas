@@ -6,8 +6,8 @@
   "url": "https://github.com/warpdotdev/open-factory-spec",
   "description": "Open Factory Spec is an open, declarative specification for building software factories.",
   "homepage": null,
-  "stars": 1625,
-  "forks": 119,
+  "stars": 1741,
+  "forks": 132,
   "openIssues": 8,
   "language": null,
   "license": "MIT",
@@ -21,7 +21,7 @@
     "software-factory"
   ],
   "createdAt": "2026-12-09T22:12:08Z",
-  "pushedAt": "2026-12-17T15:00:22Z",
+  "pushedAt": "2026-12-18T20:14:56Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/71840468?v=4",
   "readme": "The Open Factory Spec is a declarative, version-controlled specification for describing the architecture and behavior of a software factory, independent of the infrastructure that runs it. A software factory centralizes a system of agents into one shared configuration to build high-quality software. This means progressing from localized agent setups on each contributor's machine to a single definition, so that a team can build, measure, and improve agent outputs together.",
@@ -39,5 +39,5 @@
     "software-factory"
   ],
   "addedAt": "2026-12-18T05:57:36.727Z",
-  "updatedAt": "2026-12-18T05:57:36.727Z"
+  "updatedAt": "2026-12-21T11:57:06.720Z"
 }

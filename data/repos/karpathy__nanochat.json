@@ -6,9 +6,9 @@
   "url": "https://github.com/karpathy/nanochat",
   "description": "The best ChatGPT that $100 can buy.",
   "homepage": null,
-  "stars": 61309,
-  "forks": 8615,
-  "openIssues": 147,
+  "stars": 61447,
+  "forks": 8635,
+  "openIssues": 149,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -26,5 +26,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T19:12:20.139Z",
-  "updatedAt": "2026-12-14T21:01:54.051Z"
+  "updatedAt": "2026-12-21T11:56:34.195Z"
 }

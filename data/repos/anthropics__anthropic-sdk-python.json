@@ -6,14 +6,14 @@
   "url": "https://github.com/anthropics/anthropic-sdk-python",
   "description": "",
   "homepage": null,
-  "stars": 4148,
-  "forks": 939,
-  "openIssues": 286,
+  "stars": 4200,
+  "forks": 970,
+  "openIssues": 278,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
   "createdAt": "2023-01-17T20:57:10Z",
-  "pushedAt": "2026-12-03T18:31:02Z",
+  "pushedAt": "2026-12-18T18:43:12Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
   "readme": "The Anthropic SDK for Python provides access to the Claude API from Python applications. Full documentation is available at platform.claude.com/docs/en/api/sdks/python. This project is licensed under the Apache License, Version 2.0. See the LICENSE file for details. Versions released before the change from the MIT License, and third-party contributions merged before it, remain under the MIT License. See LICENSE-MIT.",
@@ -26,5 +26,5 @@
     "claude"
   ],
   "addedAt": "2026-11-11T17:41:24.622Z",
-  "updatedAt": "2026-12-07T15:33:30.501Z"
+  "updatedAt": "2026-12-21T11:56:11.961Z"
 }

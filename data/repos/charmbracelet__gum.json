@@ -6,9 +6,9 @@
   "url": "https://github.com/charmbracelet/gum",
   "description": "A tool for glamorous shell scripts 🎀",
   "homepage": null,
-  "stars": 24814,
-  "forks": 738,
-  "openIssues": 241,
+  "stars": 24808,
+  "forks": 745,
+  "openIssues": 245,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -30,5 +30,5 @@
     "go"
   ],
   "addedAt": "2026-11-11T17:41:52.147Z",
-  "updatedAt": "2026-12-14T21:01:09.074Z"
+  "updatedAt": "2026-12-21T11:56:16.100Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/rustyardorg/rustyard",
   "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
   "homepage": "https://rustyard.store/",
-  "stars": 926,
-  "forks": 74,
+  "stars": 969,
+  "forks": 82,
   "openIssues": 26,
   "language": "Rust",
   "license": "MIT",
@@ -34,7 +34,7 @@
     "windows"
   ],
   "createdAt": "2026-12-14T13:17:13Z",
-  "pushedAt": "2026-12-20T18:58:10Z",
+  "pushedAt": "2026-12-21T11:25:34Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/368971516?v=4",
   "readme": "The app store for software written in Rust. Find, install and update Rust alternatives to the programs you already use. Rustyard is a free, open-source app store and package manager for applications written in Rust. Type the name of a program you already use, such as VS Code, grep or TeamViewer, and Rustyard shows the Rust alternatives (Zed, ripgrep, RustDesk), how closely each one replaces it, and what it can't do yet. One click installs it on Windows, macOS or Linux, checked against its published checksum. Think of it as an open-source alternative to the Mac App Store, Microsoft Store or Setapp, for software written in Rust.",
@@ -59,5 +59,5 @@
     "rest-api"
   ],
   "addedAt": "2026-12-21T07:02:42.772Z",
-  "updatedAt": "2026-12-21T07:02:42.772Z"
+  "updatedAt": "2026-12-21T11:56:55.103Z"
 }

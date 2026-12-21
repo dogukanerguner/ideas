@@ -6,9 +6,9 @@
   "url": "https://github.com/expressjs/express",
   "description": "Fast, unopinionated, minimalist web framework for node.",
   "homepage": "https://expressjs.com",
-  "stars": 69708,
-  "forks": 26290,
-  "openIssues": 268,
+  "stars": 69791,
+  "forks": 25802,
+  "openIssues": 274,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -33,5 +33,5 @@
     "server"
   ],
   "addedAt": "2026-11-11T17:41:39.085Z",
-  "updatedAt": "2026-12-14T21:01:31.189Z"
+  "updatedAt": "2026-12-21T11:56:24.294Z"
 }

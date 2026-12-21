@@ -6,9 +6,9 @@
   "url": "https://github.com/gethomepage/homepage",
   "description": "A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.",
   "homepage": "https://gethomepage.dev",
-  "stars": 34072,
-  "forks": 2193,
-  "openIssues": 0,
+  "stars": 34152,
+  "forks": 2196,
+  "openIssues": 3,
   "language": "JavaScript",
   "license": "GPL-3.0",
   "topics": [
@@ -21,7 +21,7 @@
     "startpage"
   ],
   "createdAt": "2022-08-24T07:29:42Z",
-  "pushedAt": "2026-12-11T04:28:31Z",
+  "pushedAt": "2026-12-21T00:34:08Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/122929872?v=4",
   "readme": "A modern, fast , secure fully proxied , highly customizable application dashboard with integrations for over 100 services and translations into multiple languages. Easily configured via YAML files or through docker label discovery. With features like quick search, bookmarks, weather support, a wide range of integrations and widgets, an elegant and modern design, and a focus on performance, Homepage is your ideal start to the day and a handy companion throughout it.",
@@ -42,5 +42,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:20.808Z",
-  "updatedAt": "2026-12-14T21:01:37.875Z"
+  "updatedAt": "2026-12-21T11:56:26.860Z"
 }

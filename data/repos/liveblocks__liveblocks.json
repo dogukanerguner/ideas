@@ -6,9 +6,9 @@
   "url": "https://github.com/liveblocks/liveblocks",
   "description": "Realtime infrastructure for multiplayer apps and agents",
   "homepage": "https://liveblocks.io",
-  "stars": 4801,
-  "forks": 449,
-  "openIssues": 109,
+  "stars": 4807,
+  "forks": 451,
+  "openIssues": 103,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -30,7 +30,7 @@
     "yjs-provider"
   ],
   "createdAt": "2021-05-25T15:25:51Z",
-  "pushedAt": "2026-12-14T13:48:49Z",
+  "pushedAt": "2026-12-18T12:36:54Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76756571?v=4",
   "readme": "Liveblocks gives you the building blocks and infrastructure to enable people and AI to work together inside your app. Liveblocks includes a set of collaboration building blocks you can use individually or together. These products provide pre-built hooks, components, and APIs that handle the complexity of realtime collaboration, allowing you to focus on building your product’s unique experience.",
@@ -55,5 +55,5 @@
     "websockets"
   ],
   "addedAt": "2026-12-02T21:07:31.067Z",
-  "updatedAt": "2026-12-14T21:01:58.513Z"
+  "updatedAt": "2026-12-21T11:56:37.149Z"
 }

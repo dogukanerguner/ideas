@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/ML-For-Beginners",
   "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
   "homepage": null,
-  "stars": 92818,
-  "forks": 23077,
-  "openIssues": 12,
+  "stars": 92938,
+  "forks": 23119,
+  "openIssues": 3,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [
@@ -26,7 +26,7 @@
     "scikit-learn-python"
   ],
   "createdAt": "2021-03-03T01:34:05Z",
-  "pushedAt": "2026-12-12T20:58:32Z",
+  "pushedAt": "2026-12-20T06:19:01Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "readme": "Prefer to Clone Locally? This repository includes 50+ language translations which significantly increases the download size. To clone without translations, use sparse checkout: Bash / macOS / Linux: CMD (Windows): This gives you everything you need to complete the course with a much faster download.",
@@ -48,5 +48,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-12-02T21:07:34.480Z",
-  "updatedAt": "2026-12-14T21:02:04.301Z"
+  "updatedAt": "2026-12-21T11:56:40.437Z"
 }

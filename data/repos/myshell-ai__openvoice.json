@@ -6,8 +6,8 @@
   "url": "https://github.com/myshell-ai/OpenVoice",
   "description": "Instant voice cloning by MIT and MyShell. Audio foundation model.",
   "homepage": "https://research.myshell.ai/open-voice",
-  "stars": 38436,
-  "forks": 4316,
+  "stars": 38460,
+  "forks": 4320,
   "openIssues": 323,
   "language": "Python",
   "license": "MIT",
@@ -33,5 +33,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:36.814Z",
-  "updatedAt": "2026-12-14T21:02:09.581Z"
+  "updatedAt": "2026-12-21T11:56:43.312Z"
 }

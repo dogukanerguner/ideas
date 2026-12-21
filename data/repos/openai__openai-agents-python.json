@@ -6,9 +6,9 @@
   "url": "https://github.com/openai/openai-agents-python",
   "description": "A lightweight, powerful framework for multi-agent workflows",
   "homepage": "https://openai.github.io/openai-agents-python/",
-  "stars": 31244,
-  "forks": 5243,
-  "openIssues": 19,
+  "stars": 31449,
+  "forks": 5290,
+  "openIssues": 30,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "python"
   ],
   "createdAt": "2025-03-11T03:42:36Z",
-  "pushedAt": "2026-12-14T20:59:43Z",
+  "pushedAt": "2026-12-21T11:55:39Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
   "readme": "The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows. It is provider-agnostic, supporting the OpenAI Responses and Chat Completions APIs, as well as 100+ other LLMs. [!NOTE] Looking for the JavaScript/TypeScript version? Check out Agents SDK JS/TS.",
@@ -41,5 +41,5 @@
     "workflow"
   ],
   "addedAt": "2026-11-11T17:41:21.572Z",
-  "updatedAt": "2026-12-14T21:02:15.759Z"
+  "updatedAt": "2026-12-21T11:56:46.564Z"
 }

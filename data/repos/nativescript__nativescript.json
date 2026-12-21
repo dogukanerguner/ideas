@@ -6,9 +6,9 @@
   "url": "https://github.com/NativeScript/NativeScript",
   "description": "⚡ Write Native with TypeScript ✨",
   "homepage": "https://nativescript.org",
-  "stars": 25715,
-  "forks": 1746,
-  "openIssues": 323,
+  "stars": 25720,
+  "forks": 1745,
+  "openIssues": 326,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,7 +33,7 @@
     "vue"
   ],
   "createdAt": "2015-03-01T09:47:08Z",
-  "pushedAt": "2026-12-14T20:49:10Z",
+  "pushedAt": "2026-12-20T20:56:21Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/7392261?v=4",
   "readme": "NativeScript empowers you to access native APIs from JavaScript directly. Currently iOS, Android, and visionOS runtimes are provided for rich mobile development across a variety of diverse use cases. We love you and your pull requests 🤗. Please follow our contributing guide and see our code of governance to become as involved as you want to be.",
@@ -58,5 +58,5 @@
     "swift"
   ],
   "addedAt": "2026-12-02T21:07:37.055Z",
-  "updatedAt": "2026-12-14T21:02:09.968Z"
+  "updatedAt": "2026-12-21T11:56:43.503Z"
 }

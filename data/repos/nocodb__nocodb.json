@@ -6,9 +6,9 @@
   "url": "https://github.com/nocodb/nocodb",
   "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
   "homepage": "https://nocodb.com",
-  "stars": 65743,
-  "forks": 5151,
-  "openIssues": 225,
+  "stars": 65772,
+  "forks": 5162,
+  "openIssues": 241,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -28,7 +28,7 @@
     "swagger"
   ],
   "createdAt": "2017-10-29T18:51:48Z",
-  "pushedAt": "2026-12-14T15:43:45Z",
+  "pushedAt": "2026-12-19T10:25:17Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/50206778?v=4",
   "readme": "The no-code platform for databases, internal apps, automations and AI agents. Run it in our cloud or on your own servers. Most internal tools start as a spreadsheet somebody outgrew. NocoDB is where teams build the replacement, one layer at a time: A database. Start with a table, link it to others, and look at the same records as a grid, kanban board, calendar, gallery or form. Change the view, not the data. Internal apps. Put pages and dashboards on top of the tables for the people who use them, with charts that read live from the records. Automations. Decide what happens to each record: webhooks, workflows and scripts take care of the busywork. AI. Describe what you need in plain words…",
@@ -54,5 +54,5 @@
     "self-hosted"
   ],
   "addedAt": "2026-11-11T17:41:49.564Z",
-  "updatedAt": "2026-12-14T21:02:12.633Z"
+  "updatedAt": "2026-12-21T11:56:45.077Z"
 }

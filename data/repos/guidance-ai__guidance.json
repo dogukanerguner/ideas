@@ -6,9 +6,9 @@
   "url": "https://github.com/guidance-ai/guidance",
   "description": "A guidance language for controlling large language models.",
   "homepage": null,
-  "stars": 21837,
-  "forks": 1218,
-  "openIssues": 357,
+  "stars": 21834,
+  "forks": 1224,
+  "openIssues": 361,
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "jupyter-notebook"
   ],
   "addedAt": "2026-12-02T21:07:23.460Z",
-  "updatedAt": "2026-12-14T21:01:43.410Z"
+  "updatedAt": "2026-12-21T11:56:29.381Z"
 }

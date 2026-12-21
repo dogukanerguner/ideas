@@ -4,11 +4,11 @@
   "name": "khoj",
   "fullName": "khoj-ai/khoj",
   "url": "https://github.com/khoj-ai/khoj",
-  "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
+  "description": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
   "homepage": "https://khoj.dev",
-  "stars": 38445,
-  "forks": 2594,
-  "openIssues": 186,
+  "stars": 38511,
+  "forks": 2609,
+  "openIssues": 4,
   "language": "Python",
   "license": "AGPL-3.0",
   "topics": [
@@ -19,8 +19,6 @@
     "chatgpt",
     "emacs",
     "image-generation",
-    "llama3",
-    "llamacpp",
     "llm",
     "obsidian",
     "obsidian-md",
@@ -29,15 +27,13 @@
     "rag",
     "research",
     "self-hosted",
-    "semantic-search",
-    "stt",
-    "whatsapp-ai"
+    "semantic-search"
   ],
   "createdAt": "2021-08-16T01:48:44Z",
-  "pushedAt": "2026-08-02T01:55:40Z",
+  "pushedAt": "2026-12-20T06:51:54Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/134046886?v=4",
-  "readme": "Meet 🌶️ Pipali - our open-source AI coworker that runs on your computer. Read about Khoj's excellent performance on modern retrieval and reasoning benchmarks. Khoj is a personal AI app to extend your capabilities. It smoothly scales up from an on-device personal AI to a cloud-scale enterprise AI.",
+  "readme": "Project status: Khoj is in maintenance mode (see Contributing). For our actively developed, open-source AI coworker that runs locally on your computer, check out 🌶️ Pipali (GitHub). Khoj is a personal AI app to interact with your knowledge base and the web. It smoothly scales up from an on-device personal AI to a cloud-scale multi-user AI.",
   "category": "llm",
   "categories": [
     "llm",
@@ -51,14 +47,14 @@
     "chatgpt",
     "emacs",
     "image-generation",
-    "llama3",
-    "llamacpp",
     "llm",
     "obsidian",
     "obsidian-md",
     "offline-llm",
-    "productivity"
+    "productivity",
+    "rag",
+    "research"
   ],
   "addedAt": "2026-12-02T21:07:28.669Z",
-  "updatedAt": "2026-12-14T21:01:54.836Z"
+  "updatedAt": "2026-12-21T11:56:34.721Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/assafelovic/gpt-researcher",
   "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
   "homepage": "https://gptr.dev",
-  "stars": 31180,
-  "forks": 4328,
-  "openIssues": 80,
+  "stars": 31269,
+  "forks": 4349,
+  "openIssues": 113,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -25,7 +25,7 @@
     "webscraping"
   ],
   "createdAt": "2023-05-12T10:33:54Z",
-  "pushedAt": "2026-11-28T18:34:39Z",
+  "pushedAt": "2026-12-19T09:31:54Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/13554167?v=4",
   "readme": "GPT Researcher is the first open deep research agent designed for both web and local research on any given task. The agent produces detailed, factual, and unbiased research reports with citations. GPT Researcher provides a full suite of customization options to create tailor made and domain specific research agents. GPT Researcher goes well beyond RAG: planner and execution agents break each task into research questions, decision models keep only the context that is actually useful for answering them, multi-agent workflows coordinate specialized agents from planning to publication, and recursive deep research explores a topic in both breadth and depth. Research runs in parallel, which keeps…",
@@ -48,5 +48,5 @@
     "webscraping"
   ],
   "addedAt": "2026-12-02T21:07:11.047Z",
-  "updatedAt": "2026-12-14T21:00:57.924Z"
+  "updatedAt": "2026-12-21T11:56:13.226Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
   "description": "A starter kit for animating hand-painted cartoons with Claude: p5.js + p5.brush, the Clawd character, 31 acted emotions and a guide for the model",
   "homepage": null,
-  "stars": 3665,
-  "forks": 363,
+  "stars": 3739,
+  "forks": 383,
   "openIssues": 8,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,5 +26,5 @@
     "javascript"
   ],
   "addedAt": "2026-11-11T19:10:33.029Z",
-  "updatedAt": "2026-12-14T21:01:52.402Z"
+  "updatedAt": "2026-12-21T11:56:33.533Z"
 }

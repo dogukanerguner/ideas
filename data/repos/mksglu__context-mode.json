@@ -5,10 +5,10 @@
   "fullName": "mksglu/context-mode",
   "url": "https://github.com/mksglu/context-mode",
   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-  "homepage": "https://contextmode.ai",
-  "stars": 40212,
-  "forks": 2722,
-  "openIssues": 33,
+  "homepage": "https://contextmode.ai/engine",
+  "stars": 43520,
+  "forks": 2870,
+  "openIssues": 37,
   "language": "JavaScript",
   "license": "Other",
   "topics": [
@@ -34,10 +34,10 @@
     "zed-extension"
   ],
   "createdAt": "2026-02-23T05:56:28Z",
-  "pushedAt": "2026-12-14T21:01:00Z",
+  "pushedAt": "2026-12-21T10:00:29Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
-  "readme": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 39K GitHub stars · 1.1M npm downloads (read 2026-12-14, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources",
+  "readme": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 43K GitHub stars · 1.3M npm downloads (read 2026-12-21, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources",
   "category": "ai-coding",
   "categories": [
     "ai-coding",
@@ -60,5 +60,5 @@
     "mcp-tools"
   ],
   "addedAt": "2026-12-14T05:45:56.456Z",
-  "updatedAt": "2026-12-14T21:02:06.359Z"
+  "updatedAt": "2026-12-21T11:56:41.584Z"
 }

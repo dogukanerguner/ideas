@@ -6,8 +6,8 @@
   "url": "https://github.com/sindresorhus/awesome",
   "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
   "homepage": null,
-  "stars": 552730,
-  "forks": 39072,
+  "stars": 556135,
+  "forks": 39218,
   "openIssues": 102,
   "language": null,
   "license": "CC0-1.0",
@@ -33,5 +33,5 @@
     "unicorns"
   ],
   "addedAt": "2026-11-11T17:41:55.384Z",
-  "updatedAt": "2026-12-14T21:02:36.566Z"
+  "updatedAt": "2026-12-21T11:56:56.608Z"
 }

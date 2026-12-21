@@ -6,9 +6,9 @@
   "url": "https://github.com/supertokens/supertokens-core",
   "description": "Open source alternative to Auth0 / Firebase Auth / AWS Cognito",
   "homepage": "https://supertokens.com",
-  "stars": 15343,
-  "forks": 749,
-  "openIssues": 165,
+  "stars": 15341,
+  "forks": 720,
+  "openIssues": 171,
   "language": "Java",
   "license": "Other",
   "topics": [
@@ -33,7 +33,7 @@
     "supertokens"
   ],
   "createdAt": "2020-01-05T13:30:52Z",
-  "pushedAt": "2026-12-14T12:28:26Z",
+  "pushedAt": "2026-12-18T20:39:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/50478857?v=4",
   "readme": "Add secure login and session management to your apps. SDKs available for popular languages and front-end frameworks e.g. Node.js, Go, Python, React.js, React Native, Vanilla JS, etc. Supertokens architecture is optimized to add secure authentication for your users without compromising on user and developer experience",
@@ -58,5 +58,5 @@
     "passwordless-login"
   ],
   "addedAt": "2026-12-02T21:07:50.369Z",
-  "updatedAt": "2026-12-14T21:02:41.868Z"
+  "updatedAt": "2026-12-21T11:56:59.200Z"
 }

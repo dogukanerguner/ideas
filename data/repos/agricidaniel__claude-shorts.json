@@ -6,8 +6,8 @@
   "url": "https://github.com/AgriciDaniel/claude-shorts",
   "description": "Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping",
   "homepage": "https://www.skool.com/ai-marketing-hub-pro/",
-  "stars": 835,
-  "forks": 162,
+  "stars": 926,
+  "forks": 171,
   "openIssues": 8,
   "language": "Python",
   "license": "MIT",
@@ -39,5 +39,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T19:13:32.009Z",
-  "updatedAt": "2026-12-14T21:00:46.793Z"
+  "updatedAt": "2026-12-21T11:56:10.850Z"
 }

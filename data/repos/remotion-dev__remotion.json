@@ -6,9 +6,9 @@
   "url": "https://github.com/remotion-dev/remotion",
   "description": "🎥      Make videos programmatically with React",
   "homepage": "https://remotion.dev",
-  "stars": 79495,
-  "forks": 6967,
-  "openIssues": 218,
+  "stars": 80668,
+  "forks": 7113,
+  "openIssues": 313,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -17,7 +17,7 @@
     "video"
   ],
   "createdAt": "2020-06-23T19:49:10Z",
-  "pushedAt": "2026-12-14T18:16:39Z",
+  "pushedAt": "2026-12-21T11:55:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/85344006?v=4",
   "readme": "Make videos agentically: Turn your idea into a video using your agent. Make videos interactively: Edit and animate like in a regular video editor. Make videos programmatically: Leverage web technology and own your video as code. Design systems: Create a library of animated assets for your organization. Batch rendering: Render millions of videos on your own infrastructure. Applications: Publish a simple tool or a complex video editor.",
@@ -32,5 +32,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:59.031Z",
-  "updatedAt": "2026-12-14T21:02:31.142Z"
+  "updatedAt": "2026-12-21T11:56:54.075Z"
 }

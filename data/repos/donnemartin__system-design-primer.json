@@ -6,9 +6,9 @@
   "url": "https://github.com/donnemartin/system-design-primer",
   "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
   "homepage": null,
-  "stars": 380425,
-  "forks": 59536,
-  "openIssues": 658,
+  "stars": 380936,
+  "forks": 59567,
+  "openIssues": 662,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -51,5 +51,5 @@
     "webapp"
   ],
   "addedAt": "2026-11-11T17:41:55.516Z",
-  "updatedAt": "2026-12-14T21:01:23.787Z"
+  "updatedAt": "2026-12-21T11:56:21.006Z"
 }

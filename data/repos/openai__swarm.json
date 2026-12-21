@@ -6,8 +6,8 @@
   "url": "https://github.com/openai/swarm",
   "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
   "homepage": null,
-  "stars": 22314,
-  "forks": 2374,
+  "stars": 22343,
+  "forks": 2369,
   "openIssues": 42,
   "language": "Python",
   "license": "MIT",
@@ -27,5 +27,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:08:12.958Z",
-  "updatedAt": "2026-12-14T21:02:16.314Z"
+  "updatedAt": "2026-12-21T11:56:47.080Z"
 }

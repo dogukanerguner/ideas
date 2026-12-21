@@ -6,9 +6,9 @@
   "url": "https://github.com/Textualize/rich",
   "description": "Rich is a Python library for rich text and beautiful formatting in the terminal.",
   "homepage": "https://rich.readthedocs.io/en/latest/",
-  "stars": 58063,
-  "forks": 2657,
-  "openIssues": 418,
+  "stars": 58129,
+  "forks": 2665,
+  "openIssues": 422,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -55,5 +55,5 @@
     "traceback"
   ],
   "addedAt": "2026-12-02T21:07:52.934Z",
-  "updatedAt": "2026-12-14T21:02:46.179Z"
+  "updatedAt": "2026-12-21T11:57:01.449Z"
 }

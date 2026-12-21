@@ -6,9 +6,9 @@
   "url": "https://github.com/mochajs/mocha",
   "description": "☕️ Classic, reliable, trusted test framework for Node.js and the browser",
   "homepage": "https://mochajs.org",
-  "stars": 22906,
+  "stars": 22901,
   "forks": 3215,
-  "openIssues": 258,
+  "openIssues": 234,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -26,7 +26,7 @@
     "testing-tools"
   ],
   "createdAt": "2011-03-07T18:44:25Z",
-  "pushedAt": "2026-12-14T17:54:37Z",
+  "pushedAt": "2026-12-21T05:19:22Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/8770005?v=4",
   "readme": "☕️ Classic, reliable, trusted test framework for Node.js and the browser ☕️ Documentation Release Notes / History / Changes Code of Conduct Contributing Development Discord (ask questions here!) Issue Tracker Become a backer and show your support to our open source project on our site.",
@@ -48,5 +48,5 @@
     "testing-tools"
   ],
   "addedAt": "2026-12-02T21:08:12.423Z",
-  "updatedAt": "2026-12-14T21:02:06.570Z"
+  "updatedAt": "2026-12-21T11:56:42.041Z"
 }

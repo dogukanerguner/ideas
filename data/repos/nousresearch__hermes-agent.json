@@ -6,9 +6,9 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "description": "The agent that grows with you",
   "homepage": "https://hermesagent.com",
-  "stars": 273641,
-  "forks": 62450,
-  "openIssues": 56871,
+  "stars": 275062,
+  "forks": 62885,
+  "openIssues": 58013,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -27,10 +27,10 @@
     "openai"
   ],
   "createdAt": "2025-07-22T22:22:28Z",
-  "pushedAt": "2026-12-17T06:13:09Z",
+  "pushedAt": "2026-12-21T11:56:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
-  "readme": "The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM.",
+  "readme": "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in.",
   "category": "ai-agents",
   "categories": [
     "ai-agents",
@@ -52,5 +52,5 @@
     "python"
   ],
   "addedAt": "2026-12-17T06:13:23.887Z",
-  "updatedAt": "2026-12-17T06:13:23.887Z"
+  "updatedAt": "2026-12-21T11:56:45.409Z"
 }

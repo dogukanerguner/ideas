@@ -6,9 +6,9 @@
   "url": "https://github.com/testing-library/react-testing-library",
   "description": "🐐 Simple and complete React DOM testing utilities that encourage good testing practices.",
   "homepage": "https://testing-library.com/react",
-  "stars": 19711,
-  "forks": 1169,
-  "openIssues": 87,
+  "stars": 19718,
+  "forks": 1171,
+  "openIssues": 89,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -31,5 +31,5 @@
     "testing"
   ],
   "addedAt": "2026-12-02T21:07:53.039Z",
-  "updatedAt": "2026-12-14T21:02:45.769Z"
+  "updatedAt": "2026-12-21T11:57:01.238Z"
 }

@@ -6,10 +6,10 @@
   "url": "https://github.com/PopostAI/popost",
   "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
   "homepage": "https://popost.ai",
-  "stars": 3019,
-  "forks": 289,
-  "openIssues": 1,
-  "language": "HTML",
+  "stars": 7701,
+  "forks": 523,
+  "openIssues": 2,
+  "language": "TypeScript",
   "license": "Other",
   "topics": [
     "agent-skills",
@@ -34,7 +34,7 @@
     "youtube"
   ],
   "createdAt": "2026-11-19T07:20:33Z",
-  "pushedAt": "2026-12-17T05:50:29Z",
+  "pushedAt": "2026-12-20T14:35:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/357261964?v=4",
   "readme": "The world’s first project that remakes both videos and image posts, built to recreate viral social content. Works with links from 10+ major social platforms worldwide, including Instagram, TikTok, YouTube, X, Threads, LinkedIn, Reddit, Lemon8, Xiaohongshu, Douyin, WeChat, Weibo, Bilibili, and Kuaishou",
@@ -60,5 +60,5 @@
     "tiktok"
   ],
   "addedAt": "2026-12-17T06:14:53.710Z",
-  "updatedAt": "2026-12-17T06:14:53.710Z"
+  "updatedAt": "2026-12-21T11:56:50.461Z"
 }

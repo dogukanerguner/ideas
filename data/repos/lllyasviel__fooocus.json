@@ -6,8 +6,8 @@
   "url": "https://github.com/lllyasviel/Fooocus",
   "description": "Focus on prompting and generating",
   "homepage": null,
-  "stars": 54110,
-  "forks": 8602,
+  "stars": 54138,
+  "forks": 8570,
   "openIssues": 318,
   "language": "Python",
   "license": "GPL-3.0",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:31.483Z",
-  "updatedAt": "2026-12-14T21:01:58.848Z"
+  "updatedAt": "2026-12-21T11:56:37.141Z"
 }

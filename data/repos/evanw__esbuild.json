@@ -7,8 +7,8 @@
   "description": "An extremely fast bundler for the web",
   "homepage": "https://esbuild.github.io/",
   "stars": 40267,
-  "forks": 1504,
-  "openIssues": 756,
+  "forks": 1508,
+  "openIssues": 763,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -48,5 +48,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:17.536Z",
-  "updatedAt": "2026-12-14T21:01:30.986Z"
+  "updatedAt": "2026-12-21T11:56:23.815Z"
 }

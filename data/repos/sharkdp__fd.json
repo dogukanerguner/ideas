@@ -6,9 +6,9 @@
   "url": "https://github.com/sharkdp/fd",
   "description": "A simple, fast and user-friendly alternative to 'find'",
   "homepage": null,
-  "stars": 45389,
-  "forks": 1376,
-  "openIssues": 186,
+  "stars": 45484,
+  "forks": 1383,
+  "openIssues": 189,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -42,5 +42,5 @@
     "open-source-alternative"
   ],
   "addedAt": "2026-12-02T21:07:47.251Z",
-  "updatedAt": "2026-12-14T21:02:35.453Z"
+  "updatedAt": "2026-12-21T11:56:56.451Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/blader/humanizer",
   "description": "Agent skill that removes signs of AI-generated writing from text",
   "homepage": "https://skills.sh/blader/humanizer",
-  "stars": 80710,
-  "forks": 6406,
-  "openIssues": 3,
+  "stars": 83098,
+  "forks": 6630,
+  "openIssues": 7,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -27,10 +27,10 @@
     "writing-tools"
   ],
   "createdAt": "2026-01-18T05:30:15Z",
-  "pushedAt": "2026-12-13T07:49:04Z",
+  "pushedAt": "2026-12-19T23:47:48Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
-  "readme": "No terminal? Open the prompt, copy it into your chat and paste your draft underneath. Give your agent a draft and a little context about who’s writing. Here’s the prompt that produced the example above with Claude Sonnet 5.5. A customer waiting on a refund wants to know when the money will show up. A friend watering your tomatoes probably knows how you talk. Humanizer edits for the person on the other end.",
+  "readme": "An agent skill that rewrites AI-sounding English prose so it reads like you wrote it. If you don't use a terminal, open SKILL.md, copy the prompt into your chat, and paste your draft underneath. I liked the prototype, though the onboarding still feels a little clunky.",
   "category": "ai-coding",
   "categories": [
     "ai-coding",
@@ -54,5 +54,5 @@
     "openai"
   ],
   "addedAt": "2026-11-11T18:40:19.729Z",
-  "updatedAt": "2026-12-14T21:01:02.356Z"
+  "updatedAt": "2026-12-21T11:56:14.503Z"
 }

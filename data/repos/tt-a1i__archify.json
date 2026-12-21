@@ -6,9 +6,9 @@
   "url": "https://github.com/tt-a1i/archify",
   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
   "homepage": "https://archify.si",
-  "stars": 112810,
-  "forks": 7769,
-  "openIssues": 403,
+  "stars": 112883,
+  "forks": 7774,
+  "openIssues": 401,
   "language": "JavaScript",
   "license": "Apache-2.0",
   "topics": [
@@ -60,5 +60,5 @@
     "flowchart"
   ],
   "addedAt": "2026-12-21T07:04:29.780Z",
-  "updatedAt": "2026-12-21T07:04:29.780Z"
+  "updatedAt": "2026-12-21T11:57:03.281Z"
 }

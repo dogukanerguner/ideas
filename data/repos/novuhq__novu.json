@@ -6,9 +6,9 @@
   "url": "https://github.com/novuhq/novu",
   "description": "The open-source communication infrastructure for agents and products",
   "homepage": "https://go.novu.co/github",
-  "stars": 40513,
-  "forks": 4589,
-  "openIssues": 88,
+  "stars": 40528,
+  "forks": 4603,
+  "openIssues": 94,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -29,7 +29,7 @@
     "typescript"
   ],
   "createdAt": "2021-08-26T15:22:44Z",
-  "pushedAt": "2026-12-14T15:34:33Z",
+  "pushedAt": "2026-12-21T11:54:45Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/77433905?v=4",
   "readme": "One API and one unified conversation model to connect your products and your agents to every channel your users live on — Inbox, Email, SMS, Push, Chat, Slack, Microsoft Teams, Telegram, and more. Report a bug · Docs · Website · Join our Discord · Changelog · Roadmap · X · Contact us",
@@ -56,6 +56,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:49.089Z",
-  "updatedAt": "2026-12-14T21:02:13.610Z",
+  "updatedAt": "2026-12-21T11:56:45.485Z",
   "manualCategory": true
 }

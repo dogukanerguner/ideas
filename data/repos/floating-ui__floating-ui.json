@@ -6,9 +6,9 @@
   "url": "https://github.com/floating-ui/floating-ui",
   "description": "A JavaScript library to position floating elements and create interactions for them.",
   "homepage": "https://floating-ui.com",
-  "stars": 32953,
-  "forks": 1763,
-  "openIssues": 108,
+  "stars": 32980,
+  "forks": 1773,
+  "openIssues": 49,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "tooltip-position"
   ],
   "createdAt": "2016-03-29T17:00:47Z",
-  "pushedAt": "2026-11-12T08:46:37Z",
+  "pushedAt": "2026-12-18T06:53:23Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/58035617?v=4",
   "readme": "[!NOTE] Popper is now Floating UI! For Popper v2, visit its dedicated branch and its documentation. For help on migrating, check out the Migration Guide. Floating UI is a small library that helps you create \"floating\" elements such as tooltips, popovers, dropdowns, and more.",
@@ -43,5 +43,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:19.755Z",
-  "updatedAt": "2026-12-14T21:01:34.895Z"
+  "updatedAt": "2026-12-21T11:56:25.360Z"
 }

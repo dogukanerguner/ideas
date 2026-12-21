@@ -6,9 +6,9 @@
   "url": "https://github.com/modelcontextprotocol/go-sdk",
   "description": "The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration with Google.",
   "homepage": "https://modelcontextprotocol.io",
-  "stars": 5472,
-  "forks": 636,
-  "openIssues": 81,
+  "stars": 5490,
+  "forks": 642,
+  "openIssues": 82,
   "language": "Go",
   "license": "Other",
   "topics": [
@@ -16,7 +16,7 @@
     "mcp"
   ],
   "createdAt": "2025-04-23T10:07:33Z",
-  "pushedAt": "2026-12-14T17:04:17Z",
+  "pushedAt": "2026-12-18T13:32:21Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4",
   "readme": "This repository contains an implementation of the official Go software development kit (SDK) for the Model Context Protocol (MCP). The github.com/modelcontextprotocol/go-sdk/mcp package defines the primary APIs for constructing and using MCP clients and servers. The github.com/modelcontextprotocol/go-sdk/jsonrpc package is for users implementing their own transports. The github.com/modelcontextprotocol/go-sdk/auth package provides some primitives for supporting OAuth. The github.com/modelcontextprotocol/go-sdk/oauthex package provides extensions to the OAuth protocol, such as ProtectedResourceMetadata. The github.com/modelcontextprotocol/go-sdk/extensions/skills package provides opt-in…",
@@ -29,5 +29,5 @@
     "mcp"
   ],
   "addedAt": "2026-12-02T21:07:35.991Z",
-  "updatedAt": "2026-12-14T21:02:06.687Z"
+  "updatedAt": "2026-12-21T11:56:42.368Z"
 }

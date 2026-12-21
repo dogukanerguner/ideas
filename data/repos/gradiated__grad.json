@@ -6,9 +6,9 @@
   "url": "https://github.com/Gradiated/grad",
   "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
   "homepage": "https://gradiated.com/docs/training",
-  "stars": 1117,
-  "forks": 59,
-  "openIssues": 34,
+  "stars": 1549,
+  "forks": 93,
+  "openIssues": 41,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -22,7 +22,7 @@
     "training"
   ],
   "createdAt": "2026-11-26T23:13:51Z",
-  "pushedAt": "2026-12-16T06:42:46Z",
+  "pushedAt": "2026-12-21T11:55:39Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/310135902?v=4",
   "readme": "grad is an open-source post-training stack for building task-specific models. A small model (100M-27B parameters) trained on the right context outperforms Astra / Fable for a tiny fraction of the cost and latency, often being 100-1000x cheaper. This allows you to use them in production for use cases a frontier model would be prohibitively expensive or slow for - like model-routing, safety classifiers, decision models or embeddings.",
@@ -42,5 +42,5 @@
     "python"
   ],
   "addedAt": "2026-12-16T06:46:08.151Z",
-  "updatedAt": "2026-12-16T06:46:08.151Z"
+  "updatedAt": "2026-12-21T11:56:28.778Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/SWE-agent/SWE-agent",
   "description": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]",
   "homepage": "https://swe-agent.com",
-  "stars": 20981,
-  "forks": 2294,
-  "openIssues": 195,
+  "stars": 21011,
+  "forks": 2302,
+  "openIssues": 198,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "lms"
   ],
   "createdAt": "2024-04-02T04:09:47Z",
-  "pushedAt": "2026-12-08T00:01:24Z",
+  "pushedAt": "2026-12-14T22:56:36Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/166046056?v=4",
   "readme": "[!warning] Most of our current development effort is on mini-swe-agent, which has superseded SWE-agent. It matches the performance performance of SWE-agent, while being much simpler. See the FAQ for more details about the differences. Our general recommendation is to use mini-SWE-agent instead of SWE-agent going forward.",
@@ -40,5 +40,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:50.679Z",
-  "updatedAt": "2026-12-14T21:02:42.447Z"
+  "updatedAt": "2026-12-21T11:56:59.786Z"
 }

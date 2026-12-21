@@ -6,9 +6,9 @@
   "url": "https://github.com/BoundaryML/baml",
   "description": "The programming language for agents",
   "homepage": "https://boundaryml.com/explore",
-  "stars": 9684,
-  "forks": 534,
-  "openIssues": 486,
+  "stars": 9710,
+  "forks": 536,
+  "openIssues": 497,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -19,7 +19,7 @@
     "structured-data"
   ],
   "createdAt": "2023-10-06T18:57:41Z",
-  "pushedAt": "2026-12-14T20:49:47Z",
+  "pushedAt": "2026-12-21T09:35:53Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/124114301?v=4",
   "readme": "BAML looks like TypeScript, but every feature is built so agents make fewer mistakes: It has a type system like Rust, but compiles even faster than Go. Types persist at runtime. There is no any nor casting dangerously to any type. Errors are typed and statically analyzed. The filesystem describes the modules/namespaces. Has green threads, and colorless concurrency like Go Built-in tests / eval framework Built-in stdlib for agents Every baml tool is natively designed for agents, with no garbage outputs, etc. Can be run standalone or adopt incrementally (you can call a BAML function from TS, Py, Go, C#, Java, etc).",
@@ -37,5 +37,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:08:14.540Z",
-  "updatedAt": "2026-12-14T21:01:02.898Z"
+  "updatedAt": "2026-12-21T11:56:14.473Z"
 }

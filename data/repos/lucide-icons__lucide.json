@@ -6,9 +6,9 @@
   "url": "https://github.com/lucide-icons/lucide",
   "description": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.",
   "homepage": "https://lucide.dev",
-  "stars": 26483,
-  "forks": 1793,
-  "openIssues": 237,
+  "stars": 26655,
+  "forks": 1814,
+  "openIssues": 246,
   "language": "TypeScript",
   "license": "Other",
   "topics": [
@@ -24,10 +24,10 @@
     "vue"
   ],
   "createdAt": "2020-06-08T15:36:21Z",
-  "pushedAt": "2026-12-14T16:42:13Z",
+  "pushedAt": "2026-12-21T11:43:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/66879934?v=4",
-  "readme": "Lucide is an open-source icon library that provides 1600+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. The library aims to make it easier for designers and developers to incorporate icons into their projects by providing several official packages to make it easier to use these icons in your project.",
+  "readme": "Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. The library aims to make it easier for designers and developers to incorporate icons into their projects by providing several official packages to make it easier to use these icons in your project.",
   "category": "ui",
   "categories": [
     "ui"
@@ -46,5 +46,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:33.843Z",
-  "updatedAt": "2026-12-14T21:02:00.188Z"
+  "updatedAt": "2026-12-21T11:56:38.099Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/agentenv/agentflow",
   "description": "Orchestrate thousands of agents and harnesses as a graph programatically",
   "homepage": null,
-  "stars": 1426,
-  "forks": 286,
+  "stars": 1427,
+  "forks": 285,
   "openIssues": 17,
   "language": "Python",
   "license": "MIT",
@@ -26,5 +26,5 @@
     "python"
   ],
   "addedAt": "2026-11-12T09:20:34.180Z",
-  "updatedAt": "2026-12-14T21:00:46.349Z"
+  "updatedAt": "2026-12-21T11:56:10.316Z"
 }

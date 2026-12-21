@@ -6,9 +6,9 @@
   "url": "https://github.com/doorlessai/explainer-video",
   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
   "homepage": "https://doorlessai.github.io/explainer-video/",
-  "stars": 1652,
-  "forks": 219,
-  "openIssues": 1,
+  "stars": 4740,
+  "forks": 754,
+  "openIssues": 2,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "youtube-automation"
   ],
   "createdAt": "2026-12-06T11:32:02Z",
-  "pushedAt": "2026-12-15T05:30:46Z",
+  "pushedAt": "2026-12-20T11:53:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/368850227?v=4",
   "readme": "Recreate the visual styles of 100+ viral YouTube channels in pure code — $0 AI video cost. 💬 One prompt → 🎨 Pick from 100+ viral YouTube styles → 🎬 Finished 1080p MP4 (voice, captions & sound) 132 deterministic Three.js, WebGL & Canvas templates — 100+ inspired by top YouTube explainer channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) plus 32 for SaaS 3D launches, CLI demos & Shorts. Render crisp 1080p MP4s locally with Claude Code, Codex, Google Antigravity or Cursor.",
@@ -61,7 +61,7 @@
     "motion-graphics"
   ],
   "addedAt": "2026-12-15T19:28:18.684Z",
-  "updatedAt": "2026-12-15T19:28:18.684Z",
+  "updatedAt": "2026-12-21T11:56:21.331Z",
   "note": "Agent skill: 132 Three.js/Canvas explainer video templates rendered to 1080p MP4 locally, no AI video cost",
   "manualCategory": true
 }

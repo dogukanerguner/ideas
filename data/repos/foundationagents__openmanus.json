@@ -6,9 +6,9 @@
   "url": "https://github.com/FoundationAgents/OpenManus",
   "description": "No fortress, purely open ground.  OpenManus is Coming.",
   "homepage": "https://openmanus.github.io/",
-  "stars": 59101,
-  "forks": 10235,
-  "openIssues": 448,
+  "stars": 59121,
+  "forks": 10241,
+  "openIssues": 446,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:19.915Z",
-  "updatedAt": "2026-12-14T21:01:36.363Z"
+  "updatedAt": "2026-12-21T11:56:25.936Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/vitejs/vite",
   "description": "Next generation frontend tooling. It's fast!",
   "homepage": "http://vite.dev",
-  "stars": 84496,
-  "forks": 9369,
-  "openIssues": 880,
+  "stars": 84603,
+  "forks": 9444,
+  "openIssues": 890,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -19,7 +19,7 @@
     "vite"
   ],
   "createdAt": "2020-04-21T05:03:57Z",
-  "pushedAt": "2026-12-14T17:33:10Z",
+  "pushedAt": "2026-12-21T10:19:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/65625612?v=4",
   "readme": "💡 Instant Server Start ⚡️ Lightning Fast HMR 🛠️ Rich Features 📦 Optimized Build 🔩 Universal Plugin Interface 🔑 Fully Typed APIs Vite (French word for \"quick\", pronounced /viːt/, like \"veet\") is a build tool that aims to provide a faster and leaner development experience for modern web projects. It consists of two major parts:",
@@ -36,5 +36,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:38.393Z",
-  "updatedAt": "2026-12-14T21:02:53.498Z"
+  "updatedAt": "2026-12-21T11:57:05.634Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/mantinedev/mantine",
   "description": "A fully featured React components library",
   "homepage": "https://mantine.dev",
-  "stars": 32114,
-  "forks": 2480,
-  "openIssues": 114,
+  "stars": 32136,
+  "forks": 2487,
+  "openIssues": 129,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,7 +20,7 @@
     "uikit"
   ],
   "createdAt": "2021-01-07T14:02:19Z",
-  "pushedAt": "2026-12-14T18:13:01Z",
+  "pushedAt": "2026-12-20T12:27:26Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/79146003?v=4",
   "readme": "Documentation Contribute Ask question or give feedback Changelog Follow on X Join Discord community @mantine/hooks – collection of 80+ hooks for state and UI management @mantine/core – core components library – 100+ components @mantine/form – forms management library @mantine/charts – recharts based charts library @mantine/notifications – a fully featured notifications system @mantine/spotlight – Ctrl + K command center for your application @mantine/code-highlight – code highlight built with highlight.js @mantine/tiptap – a Tiptap based rich text editor @mantine/dropzone – manages files drag 'n' drop to an area or entire screen @mantine/carousel – Carousel component @mantine/nprogress –…",
@@ -38,5 +38,5 @@
     "uikit"
   ],
   "addedAt": "2026-11-11T17:41:33.446Z",
-  "updatedAt": "2026-12-14T21:02:01.179Z"
+  "updatedAt": "2026-12-21T11:56:38.725Z"
 }

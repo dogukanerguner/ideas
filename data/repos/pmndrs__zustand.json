@@ -6,9 +6,9 @@
   "url": "https://github.com/pmndrs/zustand",
   "description": "🐻 Bear necessities for state management in React",
   "homepage": "https://zustand-demo.pmnd.rs/",
-  "stars": 59133,
-  "forks": 2938,
-  "openIssues": 4,
+  "stars": 59138,
+  "forks": 2374,
+  "openIssues": 3,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -38,5 +38,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:38.525Z",
-  "updatedAt": "2026-12-14T21:02:22.976Z"
+  "updatedAt": "2026-12-21T11:56:49.882Z"
 }

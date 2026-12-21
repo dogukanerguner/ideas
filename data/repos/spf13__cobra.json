@@ -6,9 +6,9 @@
   "url": "https://github.com/spf13/cobra",
   "description": "A Commander for modern Go CLI interactions",
   "homepage": "https://cobra.dev",
-  "stars": 44966,
-  "forks": 3590,
-  "openIssues": 526,
+  "stars": 44964,
+  "forks": 3409,
+  "openIssues": 533,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -30,7 +30,7 @@
     "subcommands"
   ],
   "createdAt": "2013-09-03T20:40:26Z",
-  "pushedAt": "2026-12-12T16:32:08Z",
+  "pushedAt": "2026-12-19T18:12:35Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/173412?v=4",
   "readme": "Used by Kubernetes, Hugo, GitHub CLI, Helm, Istio, Docker, CockroachDB, and Pulumi. This list contains a more extensive list of projects using Cobra. Cobra is a library providing a simple interface to create powerful modern CLI interfaces similar to git & go tools.",
@@ -55,5 +55,5 @@
     "subcommands"
   ],
   "addedAt": "2026-12-02T21:07:48.062Z",
-  "updatedAt": "2026-12-14T21:02:37.491Z"
+  "updatedAt": "2026-12-21T11:56:57.296Z"
 }

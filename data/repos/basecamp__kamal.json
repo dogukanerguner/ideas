@@ -6,14 +6,14 @@
   "url": "https://github.com/basecamp/kamal",
   "description": "Deploy web apps anywhere.",
   "homepage": "https://kamal-deploy.org",
-  "stars": 14812,
-  "forks": 776,
-  "openIssues": 185,
+  "stars": 14822,
+  "forks": 781,
+  "openIssues": 171,
   "language": "Ruby",
   "license": "MIT",
   "topics": [],
   "createdAt": "2023-01-07T14:32:08Z",
-  "pushedAt": "2026-12-05T10:03:38Z",
+  "pushedAt": "2026-12-18T12:53:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/13131?v=4",
   "readme": "From bare metal to cloud VMs, deploy web apps anywhere with zero downtime. Kamal uses kamal-proxy to seamlessly switch requests between containers. Works seamlessly across multiple servers, using SSHKit to execute commands. Originally built for Rails apps, Kamal will work with any type of web app that can be containerized with Docker.",
@@ -25,5 +25,5 @@
     "ruby"
   ],
   "addedAt": "2026-12-02T21:07:11.915Z",
-  "updatedAt": "2026-12-14T21:01:00.320Z"
+  "updatedAt": "2026-12-21T11:56:13.842Z"
 }

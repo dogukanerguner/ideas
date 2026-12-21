@@ -6,7 +6,7 @@
   "url": "https://github.com/steven-tey/precedent",
   "description": "An opinionated collection of components, hooks, and utilities for your Next.js project.",
   "homepage": "https://precedent.dev",
-  "stars": 5115,
+  "stars": 5113,
   "forks": 493,
   "openIssues": 33,
   "language": "TypeScript",
@@ -56,5 +56,5 @@
     "tailwind"
   ],
   "addedAt": "2026-12-02T21:07:49.120Z",
-  "updatedAt": "2026-12-14T21:02:38.932Z"
+  "updatedAt": "2026-12-21T11:56:58.185Z"
 }

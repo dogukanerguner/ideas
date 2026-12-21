@@ -6,9 +6,9 @@
   "url": "https://github.com/charmbracelet/vhs",
   "description": "Your CLI home video recorder 📼",
   "homepage": null,
-  "stars": 21611,
-  "forks": 516,
-  "openIssues": 171,
+  "stars": 21649,
+  "forks": 522,
+  "openIssues": 177,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -22,7 +22,7 @@
     "video"
   ],
   "createdAt": "2022-07-19T14:28:36Z",
-  "pushedAt": "2026-12-08T12:48:19Z",
+  "pushedAt": "2026-12-16T07:37:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/57376114?v=4",
   "readme": "Write terminal GIFs as code for integration testing and demoing your CLI tools. Tape files consist of a series of commands. The commands are instructions for VHS to perform on its virtual terminal. For a list of all possible commands see the command reference. All done! You should see a new file called demo.gif (or whatever you named the Output) in the directory.",
@@ -41,5 +41,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:13.633Z",
-  "updatedAt": "2026-12-14T21:01:09.393Z"
+  "updatedAt": "2026-12-21T11:56:16.153Z"
 }

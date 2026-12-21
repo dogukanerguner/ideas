@@ -6,8 +6,8 @@
   "url": "https://github.com/emilkowalski/vaul",
   "description": "A drawer component for React.",
   "homepage": "https://vaul.emilkowal.ski",
-  "stars": 8861,
-  "forks": 380,
+  "stars": 8886,
+  "forks": 383,
   "openIssues": 164,
   "language": "TypeScript",
   "license": "MIT",
@@ -33,5 +33,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:35.534Z",
-  "updatedAt": "2026-12-14T21:01:29.417Z"
+  "updatedAt": "2026-12-21T11:56:23.143Z"
 }

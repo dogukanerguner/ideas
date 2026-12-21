@@ -6,9 +6,9 @@
   "url": "https://github.com/gatsbyjs/gatsby",
   "description": "React-based framework with performance, scalability, and security built in.",
   "homepage": "https://www.gatsbyjs.com",
-  "stars": 55908,
-  "forks": 10050,
-  "openIssues": 463,
+  "stars": 55905,
+  "forks": 10044,
+  "openIssues": 467,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -21,7 +21,7 @@
     "web-app"
   ],
   "createdAt": "2015-05-21T22:43:05Z",
-  "pushedAt": "2026-12-09T19:18:05Z",
+  "pushedAt": "2026-12-20T16:17:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/12551863?v=4",
   "readme": "Gatsby is a free and open-source framework based on React that helps developers build blazing fast websites and apps. It combines the control and scalability of dynamically rendered sites with the speed of static-site generation, creating a whole new web of possibilities.",
@@ -40,5 +40,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:20.601Z",
-  "updatedAt": "2026-12-14T21:01:37.793Z"
+  "updatedAt": "2026-12-21T11:56:26.830Z"
 }

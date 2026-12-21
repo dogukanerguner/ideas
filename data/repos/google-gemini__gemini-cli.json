@@ -6,9 +6,9 @@
   "url": "https://github.com/google-gemini/gemini-cli",
   "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
   "homepage": "https://geminicli.com",
-  "stars": 109970,
-  "forks": 15161,
-  "openIssues": 857,
+  "stars": 110149,
+  "forks": 15195,
+  "openIssues": 899,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -21,7 +21,7 @@
     "mcp-server"
   ],
   "createdAt": "2025-04-17T17:04:31Z",
-  "pushedAt": "2026-12-14T20:27:29Z",
+  "pushedAt": "2026-12-21T00:39:25Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
   "readme": "Gemini CLI (gemini) is an open-source terminal agent maintained for enterprise Gemini Code Assist workflows on Google Cloud. Learn more in the Gemini CLI documentation. See Gemini CLI installation, execution, and releases for recommended system specifications and a detailed installation guide.",
@@ -41,6 +41,6 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:27.265Z",
-  "updatedAt": "2026-12-14T21:01:41.686Z",
+  "updatedAt": "2026-12-21T11:56:28.481Z",
   "manualCategory": true
 }

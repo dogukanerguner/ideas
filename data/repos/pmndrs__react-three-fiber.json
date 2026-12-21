@@ -6,9 +6,9 @@
   "url": "https://github.com/pmndrs/react-three-fiber",
   "description": "🇨🇭 A React renderer for Three.js",
   "homepage": "https://docs.pmnd.rs/react-three-fiber",
-  "stars": 34379,
-  "forks": 2194,
-  "openIssues": 22,
+  "stars": 34537,
+  "forks": 2215,
+  "openIssues": 27,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -39,5 +39,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:34.620Z",
-  "updatedAt": "2026-12-14T21:02:22.972Z"
+  "updatedAt": "2026-12-21T11:56:49.862Z"
 }

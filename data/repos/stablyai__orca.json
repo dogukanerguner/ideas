@@ -6,12 +6,13 @@
   "url": "https://github.com/stablyai/orca",
   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
   "homepage": "https://orca.dev",
-  "stars": 182706,
-  "forks": 11781,
-  "openIssues": 13194,
+  "stars": 200975,
+  "forks": 13033,
+  "openIssues": 15300,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
+    "ade",
     "agent-ide",
     "ai-agents",
     "automation",
@@ -22,7 +23,6 @@
     "grok-bot",
     "hermes-agent",
     "mobile-app",
-    "muse",
     "openclaw",
     "opencode",
     "orchestration",
@@ -34,7 +34,7 @@
     "yc-backed"
   ],
   "createdAt": "2026-03-17T03:28:57Z",
-  "pushedAt": "2026-12-14T20:59:27Z",
+  "pushedAt": "2026-12-21T11:56:50Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
   "readme": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Bot Schedules Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires. Bot Memory in Markdown: a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit. Drag Files to Agents: drag files from the explorer, or images from your desktop, straight into an agent's prompt. Jump Anywhere: one shortcut jumps to any workspace or tab across every repo and host. Rich Previews: open images, PDFs, and Markdown right in the workspace, next to the…",
@@ -45,6 +45,7 @@
     "ai-coding"
   ],
   "tags": [
+    "ade",
     "agent-ide",
     "ai-agents",
     "automation",
@@ -55,11 +56,10 @@
     "grok-bot",
     "hermes-agent",
     "mobile-app",
-    "muse",
     "openclaw",
     "opencode",
     "orchestration"
   ],
   "addedAt": "2026-12-12T08:33:37.196Z",
-  "updatedAt": "2026-12-14T21:02:37.772Z"
+  "updatedAt": "2026-12-21T11:56:57.651Z"
 }

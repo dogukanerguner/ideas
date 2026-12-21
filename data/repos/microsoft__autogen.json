@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/autogen",
   "description": "A programming framework for agentic AI",
   "homepage": "https://microsoft.github.io/autogen/",
-  "stars": 62002,
-  "forks": 9470,
-  "openIssues": 1171,
+  "stars": 62013,
+  "forks": 9471,
+  "openIssues": 1168,
   "language": "Python",
   "license": "CC-BY-4.0",
   "topics": [
@@ -47,5 +47,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:21.569Z",
-  "updatedAt": "2026-12-14T21:02:03.259Z"
+  "updatedAt": "2026-12-21T11:56:39.803Z"
 }
