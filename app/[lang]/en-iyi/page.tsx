@@ -61,6 +61,12 @@ export default async function RoundupIndex({ params }: P) {
           ))}
         </ul>
       </article>
+      <section className="panel stack-gap">
+        <div className="panel-pad chips">
+          <Link href="/tr/karsilastir" className="chip">⚖️ X vs Y karşılaştırmaları</Link>
+          <Link href="/tr/kurulum" className="chip">Kurulum rehberleri</Link>
+        </div>
+      </section>
     </main>
   );
 }

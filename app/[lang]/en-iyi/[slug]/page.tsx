@@ -7,6 +7,7 @@ import { guidePath } from "@/lib/guides";
 import { lhref, metaText, num, social } from "@/lib/i18n";
 import { isOsiLicense, liveRoundups, roundup, roundupItems, roundupPath, type Item, type Roundup } from "@/lib/roundups";
 import { SITE } from "@/lib/site";
+import { comparePath, compareShort, comparisonsWithin } from "@/lib/compare";
 
 type P = PageProps<"/[lang]/en-iyi/[slug]">;
 
@@ -145,6 +146,16 @@ export default async function RoundupPage({ params }: P) {
           {qa.map((f) => (<details key={f.q} open><summary>{f.q}</summary><p>{f.a}</p></details>))}
         </div>
       </section>
+      {comparisonsWithin(u.ids).length > 0 && (
+        <section className="panel stack-gap">
+          <div className="panel-pad">
+            <h2 className="h" style={{ marginBottom: 8 }}>Karşılaştırmalar</h2>
+            <div className="chips">
+              {comparisonsWithin(u.ids).map((x) => <Link key={x.slug} href={lhref("tr", comparePath(x))} className="chip">⚖️ {compareShort(x)}</Link>)}
+            </div>
+          </div>
+        </section>
+      )}
       {others.length > 0 && (
         <section className="panel stack-gap">
           <div className="panel-pad">

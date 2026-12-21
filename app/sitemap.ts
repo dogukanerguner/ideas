@@ -6,6 +6,7 @@ import { TREND_AT } from "@/lib/trend";
 import { trendDay, trendDays } from "@/lib/trend-days";
 import { guidePath, guides } from "@/lib/guides";
 import { liveRoundups, roundupPath } from "@/lib/roundups";
+import { comparePath, comparisons } from "@/lib/compare";
 
 type Entry = MetadataRoute.Sitemap[number];
 
@@ -34,6 +35,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...guides().map((g): Entry => ({ url: `${SITE.url}/tr${guidePath(g)}`, lastModified: new Date(g.video.date), changeFrequency: "monthly", priority: 0.8 })),
     { url: `${SITE.url}/tr/en-iyi`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     ...liveRoundups().map((u): Entry => ({ url: `${SITE.url}/tr${roundupPath(u)}`, lastModified: now, changeFrequency: "daily", priority: 0.8 })),
+    { url: `${SITE.url}/tr/karsilastir`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
+    ...comparisons().map((c): Entry => ({ url: `${SITE.url}/tr${comparePath(c)}`, lastModified: now, changeFrequency: "weekly", priority: 0.7 })),
     ...popularTags(5).flatMap((tg) => both(`/t/${tg.tag}`, { lastModified: now, changeFrequency: "weekly", priority: 0.4 })),
   ];
 }

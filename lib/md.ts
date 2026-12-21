@@ -9,6 +9,7 @@ import type { Doc } from "./types.ts";
 import { videoFor, videoUrl } from "./videos.ts";
 import { guidePath, guides, guideTitle } from "./guides.ts";
 import { liveRoundups, roundupItems, roundupPath } from "./roundups.ts";
+import { comparePath, compareShort, comparisons } from "./compare.ts";
 
 export const repoPath = (r: { owner: string; name: string }) => `/r/${r.owner}/${r.name}`;
 export const repoUrl = (r: { owner: string; name: string }) => `${SITE.url}${repoPath(r)}`;
@@ -111,6 +112,7 @@ ${allRepos().length} curated GitHub repositories in ${CATEGORIES.length} categor
 - Open-source alternatives to a repository (ranked by stars): ${SITE.url}/alternatives/{owner}/{repo}
 - Turkish step-by-step install guides with video (kurulum rehberleri): ${SITE.url}/tr/kurulum
 - Turkish "best of" lists, e.g. Claude Code alternatives, local LLM tools, n8n alternatives (en iyi listeler): ${SITE.url}/tr/en-iyi
+- Turkish side-by-side comparisons, e.g. Dify vs Langflow, Ollama vs llama.cpp (karşılaştırmalar): ${SITE.url}/tr/karsilastir
 - Everything in one file: ${SITE.url}/llms-full.txt
 - JSON catalog: ${SITE.url}/api/repos
 - OpenAPI spec: ${SITE.url}/openapi.json
@@ -130,6 +132,10 @@ ${guides().map((g) => `- [${guideTitle(g)}](${SITE.url}/tr${guidePath(g)}): ${g.
 ## Turkish "best of" lists (en iyi listeler)
 Hand-picked catalog repos for common Turkish searches, ranked by GitHub stars, with license and links to install guides.
 ${liveRoundups().map((u) => `- [${u.title}](${SITE.url}/tr${roundupPath(u)}): ${roundupItems(u).slice(0, 6).map((x) => x.r.fullName).join(", ")}`).join("\n")}
+
+## Turkish comparisons (karşılaştırmalar)
+Two catalog repos side by side: GitHub stars, license, language, last push and links to install guides.
+${comparisons().map((c) => `- [${compareShort(c)}](${SITE.url}/tr${comparePath(c)}): ${c.a.r.fullName} · ${c.b.r.fullName}`).join("\n")}
 
 ## Categories
 ${counts.map(({ slug, count }) => { const c = getCategory(slug); return `- [${c.name}](${SITE.url}/c/${slug}.md): ${c.blurb} (${count} repos)`; }).join("\n")}

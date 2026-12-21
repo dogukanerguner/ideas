@@ -6,6 +6,7 @@ import { CopyButton } from "@/components/client";
 import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
 import { videoFor, videoLd, videoThumb, videoUrl } from "@/lib/videos";
 import { guideFor, guidePath } from "@/lib/guides";
+import { comparePath, comparisonsFor } from "@/lib/compare";
 import { facts, trendFor } from "@/lib/trend";
 import { ago, allRepos, alternatives, fmtStars, getRepo, hasAlternativesPage, hasTagPage, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
 import { SITE } from "@/lib/site";
@@ -206,6 +207,17 @@ export default async function RepoPage({ params }: P) {
           </span>
         </div>
       </article>
+
+      {comparisonsFor(r).length > 0 && (
+        <section className="panel stack-gap" aria-labelledby="cmp-h">
+          <div className="panel-pad">
+            <h2 id="cmp-h" className="h" style={{ marginBottom: 8 }}>{lang === "tr" ? "Karşılaştırmalar" : "Comparisons (in Turkish)"}</h2>
+            <div className="chips">
+              {comparisonsFor(r).map((x) => <Link key={x.slug} href={lhref("tr", comparePath(x))} className="chip">⚖️ {x.a.r.name} vs {x.b.r.name}</Link>)}
+            </div>
+          </div>
+        </section>
+      )}
 
       {alts.length > 0 && (
         <section className="panel stack-gap" aria-labelledby="alt-h">
