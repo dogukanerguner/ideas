@@ -1,0 +1,31 @@
+/* AIRepo's own YouTube install videos (data/videos.json, built by scripts/videos.ts).
+   A video counts only when YouTube serves it publicly (oEmbed check) and its scheduled time has passed. */
+import list from "../data/videos.json" with { type: "json" };
+
+export type Video = { id: string; repo: string; label: string; date: string; title: string | null; public: boolean };
+
+const ALL = list as Video[];
+
+export const videoUrl = (v: Video) => `https://www.youtube.com/watch?v=${v.id}`;
+export const videoThumb = (v: Video) => `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+
+/** the newest public install video for a repo, if any */
+export function videoFor(r: { fullName: string }): Video | undefined {
+  const key = r.fullName.toLowerCase();
+  const now = Date.now();
+  return ALL.filter((v) => v.public && v.title && v.repo.toLowerCase() === key && Date.parse(v.date) <= now).sort((a, b) => b.date.localeCompare(a.date))[0];
+}
+
+/** schema.org VideoObject from fields we actually have */
+export function videoLd(v: Video) {
+  return {
+    "@type": "VideoObject",
+    name: v.title,
+    url: videoUrl(v),
+    embedUrl: `https://www.youtube.com/embed/${v.id}`,
+    thumbnailUrl: videoThumb(v),
+    uploadDate: v.date,
+    inLanguage: "tr",
+    publisher: { "@type": "Organization", name: "AIRepo", url: "https://www.youtube.com/@airepostore" },
+  };
+}

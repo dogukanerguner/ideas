@@ -1,0 +1,490 @@
+[
+ {
+  "id": "4i9vhYMfkL8",
+  "repo": "google-labs-code/design.md",
+  "label": "design.md · Yapay Zekâ Hep Aynı Siteyi mi Yapıyor?",
+  "date": "2026-11-28T18:00:00+03:00",
+  "title": "DESIGN.md Kurulum: Yapay Zekâ Hep Aynı Siteyi mi Yapıyor? (Claude Code + Kullanım)",
+  "public": true
+ },
+ {
+  "id": "IlHyuIN5f4o",
+  "repo": "openmontageinc/openmontage",
+  "label": "OpenMontage · Bu Animasyon Filmini Yapay Zekâ Yaptı ($1,33)",
+  "date": "2026-11-29T18:00:00+03:00",
+  "title": "OpenMontage Kurulum: Bu Animasyon Filmini Yapay Zekâ Yaptı ($1,33, Açık Kaynak)",
+  "public": true
+ },
+ {
+  "id": "uSicbD1y4rM",
+  "repo": "graphify-labs/graphify",
+  "label": "Graphify · Yapay Zekâ Ajanın Token Yakmasın",
+  "date": "2026-12-01T18:00:00+03:00",
+  "title": "Graphify Kurulum: Yapay Zekâ Ajanın Token Yakmasın, Kodunu Haritaya Çevir (Kullanım)",
+  "public": true
+ },
+ {
+  "id": "Y5CeO9lfzFI",
+  "repo": "openhands/openhands",
+  "label": "OpenHands · Yapay Zekâ Ajanın Sen Uyurken Çalışsın",
+  "date": "2026-12-03T18:00:00+03:00",
+  "title": "OpenHands Agent Canvas Kurulum: Yapay Zekâ Ajanın Sen Uyurken Çalışsın (Kullanım)",
+  "public": true
+ },
+ {
+  "id": "5mvaagum5UE",
+  "repo": "heygen-com/hyperframes",
+  "label": "HyperFrames · Claude Code ile Video Yap",
+  "date": "2026-12-05T18:00:00+03:00",
+  "title": "HyperFrames Kurulum: Claude Code ile Video Yap (HTML → MP4, Açık Kaynak)",
+  "public": true
+ },
+ {
+  "id": "3PT73Mv6u8w",
+  "repo": "egonex-ai/understand-anything",
+  "label": "Understand-Anything · Kodu Okuma, Haritasını Çıkar",
+  "date": "2026-12-07T18:00:00+03:00",
+  "title": "Understand-Anything Kurulum: Kodu Okuma, Haritasını Çıkar (Claude Code Eklentisi)",
+  "public": true
+ },
+ {
+  "id": "OQ5_jg3jqpU",
+  "repo": "cheaper-inference/omniroute",
+  "label": "OmniRoute · Limit Bitince Ajan Durmasın",
+  "date": "2026-12-09T18:00:00+03:00",
+  "title": "OmniRoute Kurulum: Limit Bitince Ajan Durmasın (Claude Code + 395 Sağlayıcı, Açık Kaynak)",
+  "public": true
+ },
+ {
+  "id": "_7yNKY3X01M",
+  "repo": "browser-use/browser-use",
+  "label": "Browser Use · Tarayıcıyı Ajan Kullansın",
+  "date": "2026-12-11T18:00:00+03:00",
+  "title": "Browser Use Kurulum: Tarayıcıyı Ajan Kullansın (Claude Code + Python, Açık Kaynak)",
+  "public": true
+ },
+ {
+  "id": "rYmRx4kU7xg",
+  "repo": "ollama/ollama",
+  "label": "Ollama · Yapay Zekâyı Kendi Bilgisayarında Çalıştır",
+  "date": "2026-12-13T18:00:00+03:00",
+  "title": "Ollama Kurulum: Yapay Zekâyı Kendi Bilgisayarında Çalıştır (Claude Code + Ücretsiz Model)",
+  "public": true
+ },
+ {
+  "id": "DDjw8WQbI8M",
+  "repo": "unslothai/unsloth",
+  "label": "Unsloth · Kendi Yapay Zekânı Eğit",
+  "date": "2026-12-15T18:00:00+03:00",
+  "title": "Unsloth Kurulum: Yapay Zekâ Modelini Kendi Bilgisayarında Çalıştır ve Eğit (Claude Code + Colab)",
+  "public": true
+ },
+ {
+  "id": "hsWWBrRfskE",
+  "repo": "leonxlnx/taste-skill",
+  "label": "Taste Skill · Bu Siteyi Ajan Yaptı",
+  "date": "2026-12-17T18:00:00+03:00",
+  "title": "Taste Skill Kurulum: Claude Code Profesyonel Şirket Sitesi Yapsın (Açık Kaynak Ajan Becerisi)",
+  "public": true
+ },
+ {
+  "id": "qO6wjZ9sg1Y",
+  "repo": "morluto/rea",
+  "label": "REA · Uygulamaların Nasıl Çalıştığını Çöz",
+  "date": "2026-12-19T18:00:00+03:00",
+  "title": "REA Kurulum: Yapay Zekâ Ajanı Uygulamaların Nasıl Çalıştığını Çözsün (Claude Code + MCP)",
+  "public": true
+ },
+ {
+  "id": "taE7S1AHWG8",
+  "repo": "comfy-org/comfyui",
+  "label": "ComfyUI · Kendi Bilgisayarında Resim Üret",
+  "date": "2026-12-21T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "8BQ30fAedDk",
+  "repo": "walidboulanouar/freefall",
+  "label": "Freefall · Konuş Mac Tıklasın (Skydive alternatifi)",
+  "date": "2026-12-22T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "_VgLG7FAbjk",
+  "repo": "anthropics/claude-code",
+  "label": "Claude Code · Sıfırdan Kurulum",
+  "date": "2026-12-23T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "OUkLRbjxoOU",
+  "repo": "cathrynlavery/diagram-design",
+  "label": "Diagram Design · Bu Diyagramı Ajan Çizdi",
+  "date": "2026-12-25T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "DRtRXHLkrV0",
+  "repo": "n8n-io/n8n",
+  "label": "n8n · Kod Yazmadan Yapay Zekâ Otomasyonu",
+  "date": "2026-12-27T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "UApuvS0dOy0",
+  "repo": "significant-gravitas/autogpt",
+  "label": "AutoGPT · Yapay Zekâdan Bir Ekip Kur",
+  "date": "2026-12-29T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "uzJn_emMf4o",
+  "repo": "blader/humanizer",
+  "label": "Humanizer · Yapay Zekâ Gibi Yazma",
+  "date": "2026-12-31T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "W_SNNg-tFb8",
+  "repo": "lemomo-ai/lemo-opuscar",
+  "label": "Opuscar · Bu Filmi Kod Yaptı",
+  "date": "2027-01-02T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "0AsMPYzXTdY",
+  "repo": "agricidaniel/claude-seo",
+  "label": "Claude SEO · Ücretsiz SEO Denetimi",
+  "date": "2027-01-04T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "Cm6niX0xuIg",
+  "repo": "openai/codex",
+  "label": "Codex · CLI Kurulum",
+  "date": "2027-01-06T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "GPlznd6HJ2k",
+  "repo": "kajisho5/ffmpeg-skill",
+  "label": "ffmpeg-skill · Videoyu Ajan Kessin",
+  "date": "2027-01-08T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "5FVncEBGNvo",
+  "repo": "anomalyco/opencode",
+  "label": "OpenCode · Açık Kaynak Kodlama Ajanı",
+  "date": "2027-01-10T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "ITdkv5OWDWw",
+  "repo": "kilo-org/kilocode",
+  "label": "Kilo Code · VS Code İçin Ücretsiz Ajan",
+  "date": "2027-01-12T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "9o8ODooLBto",
+  "repo": "f/prompts.chat",
+  "label": "prompts.chat · En Büyük Ücretsiz Prompt Kütüphanesi",
+  "date": "2027-01-14T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "pRRgkgRsc0Q",
+  "repo": "open-webui/open-webui",
+  "label": "Open WebUI · Senin ChatGPT'n, Senin Makinende",
+  "date": "2027-01-16T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "BUnwD0eNr8w",
+  "repo": "upstash/context7",
+  "label": "Context7 · Ajanın Eski Kod Yazmasın",
+  "date": "2027-01-18T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "ARhfYMlsEYY",
+  "repo": "remotion-dev/remotion",
+  "label": "Remotion · Bu Video Kodla Yapıldı",
+  "date": "2027-01-20T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "ubwUSIXrPxY",
+  "repo": "openai/whisper",
+  "label": "Whisper · Konuşmayı Ücretsiz Yazıya Dök",
+  "date": "2027-01-22T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "bc_omBjHwso",
+  "repo": "doorlessai/stickman-video-director",
+  "label": "Stickman · Yüzünü Göstermeden YouTube",
+  "date": "2027-01-24T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "pdfBiJo8JMs",
+  "repo": "firecrawl/firecrawl",
+  "label": "Firecrawl · Siteleri Ajanına Okut",
+  "date": "2027-01-26T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "-LFSRcstR6s",
+  "repo": "ggml-org/llama.cpp",
+  "label": "llama.cpp · Yapay Zekâ Kendi Makinende",
+  "date": "2027-01-28T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "vOgRPzt9E6c",
+  "repo": "mem0ai/mem0",
+  "label": "Mem0 · Ajanına Kalıcı Hafıza Ver",
+  "date": "2027-01-30T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "LceYKgO9ffM",
+  "repo": "excalidraw/excalidraw",
+  "label": "Excalidraw · Yazdığın Metin Çizime Dönüşsün",
+  "date": "2027-02-01T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "5-RIVbiaIfY",
+  "repo": "jakeschincariol/youtube-agent-skill",
+  "label": "youtube-agent-skill · YouTube Kanalını Claude Yönetsin",
+  "date": "2027-02-03T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "IRm_fRlgm9s",
+  "repo": "cloudflare/security-audit-skill",
+  "label": "security-audit · Kodundaki Açıkları Ajanın Bulsun",
+  "date": "2027-02-05T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "DLZvU3rRRjY",
+  "repo": "zarazhangrui/frontend-slides",
+  "label": "Frontend Slides · Sunumunu Claude Code Yapsın",
+  "date": "2027-02-07T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "F8dLjZSHcW4",
+  "repo": "louislam/uptime-kuma",
+  "label": "Uptime Kuma · Siten Çökünce Haberin Olsun",
+  "date": "2027-02-09T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "4Jv7eFBGJ9Q",
+  "repo": "e2b-dev/e2b",
+  "label": "E2B · Ajanına Kendi Bulut Bilgisayarını Ver",
+  "date": "2027-02-11T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "Ws_uqMjTlmY",
+  "repo": "nocodb/nocodb",
+  "label": "NocoDB · Ücretsiz Airtable Alternatifi",
+  "date": "2027-02-13T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "g1nt05Qqi8c",
+  "repo": "feitangyuan/onetake",
+  "label": "onetake · Tek Cümleyle Tanıtım Filmi",
+  "date": "2027-02-15T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "a0h5pEIIKNI",
+  "repo": "leonxlnx/earshot",
+  "label": "earshot · Kodlama Ajanın Artık Ses Yapıyor",
+  "date": "2027-02-17T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "Ck8w8FitPgc",
+  "repo": "usebruno/bruno",
+  "label": "Bruno · Hesapsız Postman Alternatifi",
+  "date": "2027-02-19T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "fJeGmHPQjqA",
+  "repo": "docling-project/docling",
+  "label": "Docling · PDF'i Yapay Zekâya Hazırla",
+  "date": "2027-02-21T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "HKeQlPOgfkA",
+  "repo": "twentyhq/twenty",
+  "label": "Twenty · Salesforce'a Açık Kaynak Alternatif",
+  "date": "2027-02-23T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "BXEkxpJyB9c",
+  "repo": "infiniflow/ragflow",
+  "label": "RAGFlow · Cevap Kaynağıyla Gelsin",
+  "date": "2027-02-25T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "pIKtrcEHyWM",
+  "repo": "jesseduffield/lazygit",
+  "label": "lazygit · Git'i Tek Tuşla Kullan",
+  "date": "2027-02-27T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "FH2GtAXUcfY",
+  "repo": "astral-sh/uv",
+  "label": "uv · pip'ten Kat Kat Hızlı",
+  "date": "2027-03-01T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "cPtD3pZXVVM",
+  "repo": "gradio-app/gradio",
+  "label": "Gradio · Python'dan Yapay Zekâ Demosu",
+  "date": "2027-03-03T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "LX2STqPFOCs",
+  "repo": "karpathy/nanochat",
+  "label": "nanochat · Kendi Dil Modelini Sıfırdan Eğit",
+  "date": "2027-03-05T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "28wFnuaW_es",
+  "repo": "coollabsio/coolify",
+  "label": "Coolify · Kendi Vercel'ini Kur",
+  "date": "2027-03-07T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "dpG4sKe_LRA",
+  "repo": "junegunn/fzf",
+  "label": "fzf · Terminalde Her Şeyi Birkaç Harfle Bul",
+  "date": "2027-03-09T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "Plcnh-mTVYY",
+  "repo": "starship/starship",
+  "label": "Starship · Terminalini Güzelleştir",
+  "date": "2027-03-11T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "DMFGC0_8G20",
+  "repo": "coder/code-server",
+  "label": "code-server · VS Code'u Tarayıcıda Çalıştır",
+  "date": "2027-03-13T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "AWZ89qLbZKY",
+  "repo": "shadcn-ui/ui",
+  "label": "shadcn/ui · Kod Senin Olsun",
+  "date": "2027-03-15T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "dma6_qTRldI",
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "label": "UI UX Pro Max · Ajanına Tasarımcı Gibi Düşünmeyi Öğret",
+  "date": "2027-03-17T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "OP8rHVIZrV8",
+  "repo": "ajeetdsouza/zoxide",
+  "label": "zoxide · cd Yerine z Yaz",
+  "date": "2027-03-19T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "LVHKFWT7iag",
+  "repo": "charmbracelet/gum",
+  "label": "gum · Shell Betiklerine Menü Ekle",
+  "date": "2027-03-21T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "3OZa_s7B0gI",
+  "repo": "burntsushi/ripgrep",
+  "label": "ripgrep · grep'ten Kat Kat Hızlı",
+  "date": "2027-03-23T18:00:00+03:00",
+  "title": null,
+  "public": false
+ },
+ {
+  "id": "7BFgToudtD0",
+  "repo": "oven-sh/bun",
+  "label": "Bun · npm'den Kat Kat Hızlı",
+  "date": "2027-03-25T18:00:00+03:00",
+  "title": null,
+  "public": false
+ }
+]

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
+import { videoFor, videoLd, videoThumb, videoUrl } from "@/lib/videos";
 import { facts, trendFor } from "@/lib/trend";
 import { ago, allRepos, alternatives, fmtStars, getRepo, hasAlternativesPage, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
 import { SITE } from "@/lib/site";
@@ -47,6 +48,7 @@ export default async function RepoPage({ params }: P) {
   const d = T.repo;
   const L = (p: string) => lhref(lang, p);
   const alts = alternatives(r, 6);
+  const video = videoFor(r);
   const rel = related(r, 6, new Set(alts.map((a) => a.id)));
   const path = `/r/${r.owner}/${r.name}`;
   const clone = `git clone https://github.com/${r.fullName}.git`;
@@ -86,6 +88,7 @@ export default async function RepoPage({ params }: P) {
                 { "@type": "InteractionCounter", interactionType: "https://schema.org/ShareAction", userInteractionCount: r.forks, name: "GitHub forks" },
               ],
             },
+            ...(video ? [{ ...videoLd(video), "@id": `${SITE.url}${path}#video`, about: { "@id": `${SITE.url}${path}#code` } }] : []),
             { "@type": "FAQPage", inLanguage: lang, mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
             {
               "@type": "BreadcrumbList",
@@ -164,6 +167,19 @@ export default async function RepoPage({ params }: P) {
             <span className="a">$</span> {clone}
             <CopyButton text={clone} msg={d.cloneCopied} />
           </div>
+          {video && (
+            <>
+              <h2 className="h" style={{ margin: "16px 0 8px" }}>{lang === "tr" ? "Kurulum videosu" : "Install video (in Turkish)"}</h2>
+              <a href={videoUrl(video)} target="_blank" rel="noopener" style={{ display: "flex", gap: 12, alignItems: "center", textDecoration: "none" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={videoThumb(video)} alt="" width={160} height={90} loading="lazy" style={{ borderRadius: 8, objectFit: "cover", flexShrink: 0 }} />
+                <span>
+                  <span style={{ display: "block", color: "var(--text)" }}>▶ {video.title}</span>
+                  <span className="muted" style={{ fontSize: 12 }}>{lang === "tr" ? "AIRepo YouTube kanalı · adım adım kurulum" : "AIRepo YouTube channel · step-by-step setup"}</span>
+                </span>
+              </a>
+            </>
+          )}
           <h2 className="h" style={{ margin: "16px 0 8px" }}>{d.handAi}</h2>
           <div className="code code-wrap" style={{ paddingRight: 70 }}>
             {aiPrompt}

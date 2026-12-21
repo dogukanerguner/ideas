@@ -6,6 +6,7 @@ import { SITE } from "./site.ts";
 import { facts, trending, TREND_AT } from "./trend.ts";
 import { trendDay, trendDays } from "./trend-days.ts";
 import type { Doc } from "./types.ts";
+import { videoFor, videoUrl } from "./videos.ts";
 
 export const repoPath = (r: { owner: string; name: string }) => `/r/${r.owner}/${r.name}`;
 export const repoUrl = (r: { owner: string; name: string }) => `${SITE.url}${repoPath(r)}`;
@@ -42,7 +43,7 @@ ${maintenanceSentence(r)}
 \`\`\`bash
 git clone https://github.com/${r.fullName}.git
 \`\`\`
-
+${(() => { const v = videoFor(r); return v ? `\nInstall video (Turkish, AIRepo YouTube): [${v.title}](${videoUrl(v)})\n` : ""; })()}
 ## Alternatives in ${c.name}
 ${alts.map(docLine).join("\n") || "- None listed yet."}
 
