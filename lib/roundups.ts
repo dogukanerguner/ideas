@@ -39,7 +39,7 @@ export const ROUNDUPS: Roundup[] = [
     ],
     keywords: ["en iyi yapay zeka kodlama ajanı", "ücretsiz yapay zeka kodlama", "ücretsiz kodlama ajanı", "açık kaynak kodlama ajanı", "ai coding agent türkçe", "yapay zeka ile kod yazma"],
     categories: ["ai-coding", "cli"],
-    ids: ["anomalyco/opencode", "openai/codex", "OpenHands/OpenHands", "Aider-AI/aider", "aaif-goose/goose", "continuedev/continue", "qwenlm/qwen-code", "kilo-org/kilocode", "roocodeinc/roo-code", "plandex-ai/plandex"],
+    ids: ["anomalyco/opencode", "openai/codex", "OpenHands/OpenHands", "Aider-AI/aider", "aaif-goose/goose", "continuedev/continue", "qwenlm/qwen-code", "kilo-org/kilocode", "plandex-ai/plandex"],
   },
   {
     slug: "claude-code-alternatifleri",
@@ -52,7 +52,7 @@ export const ROUNDUPS: Roundup[] = [
     ],
     keywords: ["claude code alternatifi", "claude code alternatifleri", "ücretsiz claude code alternatifi", "claude code yerine", "claude code açık kaynak alternatif"],
     categories: ["ai-coding"],
-    ids: ["anomalyco/opencode", "openai/codex", "OpenHands/OpenHands", "Aider-AI/aider", "aaif-goose/goose", "qwenlm/qwen-code", "kilo-org/kilocode", "roocodeinc/roo-code", "cheaper-inference/omniroute"],
+    ids: ["anomalyco/opencode", "openai/codex", "OpenHands/OpenHands", "Aider-AI/aider", "aaif-goose/goose", "qwenlm/qwen-code", "kilo-org/kilocode", "cheaper-inference/omniroute"],
     faq: [{ q: "Claude Code açık kaynak mı?", a: "GitHub'daki anthropics/claude-code deposunda açık kaynak bir lisans belirtilmiyor; bu listedeki alternatiflerin lisansı ise her satırda yazıyor." }],
   },
   {
@@ -79,7 +79,7 @@ export const ROUNDUPS: Roundup[] = [
     ],
     keywords: ["n8n alternatifi", "ücretsiz n8n alternatifi", "n8n alternatifleri", "açık kaynak otomasyon aracı", "zapier alternatifi açık kaynak", "iş akışı otomasyonu ücretsiz"],
     categories: ["automation", "selfhost", "ai-agents"],
-    ids: ["langgenius/dify", "langflow-ai/langflow", "FlowiseAI/Flowise", "node-red/node-red", "huginn/huginn", "apache/airflow", "kestra-io/kestra", "activepieces/activepieces", "windmill-labs/windmill", "automatisch/automatisch", "temporalio/temporal", "triggerdotdev/trigger.dev"],
+    ids: ["langgenius/dify", "langflow-ai/langflow", "node-red/node-red", "huginn/huginn", "apache/airflow", "kestra-io/kestra", "activepieces/activepieces", "windmill-labs/windmill", "automatisch/automatisch", "temporalio/temporal", "triggerdotdev/trigger.dev"],
     faq: [{ q: "n8n ücretsiz mi?", a: "n8n'in kendi deposu lisansını \"fair-code\" olarak tanımlıyor (GitHub'da \"Other\" görünüyor): kendi sunucunda kullanabilirsin ama lisansın ek koşulları var. Ayrıntı için n8n-io/n8n deposundaki LICENSE dosyasına bak." }],
   },
   {
