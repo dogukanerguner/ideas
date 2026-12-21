@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   return {
     metadataBase: new URL(SITE.url),
     title: { default: d.title, template: "%s · AIRepo" },
-    description: d.description,
+    description: d.metaDescription,
     applicationName: SITE.name,
     keywords: ["vibe coding", "github repositories", "open source", "awesome list", "AI tools", "MCP", "llms.txt", "developer tools", "SaaS starter", "tech stack", ...(lang === "tr" ? ["açık kaynak", "yapay zekâ araçları", "github repoları", "yapay zekâ ajanı"] : [])],
     alternates: { ...alternates(lang, "/"), types: { "text/markdown": "/llms.txt" } },

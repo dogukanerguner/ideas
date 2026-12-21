@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import RepoRow from "@/components/RepoRow";
 import { CatIcon, JsonLd } from "@/components/ui";
-import { categoryCounts, fmtStars, reposInCategory } from "@/lib/data";
+import { categoryCounts, fmtStars, hasTagPage, reposInCategory } from "@/lib/data";
 import { alternates, catL, isLang, lhref, t, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { CATEGORY_MAP } from "@/lib/taxonomy";
@@ -46,7 +46,7 @@ export default async function CategoryPage({ params }: P) {
   const secondary = items.filter((r) => r.category !== slug);
   const tagCount = new Map<string, number>();
   for (const r of items) for (const tg of r.tags) tagCount.set(tg, (tagCount.get(tg) ?? 0) + 1);
-  const topTags = [...tagCount.entries()].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1]).slice(0, 16);
+  const topTags = [...tagCount.entries()].filter(([tg, n]) => n >= 2 && hasTagPage(tg)).sort((a, b) => b[1] - a[1]).slice(0, 16);
   const faq = [
     { q: d.faqBest(c.name), a: d.faqBestA(c.name, primary.slice(0, 5).map((r) => `${r.fullName} (${fmtStars(r.stars)}★)`).join(", ")) },
     { q: d.faqWhen(c.name), a: d.useThese(c.useWhen) },

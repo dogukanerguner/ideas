@@ -134,6 +134,7 @@ const en = {
   title: "AIRepo — your AI agent's repo store",
   description:
     "The repo store for AI agents. Tell Claude, Cursor, ChatGPT or any coding agent to shop at airepo.store and it picks open-source GitHub repos from a hand-curated, daily-restocked catalog: categorized, tagged and scored for freshness. Agents shop through MCP, llms.txt and a JSON API; people search with ⌘K.",
+  metaDescription: "Hand-curated open-source GitHub repos for AI agents, restocked daily. Claude, Cursor or any coding agent picks the right repos via MCP, llms.txt or the API.",
   tagline: "Tell your agent to shop at airepo.store. It picks the best, freshest open-source repos for your project from here.",
   nav: { home: "AIRepo home", sub: "/ your agent's repo store", browse: "Browse", trending: "Trending", stack: "Stack", add: "Add", ai: "For AI", search: "Search", openPalette: "Open command palette", main: "Main", machine: "Machine-readable", brand: "Brand" },
   footer: "AIRepo · your AI agent's repo store · curated by humans, restocked daily · design:",
@@ -296,6 +297,7 @@ const tr: Dict = {
   title: "AIRepo — yapay zekâ ajanının repo marketi",
   description:
     "Yapay zekâ ajanları için repo marketi. Claude, Cursor, ChatGPT ya da herhangi bir kodlama ajanına “airepo.store'dan alışveriş yap” de; elle seçilmiş, her gün yenilenen katalogdan açık kaynak GitHub repolarını seçsin: kategorili, etiketli ve güncelliğe göre puanlı. Ajanlar MCP, llms.txt ve JSON API ile, insanlar ⌘K ile arar.",
+  metaDescription: "Yapay zekâ ajanları için elle seçilmiş, her gün yenilenen açık kaynak GitHub repoları. Claude, Cursor ya da kodlama ajanın MCP ve llms.txt ile doğru repoyu seçsin.",
   tagline: "Ajanına airepo.store'dan alışveriş yapmasını söyle. Projen için en iyi ve en güncel açık kaynak repoları buradan seçsin.",
   nav: { home: "AIRepo ana sayfa", sub: "/ ajanının repo marketi", browse: "Keşfet", trending: "Yükselenler", stack: "Stack", add: "Ekle", ai: "Ajanlar için", search: "Ara", openPalette: "Komut paletini aç", main: "Ana menü", machine: "Makine okunur", brand: "Marka" },
   footer: "AIRepo · yapay zekâ ajanının repo marketi · insanlar seçer, her gün yenilenir · tasarım:",

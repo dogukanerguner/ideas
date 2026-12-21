@@ -2,7 +2,7 @@
 //   npm run add -- https://github.com/owner/repo [owner/repo ...] [--note "why"] [--category slug]
 //   npm run refresh                      # re-fetch every repo (stars, topics, README, category)
 //   node scripts/add.ts --from-issue     # reads URLs from $ISSUE_BODY (GitHub Action)
-import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { execSync } from "node:child_process";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -52,6 +52,8 @@ if (!inputs.length) {
   process.exit(1);
 }
 
+const movedFile = join(root, "data", "moved.json");
+const moved: Record<string, string> = existsSync(movedFile) ? JSON.parse(readFileSync(movedFile, "utf8")) : {};
 const tok = token();
 const added: string[] = [];
 const failed: string[] = [];
@@ -67,7 +69,14 @@ async function worker() {
     try {
       const rec = await fetchRepoRecord(input, { token: tok, existing, note: args.includes("--refresh") ? undefined : note, category });
       // the API may resolve renamed repos; write under the canonical name
-      writeFileSync(join(dir, repoFileName(rec.fullName)), JSON.stringify(rec, null, 2) + "\n");
+      const target = join(dir, repoFileName(rec.fullName));
+      writeFileSync(target, JSON.stringify(rec, null, 2) + "\n");
+      // renamed/transferred: drop the old file (else the catalog shows the repo twice) and remember the old id for redirects
+      const oldId = `${p.owner}/${p.name}`.toLowerCase();
+      if (target !== file && oldId !== rec.fullName.toLowerCase()) {
+        if (existsSync(file)) unlinkSync(file);
+        moved[oldId] = rec.fullName;
+      }
       added.push(`${rec.fullName.padEnd(42)} ★${String(rec.stars).padStart(7)}  → ${rec.category}  [${rec.tags.slice(0, 5).join(", ")}]`);
     } catch (e) {
       failed.push(`${input} (${(e as Error).message})`);
@@ -75,6 +84,7 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+writeFileSync(movedFile, JSON.stringify(Object.fromEntries(Object.entries(moved).sort()), null, 2) + "\n");
 for (const l of added.sort()) console.log("✓", l);
 for (const l of failed) console.log("✗", l);
 console.log(`\n${added.length} saved, ${failed.length} failed`);

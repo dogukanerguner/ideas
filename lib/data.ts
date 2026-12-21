@@ -1,6 +1,7 @@
 import index from "../data/index.json";
 import { CATEGORIES, getCategory } from "./taxonomy.ts";
 import type { Doc, Repo } from "./types.ts";
+import { canonId } from "./moved.ts";
 import { agoL, catL, num, t, type Lang } from "./i18n.ts";
 
 const DAY = 86_400_000;
@@ -31,7 +32,7 @@ export function allRepos(): RepoV[] {
 }
 
 export function getRepo(owner: string, name: string): RepoV | undefined {
-  return byId.get(`${owner}/${name}`.toLowerCase());
+  return byId.get(canonId(`${owner}/${name}`));
 }
 
 export function toDoc(r: RepoV): Doc {
@@ -75,6 +76,11 @@ export function tagIndex(): Map<string, RepoV[]> {
 /** tags with at least `min` repos — only these get their own pages (no thin content) */
 export function popularTags(min = 3): { tag: string; count: number }[] {
   return [...tagIndex().entries()].filter(([, l]) => l.length >= min).map(([tag, l]) => ({ tag, count: l.length })).sort((a, b) => b.count - a.count);
+}
+
+/** true when /t/{tag} exists (same threshold as the tag page's generateStaticParams) */
+export function hasTagPage(tag: string): boolean {
+  return (tagIndex().get(tag)?.length ?? 0) >= 3;
 }
 
 export function alternatives(r: RepoV, n = 6): RepoV[] {

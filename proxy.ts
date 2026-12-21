@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import MD_NAMES from "./data/md-names.json";
 import REPO_CASE from "./data/repo-case.json";
+import MOVED from "./data/moved.json";
 
 const REAL_MD = new Set((MD_NAMES as string[]).map((n) => `r/${n}`.toLowerCase()));
 const COOKIE = "lang";
@@ -15,6 +16,17 @@ const BOT = /bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|lighthou
  */
 export function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
+
+  // 0a. repos renamed/transferred on GitHub → 308 to the current owner/name (old links live in videos and posts)
+  const mv = pathname.match(/^(\/tr)?\/(r|alternatives|kurulum)\/([^/]+\/[^/]+?)(\.md)?$/);
+  if (mv) {
+    const to = (MOVED as Record<string, string>)[decodeURIComponent(mv[3]).toLowerCase()];
+    if (to) {
+      const url = req.nextUrl.clone();
+      url.pathname = `${mv[1] ?? ""}/${mv[2]}/${to}${mv[4] ?? ""}`;
+      return NextResponse.redirect(url, 308);
+    }
+  }
 
   // 0. /r/owner/name in the wrong letter case (people and LLMs often lowercase it) → 308 to the canonical casing
   const rc = pathname.match(/^(\/tr)?\/r\/([^/]+\/[^/]+?)(\.md)?$/);

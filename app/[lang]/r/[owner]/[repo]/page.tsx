@@ -7,7 +7,7 @@ import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
 import { videoFor, videoLd, videoThumb, videoUrl } from "@/lib/videos";
 import { guideFor, guidePath } from "@/lib/guides";
 import { facts, trendFor } from "@/lib/trend";
-import { ago, allRepos, alternatives, fmtStars, getRepo, hasAlternativesPage, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
+import { ago, allRepos, alternatives, fmtStars, getRepo, hasAlternativesPage, hasTagPage, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
 import { SITE } from "@/lib/site";
 import { getCategory } from "@/lib/taxonomy";
 import { alternates, catL, isLang, lhref, num, t, metaText } from "@/lib/i18n";
@@ -159,7 +159,7 @@ export default async function RepoPage({ params }: P) {
 
         <div className="panel-pad">
           <div className="chips">
-            {r.tags.map((tg) => <Link key={tg} href={L(`/t/${tg}`)} className="chip">#{tg}</Link>)}
+            {r.tags.map((tg) => hasTagPage(tg) ? <Link key={tg} href={L(`/t/${tg}`)} className="chip">#{tg}</Link> : <span key={tg} className="chip">#{tg}</span>)}
           </div>
         </div>
 

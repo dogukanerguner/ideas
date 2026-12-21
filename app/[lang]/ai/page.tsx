@@ -81,7 +81,7 @@ export default async function AiPage({ params }: PageProps<"/[lang]/ai">) {
         <div className="section-title" style={{ padding: "14px 18px 4px" }}><h2 className="h">{d.endpoints}</h2><span>{d.cors}</span></div>
         <div className="panel-body">
           {ENDPOINTS.map(([p, en], i) => {
-            const href = p.replace("{project}", "ai+saas+with+payments").replace("{kw}", "vector").replace("&category={slug}", "").replace("{owner}/{repo}", "vercel/next.js").split(" ")[0];
+            const href = p.replace("{project}", "ai+saas+with+payments").replace("{kw}", "vector").replace("&category={slug}", "").replace("{owner}/{repo}", "vercel/next.js").replace("{slug}", "llm").replace("{tag}", "mcp").split(" ")[0];
             return (
               <a key={p} href={href} className="row">
                 <span className="ico ico-cmd" style={{ fontSize: 10 }}>GET</span>
