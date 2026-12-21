@@ -70,7 +70,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title,
     description,
     alternates: alternates(lang, path),
-    ...social(lang, path, `${title} · AIRepo`, description),
+    ...social(lang, path, `${title} · AIRepo`, description, { url: `/og/alt/${x.r.owner}/${x.r.name}${lang === "tr" ? "/tr" : ""}`, alt: title }),
   };
 }
 
