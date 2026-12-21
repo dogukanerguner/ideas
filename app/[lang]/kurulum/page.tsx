@@ -49,7 +49,7 @@ export default async function GuidesIndex({ params }: P) {
       <article className="panel">
         <header className="panel-pad">
           <h1 style={{ margin: 0 }}>{TITLE}</h1>
-          <p className="prose" style={{ margin: "8px 0 0" }}>{DESC} Yeni rehber, her yeni kurulum videosuyla birlikte eklenir.</p>
+          <p className="prose" style={{ margin: "8px 0 0" }}>{DESC} Yeni rehber, her yeni kurulum videosuyla birlikte eklenir. Hangi aracı seçeceğine karar veremediysen <Link href="/tr/en-iyi">en iyi listelere</Link> bak.</p>
         </header>
         <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
           {list.map((g) => (

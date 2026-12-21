@@ -7,6 +7,7 @@ import { categoryCounts, fmtStars, reposInCategory } from "@/lib/data";
 import { alternates, catL, isLang, lhref, t, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { CATEGORY_MAP } from "@/lib/taxonomy";
+import { roundupPath, roundupsFor } from "@/lib/roundups";
 
 type P = PageProps<"/[lang]/c/[slug]">;
 export const dynamicParams = false;
@@ -76,6 +77,12 @@ export default async function CategoryPage({ params }: P) {
         </div>
         <div className="panel-pad" style={{ borderBottom: "1px solid var(--line-soft)" }}>
           <p className="prose" style={{ margin: 0 }}>{d.useThese(c.useWhen)}</p>
+          {lang === "tr" && roundupsFor(slug).length > 0 && (
+            <p className="prose" style={{ margin: "10px 0 0" }}>
+              <b>Türkçe listeler:</b>{" "}
+              {roundupsFor(slug).map((u, i) => <span key={u.slug}>{i > 0 && " · "}<Link href={L(roundupPath(u))}>{u.title}</Link></span>)}
+            </p>
+          )}
           {topTags.length > 0 && (
             <div className="chips" style={{ marginTop: 12 }}>
               {topTags.map(([tg, n]) => <Link key={tg} href={L(`/t/${tg}`)} className="chip">#{tg} <span style={{ color: "var(--text-3)" }}>{n}</span></Link>)}

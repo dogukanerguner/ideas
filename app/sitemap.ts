@@ -5,6 +5,7 @@ import { SITE } from "@/lib/site";
 import { TREND_AT } from "@/lib/trend";
 import { trendDay, trendDays } from "@/lib/trend-days";
 import { guidePath, guides } from "@/lib/guides";
+import { liveRoundups, roundupPath } from "@/lib/roundups";
 
 type Entry = MetadataRoute.Sitemap[number];
 
@@ -31,6 +32,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Turkish-only install guides: no English twin, so no hreflang pair
     { url: `${SITE.url}/tr/kurulum`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     ...guides().map((g): Entry => ({ url: `${SITE.url}/tr${guidePath(g)}`, lastModified: new Date(g.video.date), changeFrequency: "monthly", priority: 0.8 })),
+    { url: `${SITE.url}/tr/en-iyi`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
+    ...liveRoundups().map((u): Entry => ({ url: `${SITE.url}/tr${roundupPath(u)}`, lastModified: now, changeFrequency: "daily", priority: 0.8 })),
     ...popularTags(5).flatMap((tg) => both(`/t/${tg.tag}`, { lastModified: now, changeFrequency: "weekly", priority: 0.4 })),
   ];
 }

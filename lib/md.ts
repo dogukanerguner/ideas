@@ -8,6 +8,7 @@ import { trendDay, trendDays } from "./trend-days.ts";
 import type { Doc } from "./types.ts";
 import { videoFor, videoUrl } from "./videos.ts";
 import { guidePath, guides, guideTitle } from "./guides.ts";
+import { liveRoundups, roundupItems, roundupPath } from "./roundups.ts";
 
 export const repoPath = (r: { owner: string; name: string }) => `/r/${r.owner}/${r.name}`;
 export const repoUrl = (r: { owner: string; name: string }) => `${SITE.url}${repoPath(r)}`;
@@ -109,6 +110,7 @@ ${allRepos().length} curated GitHub repositories in ${CATEGORIES.length} categor
 - One category: ${SITE.url}/c/{slug}.md
 - Open-source alternatives to a repository (ranked by stars): ${SITE.url}/alternatives/{owner}/{repo}
 - Turkish step-by-step install guides with video (kurulum rehberleri): ${SITE.url}/tr/kurulum
+- Turkish "best of" lists, e.g. Claude Code alternatives, local LLM tools, n8n alternatives (en iyi listeler): ${SITE.url}/tr/en-iyi
 - Everything in one file: ${SITE.url}/llms-full.txt
 - JSON catalog: ${SITE.url}/api/repos
 - OpenAPI spec: ${SITE.url}/openapi.json
@@ -124,6 +126,10 @@ ${trendDays().slice(0, 7).map((d) => `- [Trending AI repos on ${d}](${SITE.url}/
 ## Turkish install guides (kurulum rehberleri)
 Step-by-step install commands + AIRepo's Turkish install video for each tool.
 ${guides().map((g) => `- [${guideTitle(g)}](${SITE.url}/tr${guidePath(g)}): ${g.r.fullName}`).join("\n")}
+
+## Turkish "best of" lists (en iyi listeler)
+Hand-picked catalog repos for common Turkish searches, ranked by GitHub stars, with license and links to install guides.
+${liveRoundups().map((u) => `- [${u.title}](${SITE.url}/tr${roundupPath(u)}): ${roundupItems(u).slice(0, 6).map((x) => x.r.fullName).join(", ")}`).join("\n")}
 
 ## Categories
 ${counts.map(({ slug, count }) => { const c = getCategory(slug); return `- [${c.name}](${SITE.url}/c/${slug}.md): ${c.blurb} (${count} repos)`; }).join("\n")}
