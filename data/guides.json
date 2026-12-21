@@ -1,0 +1,645 @@
+[
+ {
+  "id": "4i9vhYMfkL8",
+  "repo": "google-labs-code/design.md",
+  "intro": [
+   "Ajanın (Claude Code, Cursor, ChatGPT) hep aynı mor gradyanlı siteyi mi yapıyor? Google Labs'in DESIGN.md formatıyla ajanına tasarım dilini öğret: renkler, yazı tipleri, köşeler ve hepsinin nerede kullanılacağı tek bir dosyada.",
+   "Bu videoda kurulumdan kullanıma kadar her adım var: npx ile çalıştırma, ilk DESIGN.md dosyası, lint ile kontrol, CLAUDE.md'ye ekleme, diff ve Tailwind export."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "DESIGN.md nedir"
+   },
+   {
+    "at": "0:57",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:33",
+    "title": "İlk DESIGN.md dosyan"
+   },
+   {
+    "at": "2:33",
+    "title": "Lint ile kontrol"
+   },
+   {
+    "at": "3:15",
+    "title": "Ajanına kullandır"
+   },
+   {
+    "at": "3:44",
+    "title": "Diff ve Tailwind"
+   },
+   {
+    "at": "4:16",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npx @google/design.md lint DESIGN.md",
+   "npm install @google/design.md",
+   "npx -p @google/design.md designmd lint DESIGN.md (Windows)",
+   "npx @google/design.md diff DESIGN.md DESIGN-v2.md",
+   "npx @google/design.md export --format css-tailwind DESIGN.md (çıktı: theme.css)"
+  ],
+  "notes": [],
+  "fetchedAt": "2026-12-21T10:30:23.465Z"
+ },
+ {
+  "id": "IlHyuIN5f4o",
+  "repo": "openmontageinc/openmontage",
+  "intro": [
+   "Tek bir cümleyle bitmiş video: OpenMontage, Claude Code ya da Cursor gibi kod ajanını tam bir video stüdyosuna çeviriyor. Araştırma, senaryo, seslendirme, müzik, kurgu ve render'ı ajan yapıyor. 60 saniyelik animasyon filmi 1,33 dolara çıktı. Bu videoda kurup ilk videoyu sıfır API anahtarıyla, ücretsiz çıkarıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:28",
+    "title": "OpenMontage nedir"
+   },
+   {
+    "at": "0:55",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:31",
+    "title": "Sıfır API anahtarıyla ilk video"
+   },
+   {
+    "at": "2:10",
+    "title": "Sevdiğin bir videodan başla"
+   },
+   {
+    "at": "2:31",
+    "title": "Anahtar ekledikçe güçlenir"
+   },
+   {
+    "at": "2:59",
+    "title": "İpuçları"
+   },
+   {
+    "at": "3:22",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "git clone https://github.com/calesthio/OpenMontage.git",
+   "cd OpenMontage",
+   "make setup",
+   "Gereken: Python 3.10+, FFmpeg, Node.js, bir kod ajanı (Claude Code, Cursor, Copilot, Codex)"
+  ],
+  "notes": [
+   "Demo videolar OpenMontage README'sinden alınmıştır."
+  ],
+  "fetchedAt": "2026-12-21T10:30:24.421Z"
+ },
+ {
+  "id": "uSicbD1y4rM",
+  "repo": "graphify-labs/graphify",
+  "intro": [
+   "Ajanın (Claude Code, Cursor, Codex) her soruda dosyaları tek tek mi açıyor? Graphify bütün kod tabanını tek komutla sorgulanabilir bir bilgi haritasına çeviriyor. Kod kısmı tree-sitter ile yerel ve ücretsiz, hiçbir şey makineden çıkmıyor. Bu videoda kurup ilk haritayı çıkarıyor, explain, path ve query komutlarını deniyor ve ajanını haritaya bağlıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "Graphify nedir"
+   },
+   {
+    "at": "0:49",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:23",
+    "title": "İlk harita"
+   },
+   {
+    "at": "1:53",
+    "title": "Haritaya soru sor"
+   },
+   {
+    "at": "2:28",
+    "title": "Ajanın hep haritayı kullansın"
+   },
+   {
+    "at": "2:56",
+    "title": "İpuçları"
+   },
+   {
+    "at": "3:21",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "uv tool install graphifyy   (paket adında iki y var)",
+   "graphify install",
+   "/graphify .",
+   "graphify explain \"APIRouter\"",
+   "graphify path \"FastAPI\" \"ModelField\"",
+   "graphify claude install",
+   "graphify hook install"
+  ],
+  "notes": [
+   "Terminal çıktıları Graphify README'sinden (FastAPI üzerinde çalıştırılmış hali)."
+  ],
+  "fetchedAt": "2026-12-21T10:30:25.319Z"
+ },
+ {
+  "id": "Y5CeO9lfzFI",
+  "repo": "openhands/openhands",
+  "intro": [
+   "Kod ajanların (Claude Code, Codex, Gemini CLI, OpenHands) sen başında yokken de çalışsın mı? OpenHands Agent Canvas açık kaynak bir kontrol merkezi: ajanlarını kendi bilgisayarında, Docker'da ya da sunucunda çalıştırıyor, zamanlanmış otomasyonlarla PR inceliyor, güvenlik taraması yapıyor, dokümanı güncelliyor.",
+   "Bu videoda iki komutla kuruyoruz, Docker ile güvenli hale getiriyoruz, ilk görevi veriyoruz ve otomasyonları açıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:24",
+    "title": "Agent Canvas nedir"
+   },
+   {
+    "at": "0:49",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:21",
+    "title": "Docker ile güvenli kurulum"
+   },
+   {
+    "at": "1:43",
+    "title": "İlk görev"
+   },
+   {
+    "at": "2:04",
+    "title": "Otomasyonlar"
+   },
+   {
+    "at": "2:37",
+    "title": "İpuçları"
+   },
+   {
+    "at": "3:02",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npm install -g @openhands/agent-canvas",
+   "agent-canvas",
+   "OH_CONVERSATION_RUNTIME=docker agent-canvas",
+   "Gerekenler: Node.js 24+, uv (Docker yolu için Docker Desktop)",
+   "Uyarı: Docker'sız kurulumda ajan bütün dosyalarına erişir."
+  ],
+  "notes": [
+   "Ekran görüntüleri OpenHands README'sinden alınmıştır."
+  ],
+  "fetchedAt": "2026-12-21T10:30:26.028Z"
+ },
+ {
+  "id": "5mvaagum5UE",
+  "repo": "heygen-com/hyperframes",
+  "intro": [
+   "Kod ajanın video da yapabilir mi? HyperFrames, HeyGen'in açık kaynak video aracı: videoyu HTML, CSS ve JavaScript olarak yazıyorsun (ya da ajanına yazdırıyorsun), HyperFrames her kareyi headless Chrome'da açıp FFmpeg ile MP4'e çeviriyor.",
+   "Bu videoda Claude Code'a yeteneklerini ekliyoruz, tek cümleyle ilk videoyu yaptırıyoruz, CLI ile elle render alıyoruz ve Remotion'dan farkına bakıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:24",
+    "title": "HyperFrames nedir"
+   },
+   {
+    "at": "0:53",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:22",
+    "title": "İlk video"
+   },
+   {
+    "at": "1:47",
+    "title": "CLI ile elle"
+   },
+   {
+    "at": "2:07",
+    "title": "Neler yapılır"
+   },
+   {
+    "at": "2:23",
+    "title": "Remotion farkı"
+   },
+   {
+    "at": "2:56",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npx skills add heygen-com/hyperframes   (listeden \"Core Skills\")",
+   "claude plugin marketplace add heygen-com/hyperframes",
+   "claude plugin install hyperframes@hyperframes",
+   "npx hyperframes init my-video",
+   "npx hyperframes preview",
+   "npx hyperframes render",
+   "npx hyperframes add data-chart",
+   "Gerekenler: Node.js 22+, FFmpeg"
+  ],
+  "notes": [
+   "Örnek istem: /hyperframes ile 10 saniyelik ürün tanıtımı yap: fade-in başlık, arka plan videosu, hafif müzik"
+  ],
+  "fetchedAt": "2026-12-21T10:30:26.819Z"
+ },
+ {
+  "id": "3PT73Mv6u8w",
+  "repo": "egonex-ai/understand-anything",
+  "intro": [
+   "Yeni bir ekibe katıldın, kod tabanı 200.000 satır. Nereden başlarsın? Understand-Anything projeni okuyup etkileşimli bir bilgi grafiğine çeviriyor: katmanlar, bağlantılar, iş akışları, adım adım rehberli tur ve kodla sohbet.",
+   "Bu videoda Claude Code'a eklenti olarak kuruyoruz, /understand ile analiz ediyoruz, dashboard'u açıyoruz, koda soru soruyoruz ve haritayı ekiple paylaşıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:24",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "0:47",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:14",
+    "title": "Analiz"
+   },
+   {
+    "at": "1:34",
+    "title": "Dashboard"
+   },
+   {
+    "at": "2:02",
+    "title": "Koda soru sor"
+   },
+   {
+    "at": "2:17",
+    "title": "Ekiple paylaş"
+   },
+   {
+    "at": "2:41",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "/plugin marketplace add Egonex-AI/Understand-Anything",
+   "/plugin install understand-anything",
+   "/understand",
+   "/understand-dashboard",
+   "/understand-chat How does the payment flow work?",
+   "/understand-diff",
+   "/understand-onboard",
+   "/understand --auto-update",
+   "Uyarı: ilk analiz bütün projeyi okur ve büyük projelerde çok token harcar; sonraki çalıştırmalar yalnızca değişen dosyalara bakar."
+  ],
+  "notes": [],
+  "fetchedAt": "2026-12-21T10:30:27.494Z"
+ },
+ {
+  "id": "OQ5_jg3jqpU",
+  "repo": "cheaper-inference/omniroute",
+  "intro": [
+   "Claude Code'da limitin doldu ve ajan durdu mu? OmniRoute açık kaynak bir yapay zekâ geçidi: Claude Code, Codex, Cursor gibi araçları tek bir yerel adrese bağlıyorsun, o da isteği bağladığın sağlayıcılar arasında yönlendiriyor. Kota bitince sıradakine geçiyor: abonelik → API anahtarı → ucuz modeller → ücretsiz katman.",
+   "Bu videoda kuruyoruz, sağlayıcı bağlıyoruz, \"auto\" ve combo ile yönlendirmeyi ayarlıyoruz, Claude Code'a tek komutla bağlıyoruz ve token sıkıştırmasına bakıyoruz.",
+   "Not: Ücretsiz katmanları sağlayıcılar veriyor. Hesabı sen açıyorsun, limitleri ve kuralları sağlayıcıya göre değişiyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:28",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "0:50",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:16",
+    "title": "Sağlayıcı bağla"
+   },
+   {
+    "at": "1:37",
+    "title": "Auto ve combo"
+   },
+   {
+    "at": "2:03",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "2:30",
+    "title": "Token tasarrufu"
+   },
+   {
+    "at": "3:04",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npm install -g omniroute",
+   "omniroute",
+   "Panel: http://localhost:20128 (şifre belirle → sağlayıcı bağla → API Keys)",
+   "omniroute run claude --model auto",
+   "omniroute configure codex",
+   "Model adları: auto, auto/cheap, auto/fast, auto/coding",
+   "Gerekenler: Node.js 22+"
+  ],
+  "notes": [
+   "Ekran görüntüleri ve diyagramlar OmniRoute README'sinden alınmıştır. Tasarruf oranı README'deki ortalamadır."
+  ],
+  "fetchedAt": "2026-12-21T10:30:28.068Z"
+ },
+ {
+  "id": "_7yNKY3X01M",
+  "repo": "browser-use/browser-use",
+  "intro": [
+   "Ajana \"sürücü sınavı için randevu al\" dedim, şubeyi, günü ve saati kendisi seçti, formu doldurdu. Browser Use açık kaynak bir tarayıcı ajanı: model Python yazıyor, kod gerçek bir Chrome'da (Chrome DevTools Protocol) çalışıyor, sonuç modele dönüyor.",
+   "Bu videoda kuruyoruz, Claude Code'a yetenek ya da MCP olarak bağlıyoruz, Python'dan üç satırla çağırıyoruz, yerel Chrome ve kendi modelinle ücretsiz nasıl çalıştırılacağına ve güvenlik ayarlarına bakıyoruz.",
+   "Not: Kütüphane MIT lisanslı ve ücretsiz. Varsayılan ayar Browser Use'un modelini ve bulut tarayıcısını kullanır, o kısım ücretlidir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:24",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "0:45",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:13",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "1:39",
+    "title": "Python ile"
+   },
+   {
+    "at": "1:59",
+    "title": "Ücretsiz kullanım"
+   },
+   {
+    "at": "2:21",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:51",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "uv tool install browser-use==1.0.11",
+   "browser-use --doctor",
+   "browser-use skill install",
+   "browser-use --mcp",
+   "Python: uv add 'browser-use==1.0.11' · browser-use login",
+   "Ücretsiz: Agent(task, llm=ChatOpenAI(model, base_url='http://localhost:11434/v1', api_key='ollama'), browser=Browser('chromium'))",
+   "Gerekenler: Python 3.11+, uv",
+   "Sürümü tam yaz (==), README sürümlerin hızlı değiştiğini söylüyor."
+  ],
+  "notes": [
+   "Demo videosu, şema ve benchmark görseli browser-use README'sinden alınmıştır."
+  ],
+  "fetchedAt": "2026-12-21T10:30:28.885Z"
+ },
+ {
+  "id": "rYmRx4kU7xg",
+  "repo": "ollama/ollama",
+  "intro": [
+   "Claude Code'u kendi bilgisayarında çalışan ücretsiz bir modelle açmak tek komut: ollama launch claude. Ollama açık kaynak (MIT) bir araç; Gemma, Qwen, DeepSeek gibi açık modelleri bir kere indirip kendi makinende çalıştırıyorsun.",
+   "Bu videoda Ollama'yı kuruyoruz, ilk modeli (gemma4) çalıştırıyoruz, Claude Code'a bağlıyoruz, REST API ve Python ile kendi kodundan çağırıyoruz. Sonunda kodlama ajanları için en önemli ayara bakıyoruz: bağlam uzunluğu.",
+   "Not: Yerel modeller ücretsiz. Model adının sonuna :cloud eklersen Ollama'nın sunucusunda çalışır, o kısım token başına ücretlidir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:44",
+    "title": "İlk model"
+   },
+   {
+    "at": "1:15",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "1:48",
+    "title": "Kendi kodundan"
+   },
+   {
+    "at": "2:10",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:53",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS / Linux: curl -fsSL https://ollama.com/install.sh | sh",
+   "Windows (PowerShell): irm https://ollama.com/install.ps1 | iex",
+   "ollama run gemma4   (küçük makine: gemma4:e2b)",
+   "ollama launch claude --model gemma4",
+   "Bulut: ollama launch claude --model gemma4:cloud",
+   "REST API: http://localhost:11434/api/chat",
+   "Python: pip install ollama · from ollama import chat",
+   "Bağlam: OLLAMA_CONTEXT_LENGTH=64000 ollama serve",
+   "Ekran kartı belleği 24 GB'ın altındaysa varsayılan bağlam 4k token. Kodlama ajanları için belgeler en az 64k öneriyor."
+  ],
+  "notes": [
+   "Görüntüler ollama.com ve docs.ollama.com sayfalarından alınmıştır."
+  ],
+  "fetchedAt": "2026-12-21T10:30:29.597Z"
+ },
+ {
+  "id": "DDjw8WQbI8M",
+  "repo": "unslothai/unsloth",
+  "intro": [
+   "Unsloth'ta bir yapay zekâ modelini hem çalıştırıyor hem de kendi verinle eğitiyorsun, hepsi kendi bilgisayarında. README'ye göre eğitim 2 kat hızlı, ekran kartı belleğinde %70'e varan tasarruf var ve doğruluk düşmüyor.",
+   "Bu videoda Unsloth'u kuruyoruz (masaüstü uygulaması ya da tek satır), model hub'dan Qwen/Gemma çalıştırıyoruz, unsloth start claude ile Claude Code'a bağlıyoruz, ücretsiz Colab defterleriyle eğitime ve GGUF dışa aktarmaya bakıyoruz. Sonda iki uyarı: Claude Code'un yerel modeli yavaşlatan başlık ayarı ve uzaktan erişim güvenliği.",
+   "Lisans: çekirdek paket Apache 2.0; Unsloth Studio arayüzü gibi bazı isteğe bağlı parçalar AGPL-3.0."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:45",
+    "title": "Model çalıştır"
+   },
+   {
+    "at": "1:18",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "1:41",
+    "title": "Kendi modelini eğit"
+   },
+   {
+    "at": "2:14",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:47",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS / Linux / WSL: curl -fsSL https://unsloth.ai/install.sh | sh",
+   "Windows: irm https://unsloth.ai/install.ps1 | iex",
+   "macOS: brew install --cask unsloth",
+   "unsloth studio",
+   "unsloth start claude --model unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_XL   (codex, opencode, vscode da olur)",
+   "Hız ayarı: claude --settings '{\"env\":{\"CLAUDE_CODE_ATTRIBUTION_HEADER\":\"0\"}}'",
+   "Unsloth Core: uv venv unsloth_env --python 3.13 · source unsloth_env/bin/activate · uv pip install unsloth --torch-backend=auto",
+   "İnternete açarken: unsloth studio --secure (güçlü şifre), gerekirse --disable-tools"
+  ],
+  "notes": [
+   "Uygulama görüntüsü unsloth README'sinden, belge görüntüleri unsloth.ai/docs sayfalarından alınmıştır."
+  ],
+  "fetchedAt": "2026-12-21T10:30:30.365Z"
+ },
+ {
+  "id": "hsWWBrRfskE",
+  "repo": "leonxlnx/taste-skill",
+  "intro": [
+   "Bu kahve dükkânı sitesini bir yapay zekâ ajanı tek bir tariften yaptı, örnek repodaki README'den. Taste Skill, Claude Code ve Codex gibi ajanlara profesyonel şirket siteleri yaptıran açık kaynak bir ajan becerisi (MIT). Site tek bir tasarım sistemiyle kuruluyor ve her ekranda tek bölüm oluyor. Fotoğraflar gerçek ve kaynakları yazılı, marka ikonları da gerçek.",
+   "Bu videoda beceriyi npx ya da Claude Code eklentisiyle kuruyoruz. Sonra nasıl çalıştığına bakıyoruz: işi sınıflandırıp palet ve yazı tipini seçiyor, 11 açılış düzeninden birini kullanıyor ve sonucu gerçek Chrome'da 5 genişlikte kontrol ediyor. En sonda Claude Code'a tek cümle yazıp kullanıyoruz.",
+   "Kütüphaneden gelen fotoğraflar geçici, yayına almadan önce kendi fotoğraflarınla değiştir. Eski beceriler de (high-end-visual-design vb.) Leonxlnx/taste-skill-classics reposuna taşındı ve aynı adla kuruluyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:28",
+    "title": "Ne yapıyor"
+   },
+   {
+    "at": "0:51",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:18",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:55",
+    "title": "Kullanım"
+   },
+   {
+    "at": "2:16",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:38",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+   "Claude Code: /plugin marketplace add Leonxlnx/taste-skill · /plugin install taste-skill@taste-skill",
+   "Codex: codex plugin marketplace add Leonxlnx/taste-skill · codex plugin add taste-skill@taste-skill",
+   "Kontrol: node scripts/consistency.mjs index.html --page place",
+   "Gerekenler: Node 22+, Chrome/Edge/Chromium (ffmpeg isteğe bağlı). API anahtarı yok."
+  ],
+  "notes": [
+   "Örnek sayfa görüntülerini taste-skill README'sinden (examples/v2) aldım."
+  ],
+  "fetchedAt": "2026-12-21T10:30:31.033Z"
+ },
+ {
+  "id": "qO6wjZ9sg1Y",
+  "repo": "morluto/rea",
+  "intro": [
+   "Notion'da bir metni kopyaladığında arka planda ne oluyor? Bir yapay zekâ ajanı bunu REA (Reverse Engineer Anything) ile kaynak koduna bakmadan buldu ve kanıtını da gösterdi. REA açık kaynak bir MCP sunucusu ve komut satırı aracı, lisansı MIT. Ajanına masaüstü programlarını, JavaScript, Electron, .NET ve Android uygulamalarını ve web sitelerini incelemesi için araçlar veriyor.",
+   "Bu videoda REA'yı Claude Code'a bağlayıp nasıl çalıştığına bakıyoruz. Sen soruyorsun ve REA uygulamayı inceleyip izliyor. Ajan da kanıtı okuyup açıklıyor, uyguluyor ve test ediyor. Sonra ajana tek cümleyle bir özelliği çözdürüyoruz ve aynı araçları terminalden de kullanıyoruz.",
+   "REA'yı yasal araştırma, eğitim ve uyumluluk işlerinde, bir de sahip olduğun ya da incelemeye yetkin olduğun yazılımlarda kullan. İncelediğin uygulamanın lisans şartlarına bak, IDA ve Hopper gibi ticari araçları da lisanslarına uygun kullan. Kurarken yalnızca resmi kaynaklara güven: github.com/morluto/rea, rea.tools ve npm'deki rea-agents paketi."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Ne yapıyor"
+   },
+   {
+    "at": "1:02",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:45",
+    "title": "Kullanım"
+   },
+   {
+    "at": "2:06",
+    "title": "Terminalden"
+   },
+   {
+    "at": "2:18",
+    "title": "Dikkat"
+   },
+   {
+    "at": "3:02",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Ajanına bağla: npx rea-agents setup   (ajanı seç, planı onayla, ajanı yeniden başlat)",
+   "Kalıcı kurulum: npm install --global rea-agents",
+   "Kontrol: rea doctor",
+   "Güncelle: rea update",
+   "Kaldır: rea uninstall",
+   "Terminalden JavaScript/Electron analizi: npx -y rea-agents@latest analyze-javascript-application /yol/uygulama --json",
+   "Örnek istek: \"Notes uygulamasında arama nasıl çalışıyor, anla, kanıtı göster ve projeme benzerini yap.\"",
+   "Makine kodu analizi için Hopper, Ghidra, IDA ya da Kuna gerekir. JavaScript ve .NET için gerekmez."
+  ],
+  "notes": [
+   "Görüntüleri rea.tools sayfalarından ve morluto/rea README'sinden aldım."
+  ],
+  "fetchedAt": "2026-12-21T10:30:31.847Z"
+ }
+]

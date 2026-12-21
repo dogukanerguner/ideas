@@ -7,6 +7,7 @@ import { facts, trending, TREND_AT } from "./trend.ts";
 import { trendDay, trendDays } from "./trend-days.ts";
 import type { Doc } from "./types.ts";
 import { videoFor, videoUrl } from "./videos.ts";
+import { guidePath, guides, guideTitle } from "./guides.ts";
 
 export const repoPath = (r: { owner: string; name: string }) => `/r/${r.owner}/${r.name}`;
 export const repoUrl = (r: { owner: string; name: string }) => `${SITE.url}${repoPath(r)}`;
@@ -107,6 +108,7 @@ ${allRepos().length} curated GitHub repositories in ${CATEGORIES.length} categor
 - One repository: ${SITE.url}/r/{owner}/{repo}.md
 - One category: ${SITE.url}/c/{slug}.md
 - Open-source alternatives to a repository (ranked by stars): ${SITE.url}/alternatives/{owner}/{repo}
+- Turkish step-by-step install guides with video (kurulum rehberleri): ${SITE.url}/tr/kurulum
 - Everything in one file: ${SITE.url}/llms-full.txt
 - JSON catalog: ${SITE.url}/api/repos
 - OpenAPI spec: ${SITE.url}/openapi.json
@@ -118,6 +120,10 @@ ${trending(10).map((x) => `- [${x.fullName}](${x.inCatalog ? `${SITE.url}/r/${x.
 Full list: ${SITE.url}/trending.md
 Archive of past days (each day's radar as published): ${SITE.url}/trending/archive
 ${trendDays().slice(0, 7).map((d) => `- [Trending AI repos on ${d}](${SITE.url}/trending/${d})`).join("\n")}
+
+## Turkish install guides (kurulum rehberleri)
+Step-by-step install commands + AIRepo's Turkish install video for each tool.
+${guides().map((g) => `- [${guideTitle(g)}](${SITE.url}/tr${guidePath(g)}): ${g.r.fullName}`).join("\n")}
 
 ## Categories
 ${counts.map(({ slug, count }) => { const c = getCategory(slug); return `- [${c.name}](${SITE.url}/c/${slug}.md): ${c.blurb} (${count} repos)`; }).join("\n")}

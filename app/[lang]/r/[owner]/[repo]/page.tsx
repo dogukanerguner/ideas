@@ -5,6 +5,7 @@ import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
 import { videoFor, videoLd, videoThumb, videoUrl } from "@/lib/videos";
+import { guideFor, guidePath } from "@/lib/guides";
 import { facts, trendFor } from "@/lib/trend";
 import { ago, allRepos, alternatives, fmtStars, getRepo, hasAlternativesPage, maintenanceSentence, related, useWhenSentence } from "@/lib/data";
 import { SITE } from "@/lib/site";
@@ -49,6 +50,7 @@ export default async function RepoPage({ params }: P) {
   const L = (p: string) => lhref(lang, p);
   const alts = alternatives(r, 6);
   const video = videoFor(r);
+  const guide = guideFor(r);
   const rel = related(r, 6, new Set(alts.map((a) => a.id)));
   const path = `/r/${r.owner}/${r.name}`;
   const clone = `git clone https://github.com/${r.fullName}.git`;
@@ -178,6 +180,11 @@ export default async function RepoPage({ params }: P) {
                   <span className="muted" style={{ fontSize: 12 }}>{lang === "tr" ? "AIRepo YouTube kanalı · adım adım kurulum" : "AIRepo YouTube channel · step-by-step setup"}</span>
                 </span>
               </a>
+              {guide && (
+                <p style={{ margin: "8px 0 0" }}>
+                  <Link href={lhref("tr", guidePath(guide))}>{lang === "tr" ? `📋 ${guide.tool} kurulumu: adım adım komutlar →` : `📋 Step-by-step ${guide.tool} install guide (Turkish) →`}</Link>
+                </p>
+              )}
             </>
           )}
           <h2 className="h" style={{ margin: "16px 0 8px" }}>{d.handAi}</h2>

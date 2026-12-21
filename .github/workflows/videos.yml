@@ -1,6 +1,7 @@
 name: Install videos
 # Daily after the 18:00 (Istanbul) YouTube slot: mark AIRepo install videos that went public (YouTube oEmbed)
-# in data/videos.json, so /r/{owner}/{repo} links them the same evening. Nothing else changes.
+# in data/videos.json, so /r/{owner}/{repo} links them the same evening, and build the Turkish install guide
+# (/tr/kurulum/{owner}/{repo}) from the new video's description into data/guides.json.
 on:
   schedule: [{ cron: "40 15 * * *" }]
   workflow_dispatch:
@@ -16,8 +17,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: node scripts/videos.ts --refresh
+      - run: node scripts/guides.ts
       - run: |
           git config user.name "airepo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/videos.json
+          git add data/videos.json data/guides.json
           git diff --cached --quiet || (git commit -m "videos: install videos now public $(date -u +%F)" && (ok=; for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && { ok=1; break; }; sleep $((i * 5)); done; [ -n "$ok" ] || { echo "push failed"; exit 1; }))

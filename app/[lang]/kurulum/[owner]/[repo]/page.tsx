@@ -1,0 +1,204 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { CopyButton } from "@/components/client";
+import { Avatar, JsonLd } from "@/components/ui";
+import { guideFor, guidePath, guides, guideTitle, secs, type Guide } from "@/lib/guides";
+import { lhref, metaText, num, social } from "@/lib/i18n";
+import { SITE } from "@/lib/site";
+import { videoLd, videoThumb, videoUrl } from "@/lib/videos";
+
+type P = PageProps<"/[lang]/kurulum/[owner]/[repo]">;
+
+export const dynamicParams = false;
+
+/** Turkish only: the guides are built from our Turkish install videos. */
+export function generateStaticParams() {
+  return guides().map((g) => ({ owner: g.r.owner, repo: g.r.name }));
+}
+
+function load(lang: string, owner: string, repo: string): Guide | undefined {
+  if (lang !== "tr") return undefined;
+  return guideFor({ owner, name: repo });
+}
+
+/** the part of a command line that can be pasted into a terminal, when the line is a plain command */
+function pasteable(line: string): string | null {
+  const rest = line.replace(/^[^:/]{1,30}:\s+(?!\/\/)/, ""); // drop a "macOS / Linux: " style label
+  const cmd = rest.split(/\s{3,}|\s+·\s+|\s+\(/)[0].trim();
+  if (!cmd || /^https?:/.test(cmd)) return null;
+  const first = cmd.split(/\s/)[0];
+  return /^(\/[\w-]|[A-Z_]+=|[a-z][\w.@-]*$)/.test(first) && !first.endsWith(",") ? cmd : null;
+}
+
+function faq(g: Guide) {
+  const t = g.tool;
+  const first = g.steps.slice(0, 3).join(" → ");
+  return [
+    { q: `${t} nasıl kurulur?`, a: `AIRepo'nun Türkçe kurulum videosundaki komutlarla: ${first}. Tüm adımlar bu sayfada ve videoda.` },
+    { q: `${t} ne işe yarar?`, a: g.intro[0] },
+    ...(g.needs.length ? [{ q: `${t} kurmak için ne gerekiyor?`, a: g.needs.join(", ") }] : []),
+    { q: `${t} lisansı ne?`, a: g.r.license ? `GitHub'daki lisansı: ${g.r.license}.` : "GitHub'da bir lisans belirtilmemiş; kullanmadan önce depoyu kontrol et." },
+    { q: `${t} için Türkçe kurulum videosu var mı?`, a: `Evet: "${g.video.title}" (AIRepo YouTube kanalı, ${videoUrl(g.video)}).` },
+  ];
+}
+
+export async function generateMetadata({ params }: P): Promise<Metadata> {
+  const { lang, owner, repo } = await params;
+  const g = load(lang, owner, repo);
+  if (!g) return {};
+  const path = guidePath(g);
+  const title = guideTitle(g);
+  const description = metaText(`${g.tool} kurulumu adım adım, Türkçe video ve komutlarla. ${g.intro[0]}`, 155);
+  return {
+    title,
+    description,
+    keywords: [`${g.tool} kurulum`, `${g.tool} kurulumu`, `${g.tool} nasıl kurulur`, `${g.tool} türkçe`, `${g.r.name} kurulum`, g.r.fullName],
+    alternates: { canonical: lhref("tr", path), languages: { tr: lhref("tr", path) } },
+    ...social("tr", path, `${title} · AIRepo`, description, { url: videoThumb(g.video), alt: g.video.title ?? title }),
+  };
+}
+
+export default async function GuidePage({ params }: P) {
+  const { lang, owner, repo } = await params;
+  const g = load(lang, owner, repo);
+  if (!g) notFound();
+  const path = guidePath(g);
+  const url = `${SITE.url}${lhref("tr", path)}`;
+  const repoPath = lhref("tr", `/r/${g.r.owner}/${g.r.name}`);
+  const qa = faq(g);
+  const title = guideTitle(g);
+
+  return (
+    <main className="wrap wrap-wide" lang="tr">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "HowTo",
+              "@id": `${url}#howto`,
+              name: title,
+              description: g.intro[0],
+              inLanguage: "tr",
+              url,
+              image: videoThumb(g.video),
+              ...(g.needs.length ? { supply: g.needs.map((n) => ({ "@type": "HowToSupply", name: n })) } : {}),
+              step: g.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: `Adım ${i + 1}`, text: s, url: `${url}#adim-${i + 1}` })),
+              video: { "@id": `${url}#video` },
+              about: { "@type": "SoftwareSourceCode", name: g.r.name, codeRepository: g.r.url, url: `${SITE.url}${repoPath}` },
+            },
+            {
+              ...videoLd(g.video),
+              "@id": `${url}#video`,
+              description: g.intro.join(" "),
+              ...(g.chapters.length
+                ? { hasPart: g.chapters.map((c) => ({ "@type": "Clip", name: c.title, startOffset: secs(c.at), url: `${videoUrl(g.video)}&t=${secs(c.at)}s` })) }
+                : {}),
+            },
+            { "@type": "FAQPage", inLanguage: "tr", mainEntity: qa.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "AIRepo", item: `${SITE.url}/tr` },
+                { "@type": "ListItem", position: 2, name: "Kurulum rehberleri", item: `${SITE.url}/tr/kurulum` },
+                { "@type": "ListItem", position: 3, name: `${g.tool} kurulumu`, item: url },
+              ],
+            },
+          ],
+        }}
+      />
+      <nav className="crumbs" aria-label="Breadcrumb">
+        <Link href="/tr">Ana sayfa</Link> <span>/</span> <Link href="/tr/kurulum">Kurulum rehberleri</Link> <span>/</span>{" "}
+        <span style={{ color: "var(--text-2)" }}>{g.tool}</span>
+      </nav>
+
+      <article className="panel">
+        <header className="detail-title">
+          <Avatar src={g.r.avatar} alt={`${g.r.owner} avatarı`} lg />
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <h1>{title}</h1>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 8, alignItems: "center" }}>
+              <Link href={repoPath} className="kbd">{g.r.fullName}</Link>
+              <span className="kbd">★ {num("tr", g.r.stars)}</span>
+              {g.r.license && <span className="kbd">{g.r.license}</span>}
+            </div>
+          </div>
+        </header>
+        {g.intro.map((p, i) => (
+          <p key={i} className={i === 0 ? "lede" : "prose"} style={i ? { padding: "0 18px", margin: "0 0 12px" } : undefined}>{p}</p>
+        ))}
+
+        <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
+          <h2 className="h" style={{ marginBottom: 8 }}>Kurulum videosu</h2>
+          <div style={{ position: "relative", aspectRatio: "16 / 9", borderRadius: 10, overflow: "hidden", background: "#000", maxWidth: 860 }}>
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${g.video.id}`}
+              title={g.video.title ?? title}
+              loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }}
+            />
+          </div>
+          <p className="muted" style={{ fontSize: 12, margin: "6px 0 0" }}>
+            <a href={videoUrl(g.video)} target="_blank" rel="noopener">▶ {g.video.title}</a> · AIRepo YouTube kanalı
+          </p>
+        </div>
+
+        <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
+          <h2 className="h" style={{ marginBottom: 8 }}>Adım adım kurulum</h2>
+          {g.needs.length > 0 && <p className="prose" style={{ margin: "0 0 10px" }}><b>Gerekenler:</b> {g.needs.join(", ")}</p>}
+          <ol style={{ margin: 0, paddingLeft: 22, display: "grid", gap: 8 }}>
+            {g.steps.map((s, i) => {
+              const cmd = pasteable(s);
+              return (
+                <li key={i} id={`adim-${i + 1}`}>
+                  <div className="code code-wrap" style={{ paddingRight: cmd ? 70 : undefined }}>
+                    {cmd && <span className="a">$ </span>}
+                    {s}
+                    {cmd && <CopyButton text={cmd} msg="Kopyalandı" />}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+          <p className="muted" style={{ fontSize: 12, margin: "10px 0 0" }}>
+            Komutlar videonun açıklamasından, olduğu gibi. Kurmadan önce {g.r.fullName} deposundaki README&apos;ye de bak; sürümler değişebilir.
+          </p>
+          {g.notes.length > 0 && <p className="muted" style={{ fontSize: 12, margin: "4px 0 0" }}>{g.notes.join(" ")}</p>}
+        </div>
+
+        {g.chapters.length > 0 && (
+          <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
+            <h2 className="h" style={{ marginBottom: 8 }}>Videodaki bölümler</h2>
+            <ul style={{ margin: 0, paddingLeft: 18, columns: 2, columnGap: 24 }}>
+              {g.chapters.map((c) => (
+                <li key={c.at}>
+                  <a href={`${videoUrl(g.video)}&t=${secs(c.at)}s`} target="_blank" rel="noopener"><span className="muted">{c.at}</span> {c.title}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
+          <h2 className="h" style={{ marginBottom: 8 }}>Sık sorulanlar</h2>
+          {qa.map((f) => (
+            <details key={f.q} style={{ margin: "0 0 8px" }}>
+              <summary style={{ cursor: "pointer" }}>{f.q}</summary>
+              <p className="prose" style={{ margin: "6px 0 0" }}>{f.a}</p>
+            </details>
+          ))}
+        </div>
+
+        <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)", display: "flex", gap: 14, flexWrap: "wrap" }}>
+          <Link href={repoPath}>{g.r.fullName} sayfası ve benzerleri →</Link>
+          <a href={g.r.url} target="_blank" rel="noopener">GitHub →</a>
+          <Link href="/tr/kurulum">Tüm kurulum rehberleri →</Link>
+        </div>
+      </article>
+    </main>
+  );
+}

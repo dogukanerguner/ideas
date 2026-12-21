@@ -4,6 +4,7 @@ import { lhref } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { TREND_AT } from "@/lib/trend";
 import { trendDay, trendDays } from "@/lib/trend-days";
+import { guidePath, guides } from "@/lib/guides";
 
 type Entry = MetadataRoute.Sitemap[number];
 
@@ -27,6 +28,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...categoryCounts().filter((c) => c.count).flatMap((c) => both(`/c/${c.slug}`, { lastModified: now, changeFrequency: "daily", priority: 0.8 })),
     ...allRepos().flatMap((r) => both(`/r/${r.owner}/${r.name}`, { lastModified: new Date(r.updatedAt), changeFrequency: "weekly", priority: 0.6 })),
     ...reposWithAlternatives().flatMap((r) => both(`/alternatives/${r.owner}/${r.name}`, { lastModified: now, changeFrequency: "weekly", priority: 0.5 })),
+    // Turkish-only install guides: no English twin, so no hreflang pair
+    { url: `${SITE.url}/tr/kurulum`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
+    ...guides().map((g): Entry => ({ url: `${SITE.url}/tr${guidePath(g)}`, lastModified: new Date(g.video.date), changeFrequency: "monthly", priority: 0.8 })),
     ...popularTags(5).flatMap((tg) => both(`/t/${tg.tag}`, { lastModified: now, changeFrequency: "weekly", priority: 0.4 })),
   ];
 }
