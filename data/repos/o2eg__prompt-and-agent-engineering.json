@@ -1,0 +1,51 @@
+{
+  "id": "o2eg/prompt-and-agent-engineering",
+  "owner": "O2eg",
+  "name": "prompt-and-agent-engineering",
+  "fullName": "O2eg/prompt-and-agent-engineering",
+  "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+  "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+  "homepage": "https://o2eg.github.io/prompt-and-agent-engineering/",
+  "stars": 1219,
+  "forks": 13,
+  "openIssues": 1,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-skills",
+    "agentic-coding",
+    "ai-agents",
+    "code-review",
+    "context-engineering",
+    "large-language-models",
+    "llm-evaluation",
+    "prompt-engineering",
+    "spec-driven-development",
+    "textbook"
+  ],
+  "createdAt": "2026-12-10T21:52:25Z",
+  "pushedAt": "2026-12-20T20:01:26Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/25178608?v=4",
+  "readme": "¿Cómo puede un equipo entregar funcionalidades con agentes de programación sin dedicar el tiempo ahorrado a rehacer el trabajo? Este libro práctico y de consulta sigue una funcionalidad desde la petición inicial hasta la implementación, la revisión independiente y las pruebas de aceptación. Puedes adaptar a tu proyecto las reglas de trabajo, las habilidades de los agentes, los escenarios de prueba y los prompts de revisión.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents",
+    "learning"
+  ],
+  "tags": [
+    "agent-skills",
+    "agentic-coding",
+    "ai-agents",
+    "code-review",
+    "context-engineering",
+    "llm",
+    "llm-evaluation",
+    "prompt-engineering",
+    "spec-driven-development",
+    "textbook",
+    "python"
+  ],
+  "addedAt": "2026-12-21T07:03:42.599Z",
+  "updatedAt": "2026-12-21T07:03:42.599Z"
+}
