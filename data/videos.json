@@ -100,8 +100,8 @@
   "repo": "comfy-org/comfyui",
   "label": "ComfyUI · Kendi Bilgisayarında Resim Üret",
   "date": "2026-12-21T18:00:00+03:00",
-  "title": null,
-  "public": false
+  "title": "ComfyUI Kurulum: Kendi Bilgisayarında Yapay Zekâ ile Resim ve Video Üret (Claude Code + MCP)",
+  "public": true
  },
  {
   "id": "8BQ30fAedDk",
