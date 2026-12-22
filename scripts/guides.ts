@@ -6,6 +6,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { parse } from "./guide-parse.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const VIDEOS = join(root, "data", "videos.json");
@@ -13,6 +14,8 @@ const OUT = join(root, "data", "guides.json");
 
 type Video = { id: string; repo: string; date: string; title: string | null; public: boolean };
 export type Guide = { id: string; repo: string; intro: string[]; chapters: { at: string; title: string }[]; commands: string[]; notes: string[]; fetchedAt: string };
+// Guides for videos that aren't public yet live in data/guides-pre.json (scripts/guides-pre.ts, local only);
+// lib/guides.ts prefers the entry here once the video is public.
 
 const videos = JSON.parse(readFileSync(VIDEOS, "utf8")) as Video[];
 const old: Guide[] = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : [];
@@ -24,36 +27,6 @@ async function description(id: string): Promise<string | null> {
   if (!r.ok) return null;
   const m = (await r.text()).match(/"shortDescription":"((?:[^"\\]|\\.)*)"/);
   return m ? (JSON.parse(`"${m[1]}"`) as string) : null;
-}
-
-const URL_RE = /https?:\/\//;
-function parse(d: string): Omit<Guide, "id" | "repo" | "fetchedAt"> | null {
-  const lines = d.split("\n");
-  const block = (head: RegExp) => {
-    const i = lines.findIndex((l) => head.test(l));
-    if (i < 0) return [];
-    const out: string[] = [];
-    for (const l of lines.slice(i + 1)) { if (!l.trim()) break; out.push(l.trim()); }
-    return out;
-  };
-  const stop = lines.findIndex((l) => URL_RE.test(l) || /^(⏱️|💻)/.test(l));
-  const intro = lines.slice(0, stop < 0 ? lines.length : stop).join("\n").split(/\n\s*\n/).map((p) => p.trim()).filter((p) => p && !URL_RE.test(p));
-  const chapters = block(/^⏱️/).map((l) => l.match(/^(\d+:\d\d)\s+(.+)$/)).filter((m): m is RegExpMatchArray => !!m).map((m) => ({ at: m[1], title: m[2] }));
-  const commands = block(/^💻/);
-  // the paragraph after the command block that names sources ("… README'sinden alınmıştır") — kept as a note, never rewritten
-  const ci = lines.findIndex((l) => /^💻/.test(l));
-  const notes: string[] = [];
-  if (ci >= 0) {
-    let j = ci + 1;
-    while (j < lines.length && lines[j].trim()) j++;
-    while (j < lines.length && !lines[j].trim()) j++;
-    const p: string[] = [];
-    while (j < lines.length && lines[j].trim()) p.push(lines[j++].trim());
-    const s = p.join(" ");
-    if (s && !/^AIRepo:|^#/.test(s) && !URL_RE.test(s)) notes.push(s);
-  }
-  if (!commands.length || !intro.length) return null;
-  return { intro, chapters, commands, notes };
 }
 
 const out: Guide[] = [];

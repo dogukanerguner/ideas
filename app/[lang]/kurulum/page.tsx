@@ -10,7 +10,7 @@ import { videoThumb } from "@/lib/videos";
 type P = PageProps<"/[lang]/kurulum">;
 
 const TITLE = "Yapay zekâ araçları kurulum rehberleri (Türkçe, videolu)";
-const DESC = "Claude Code ve yapay zekâ ajanları için açık kaynak araçların Türkçe kurulum rehberleri: her biri adım adım komutlar ve AIRepo'nun kurulum videosuyla.";
+const DESC = "Claude Code ve yapay zekâ ajanları için araçların Türkçe kurulum rehberleri: adım adım komutlar, gerekenler, lisans ve AIRepo'nun kurulum videosu.";
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { lang } = await params;
@@ -49,18 +49,22 @@ export default async function GuidesIndex({ params }: P) {
       <article className="panel">
         <header className="panel-pad">
           <h1 style={{ margin: 0 }}>{TITLE}</h1>
-          <p className="prose" style={{ margin: "8px 0 0" }}>{DESC} Yeni rehber, her yeni kurulum videosuyla birlikte eklenir. Hangi aracı seçeceğine karar veremediysen <Link href="/tr/en-iyi">en iyi listelere</Link> bak.</p>
+          <p className="prose" style={{ margin: "8px 0 0" }}>{DESC} Videosu yayında olanlar üstte; diğerlerinin videosu yayınlanınca sayfasına eklenir. Hangi aracı seçeceğine karar veremediysen <Link href="/tr/en-iyi">en iyi listelere</Link> bak.</p>
         </header>
         <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
           {list.map((g) => (
             <li key={g.id} style={{ borderTop: "1px solid var(--line-soft)" }}>
               <Link href={lhref("tr", guidePath(g))} className="panel-pad" style={{ display: "flex", gap: 14, alignItems: "center", textDecoration: "none" }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={videoThumb(g.video)} alt="" width={160} height={90} loading="lazy" style={{ borderRadius: 8, objectFit: "cover", flexShrink: 0 }} />
+                {g.video ? (
+                  <img src={videoThumb(g.video)} alt="" width={160} height={90} loading="lazy" style={{ borderRadius: 8, objectFit: "cover", flexShrink: 0 }} />
+                ) : (
+                  <img src={g.r.avatar} alt="" width={90} height={90} loading="lazy" style={{ borderRadius: 8, objectFit: "cover", flexShrink: 0, margin: "0 35px" }} />
+                )}
                 <span style={{ minWidth: 0 }}>
                   <span style={{ display: "block", color: "var(--text)", fontWeight: 600 }}>{guideTitle(g)}</span>
                   <span className="muted" style={{ fontSize: 13 }}>
-                    {g.r.fullName} · ★ {num("tr", g.r.stars)}
+                    {g.r.fullName} · ★ {num("tr", g.r.stars)}{g.video ? " · ▶ videolu" : ""}
                   </span>
                 </span>
               </Link>

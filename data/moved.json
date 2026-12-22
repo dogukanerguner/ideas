@@ -1,4 +1,5 @@
 {
   "egonex-ai/understand-anything": "KnowifyLab/Understand-Anything",
-  "electric-sql/electric-pglite": "electric-sql/pglite"
+  "electric-sql/electric-pglite": "electric-sql/pglite",
+  "kaomei/stickman-video-director": "doorlessai/stickman-video-director"
 }

@@ -103,7 +103,7 @@ export function compareFaq(c: Compare) {
   const [hi, lo] = a.r.stars >= b.r.stars ? [a.r, b.r] : [b.r, a.r];
   const lic = (r: RepoV) =>
     !r.license ? `${r.name} deposunda GitHub'ın tanıdığı bir lisans belirtilmiyor` : r.license === "Other" ? `${r.name} için GitHub lisansı "Other" gösteriyor (ek koşullar olabilir, LICENSE dosyasını oku)` : `${r.name}: ${r.license}${isOsiLicense(r.license) ? " (açık kaynak lisansı)" : ""}`;
-  const vids = [a, b].filter((x) => x.guide);
+  const vids = [a, b].filter((x) => x.guide?.video);
   return [
     { q: `${a.r.name} ve ${b.r.name}: hangisi daha popüler?`, a: `GitHub yıldız sayısına göre ${hi.name} önde: ★ ${num("tr", hi.stars)}; ${lo.name}: ★ ${num("tr", lo.stars)}. Yıldız sayısı popülerliği gösterir, hangisinin senin işine daha uygun olduğunu değil.` },
     { q: `${a.r.name} ve ${b.r.name} açık kaynak mı, lisansları ne?`, a: `${lic(a.r)}; ${lic(b.r)}. Ticari kullanımdan önce her iki deponun LICENSE dosyasına bak.` },

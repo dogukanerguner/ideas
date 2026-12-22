@@ -32,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...reposWithAlternatives().flatMap((r) => both(`/alternatives/${r.owner}/${r.name}`, { lastModified: now, changeFrequency: "weekly", priority: 0.5 })),
     // Turkish-only install guides: no English twin, so no hreflang pair
     { url: `${SITE.url}/tr/kurulum`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
-    ...guides().map((g): Entry => ({ url: `${SITE.url}/tr${guidePath(g)}`, lastModified: new Date(g.video.date), changeFrequency: "monthly", priority: 0.8 })),
+    ...guides().map((g): Entry => ({ url: `${SITE.url}/tr${guidePath(g)}`, lastModified: new Date(g.video?.date ?? g.fetchedAt), changeFrequency: "monthly", priority: 0.8 })),
     { url: `${SITE.url}/tr/en-iyi`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     ...liveRoundups().map((u): Entry => ({ url: `${SITE.url}/tr${roundupPath(u)}`, lastModified: now, changeFrequency: "daily", priority: 0.8 })),
     { url: `${SITE.url}/tr/karsilastir`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },

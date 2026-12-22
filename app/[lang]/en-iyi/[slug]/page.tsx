@@ -30,7 +30,7 @@ const lic = (l: string | null) => (l ? (l === "Other" ? "Diğer (LICENSE dosyas�
 function faq(u: Roundup, items: Item[]) {
   const top = items.slice(0, 3).map((x) => `${x.r.fullName} (★ ${num("tr", x.r.stars)})`).join(", ");
   const osi = items.filter((x) => isOsiLicense(x.r.license)).map((x) => `${x.r.name} (${x.r.license})`);
-  const vids = items.filter((x) => x.guide);
+  const vids = items.filter((x) => x.guide?.video);
   return [
     { q: `${u.short}: en popülerleri hangileri?`, a: `GitHub yıldız sayısına göre ilk üç: ${top}. Tam liste bu sayfada.` },
     ...(osi.length ? [{ q: "Hangilerinin lisansı açık kaynak?", a: `GitHub'ın bildirdiği lisansa göre: ${osi.join(", ")}. Diğerlerinin lisans koşulları için deponun LICENSE dosyasına bak.` }] : []),
@@ -130,7 +130,7 @@ export default async function RoundupPage({ params }: P) {
                 </div>
                 {x.guide && (
                   <p style={{ margin: "8px 0 0" }}>
-                    <Link href={lhref("tr", guidePath(x.guide))}>📋 {x.guide.tool} kurulumu: Türkçe video ve adım adım komutlar →</Link>
+                    <Link href={lhref("tr", guidePath(x.guide))}>📋 {x.guide.tool} kurulumu: {x.guide.video ? "Türkçe video ve adım adım komutlar" : "adım adım Türkçe rehber"} →</Link>
                   </p>
                 )}
               </div>

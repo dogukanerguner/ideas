@@ -641,5 +641,56 @@
    "Görüntüleri rea.tools sayfalarından ve morluto/rea README'sinden aldım."
   ],
   "fetchedAt": "2026-12-21T10:30:31.847Z"
+ },
+ {
+  "id": "taE7S1AHWG8",
+  "repo": "comfy-org/comfyui",
+  "intro": [
+   "Kutuları bağlıyorsun, Run'a basıyorsun, resim kendi bilgisayarında çıkıyor. ComfyUI açık kaynak (GPL-3.0) bir yapay zekâ üretim motoru: kod yazmadan, düğümlerle resim, video, ses, 3D ve metin iş akışları kuruyorsun. Flux, SDXL, Qwen Image, Wan, LTX-Video gibi açık modelleri yerelde çalıştırıyor.",
+   "Bu videoda ComfyUI'yi Comfy Desktop ile kuruyoruz (Windows ve macOS) ve varsayılan iş akışıyla ilk resmi çıkarıyoruz. Bir resimden iş akışını geri alma numarasına da bakıyoruz. Son olarak comfy-mcp ile Claude Code'a bağlayıp ajana resim ürettiriyoruz.",
+   "Yerelde kullanmak ücretsiz. Nano Banana, Seedance gibi partner düğümleri kapalı modellere bağlanıyor ve Comfy kredisi harcıyor. Her şey bilgisayarında kalsın istersen ComfyUI'yi --offline ile başlat. Mac'te büyük açık modeller yavaş kalabilir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:18",
+    "title": "Ne yapıyor"
+   },
+   {
+    "at": "0:45",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:14",
+    "title": "İlk resim"
+   },
+   {
+    "at": "1:43",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "2:12",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:48",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Masaüstü: https://www.comfy.org/download",
+   "Komut satırı: pip install comfy-cli · comfy install · comfy launch",
+   "Elle: git clone https://github.com/Comfy-Org/ComfyUI.git · pip install -r requirements.txt · python main.py",
+   "Claude Code: pip install comfy-mcp · claude mcp add comfy-mcp -- comfy-mcp (sonra Claude Code'u yeniden başlat)",
+   "Çevrimdışı: --offline",
+   "Yavaşsa: ek başlatma ayarlarını kaldır, --disable-all-custom-nodes ile dene, Nvidia'da güncel PyTorch kullan."
+  ],
+  "notes": [
+   "Görüntüleri ComfyUI README'sinden ve comfy.org sayfalarından aldım."
+  ],
+  "fetchedAt": "2026-12-22T06:35:39.224Z"
  }
 ]

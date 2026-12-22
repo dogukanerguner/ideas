@@ -181,12 +181,12 @@ export default async function RepoPage({ params }: P) {
                   <span className="muted" style={{ fontSize: 12 }}>{lang === "tr" ? "AIRepo YouTube kanalı · adım adım kurulum" : "AIRepo YouTube channel · step-by-step setup"}</span>
                 </span>
               </a>
-              {guide && (
-                <p style={{ margin: "8px 0 0" }}>
-                  <Link href={lhref("tr", guidePath(guide))}>{lang === "tr" ? `📋 ${guide.tool} kurulumu: adım adım komutlar →` : `📋 Step-by-step ${guide.tool} install guide (Turkish) →`}</Link>
-                </p>
-              )}
             </>
+          )}
+          {guide && (
+            <p style={{ margin: video ? "8px 0 0" : "12px 0 0" }}>
+              <Link href={lhref("tr", guidePath(guide))}>{lang === "tr" ? `📋 ${guide.tool} kurulumu: adım adım Türkçe rehber →` : `📋 Step-by-step ${guide.tool} install guide (Turkish) →`}</Link>
+            </p>
           )}
           <h2 className="h" style={{ margin: "16px 0 8px" }}>{d.handAi}</h2>
           <div className="code code-wrap" style={{ paddingRight: 70 }}>

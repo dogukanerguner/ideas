@@ -3,7 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CopyButton } from "@/components/client";
 import { Avatar, JsonLd } from "@/components/ui";
+import { comparePath, comparisonsFor, compareShort, licTr } from "@/lib/compare";
 import { guideFor, guidePath, guides, guideTitle, secs, type Guide } from "@/lib/guides";
+import { canonId } from "@/lib/moved";
+import { liveRoundups, roundupPath } from "@/lib/roundups";
 import { lhref, metaText, num, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { videoLd, videoThumb, videoUrl } from "@/lib/videos";
@@ -12,7 +15,7 @@ type P = PageProps<"/[lang]/kurulum/[owner]/[repo]">;
 
 export const dynamicParams = false;
 
-/** Turkish only: the guides are built from our Turkish install videos. */
+/** Turkish only: the guides are built from our Turkish install videos (published or scheduled). */
 export function generateStaticParams() {
   return guides().map((g) => ({ owner: g.r.owner, repo: g.r.name }));
 }
@@ -35,12 +38,18 @@ function faq(g: Guide) {
   const t = g.tool;
   const first = g.steps.slice(0, 3).join(" → ");
   return [
-    { q: `${t} nasıl kurulur?`, a: `AIRepo'nun Türkçe kurulum videosundaki komutlarla: ${first}. Tüm adımlar bu sayfada ve videoda.` },
+    { q: `${t} nasıl kurulur?`, a: g.video ? `AIRepo'nun Türkçe kurulum videosundaki komutlarla: ${first}. Tüm adımlar bu sayfada ve videoda.` : `${g.r.fullName} README'sindeki ve belgelerindeki komutlarla: ${first}. Tüm adımlar bu sayfada.` },
     { q: `${t} ne işe yarar?`, a: g.intro[0] },
     ...(g.needs.length ? [{ q: `${t} kurmak için ne gerekiyor?`, a: g.needs.join(", ") }] : []),
-    { q: `${t} lisansı ne?`, a: g.r.license ? `GitHub'daki lisansı: ${g.r.license}.` : "GitHub'da bir lisans belirtilmemiş; kullanmadan önce depoyu kontrol et." },
-    { q: `${t} için Türkçe kurulum videosu var mı?`, a: `Evet: "${g.video.title}" (AIRepo YouTube kanalı, ${videoUrl(g.video)}).` },
+    { q: `${t} lisansı ne, açık kaynak mı?`, a: g.license },
+    ...(g.video ? [{ q: `${t} için Türkçe kurulum videosu var mı?`, a: `Evet: "${g.video.title}" (AIRepo YouTube kanalı, ${videoUrl(g.video)}).` }] : []),
   ];
+}
+
+/** /tr/en-iyi lists and /tr/karsilastir pages this repo is part of */
+function related(g: Guide) {
+  const lists = liveRoundups().filter((u) => u.ids.some((id) => canonId(id) === g.key));
+  return { lists, pairs: comparisonsFor(g.r) };
 }
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
@@ -49,13 +58,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (!g) return {};
   const path = guidePath(g);
   const title = guideTitle(g);
-  const description = metaText(`${g.tool} kurulumu adım adım, Türkçe video ve komutlarla. ${g.intro[0]}`, 155);
+  const description = metaText(`${g.tool} kurulumu adım adım, Türkçe ${g.video ? "video ve komutlarla" : "anlatım ve komutlarla"}. ${g.intro[0]}`, 155);
   return {
     title,
     description,
     keywords: [`${g.tool} kurulum`, `${g.tool} kurulumu`, `${g.tool} nasıl kurulur`, `${g.tool} türkçe`, `${g.r.name} kurulum`, g.r.fullName],
     alternates: { canonical: lhref("tr", path), languages: { tr: lhref("tr", path) } },
-    ...social("tr", path, `${title} · AIRepo`, description, { url: videoThumb(g.video), alt: g.video.title ?? title }),
+    ...social("tr", path, `${title} · AIRepo`, description, g.video ? { url: videoThumb(g.video), alt: g.video.title ?? title } : undefined),
   };
 }
 
@@ -68,6 +77,8 @@ export default async function GuidePage({ params }: P) {
   const repoPath = lhref("tr", `/r/${g.r.owner}/${g.r.name}`);
   const qa = faq(g);
   const title = guideTitle(g);
+  const v = g.video;
+  const { lists, pairs } = related(g);
 
   return (
     <main className="wrap wrap-wide" lang="tr">
@@ -82,20 +93,23 @@ export default async function GuidePage({ params }: P) {
               description: g.intro[0],
               inLanguage: "tr",
               url,
-              image: videoThumb(g.video),
+              ...(v ? { image: videoThumb(v), video: { "@id": `${url}#video` } } : {}),
               ...(g.needs.length ? { supply: g.needs.map((n) => ({ "@type": "HowToSupply", name: n })) } : {}),
               step: g.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: `Adım ${i + 1}`, text: s, url: `${url}#adim-${i + 1}` })),
-              video: { "@id": `${url}#video` },
               about: { "@type": "SoftwareSourceCode", name: g.r.name, codeRepository: g.r.url, url: `${SITE.url}${repoPath}` },
             },
-            {
-              ...videoLd(g.video),
-              "@id": `${url}#video`,
-              description: g.intro.join(" "),
-              ...(g.chapters.length
-                ? { hasPart: g.chapters.map((c) => ({ "@type": "Clip", name: c.title, startOffset: secs(c.at), url: `${videoUrl(g.video)}&t=${secs(c.at)}s` })) }
-                : {}),
-            },
+            ...(v
+              ? [
+                  {
+                    ...videoLd(v),
+                    "@id": `${url}#video`,
+                    description: g.intro.join(" "),
+                    ...(g.chapters.length
+                      ? { hasPart: g.chapters.map((c) => ({ "@type": "Clip", name: c.title, startOffset: secs(c.at), url: `${videoUrl(v)}&t=${secs(c.at)}s` })) }
+                      : {}),
+                  },
+                ]
+              : []),
             { "@type": "FAQPage", inLanguage: "tr", mainEntity: qa.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
             {
               "@type": "BreadcrumbList",
@@ -121,7 +135,7 @@ export default async function GuidePage({ params }: P) {
             <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 8, alignItems: "center" }}>
               <Link href={repoPath} className="kbd">{g.r.fullName}</Link>
               <span className="kbd">★ {num("tr", g.r.stars)}</span>
-              {g.r.license && <span className="kbd">{g.r.license}</span>}
+              <span className="kbd">Lisans: {licTr(g.r.license)}</span>
             </div>
           </div>
         </header>
@@ -129,12 +143,13 @@ export default async function GuidePage({ params }: P) {
           <p key={i} className={i === 0 ? "lede" : "prose"} style={i ? { padding: "0 18px", margin: "0 0 12px" } : undefined}>{p}</p>
         ))}
 
+        {v && (
         <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
           <h2 className="h" style={{ marginBottom: 8 }}>Kurulum videosu</h2>
           <div style={{ position: "relative", aspectRatio: "16 / 9", borderRadius: 10, overflow: "hidden", background: "#000", maxWidth: 860 }}>
             <iframe
-              src={`https://www.youtube-nocookie.com/embed/${g.video.id}`}
-              title={g.video.title ?? title}
+              src={`https://www.youtube-nocookie.com/embed/${v.id}`}
+              title={v.title ?? title}
               loading="lazy"
               allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerPolicy="strict-origin-when-cross-origin"
@@ -143,9 +158,10 @@ export default async function GuidePage({ params }: P) {
             />
           </div>
           <p className="muted" style={{ fontSize: 12, margin: "6px 0 0" }}>
-            <a href={videoUrl(g.video)} target="_blank" rel="noopener">▶ {g.video.title}</a> · AIRepo YouTube kanalı
+            <a href={videoUrl(v)} target="_blank" rel="noopener">▶ {v.title}</a> · AIRepo YouTube kanalı
           </p>
         </div>
+        )}
 
         <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
           <h2 className="h" style={{ marginBottom: 8 }}>Adım adım kurulum</h2>
@@ -165,18 +181,21 @@ export default async function GuidePage({ params }: P) {
             })}
           </ol>
           <p className="muted" style={{ fontSize: 12, margin: "10px 0 0" }}>
-            Komutlar videonun açıklamasından, olduğu gibi. Kurmadan önce {g.r.fullName} deposundaki README&apos;ye de bak; sürümler değişebilir.
+            {v
+              ? "Komutlar videonun açıklamasından, olduğu gibi."
+              : `Komutlar ${g.r.fullName} README'sinden ve resmî belgelerinden${g.readmeCheckedAt ? ` (README son kontrol: ${g.readmeCheckedAt.slice(0, 10).split("-").reverse().join(".")})` : ""}.`}{" "}
+            Kurmadan önce {g.r.fullName} deposundaki README&apos;ye de bak; sürümler değişebilir.
           </p>
           {g.notes.length > 0 && <p className="muted" style={{ fontSize: 12, margin: "4px 0 0" }}>{g.notes.join(" ")}</p>}
         </div>
 
-        {g.chapters.length > 0 && (
+        {v && g.chapters.length > 0 && (
           <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
             <h2 className="h" style={{ marginBottom: 8 }}>Videodaki bölümler</h2>
             <ul style={{ margin: 0, paddingLeft: 18, columns: 2, columnGap: 24 }}>
               {g.chapters.map((c) => (
                 <li key={c.at}>
-                  <a href={`${videoUrl(g.video)}&t=${secs(c.at)}s`} target="_blank" rel="noopener"><span className="muted">{c.at}</span> {c.title}</a>
+                  <a href={`${videoUrl(v)}&t=${secs(c.at)}s`} target="_blank" rel="noopener"><span className="muted">{c.at}</span> {c.title}</a>
                 </li>
               ))}
             </ul>
@@ -192,6 +211,20 @@ export default async function GuidePage({ params }: P) {
             </details>
           ))}
         </div>
+
+        {(lists.length > 0 || pairs.length > 0) && (
+          <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
+            <h2 className="h" style={{ marginBottom: 8 }}>İlgili sayfalar</h2>
+            <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 4 }}>
+              {lists.map((u) => (
+                <li key={u.slug}><Link href={lhref("tr", roundupPath(u))}>{u.title}</Link></li>
+              ))}
+              {pairs.map((c) => (
+                <li key={c.slug}><Link href={lhref("tr", comparePath(c))}>{compareShort(c)}: karşılaştırma</Link></li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)", display: "flex", gap: 14, flexWrap: "wrap" }}>
           <Link href={repoPath}>{g.r.fullName} sayfası ve benzerleri →</Link>
