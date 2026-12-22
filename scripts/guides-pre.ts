@@ -74,5 +74,17 @@ for (const dir of readdirSync(DAYS).filter((d) => /^uzun-\d+-/.test(d) && !/^uzu
   const licenseParas = desc.split(/^🛒/m)[0].split(/\n\s*\n/).map((p) => p.trim().replace(/\s*\n\s*/g, " ")).filter((p) => /lisans/i.test(p));
   out.push({ repo, title, licenseParas, ...g, readmeCheckedAt: now, fetchedAt: now });
 }
+// Local package folders are deleted once uploaded (disk space). Keep an earlier guide whose folder is gone until the
+// public video's guide (data/guides.json) replaces it; otherwise cleaning up would silently take a live guide down.
+if (existsSync(OUT)) {
+  const have = new Set(out.map((g) => lc(g.repo)));
+  let kept = 0;
+  for (const g of JSON.parse(readFileSync(OUT, "utf8")) as PreGuide[]) {
+    const k = lc(canon(g.repo) ?? g.repo);
+    if (have.has(k) || published.has(k) || !catalog.has(k)) continue;
+    out.push(g); have.add(k); kept++;
+  }
+  if (kept) console.log(`kept ${kept} earlier guides whose package folder is gone`);
+}
 writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
 console.log(`${out.length} pre-video install guides`);
