@@ -1,0 +1,41 @@
+{
+  "id": "nvidia/garak",
+  "owner": "NVIDIA",
+  "name": "garak",
+  "fullName": "NVIDIA/garak",
+  "url": "https://github.com/NVIDIA/garak",
+  "description": "the LLM vulnerability scanner",
+  "homepage": "https://discord.gg/uVch4puUCs",
+  "stars": 12402,
+  "forks": 1869,
+  "openIssues": 727,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai",
+    "llm-evaluation",
+    "llm-security",
+    "security-scanners",
+    "vulnerability-assessment"
+  ],
+  "createdAt": "2023-05-10T18:52:16Z",
+  "pushedAt": "2026-12-22T17:20:27Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "readme": "garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things.",
+  "category": "llm",
+  "categories": [
+    "llm"
+  ],
+  "tags": [
+    "ai",
+    "llm-evaluation",
+    "llm-security",
+    "security-scanners",
+    "vulnerability-assessment",
+    "llm",
+    "python"
+  ],
+  "addedAt": "2026-12-22T18:02:54.868Z",
+  "updatedAt": "2026-12-22T18:02:54.868Z"
+}
