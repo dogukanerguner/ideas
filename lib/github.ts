@@ -40,6 +40,30 @@ async function gh(path: string, token?: string, accept = "application/vnd.github
   });
 }
 
+const NAMED_ENTITIES: Record<string, string> = {
+  amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ensp: " ", emsp: " ", thinsp: " ",
+  middot: "·", bull: "•", hellip: "…", mdash: "—", ndash: "–", minus: "−", rarr: "→", larr: "←",
+  harr: "↔", uarr: "↑", darr: "↓", rArr: "⇒", lArr: "⇐", raquo: "»", laquo: "«", rsquo: "’",
+  lsquo: "‘", rdquo: "”", ldquo: "“", sbquo: "‚", bdquo: "„", copy: "©", reg: "®", trade: "™",
+  deg: "°", times: "×", divide: "÷", plusmn: "±", le: "≤", ge: "≥", ne: "≠", asymp: "≈", sect: "§",
+  para: "¶", dagger: "†", Dagger: "‡", prime: "′", Prime: "″", star: "☆", check: "✓", cross: "✗",
+  euro: "€", pound: "£", yen: "¥", cent: "¢", frac12: "½", frac14: "¼", frac34: "¾", infin: "∞",
+  zwj: "\u200d", zwnj: "", shy: "", lrm: "", rlm: "", vert: "|", verbar: "|", colon: ":", comma: ",",
+  period: ".", excl: "!", quest: "?", num: "#", dollar: "$", percnt: "%", ast: "*", lpar: "(", rpar: ")",
+  lsqb: "[", rsqb: "]", lcub: "{", rcub: "}", sol: "/", bsol: "\\", grave: "`", Hat: "^", lowbar: "_",
+};
+
+/** Decode HTML entities (named + decimal/hex numeric); unknown named entities are left as-is. */
+export function decodeEntities(s: string): string {
+  return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z][a-z0-9]*);/gi, (m, e: string) => {
+    if (e[0] === "#") {
+      const n = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      return n > 0 && n <= 0x10ffff && !(n >= 0xd800 && n <= 0xdfff) ? String.fromCodePoint(n) : m;
+    }
+    return NAMED_ENTITIES[e] ?? NAMED_ENTITIES[e.toLowerCase()] ?? m;
+  });
+}
+
 /** Turn a raw README into a short, human paragraph (no badges, html, code). */
 export function cleanReadme(md: string): { excerpt: string; text: string } {
   let t = md
@@ -55,17 +79,18 @@ export function cleanReadme(md: string): { excerpt: string; text: string } {
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
     .replace(/\[([^\]]+)\]\[[^\]]*\]/g, "$1")
     .replace(/^\s*\[[^\]]+\]:\s*\S+.*$/gm, " ")
-    .replace(/&nbsp;|&amp;|&#\d+;/g, " ")
     .replace(/`([^`]+)`/g, "$1")
     // emphasis: match the same delimiter on both sides; never eat snake_case underscores (node_modules)
     .replace(/(\*{2,3})([^*]{1,400}?)\1/g, "$2")
     .replace(/\*(?=\S)([^*\n]+?)\*/g, "$1")
     .replace(/(^|[^\w])(_{1,3})(?=\S)([^_\n]+?)\2(?!\w)/g, "$1$3")
     .replace(/~~([^~\n]+)~~/g, "$1");
+  // decode entities last so decoded "<", "*", "[" are never mistaken for markup above
+  t = decodeEntities(t);
   const text = t.replace(/\s+/g, " ").trim();
   const paras = t
     .split(/\n\s*\n/)
-    .map((p) => p.replace(/^#+\s.*$/gm, "").replace(/^\s*[-*>|]\s*/gm, "").replace(/\s+/g, " ").trim())
+    .map((p) => p.replace(/^#+\s.*$/gm, "").replace(/^\s*(?:[-*+]\s+|[>|]\s*)/gm, "").replace(/\s+/g, " ").trim())
     .filter((p) => p.length >= 70 && !/^(table of contents|contents|license|installation)\b/i.test(p) && !/\|.*\|/.test(p) && (p.match(/[a-z]/gi)?.length ?? 0) > p.length * 0.6);
   let excerpt = "";
   for (const p of paras) {

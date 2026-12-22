@@ -34,7 +34,7 @@
   "pushedAt": "2026-12-19T03:44:12Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/23692104?v=4",
-  "readme": "Nx is a monorepo solution for TypeScript and polyglot codebases. Built with Rust for performance, extensible via TypeScript. Caches what didn't change, runs only what's affected, and comes with an integrated CI solution. Start simple, scale as you grow. Incremental by design - Run npx nx init in any npm/pnpm/yarn workspace. Nx picks up your existing package.json scripts, caches their outputs, and runs only what's affected. No changes to your setup required. AI-native tooling - The Nx CLI is optimized for autonomous AI agents so they get the context they need and can operate just like a human. Learn more &raquo; Polyglot plugin system - Optional plugins auto-discover tasks, configure cache…",
+  "readme": "Nx is a monorepo solution for TypeScript and polyglot codebases. Built with Rust for performance, extensible via TypeScript. Caches what didn't change, runs only what's affected, and comes with an integrated CI solution. Start simple, scale as you grow. Incremental by design - Run npx nx init in any npm/pnpm/yarn workspace. Nx picks up your existing package.json scripts, caches their outputs, and runs only what's affected. No changes to your setup required. AI-native tooling - The Nx CLI is optimized for autonomous AI agents so they get the context they need and can operate just like a human. Learn more » Polyglot plugin system - Optional plugins auto-discover tasks, configure cache…",
   "category": "frontend",
   "categories": [
     "frontend",

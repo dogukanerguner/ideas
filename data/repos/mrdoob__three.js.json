@@ -29,7 +29,7 @@
   "pushedAt": "2026-12-21T11:50:20Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/97088?v=4",
-  "readme": "The aim of the project is to create an easy-to-use, lightweight, cross-browser, general-purpose 3D library. The current builds only include WebGL and WebGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord",
+  "readme": "The aim of the project is to create an easy-to-use, lightweight, cross-browser, general-purpose 3D library. The current builds only include WebGL and WebGPU renderers but SVG and CSS3D renderers are also available as addons. Examples — Docs — Manual — Wiki — Migrating — Questions — Forum — Discord",
   "category": "ui",
   "categories": [
     "ui"

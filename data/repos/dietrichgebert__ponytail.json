@@ -27,7 +27,7 @@
   "pushedAt": "2026-12-14T17:44:57Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
-  "readme": "Ponytail 5: rebuilt from the ground up. 53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details .",
+  "readme": "Ponytail 5: rebuilt from the ground up. -53% code · -41% time · -26% cost · -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details .",
   "category": "ai-agents",
   "categories": [
     "ai-agents"

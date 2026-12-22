@@ -23,7 +23,7 @@
   "pushedAt": "2026-12-18T21:33:46Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/49998002?v=4",
-  "readme": "Vision &bull; Configuration &bull; Monitoring &bull; Security &bull; Package The OpenTelemetry Collector offers a vendor-agnostic implementation on how to receive, process and export telemetry data. In addition, it removes the need to run, operate and maintain multiple agents/collectors in order to support open-source telemetry data formats (e.g. Jaeger, Prometheus, etc.) to multiple open-source or commercial back-ends.",
+  "readme": "The OpenTelemetry Collector offers a vendor-agnostic implementation on how to receive, process and export telemetry data. In addition, it removes the need to run, operate and maintain multiple agents/collectors in order to support open-source telemetry data formats (e.g. Jaeger, Prometheus, etc.) to multiple open-source or commercial back-ends.",
   "category": "selfhost",
   "categories": [
     "selfhost"
