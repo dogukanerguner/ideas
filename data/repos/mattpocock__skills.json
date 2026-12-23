@@ -1,0 +1,30 @@
+{
+  "id": "mattpocock/skills",
+  "owner": "mattpocock",
+  "name": "skills",
+  "fullName": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "homepage": "https://aihero.dev/skills",
+  "stars": 355442,
+  "forks": 30100,
+  "openIssues": 233,
+  "language": "Shell",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2026-02-03T11:15:53Z",
+  "pushedAt": "2026-12-21T11:32:25Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/28293365?v=4",
+  "readme": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents",
+    "ai-coding"
+  ],
+  "tags": [
+    "shell"
+  ],
+  "addedAt": "2026-12-23T00:24:44.839Z",
+  "updatedAt": "2026-12-23T00:24:44.839Z"
+}
