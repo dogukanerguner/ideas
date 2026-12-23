@@ -89,6 +89,7 @@ export const CATEGORIES: Category[] = [
       "speech recognition": 6, "speech to text": 6, whisper: 3, "video generation": 6, diffusion: 3, voice: 2,
       audio: 2, video: 2, ffmpeg: 4, comfyui: 5, music: 1.5, youtube: 2, "videos programmatically": 5,
       "image": 1, multimedia: 3, "deep learning toolkit": 1,
+      "ai notetaker": 8, "meeting notes": 7, notetaker: 5, transcription: 4, "meeting transcription": 7,
     },
   },
   {

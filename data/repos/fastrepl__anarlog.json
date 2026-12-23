@@ -31,9 +31,9 @@
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/142983232?v=4",
   "readme": "Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.",
-  "category": "database",
+  "category": "genmedia",
   "categories": [
-    "database",
+    "genmedia",
     "mcp",
     "selfhost"
   ],
