@@ -1,20 +1,16 @@
 [
  {
-  "repo": "dogukanerguner/vithree",
-  "title": "Kodla 3D Çizgi Film Yap: vithree Kurulumu, three.js ile Sesli MP4 (Remotion Alternatifi)",
+  "repo": "obra/superpowers",
+  "title": "Superpowers Kurulumu: Claude Code Ajanına Plan, Test ve Alt Ajan Ekibi Ekle (Ücretsiz)",
   "licenseParas": [
-   "Lisans MIT, ücretsiz ve açık kaynak. Örnek filmlerdeki müzik (Suno) ve sesler (ElevenLabs) MIT kapsamında yer almıyor, onları kendi işinde kullanmadan önce lisansına bak."
+   "Lisans MIT, ücretsiz ve açık kaynak. Brainstorming'in isteğe bağlı görsel ekranı Prime Radiant logosunu kendi sitelerinden yüklüyor ve bu istekte kullandığın Superpowers sürümü gidiyor. Projen, prompt'un ya da ajanın hakkında bilgi gitmiyor. Kapatmak için SUPERPOWERS_DISABLE_TELEMETRY ortam değişkenini açman yeterli."
   ],
   "intro": [
-   "vithree, three.js ile yazdığın sahneyi kare kare render edip sesli bir mp4 filme çeviren açık kaynak bir araç. Çizgi film, reklam, Instagram reel ve hareketli grafik çıkarabiliyorsun. En kolay yolu senaryo: kadroyu ve adımları bir JSON dosyasına yazıyorsun, karakterleri, dekoru, kamerayı, dudak senkronunu, altyazıyı, efektleri ve müziği araç kendisi kuruyor.",
-   "Baştan söyleyelim: vithree, AIRepo'yu yapan kişinin kendi aracı. Tarafsız bir keşif olarak sunmuyoruz. Repo yeni açıldı, sürüm 0.1.",
-   "Videoda vithree'yi bu Mac'te kurup çalıştırdık. npm run new ile bir JSON film açtık, hiç dokunmadan render ettik, sonra dosyanın bir kopyasında replikleri Türkçeye çevirip npm run still ile tek kareye baktık ve yeniden render ettik. Senaryonun size satırını değiştirip dikey video aldık, product-launch şablonuyla AIRepo için bir reklam yaptık, reklamın dikey halini de aynı dosyadan çıkardık. Açılıştaki çizgi filmin senaryosunu da bir yapay zekâ ajanına yazdırdık.",
-   "Remotion ve Hyperframes'te her kare bir web sayfası. vithree'de kare bir three.js sahnesi, yani gerçek 3D: shader, PBR malzeme, parçacık, glTF karakter. HTML ve CSS katmanı yok, yazılar canvas üzerine çiziliyor. Yazı, tablo ve veri ağırlıklı videolarda Remotion ya da Hyperframes daha rahat. İçinde kamera dolaşan bir dünya istiyorsan vithree'yi dene.",
-   "Gerekenler: Node 20 ya da üstü, PATH'te ffmpeg, kurulu Chrome ya da Chromium. Hesap ve API anahtarı istemiyor. Şimdilik npm'de yok, repoyu klonlayıp içinde çalışıyorsun. README'ye göre render yalnızca macOS'ta (Apple Silicon) denenmiş, Linux ve Windows yolları var ama test edilmemiş. Windows'ta sorun çıkabilir.",
-   "Hız: README, 40 saniyelik 1080p60 filmin Apple M5'te 4 sekmeyle yaklaşık 45 saniyede bittiğini yazıyor. Bizim M3'te 20 saniyelik Türkçe film 30,4 saniyede, 40 saniyelik little-bot 142,9 saniyede bitti. little-bot sırasında makinede başka bir render da çalışıyordu.",
-   "Karakterler varsayılan olarak kodla üretilen bir mırıltıyla konuşuyor, altyazı senin yazdığın metin. Gerçek ses için voice komutu var: ElevenLabs, macOS'un kendi sesi ya da kendi kayıtlarını içe aktarma. Biz bu videoda voice komutunu çalıştırmadık.",
-   "Lisans MIT, ücretsiz ve açık kaynak. Örnek filmlerdeki müzik (Suno) ve sesler (ElevenLabs) MIT kapsamında yer almıyor, onları kendi işinde kullanmadan önce lisansına bak.",
-   "Sitesine göre 29 karakter hareketi, 7 çekim tipi ve 6 reklam şablonu var. Tek dosyadan 16:9, 1:1, 4:5 ve 9:16 çıkıyor."
+   "Superpowers, kodlama ajanına baştan sona bir çalışma yöntemi veren ücretsiz ve açık kaynak bir beceri seti. İçinde 15 beceri var. Komutla çağırmana gerek yok, ajan her işten önce uygun beceriye bakıyor ve kendisi açıyor. Sıra şöyle: önce ne istediğini konuşuyor, sonra plan yazıyor, işi ayrı bir dalda alt ajanlara dağıtıyor, test yazdırıyor ve en sonda inceliyor.",
+   "Videoda Superpowers'ı Claude Code'a eklenti olarak kuruyoruz ve kurulumun çalıştığını nasıl anlayacağını gösteriyoruz. Sonra fatura listesine CSV indirme düğmesi örneğiyle akışı adım adım izliyoruz. Brainstorming soruyu ne zaman sorar, ne zaman direkt yapar, writing-plans görevleri nasıl yazar, ajan neden ayrı bir worktree açar, subagent-driven-development her göreve nasıl yeni bir alt ajan verir, TDD ve \"bitti\" demeden önceki doğrulama nasıl çalışır.",
+   "Kurulum ajan aracına göre değişiyor. README'de Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI ve OpenCode dahil 16 araç için ayrı yol var. Birden fazla araç kullanıyorsan her birine ayrı kurman gerekiyor. Kurulduğunu anlamak için yeni bir oturumda \"Let's make a react todo list\" yaz. Ajan koda girmeden önce brainstorming'i açıyorsa kurulum tamam.",
+   "Alt ajanlı yol en titiz olanı ama her görev ve her inceleme için yeni bir bağlam açtığı için daha çok token harcıyor. Daha ucuz yol executing-plans. Bütün görevleri aynı oturumda yapıp en sonda bir kez inceliyor. README'ye göre ajanın plandan sapmadan birkaç saat kendi başına çalışması sık görülen bir şey. Yine de ajan dosya yazıp komut çalıştırdığı için ne yaptığını sen de takip et.",
+   "Lisans MIT, ücretsiz ve açık kaynak. Brainstorming'in isteğe bağlı görsel ekranı Prime Radiant logosunu kendi sitelerinden yüklüyor ve bu istekte kullandığın Superpowers sürümü gidiyor. Projen, prompt'un ya da ajanın hakkında bilgi gitmiyor. Kapatmak için SUPERPOWERS_DISABLE_TELEMETRY ortam değişkenini açman yeterli."
   ],
   "chapters": [
    {
@@ -22,36 +18,37 @@
     "title": "Giriş"
    },
    {
-    "at": "0:49",
+    "at": "0:35",
     "title": "Kurulum"
    },
    {
-    "at": "1:22",
-    "title": "İlk film"
+    "at": "1:16",
+    "title": "Fikirden plana"
    },
    {
-    "at": "3:00",
-    "title": "Dikey video ve reklam"
+    "at": "2:10",
+    "title": "Ajan ekibi ve test"
    },
    {
-    "at": "4:22",
+    "at": "3:45",
     "title": "Kapanış"
    }
   ],
   "commands": [
-   "Kurulum (README): git clone https://github.com/dogukanerguner/vithree · cd vithree · npm install",
-   "Yeni JSON film: npm run new ilk-filmim -- --json",
-   "Tek kare: npm run still ilk-filmim -- --frame 300",
-   "Render: npm run render ilk-filmim  → out/ilk-filmim.mp4",
-   "Reklam: npm run new reklamim -- --template product-launch · npm run render reklamim · dikey hali: npm run render reklamim-reel",
-   "Dikey: dosyaya \"size\": [1080, 1920] ekle · reklamda \"formats\": [\"wide\", \"reel\"]",
-   "Chrome başka yerdeyse: CHROME_PATH ortam değişkeni"
+   "Claude Code (resmî market): /plugin install superpowers@claude-plugins-official",
+   "Claude Code (Superpowers marketi): /plugin marketplace add obra/superpowers-marketplace · /plugin install superpowers@superpowers-marketplace",
+   "Cursor: /add-plugin superpowers",
+   "Gemini CLI: gemini extensions install https://github.com/obra/superpowers",
+   "Copilot CLI: copilot plugin marketplace add obra/superpowers-marketplace · copilot plugin install superpowers@superpowers-marketplace",
+   "Codex: /plugins → superpowers → Install Plugin",
+   "Deneme: yeni oturumda \"Let's make a react todo list\"",
+   "Telemetriyi kapat: SUPERPOWERS_DISABLE_TELEMETRY=1"
   ],
   "notes": [
-   "Görüntüler: filmler, reklamlar, little-bot ve showreel bu video için bu Mac'te vithree ile gerçekten render edildi (commit 6c3f278, npm install --ignore-scripts ile kuruldu). Terminal kartlarındaki new, still ve render çıktıları gerçek. git clone ve npm install satırları README'den, klonu biz ayrıca kopyaladık. ilk-filmim-tr, airepo-film ve airepo-reklam dosyalarını bu paketi hazırlayan yapay zekâ ajanı yazdı. Karşılaştırma tablosu vithree sitesinden Türkçeye çevrildi. Bizim kopyamızda Türkçe İ, ş, ğ harfleri için Inter'in latin-ext dosyasını da yükledik. Repo 23 Aralık 2026'da açıldı."
+   "Görüntüler Superpowers'ın README'sinden ve skills/ klasöründeki SKILL.md dosyalarından hazırlandı. CSV örneği, tasarım belgesi, plan görevleri, terminal çıktıları ve inceleyici kartı temsilî, gerçek bir oturumdan alınmadı. Superpowers'ı bu video için biz kurup çalıştırmadık. Yapımcının profil fotoğrafı yerine nötr bir simge kullandık. Yıldız sayısı GitHub, 23 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "anthropics/claude-code",
@@ -107,8 +104,8 @@
   "notes": [
    "Demo görüntülerini anthropics/claude-code README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "cathrynlavery/diagram-design",
@@ -155,8 +152,8 @@
   "notes": [
    "Görüntüleri diagram-design README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "n8n-io/n8n",
@@ -205,8 +202,8 @@
   "notes": [
    "Görüntüleri n8n README'sinden, n8n.io ve docs.n8n.io sayfalarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "significant-gravitas/autogpt",
@@ -255,8 +252,8 @@
   "notes": [
    "Demo görüntülerini AutoGPT'nin tanıtım videosundan (agpt.co) ve README'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "blader/humanizer",
@@ -302,8 +299,8 @@
   "notes": [
    "Örnek metinleri blader/humanizer README'sinden, görüntüleri Wikipedia ve GitHub'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "lemomo-ai/lemo-opuscar",
@@ -356,8 +353,8 @@
   "notes": [
    "Film görüntüleri: Lemo-Opuscar demo filmleri (Opuscar 98, Swiss Motion Graphics), LemoLab × Claude, CC BY 4.0. Galeri ekranı lemomo-ai.github.io/lemo-opuscar."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "agricidaniel/claude-seo",
@@ -408,8 +405,8 @@
   "notes": [
    "Görüntüleri claude-seo README'sinden ve claude-seo.md sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "openai/codex",
@@ -460,8 +457,8 @@
   "notes": [
    "Görüntüleri openai/codex README'sinden ve Codex belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "kajisho5/ffmpeg-skill",
@@ -508,8 +505,8 @@
   "notes": [
    "Görüntüleri ffmpeg-skill README'sinden ve kajisho5.github.io/ffmpeg-skill sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "anomalyco/opencode",
@@ -557,8 +554,8 @@
   "notes": [
    "Görüntüleri anomalyco/opencode README'sinden ve opencode.ai sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "kilo-org/kilocode",
@@ -604,8 +601,8 @@
   "notes": [
    "Görüntüleri Kilo-Org/kilocode README'sinden ve kilo.ai sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "f/prompts.chat",
@@ -650,8 +647,8 @@
   "notes": [
    "Görüntüleri prompts.chat sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "open-webui/open-webui",
@@ -701,8 +698,8 @@
   "notes": [
    "Demo görüntülerini Open WebUI README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "upstash/context7",
@@ -746,8 +743,8 @@
   "notes": [
    "Görüntüleri context7.com sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "remotion-dev/remotion",
@@ -792,8 +789,8 @@
   "notes": [
    "Görüntüleri remotion-dev/remotion README'sinden, remotion.dev sitesinden ve bu kanalın kendi videosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "openai/whisper",
@@ -836,8 +833,8 @@
   "notes": [
    "Diyagramı ve ölçümleri openai/whisper README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "doorlessai/stickman-video-director",
@@ -878,8 +875,8 @@
   "notes": [
    "Örnek videoları kaomei/stickman-video-director README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "firecrawl/firecrawl",
@@ -929,8 +926,8 @@
   "notes": [
    "Görselleri firecrawl/firecrawl README'sinden ve firecrawl.dev sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "ggml-org/llama.cpp",
@@ -974,8 +971,8 @@
   "notes": [
    "Görselleri ggml-org/llama.cpp README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "mem0ai/mem0",
@@ -1022,8 +1019,8 @@
   "notes": [
    "Görselleri mem0ai/mem0 README'sinden ve belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "excalidraw/excalidraw",
@@ -1067,8 +1064,8 @@
   "notes": [
    "Örnek Mermaid: flowchart TD A[Fikir] -->|taslak| B[Tasarım] B --> C{Ekip onayladı mı?} C -->|evet| D[Kodla] C -->|hayır| B D --> E[Yayına al]"
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "jakeschincariol/youtube-agent-skill",
@@ -1111,8 +1108,8 @@
   "notes": [
    "🧰 Komutlar /yt-script · /yt-package · /yt-seo · /yt-edit · /yt-shorts · /yt-chapters · /yt-retention · /yt-viral · /yt-comment · /yt-plan · /yt-audit İzleyici tutma: python3 skills/yt-retention/retention.py retention.csv (Studio → Analizler → video → Etkileşim → izleyici tutma → indir)"
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "cloudflare/security-audit-skill",
@@ -1155,8 +1152,8 @@
   "notes": [
    "Görselleri Cloudflare Blog'daki \"Build your own vulnerability harness\" yazısından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "zarazhangrui/frontend-slides",
@@ -1199,8 +1196,8 @@
   "notes": [
    "Görselleri zarazhangrui/frontend-slides README demosundan ve beautiful-html-templates (MIT) ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "louislam/uptime-kuma",
@@ -1244,8 +1241,8 @@
   "notes": [
    "Görselleri louislam/uptime-kuma README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "e2b-dev/e2b",
@@ -1295,8 +1292,8 @@
   "notes": [
    "Görselleri e2b.dev, e2b.dev/docs, e2b.dev/pricing ve e2b-dev/E2B README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "nocodb/nocodb",
@@ -1342,8 +1339,8 @@
   "notes": [
    "Görselleri nocodb/nocodb README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "feitangyuan/onetake",
@@ -1388,8 +1385,8 @@
   "notes": [
    "Videodaki filmler (domino, onetake launch, onetake 2.0, clawd) feitangyuan/onetake reposundaki örnek filmlerdir."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "leonxlnx/earshot",
@@ -1436,8 +1433,8 @@
   "notes": [
    "Görselleri ve sesler earshot tanıtım videosundan ve earshot sitesinden (earshot'un ürettiği örnek sesler) aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "usebruno/bruno",
@@ -1481,8 +1478,8 @@
   "notes": [
    "Görselleri usebruno/bruno README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "docling-project/docling",
@@ -1528,8 +1525,8 @@
   "notes": [
    "Görselleri docling-project/docling belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "twentyhq/twenty",
@@ -1575,8 +1572,8 @@
   "notes": [
    "Görselleri twentyhq/twenty README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "infiniflow/ragflow",
@@ -1621,8 +1618,8 @@
   "notes": [
    "Görselleri infiniflow/ragflow README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "jesseduffield/lazygit",
@@ -1664,8 +1661,8 @@
   "notes": [
    "Görüntüleri jesseduffield/lazygit README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "astral-sh/uv",
@@ -1713,8 +1710,8 @@
   "notes": [
    "Görseller astral-sh/uv README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "gradio-app/gradio",
@@ -1761,8 +1758,8 @@
   "notes": [
    "Görselleri gradio-app/gradio README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "karpathy/nanochat",
@@ -1807,8 +1804,8 @@
   "notes": [
    "Görselleri ve sohbet örneği karpathy/nanochat README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "coollabsio/coolify",
@@ -1849,8 +1846,8 @@
   "notes": [
    "Görselleri coollabsio/coolify README ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "junegunn/fzf",
@@ -1893,8 +1890,8 @@
   "notes": [
    "Görselleri junegunn/fzf README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "starship/starship",
@@ -1939,8 +1936,8 @@
   "notes": [
    "Görüntüleri starship/starship README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "coder/code-server",
@@ -1982,8 +1979,8 @@
   "notes": [
    "Görselleri coder/code-server README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "shadcn-ui/ui",
@@ -2026,8 +2023,8 @@
   "notes": [
    "Görselleri ui.shadcn.com'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -2068,8 +2065,8 @@
   "notes": [
    "Görselleri ve tasarım sistemi örneği (Serenity Spa) nextlevelbuilder/ui-ux-pro-max-skill README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "ajeetdsouza/zoxide",
@@ -2112,8 +2109,8 @@
   "notes": [
    "Görüntüleri ajeetdsouza/zoxide README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "charmbracelet/gum",
@@ -2155,8 +2152,8 @@
   "notes": [
    "Görüntüleri charmbracelet/gum README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "burntsushi/ripgrep",
@@ -2196,8 +2193,8 @@
   "notes": [
    "Görseller BurntSushi/ripgrep README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "oven-sh/bun",
@@ -2239,8 +2236,8 @@
   "notes": [
    "Görseller bun.com'dan; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "mrdoob/three.js",
@@ -2285,8 +2282,8 @@
   "notes": [
    "Görüntüleri threejs.org ve threejs.org/examples sayfalarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "tailwindlabs/tailwindcss",
@@ -2329,8 +2326,8 @@
   "notes": [
    "Görüntüleri tailwindcss.com'dan ve kendi testimden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "microsoft/playwright",
@@ -2373,8 +2370,8 @@
   "notes": [
    "Görüntüleri playwright.dev'den ve kendi testimden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "withastro/astro",
@@ -2417,8 +2414,8 @@
   "notes": [
    "Görüntüleri astro.build'den ve kendi testimden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "colinhacks/zod",
@@ -2463,8 +2460,8 @@
   "notes": [
    "Görüntüleri zod.dev'den ve kendi testimden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "chroma-core/chroma",
@@ -2511,8 +2508,8 @@
   "notes": [
    "Görüntüleri trychroma.com'dan ve kendi testimden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "denoland/deno",
@@ -2556,8 +2553,8 @@
   "notes": [
    "Görüntüleri deno.com'dan ve kendi testimden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "fastapi/fastapi",
@@ -2598,8 +2595,8 @@
   "notes": [
    "from fastapi import FastAPI from pydantic import BaseModel app = FastAPI() class Repo(BaseModel): ad: str yildiz: int @app.get(\"/repolar\") def listele(en_az: int = 0) -> list[Repo]: ..."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "duckdb/duckdb",
@@ -2638,8 +2635,8 @@
   "notes": [
    "import duckdb duckdb.sql(\"SELECT * FROM 'repolar.csv' LIMIT 3\").show() duckdb.sql(\"SELECT dil, count(*) AS repo, round(avg(yildiz)) AS ort_yildiz FROM 'repolar.csv' GROUP BY dil ORDER BY repo DESC\").show() duckdb.sql(\"COPY (FROM 'repolar.csv') TO 'repolar.parquet'\")"
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "vitejs/vite",
@@ -2681,8 +2678,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve vite.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "biomejs/biome",
@@ -2726,8 +2723,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve biomejs.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "pnpm/pnpm",
@@ -2769,8 +2766,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve pnpm.io'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "honojs/hono",
@@ -2809,8 +2806,8 @@
   "notes": [
    "import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Merhaba AIRepo!')) export default app"
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "electric-sql/pglite",
@@ -2849,8 +2846,8 @@
   "notes": [
    "import { PGlite } from '@electric-sql/pglite' const db = new PGlite('./veri') await db.exec(`create table repolar (ad text, yildiz int)`) await db.query('select version()') await db.close()"
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "caddyserver/caddy",
@@ -2890,61 +2887,8 @@
   "notes": [
    ":8090 { root * ./site file_server browse } :8091 { reverse_proxy localhost:8701 }"
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
- },
- {
-  "repo": "walidboulanouar/freefall",
-  "title": "Freefall Kurulumu: OpenAI Skydive'ın Ücretsiz Alternatifi, Konuş Mac Tıklasın (Claude Code + MCP)",
-  "licenseParas": [],
-  "intro": [
-   "Sen konuşuyorsun, Mac'indeki ajan ekrana bakıp tıklıyor, yazıyor, kaydırıyor. Freefall, OpenAI Skydive'ın açık kaynak (MIT) ve ücretsiz alternatifi. Ses ve ekran ajanı olarak çalışıyor, modeli sen seçiyorsun: OpenAI, Anthropic, Gemini, OpenRouter ya da Ollama ile kendi bilgisayarında bir model.",
-   "Bu videoda Freefall'u tek satırlık komutla kurup ilk sesli komutu gönderiyoruz. Çalışma modlarına ve Esc ile durdurmaya da bakıyoruz. Son olarak freefall mcp ile Claude Code'a bağlayıp ajana ekranı gösteriyoruz.",
-   "Uygulama ücretsiz, kullandığın modelin parasını ödüyorsun. Freefall çalışırken ekranın, sesin ve kullandığın uygulamanın metni seçtiğin model sağlayıcısına gidiyor. Şifre alanları okunmuyor. Hiçbir şey Mac'ten çıkmasın istersen yerel model seç. macOS 14 ve Apple çip gerekiyor, Intel Mac desteklenmiyor. Windows ve Linux sürümleri önizlemede."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:27",
-    "title": "Ne yapıyor"
-   },
-   {
-    "at": "1:07",
-    "title": "Kurulum"
-   },
-   {
-    "at": "2:03",
-    "title": "Kullanım"
-   },
-   {
-    "at": "2:49",
-    "title": "Claude Code'a bağla"
-   },
-   {
-    "at": "3:13",
-    "title": "Dikkat"
-   },
-   {
-    "at": "3:53",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Tek satır kurulum: curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
-   "Kaynaktan: git clone https://github.com/walidboulanouar/freefall · cd freefall · make app · open app/build/Freefall.app",
-   "Konuşmak için: ⌃Space (Kontrol + Boşluk) basılı tut, söyle, bırak",
-   "Durdurmak için: Esc'ye bir saniye içinde iki kez bas",
-   "Claude Code: claude mcp add freefall -- freefall mcp",
-   "Sorun bulmak için: make doctor (kaynaktan kurulumda)"
-  ],
-  "notes": [
-   "Görüntüleri Freefall README'sinden ve freefall.run sitesinden aldım. Skydive fiyatı Freefall README'sindeki karşılaştırmadan (Aralık 2026)."
-  ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "nousresearch/hermes-agent",
@@ -3006,8 +2950,8 @@
   "notes": [
    "Görüntüleri Hermes Agent reposundan, belgelerinden ve hermesagent.com sitesinden aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "mksglu/context-mode",
@@ -3068,8 +3012,8 @@
   "notes": [
    "Görüntüleri Context Mode reposundan aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "shanraisshan/claude-code-best-practice",
@@ -3129,8 +3073,8 @@
   "notes": [
    "Görüntüleri Claude Code Best Practice reposundan aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "tt-a1i/archify",
@@ -3185,8 +3129,8 @@
   "notes": [
    "Görüntüleri Archify reposundan aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "langgenius/dify",
@@ -3240,8 +3184,8 @@
   "notes": [
    "Görüntüleri Dify reposundan aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "langflow-ai/langflow",
@@ -3291,8 +3235,8 @@
   "notes": [
    "Görüntüleri Langflow reposunun dokümanlarından aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "pbakaus/impeccable",
@@ -3344,8 +3288,8 @@
   "notes": [
    "Görüntüleri Impeccable reposundan ve impeccable.style sitesinden aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "img2threejs/img2threejs",
@@ -3394,56 +3338,8 @@
   "notes": [
    "Görüntüleri img2threejs.io sitesinden ve img2threejs reposundan aldım. Lens çizimi Lucasbosch'un fotoğrafından uyarlanmış, CC BY-SA 3.0. Terminaldeki ▸ satırları anlatım için temsili. Yıldız sayısı GitHub, 21 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
- },
- {
-  "repo": "stablyai/orca",
-  "title": "Orca Kurulumu: Claude Code ve Codex'i Paralel Çalıştır, Telefondan Yönet (Ücretsiz, Açık Kaynak)",
-  "licenseParas": [
-   "Orca kendi yapay zekâ modelini getirmiyor. Ajanlar bilgisayarındaki Claude Code, Codex ya da başka bir ajanla, senin aboneliğinle çalışıyor, botların işi de o planın kullanımından düşüyor. Lisansı MIT. Homebrew'da yalnızca orca yazarsan Plotly'nin ilgisiz bir uygulaması kuruluyor, stablyai/orca/orca yaz. Kullanım verisini Settings → Privacy'den ya da ORCA_TELEMETRY_DISABLED=1 ile kapatabilirsin. Mobil uygulama beta. Botlar senin yetkinle çalıştığı için başkalarına açmadan önce güvenlik sayfasını oku."
-  ],
-  "intro": [
-   "Orca, Claude Code, Codex ve terminalde çalışan başka kodlama ajanlarını tek pencerede yan yana çalıştıran açık kaynak bir masaüstü uygulaması. Her iş kendi git worktree'sinde açılıyor, bu yüzden aynı görevi üç ajana birden verip içlerinden birini seçebiliyorsun. Telefon uygulamasıyla da ajan seni beklediğinde cevabı oradan yazıyorsun.",
-   "Videoda Orca'yı macOS, Windows ve Linux'ta nasıl kuracağını gösteriyoruz. Homebrew'da neden tam adı yazman gerektiğini, ilk açılışta hangi izinleri istediğini ve kullanım verisini nasıl kapatacağını anlatıyoruz. Sonra aynı istemi Claude Code, Codex ve Cursor'a ayrı worktree'lerde veriyoruz, değişikliklere satır satır not bırakıp en iyisini commitliyoruz. En sonda iOS ve Android uygulamasına, Slack, GitHub ve Linear'dan iş alan botlara bakıyoruz.",
-   "Orca kendi yapay zekâ modelini getirmiyor. Ajanlar bilgisayarındaki Claude Code, Codex ya da başka bir ajanla, senin aboneliğinle çalışıyor, botların işi de o planın kullanımından düşüyor. Lisansı MIT. Homebrew'da yalnızca orca yazarsan Plotly'nin ilgisiz bir uygulaması kuruluyor, stablyai/orca/orca yaz. Kullanım verisini Settings → Privacy'den ya da ORCA_TELEMETRY_DISABLED=1 ile kapatabilirsin. Mobil uygulama beta. Botlar senin yetkinle çalıştığı için başkalarına açmadan önce güvenlik sayfasını oku."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:36",
-    "title": "Kurulum"
-   },
-   {
-    "at": "1:35",
-    "title": "Üç ajan yarışı"
-   },
-   {
-    "at": "2:40",
-    "title": "Telefon ve botlar"
-   },
-   {
-    "at": "3:41",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "İndir: https://orca.dev/download",
-   "Mac (Homebrew): brew install --cask stablyai/orca/orca",
-   "Güncelle: brew upgrade --cask stablyai/orca/orca",
-   "Arch Linux (AUR): yay -S stably-orca-bin",
-   "Telemetriyi kapat: ORCA_TELEMETRY_DISABLED=1",
-   "İlk oturum rehberi: https://orca.dev/docs/first-session",
-   "Bot güvenliği: https://orca.dev/docs/bots/security"
-  ],
-  "notes": [
-   "Görüntüleri Orca reposundan ve orca.dev sitesinden aldım. Ekranlardaki proje ve görev adları Orca'nın kendi örnekleri. Terminaldeki ▸ satırları anlatım için temsili. Yıldız sayısı GitHub, 22 Aralık 2026."
-  ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "ace-music/ace-music-v1-flash",
@@ -3493,8 +3389,8 @@
   "notes": [
    "Görüntüleri ACE Music reposundaki tanıtım GIF'lerinden ve acemusic.ai sitesinden aldım. Ekrandaki şarkı adları ve sözler projenin kendi örnek oturumu. Terminaldeki ▸ satırları anlatım için temsili. Ekrandaki demolar projenin kendi sessiz ve kısaltılmış örnek oturumu, bekleme süreleri kırpılmış. Videodaki fon müziği kanalın kendi müziği, ACE Music'le yapılmadı. Uygulamayı bu video için biz çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "wrong-nebula/sculta",
@@ -3542,8 +3438,8 @@
   "notes": [
    "Görüntüler Sculta reposundaki proje görselleri: örnek parçaların render'ları, dört açılı önizleme ve SVG teknik çizimler. Terminaldeki çıktı satırları anlatım için temsili. Sculta'yı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "dietrichgebert/ponytail",
@@ -3593,8 +3489,8 @@
   "notes": [
    "Görüntüler Ponytail reposundaki README görselleri: tarih seçici karşılaştırması, merdiven, benchmark grafikleri, inceleme ve denetim örnekleri, Claude Code şeridi ve görevden PR akışı. Şeritteki dolar ve token rakamları README'deki örnek ekrandan. Terminaldeki ▸ satırları anlatım için temsili. Ponytail'i bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "erkamyaman/rust-anything",
@@ -3643,8 +3539,8 @@
   "notes": [
    "Görüntüler Rust Anything reposundan: docs/assets klasöründeki Prettier, json-server, arama ve terminal animasyonları ile reponun kendi Türkçe akış şeması. Arama (143,1 ms / 6,9 ms) ve terminal (20,7 kat) rakamları projenin demo animasyonlarından. hasAt kodu ve diff/gate çıktıları reponun docs/examples/first-port.md dosyasından, Shorts'taki mail kartı reponun effects animasyonundaki örnekten Türkçe dizildi. Terminaldeki ▸ satırları anlatım için temsili. Rust Anything'i bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "magnitudedev/magnitude",
@@ -3692,8 +3588,8 @@
   "notes": [
    "Görüntüler Magnitude'dan: uygulamanın Models ekranı (magnitude.dev), README'deki ajan ve model şeması, reponun docs klasöründeki demo videosu (OpenCode'a bağlı yerel bir Qwen modeli Magnitude reposunu okuyor). Üç kat şeması SSS'den, hız tablosu magnitude.dev/benchmarks sayfasından Türkçe dizildi. Magnitude'u bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
   ],
-  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
-  "fetchedAt": "2026-12-23T15:55:07.795Z"
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
  },
  {
   "repo": "langbot-app/langbot",
@@ -3741,6 +3637,161 @@
   ],
   "notes": [
    "Görüntüler LangBot'tan: README'deki panel ve masaüstü uygulaması görselleri, projenin \"LangBot 4.12 workflows\" blog yazısındaki ekran görüntüleri. Grup sohbeti görüntüleri projenin Matrix deneme odalarından, Telegram'dan alınmadı. Asistana yazılan istek bu blog yazısından Türkçeye çevrildi. BotFather ve bot ayarı terminal kartları temsilî, gerçek bir oturumdan alınmadı. LangBot'u bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
+  ],
+  "readmeCheckedAt": "2026-12-23T17:36:42.328Z",
+  "fetchedAt": "2026-12-23T17:36:42.328Z"
+ },
+ {
+  "repo": "dogukanerguner/vithree",
+  "title": "Kodla 3D Çizgi Film Yap: vithree Kurulumu, three.js ile Sesli MP4 (Remotion Alternatifi)",
+  "licenseParas": [
+   "Lisans MIT, ücretsiz ve açık kaynak. Örnek filmlerdeki müzik (Suno) ve sesler (ElevenLabs) MIT kapsamında yer almıyor, onları kendi işinde kullanmadan önce lisansına bak."
+  ],
+  "intro": [
+   "vithree, three.js ile yazdığın sahneyi kare kare render edip sesli bir mp4 filme çeviren açık kaynak bir araç. Çizgi film, reklam, Instagram reel ve hareketli grafik çıkarabiliyorsun. En kolay yolu senaryo: kadroyu ve adımları bir JSON dosyasına yazıyorsun, karakterleri, dekoru, kamerayı, dudak senkronunu, altyazıyı, efektleri ve müziği araç kendisi kuruyor.",
+   "Baştan söyleyelim: vithree, AIRepo'yu yapan kişinin kendi aracı. Tarafsız bir keşif olarak sunmuyoruz. Repo yeni açıldı, sürüm 0.1.",
+   "Videoda vithree'yi bu Mac'te kurup çalıştırdık. npm run new ile bir JSON film açtık, hiç dokunmadan render ettik, sonra dosyanın bir kopyasında replikleri Türkçeye çevirip npm run still ile tek kareye baktık ve yeniden render ettik. Senaryonun size satırını değiştirip dikey video aldık, product-launch şablonuyla AIRepo için bir reklam yaptık, reklamın dikey halini de aynı dosyadan çıkardık. Açılıştaki çizgi filmin senaryosunu da bir yapay zekâ ajanına yazdırdık.",
+   "Remotion ve Hyperframes'te her kare bir web sayfası. vithree'de kare bir three.js sahnesi, yani gerçek 3D: shader, PBR malzeme, parçacık, glTF karakter. HTML ve CSS katmanı yok, yazılar canvas üzerine çiziliyor. Yazı, tablo ve veri ağırlıklı videolarda Remotion ya da Hyperframes daha rahat. İçinde kamera dolaşan bir dünya istiyorsan vithree'yi dene.",
+   "Gerekenler: Node 20 ya da üstü, PATH'te ffmpeg, kurulu Chrome ya da Chromium. Hesap ve API anahtarı istemiyor. Şimdilik npm'de yok, repoyu klonlayıp içinde çalışıyorsun. README'ye göre render yalnızca macOS'ta (Apple Silicon) denenmiş, Linux ve Windows yolları var ama test edilmemiş. Windows'ta sorun çıkabilir.",
+   "Hız: README, 40 saniyelik 1080p60 filmin Apple M5'te 4 sekmeyle yaklaşık 45 saniyede bittiğini yazıyor. Bizim M3'te 20 saniyelik Türkçe film 30,4 saniyede, 40 saniyelik little-bot 142,9 saniyede bitti. little-bot sırasında makinede başka bir render da çalışıyordu.",
+   "Karakterler varsayılan olarak kodla üretilen bir mırıltıyla konuşuyor, altyazı senin yazdığın metin. Gerçek ses için voice komutu var: ElevenLabs, macOS'un kendi sesi ya da kendi kayıtlarını içe aktarma. Biz bu videoda voice komutunu çalıştırmadık.",
+   "Lisans MIT, ücretsiz ve açık kaynak. Örnek filmlerdeki müzik (Suno) ve sesler (ElevenLabs) MIT kapsamında yer almıyor, onları kendi işinde kullanmadan önce lisansına bak.",
+   "Sitesine göre 29 karakter hareketi, 7 çekim tipi ve 6 reklam şablonu var. Tek dosyadan 16:9, 1:1, 4:5 ve 9:16 çıkıyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:49",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:22",
+    "title": "İlk film"
+   },
+   {
+    "at": "3:00",
+    "title": "Dikey video ve reklam"
+   },
+   {
+    "at": "4:22",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum (README): git clone https://github.com/dogukanerguner/vithree · cd vithree · npm install",
+   "Yeni JSON film: npm run new ilk-filmim -- --json",
+   "Tek kare: npm run still ilk-filmim -- --frame 300",
+   "Render: npm run render ilk-filmim  → out/ilk-filmim.mp4",
+   "Reklam: npm run new reklamim -- --template product-launch · npm run render reklamim · dikey hali: npm run render reklamim-reel",
+   "Dikey: dosyaya \"size\": [1080, 1920] ekle · reklamda \"formats\": [\"wide\", \"reel\"]",
+   "Chrome başka yerdeyse: CHROME_PATH ortam değişkeni"
+  ],
+  "notes": [
+   "Görüntüler: filmler, reklamlar, little-bot ve showreel bu video için bu Mac'te vithree ile gerçekten render edildi (commit 6c3f278, npm install --ignore-scripts ile kuruldu). Terminal kartlarındaki new, still ve render çıktıları gerçek. git clone ve npm install satırları README'den, klonu biz ayrıca kopyaladık. ilk-filmim-tr, airepo-film ve airepo-reklam dosyalarını bu paketi hazırlayan yapay zekâ ajanı yazdı. Karşılaştırma tablosu vithree sitesinden Türkçeye çevrildi. Bizim kopyamızda Türkçe İ, ş, ğ harfleri için Inter'in latin-ext dosyasını da yükledik. Repo 23 Aralık 2026'da açıldı."
+  ],
+  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
+  "fetchedAt": "2026-12-23T15:55:07.795Z"
+ },
+ {
+  "repo": "walidboulanouar/freefall",
+  "title": "Freefall Kurulumu: OpenAI Skydive'ın Ücretsiz Alternatifi, Konuş Mac Tıklasın (Claude Code + MCP)",
+  "licenseParas": [],
+  "intro": [
+   "Sen konuşuyorsun, Mac'indeki ajan ekrana bakıp tıklıyor, yazıyor, kaydırıyor. Freefall, OpenAI Skydive'ın açık kaynak (MIT) ve ücretsiz alternatifi. Ses ve ekran ajanı olarak çalışıyor, modeli sen seçiyorsun: OpenAI, Anthropic, Gemini, OpenRouter ya da Ollama ile kendi bilgisayarında bir model.",
+   "Bu videoda Freefall'u tek satırlık komutla kurup ilk sesli komutu gönderiyoruz. Çalışma modlarına ve Esc ile durdurmaya da bakıyoruz. Son olarak freefall mcp ile Claude Code'a bağlayıp ajana ekranı gösteriyoruz.",
+   "Uygulama ücretsiz, kullandığın modelin parasını ödüyorsun. Freefall çalışırken ekranın, sesin ve kullandığın uygulamanın metni seçtiğin model sağlayıcısına gidiyor. Şifre alanları okunmuyor. Hiçbir şey Mac'ten çıkmasın istersen yerel model seç. macOS 14 ve Apple çip gerekiyor, Intel Mac desteklenmiyor. Windows ve Linux sürümleri önizlemede."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:27",
+    "title": "Ne yapıyor"
+   },
+   {
+    "at": "1:07",
+    "title": "Kurulum"
+   },
+   {
+    "at": "2:03",
+    "title": "Kullanım"
+   },
+   {
+    "at": "2:49",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "3:13",
+    "title": "Dikkat"
+   },
+   {
+    "at": "3:53",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Tek satır kurulum: curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+   "Kaynaktan: git clone https://github.com/walidboulanouar/freefall · cd freefall · make app · open app/build/Freefall.app",
+   "Konuşmak için: ⌃Space (Kontrol + Boşluk) basılı tut, söyle, bırak",
+   "Durdurmak için: Esc'ye bir saniye içinde iki kez bas",
+   "Claude Code: claude mcp add freefall -- freefall mcp",
+   "Sorun bulmak için: make doctor (kaynaktan kurulumda)"
+  ],
+  "notes": [
+   "Görüntüleri Freefall README'sinden ve freefall.run sitesinden aldım. Skydive fiyatı Freefall README'sindeki karşılaştırmadan (Aralık 2026)."
+  ],
+  "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
+  "fetchedAt": "2026-12-23T15:55:07.795Z"
+ },
+ {
+  "repo": "stablyai/orca",
+  "title": "Orca Kurulumu: Claude Code ve Codex'i Paralel Çalıştır, Telefondan Yönet (Ücretsiz, Açık Kaynak)",
+  "licenseParas": [
+   "Orca kendi yapay zekâ modelini getirmiyor. Ajanlar bilgisayarındaki Claude Code, Codex ya da başka bir ajanla, senin aboneliğinle çalışıyor, botların işi de o planın kullanımından düşüyor. Lisansı MIT. Homebrew'da yalnızca orca yazarsan Plotly'nin ilgisiz bir uygulaması kuruluyor, stablyai/orca/orca yaz. Kullanım verisini Settings → Privacy'den ya da ORCA_TELEMETRY_DISABLED=1 ile kapatabilirsin. Mobil uygulama beta. Botlar senin yetkinle çalıştığı için başkalarına açmadan önce güvenlik sayfasını oku."
+  ],
+  "intro": [
+   "Orca, Claude Code, Codex ve terminalde çalışan başka kodlama ajanlarını tek pencerede yan yana çalıştıran açık kaynak bir masaüstü uygulaması. Her iş kendi git worktree'sinde açılıyor, bu yüzden aynı görevi üç ajana birden verip içlerinden birini seçebiliyorsun. Telefon uygulamasıyla da ajan seni beklediğinde cevabı oradan yazıyorsun.",
+   "Videoda Orca'yı macOS, Windows ve Linux'ta nasıl kuracağını gösteriyoruz. Homebrew'da neden tam adı yazman gerektiğini, ilk açılışta hangi izinleri istediğini ve kullanım verisini nasıl kapatacağını anlatıyoruz. Sonra aynı istemi Claude Code, Codex ve Cursor'a ayrı worktree'lerde veriyoruz, değişikliklere satır satır not bırakıp en iyisini commitliyoruz. En sonda iOS ve Android uygulamasına, Slack, GitHub ve Linear'dan iş alan botlara bakıyoruz.",
+   "Orca kendi yapay zekâ modelini getirmiyor. Ajanlar bilgisayarındaki Claude Code, Codex ya da başka bir ajanla, senin aboneliğinle çalışıyor, botların işi de o planın kullanımından düşüyor. Lisansı MIT. Homebrew'da yalnızca orca yazarsan Plotly'nin ilgisiz bir uygulaması kuruluyor, stablyai/orca/orca yaz. Kullanım verisini Settings → Privacy'den ya da ORCA_TELEMETRY_DISABLED=1 ile kapatabilirsin. Mobil uygulama beta. Botlar senin yetkinle çalıştığı için başkalarına açmadan önce güvenlik sayfasını oku."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:36",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:35",
+    "title": "Üç ajan yarışı"
+   },
+   {
+    "at": "2:40",
+    "title": "Telefon ve botlar"
+   },
+   {
+    "at": "3:41",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "İndir: https://orca.dev/download",
+   "Mac (Homebrew): brew install --cask stablyai/orca/orca",
+   "Güncelle: brew upgrade --cask stablyai/orca/orca",
+   "Arch Linux (AUR): yay -S stably-orca-bin",
+   "Telemetriyi kapat: ORCA_TELEMETRY_DISABLED=1",
+   "İlk oturum rehberi: https://orca.dev/docs/first-session",
+   "Bot güvenliği: https://orca.dev/docs/bots/security"
+  ],
+  "notes": [
+   "Görüntüleri Orca reposundan ve orca.dev sitesinden aldım. Ekranlardaki proje ve görev adları Orca'nın kendi örnekleri. Terminaldeki ▸ satırları anlatım için temsili. Yıldız sayısı GitHub, 22 Aralık 2026."
   ],
   "readmeCheckedAt": "2026-12-23T15:55:07.795Z",
   "fetchedAt": "2026-12-23T15:55:07.795Z"
