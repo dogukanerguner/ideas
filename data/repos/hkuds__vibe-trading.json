@@ -1,0 +1,50 @@
+{
+  "id": "hkuds/vibe-trading",
+  "owner": "HKUDS",
+  "name": "Vibe-Trading",
+  "fullName": "HKUDS/Vibe-Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "homepage": "https://vibetrading.wiki/",
+  "stars": 42915,
+  "forks": 6782,
+  "openIssues": 94,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "python",
+    "quantitative-finance",
+    "trading"
+  ],
+  "createdAt": "2026-04-01T09:52:20Z",
+  "pushedAt": "2026-12-23T03:35:59Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+  "readme": "One Command to Empower Your Agent with Comprehensive Trading Capabilities GitHub topic rankings by stars · Nov 4, 2026 #1 Backtesting · #3 Algorithmic Trading · #4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents",
+    "mcp"
+  ],
+  "tags": [
+    "ai-agents",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "python",
+    "quantitative-finance",
+    "trading"
+  ],
+  "addedAt": "2026-12-23T15:14:01.245Z",
+  "updatedAt": "2026-12-23T15:14:01.245Z"
+}
