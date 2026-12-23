@@ -1,16 +1,16 @@
 [
  {
-  "repo": "nvlabs/nanolize",
-  "title": "nanolize Kurulumu: Repoyu Ajana Baştan Yazdır, Kod Küçülsün, Testler Geçsin (Ücretsiz)",
+  "repo": "hindsightai/hindsight",
+  "title": "Hindsight Kurulumu: Claude Code ve Codex'e Öğrenen Hafıza, Ajanı Daha Az Düzelt (Ücretsiz)",
   "licenseParas": [
-   "Lisans Apache 2.0, ücretsiz ve açık kaynak."
+   "Lisans MIT, ücretsiz ve açık kaynak."
   ],
   "intro": [
-   "nanolize, NVIDIA Research'ün (NVlabs) açık kaynak aracı. İki parçası var. nano-skill, ajan yeni kod yazarken hep açık duran bir beceri ve kodu baştan kısa tutturuyor. nanolize ise elindeki hazır bir repoyu ajana baştan yazdırıp küçültüyor, seçtiğin özelliklerin testleri de yine geçmek zorunda.",
-   "Videoda önce nano-skill'i tek komutla Claude Code'un skills klasörüne kopyalıyoruz. Sonra nanolize'ın komut satırı aracını uv ile kurup Claude Code eklentisini ekliyoruz. Ardından bir repo nasıl küçülüyor ona bakıyoruz: önce yetenek haritasından hangi özelliklerin kalacağını seçiyorsun, nanolize orijinal testleri kilitliyor, yeni bir ajan kodu boş bir klasörde baştan yazıyor, ayrı bir doğrulayıcı da sonucu orijinalle karşılaştırıp bozulan yeri onarıma yolluyor. En sonda nano-skill'in ikinci becerisine, koddan video yazan nano-code2video'ya geçiyoruz.",
-   "Projenin kendi örneklerine göre requests'in kodu %40,1 azalmış ve 101 davranış kontrolünün hepsi geçmiş. tqdm'de oran %39,5, 77 kontrolün hepsi tamam. Code2Video sayfasındaki 23 karşılaştırmada aynı istek bir kez becerisiz, bir kez nano-skill ile yazdırılmış. Ortalamada kod %51,4, oturum tokenı %68,7, maliyet %53,2 azalmış. Videodaki uzay asansörü örneğinde maliyet 12,21 dolardan 3,74 dolara inmiş. Bu sayıların hepsi projenin kendi ölçümü, biz tekrar ölçmedik.",
-   "Bilmen gerekenler. Hedef, kod ve ayar tokenlarını yarıya indirmek, ama bu bir tavsiye. Testler geçsin diye kod gerekirse büyüyor, seçtiğin özellik atılmıyor. Yeniden yazmayı Claude Code ya da Codex oturumları yapıyor, yani ajan kullanımın harcanıyor. Testlerin geçmesi iki kodun her durumda aynı çalıştığını kanıtlamıyor, projenin belgesi de bunu açıkça yazıyor. Hedef repo temiz bir Git kopyası olmalı. nanolize senin dalına dokunmuyor, iş nanolize-runs klasöründe dönüyor ve sonuç dalını kendisi birleştirmiyor. Linux'ta bwrap (bubblewrap) gerekiyor. nano-code2video videoyu çizmiyor, kodu yazdırıyor. Blender, three.js ya da ffmpeg senin bilgisayarında kurulu olmalı.",
-   "Lisans Apache 2.0, ücretsiz ve açık kaynak."
+   "Hindsight, kodlama ajanların için açık kaynak bir hafıza. Bir düzeltmenin çoğu koddan çıkıyor ama son adım çoğu zaman bir proje kararına bağlı: bir yuvarlama kuralı, bir yeniden deneme listesi. Bu kararlar commit mesajlarında ve eski konuşmalarda kalıyor. Hindsight her repo için bir hafıza bankası açıyor, git geçmişini ve ajanla konuşmalarını arka planda bu bankaya alıyor, ajan işe başlarken ilgili kararları önüne koyuyor.",
+   "Videoda önce kodlama ajanları paketini Claude Code'a tek komutla kuruyoruz. Kurulum ne ekliyor, yerel modda ne lazım, hafıza nerede duruyor, hepsine bakıyoruz. Sonra nasıl öğrendiğini anlatıyoruz: gelen bilgiden olgular çıkıyor, olgular gözlemlerde birleşiyor, yeni bilgi eskisinin üstüne yazılmıyor, güncelleniyor. Mimari, kurallar ve süren işler için de sayfalar yazıyor, yeni oturum bunlarla başlıyor. En sonda da işe yarıyor mu ona bakıyoruz.",
+   "Projenin kendi testine göre (AMB sdebench, 61 gerçek repo işi, her biri 3 kez) çözülen iş sayısı değişmemiş, hafızalı da hafızasız da 61 işin 60 ya da 61'i çözülüyor. Değişen, ajanı ne kadar düzelttiğin. Claude Code'da iş başına düzeltme 0,85'ten 0,36'ya, maliyet 0,445 dolardan 0,338 dolara inmiş. Codex CLI'da düzeltme 1,34'ten 0,47'ye, maliyet 0,577 dolardan 0,276 dolara inmiş. Proje LongMemEval testinde de %94,6 bildiriyor, bu Ocak 2026 rakamı ve grafikteki diğer araçların puanları kendi beyanları. Bu sayıların hepsi projenin kendi ölçümü, biz tekrar ölçmedik.",
+   "Bilmen gerekenler. Kurulum hafızanın nerede duracağını soruyor ve varsayılan seçenek Hindsight Cloud. Cloud kullandıkça ödenen bir hizmet, başta ücretsiz kredi veriyor, ayrıca token istiyor ve proje hafızan onların sunucusunda duruyor. Ücretsiz yol yerel mod (daemon): bilgisayarında uv olmalı, bilgiyi ayıklamak için bir dil modeli lazım. OpenAI, Anthropic, Gemini ya da Groq anahtarı yoksa Claude Code'un kendisini kullanıyor, yani kullanım senin hesabından gidiyor. Mac'te bir de güncel Rust gerekiyor. İlk açılışta bir iki tur hafıza boş gelebilir. Varsayılan ayarda her proje hafıza alıyor, istersen optInOnly ile seçtiğin klasörlerle sınırlıyorsun. Banka repoya ait, Claude Code, Codex ve diğer ajanlar aynı bankayı kullanıyor. Kendi sunucunu Docker ile de kurabilirsin.",
+   "Lisans MIT, ücretsiz ve açık kaynak."
   ],
   "chapters": [
    {
@@ -18,38 +18,35 @@
     "title": "Giriş"
    },
    {
-    "at": "0:37",
+    "at": "0:45",
     "title": "Kurulum"
    },
    {
-    "at": "1:16",
-    "title": "Repoyu küçült"
+    "at": "1:42",
+    "title": "Nasıl öğreniyor"
    },
    {
-    "at": "2:42",
-    "title": "Koddan video"
+    "at": "2:58",
+    "title": "İşe yarıyor mu"
    },
    {
-    "at": "3:51",
+    "at": "4:04",
     "title": "Kapanış"
    }
   ],
   "commands": [
-   "nano-skill (Claude Code): git clone --depth 1 https://github.com/NVlabs/nanolize.git /tmp/nanolize-skills && mkdir -p ~/.claude/skills && cp -R /tmp/nanolize-skills/nano-skill/nano-* ~/.claude/skills/ && rm -rf /tmp/nanolize-skills",
-   "Codex için ~/.codex/skills/, Cursor için ~/.cursor/skills/ klasörü",
-   "nanolize aracı: uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git",
-   "Claude Code eklentisi: claude plugin marketplace add https://github.com/NVlabs/nanolize.git && claude plugin install nanolize@nanolize",
-   "Codex eklentisi: codex plugin marketplace add https://github.com/NVlabs/nanolize.git && codex plugin add nanolize@nanolize",
-   "Claude Code sohbet satırı: /nanolize:nanolize path/to/repo",
-   "Hepsini seç, soru sormadan: /nanolize:nanolize path/to/repo scope=all unattended=on",
-   "Artakalan işleri kapat: nanolize stop",
-   "Gereken: Python 3.11+, Git, Linux'ta bwrap"
+   "Claude Code, hafıza bu bilgisayarda: npx @vectorize-io/hindsight-coding-agents install claude-code --server daemon",
+   "Bulunan bütün ajanlara: npx @vectorize-io/hindsight-coding-agents install all",
+   "Kendi sunucuna bağlamak: npx @vectorize-io/hindsight-coding-agents install claude-code --server self-hosted --api-url http://localhost:8888",
+   "Geri almak: npx @vectorize-io/hindsight-coding-agents uninstall claude-code",
+   "Kendi sunucun (Docker): docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest",
+   "Yerel mod için gereken: uv, bir dil modeli (API anahtarı ya da Claude Code), Mac'te güncel Rust"
   ],
   "notes": [
-   "Görüntüler nanolize'dan: README'deki tanıtım animasyonu, proje sayfası ve Code2Video sayfasının ekran görüntüleri. Kapsam seçici ekranı projenin belgelerindeki örnek ekran, içindeki veriler deneme verisi. Repo sonuçları github.com/nanolize altındaki repoların kendi açıklamalarından. Beş adımlık akış kartı temsilî, projenin kılavuzundan özetlendi. Terminal kartlarındaki komutlar README'den. nanolize'ı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 23 Aralık 2026 (2.038). NVIDIA adı yalnızca projeyi kimin yaptığını belirtmek için geçiyor, bu videonun NVIDIA ile bir bağı yok."
+   "Görüntüler Hindsight'tan: README'deki demo videosu (sunucunun yüzü kapatıldı, altyazı bandı kesildi, ses kullanılmadı), README'deki retain animasyonu ve LongMemEval grafiği. Düzeltme ve maliyet tablosu Hindsight belgelerindeki coding agents sayfasından. Öğrenme akışı kartı temsilî, belgelerden özetlendi. Terminal kartındaki komutlar belgelerden. Hindsight'ı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 23 Aralık 2026 (76.049)."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "anthropics/claude-code",
@@ -105,8 +102,8 @@
   "notes": [
    "Demo görüntülerini anthropics/claude-code README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "cathrynlavery/diagram-design",
@@ -153,8 +150,8 @@
   "notes": [
    "Görüntüleri diagram-design README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "n8n-io/n8n",
@@ -203,8 +200,8 @@
   "notes": [
    "Görüntüleri n8n README'sinden, n8n.io ve docs.n8n.io sayfalarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "significant-gravitas/autogpt",
@@ -253,8 +250,8 @@
   "notes": [
    "Demo görüntülerini AutoGPT'nin tanıtım videosundan (agpt.co) ve README'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "blader/humanizer",
@@ -300,8 +297,8 @@
   "notes": [
    "Örnek metinleri blader/humanizer README'sinden, görüntüleri Wikipedia ve GitHub'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "lemomo-ai/lemo-opuscar",
@@ -354,8 +351,8 @@
   "notes": [
    "Film görüntüleri: Lemo-Opuscar demo filmleri (Opuscar 98, Swiss Motion Graphics), LemoLab × Claude, CC BY 4.0. Galeri ekranı lemomo-ai.github.io/lemo-opuscar."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "agricidaniel/claude-seo",
@@ -406,8 +403,8 @@
   "notes": [
    "Görüntüleri claude-seo README'sinden ve claude-seo.md sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "openai/codex",
@@ -458,8 +455,8 @@
   "notes": [
    "Görüntüleri openai/codex README'sinden ve Codex belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "kajisho5/ffmpeg-skill",
@@ -506,8 +503,8 @@
   "notes": [
    "Görüntüleri ffmpeg-skill README'sinden ve kajisho5.github.io/ffmpeg-skill sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
  },
  {
   "repo": "anomalyco/opencode",
@@ -554,6 +551,1899 @@
   ],
   "notes": [
    "Görüntüleri anomalyco/opencode README'sinden ve opencode.ai sitesinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "f/prompts.chat",
+  "title": "prompts.chat: Dünyanın En Büyük Ücretsiz Prompt Kütüphanesi (ChatGPT, Claude, Gemini + MCP)",
+  "licenseParas": [
+   "Promptlar CC0 lisanslı, yani kamu malı. Kodun lisansı da MIT."
+  ],
+  "intro": [
+   "prompts.chat (eski adıyla Awesome ChatGPT Prompts) dünyanın en büyük açık kaynak prompt kütüphanesi. İçinde ChatGPT, Claude, Gemini ve diğer modellerde çalışan, kategorilere ayrılmış binlerce prompt var. Promptların yanında ajan becerileri, hazır botlar ve bot ekipleri de buluyorsun. Çocuklar için Promi adında bir prompt okulu bile var.",
+   "Bu videoda önce siteyi kullanıyoruz. Sonra prompts.chat'i Claude Code'a eklenti olarak kuruyor, diğer ajanlara da MCP sunucusu olarak bağlıyoruz. En sonda ekibin için özel bir prompt kütüphanesi kurmaya bakıyoruz.",
+   "Promptlar CC0 lisanslı, yani kamu malı. Kodun lisansı da MIT."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:22",
+    "title": "Ne var"
+   },
+   {
+    "at": "0:48",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "1:22",
+    "title": "Kendi kütüphanen"
+   },
+   {
+    "at": "1:52",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Claude Code: /plugin marketplace add f/prompts.chat · /plugin install prompts.chat@prompts.chat",
+   "MCP (uzak): \"prompts.chat\": { \"url\": \"https://prompts.chat/api/mcp\" }",
+   "MCP (yerel): npx -y prompts.chat mcp",
+   "CLI: npx prompts.chat",
+   "Kendi kütüphanen: npx prompts.chat new my-prompt-library"
+  ],
+  "notes": [
+   "Görüntüleri prompts.chat sitesinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "open-webui/open-webui",
+  "title": "Open WebUI Kurulum: Kendi Makinende ChatGPT Gibi Arayüz (Ollama + Docker, Türkçe)",
+  "licenseParas": [
+   "Hız donanımına bağlı, büyük modeller güçlü bir ekran kartı istiyor. Lisansta özel bir şart var: 30 günde 50'den fazla kullanıcıya sunuyorsan Open WebUI adını ve logosunu kaldıramazsın."
+  ],
+  "intro": [
+   "ChatGPT'ye benzeyen bir arayüz düşün, ama model de sohbetler de senin makinende duruyor ve internet bağlantısı şart olmuyor. Open WebUI, Ollama'daki yerel modellere ya da OpenAI uyumlu servislere bağlanan, kendi sunucunda çalışan bir yapay zekâ arayüzü. GitHub'da 160K yıldızı var.",
+   "Bu videoda Open WebUI'yi Python ve Docker ile kurup Ollama'daki modellere bağlıyoruz. Sonra demodaki örneğe bakıyoruz: bir CSV dosyasından Python ile bir pano çıkıyor.",
+   "Hız donanımına bağlı, büyük modeller güçlü bir ekran kartı istiyor. Lisansta özel bir şart var: 30 günde 50'den fazla kullanıcıya sunuyorsan Open WebUI adını ve logosunu kaldıramazsın."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:19",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:44",
+    "title": "Modeli bağla"
+   },
+   {
+    "at": "1:04",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:22",
+    "title": "Dikkat"
+   },
+   {
+    "at": "1:49",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Python: pip install open-webui · open-webui serve → http://localhost:8080",
+   "uv: DATA_DIR=~/.open-webui uvx --python 3.12 open-webui@latest serve",
+   "Docker: docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main → http://localhost:3000",
+   "Ollama dahil imaj: ghcr.io/open-webui/open-webui:ollama",
+   "Başka sunucudaki Ollama: -e OLLAMA_BASE_URL=http://sunucu:11434",
+   "Çevrimdışı: -e HF_HUB_OFFLINE=1"
+  ],
+  "notes": [
+   "Demo görüntülerini Open WebUI README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "upstash/context7",
+  "title": "Context7 Kurulum: Ajanın Eski Kod Yazmasın (Claude Code + Güncel Belgeler, MCP)",
+  "licenseParas": [],
+  "intro": [
+   "Ajanın eski bir sürümün kodunu mu yazıyor, ya da hiç var olmayan bir fonksiyonu mu kullanıyor? Sebep eğitim verisinin eski olması. Context7, kütüphanelerin güncel ve sürüme özel belgelerini ve kod örneklerini doğrudan ajanının bağlamına getiriyor. 178.000'den fazla kütüphaneyi kapsıyor ve açık kaynak (MIT).",
+   "Bu videoda Context7'yi tek komutla Claude Code'a kurup beceri ve MCP modlarına bakıyoruz. \"use context7\" ile güncel kod yazdırıyoruz. Sonda üç ipucu var: kütüphane kimliği, sürüm ve CLAUDE.md kuralı.",
+   "Daha yüksek limit istersen context7.com'dan ücretsiz bir API anahtarı almanı öneriyorlar, npx ctx7 setup bunu senin için oluşturuyor. ctx7 CLI için Node.js 22.13+ gerekiyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:30",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:00",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:20",
+    "title": "İpuçları"
+   },
+   {
+    "at": "1:51",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum: npx ctx7 setup (--claude · --cursor · --opencode)",
+   "Kaldırma: npx ctx7 remove",
+   "MCP (elle): https://mcp.context7.com/mcp + Authorization: Bearer API_ANAHTARIN",
+   "Kullanım: \"... use context7\" · \"use library /supabase/supabase\" · \"Next.js 16 ile ...\"",
+   "CLAUDE.md kuralı: Always use Context7 when I need library/API documentation, code generation, setup or configuration steps.",
+   "CLI: ctx7 library <ad> <soru> · ctx7 docs <kimlik> <soru>"
+  ],
+  "notes": [
+   "Görüntüleri context7.com sitesinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "remotion-dev/remotion",
+  "title": "Remotion Kurulum: React ile Kodla Video Yap, Claude Code'a Yaptır (Bu Kanalın Videoları da Böyle)",
+  "licenseParas": [
+   "Bu videoda Remotion'u kurup ajan becerilerini ekliyoruz. /remotion-create ile bir video istiyoruz, sonra Studio'da izleyip render ediyoruz. En sonda lisansına bakıyoruz.",
+   "Lisansa dikkat et. Bireysel kullanımda (ticari dahil), en fazla 3 kişilik ekiplerde ve kâr amacı gütmeyen kuruluşlarda Remotion ücretsiz. 4 kişi ve üstü şirketler şirket lisansı alıyor, burada sayılan şirketin toplam çalışan sayısı. Emin değilsen şu teste bak: https://www.remotion.dev/license/quiz"
+  ],
+  "intro": [
+   "İzlediğin bu videonun her karesi kodla yapıldı, çünkü bu kanalın videoları Remotion ile render ediliyor. Remotion'da videoyu React bileşenleri olarak yazıyorsun; zaman çizelgesi, sesler ve geçişler kodun içinde. Ajan becerileriyle (Agent Skills) Claude Code ya da Codex'e tek cümleyle video yaptırabiliyorsun.",
+   "Bu videoda Remotion'u kurup ajan becerilerini ekliyoruz. /remotion-create ile bir video istiyoruz, sonra Studio'da izleyip render ediyoruz. En sonda lisansına bakıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:25",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:53",
+    "title": "Ajanla video"
+   },
+   {
+    "at": "1:22",
+    "title": "Lisans"
+   },
+   {
+    "at": "1:57",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Yeni proje + ajan becerileri: npx create-video@latest --skills",
+   "Var olan projeye beceriler: npx remotion skills add (Remotion yoksa: npx skills add remotion-dev/skills)",
+   "Önizleme: npx remotion studio",
+   "Render: npx remotion render",
+   "Örnek istek: /remotion-create Make a promo video for a record store"
+  ],
+  "notes": [
+   "Görüntüleri remotion-dev/remotion README'sinden, remotion.dev sitesinden ve bu kanalın kendi videosundan aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "openai/whisper",
+  "title": "Whisper Kurulum: Konuşmayı Ücretsiz Yazıya Dök, Altyazı Çıkar (Türkçe, Kendi Bilgisayarında)",
+  "licenseParas": [],
+  "intro": [
+   "Whisper, OpenAI'ın açık kaynak (MIT) ses tanıma modeli: konuşmayı yazıya döküyor, dili tanıyor, İngilizceye tercüme ediyor ve SRT/VTT altyazı dosyaları çıkarıyor. Kendi bilgisayarında, internete gerek olmadan çalışıyor.",
+   "Bu videoda Whisper'ı kurup model boyutlarına bakıyoruz. Türkçe bir ses dosyasını tek komutla yazıya döküyoruz, sonra README'deki Türkçe ölçümlere geçiyoruz. Bu kanal da her seslendirmeyi yayından önce Whisper tabanlı bir araçla (faster-whisper) kontrol ediyor. Açılıştaki çıktı da kendi seslendirme satırımızın gerçek transkripti.",
+   "README'deki ölçümlere göre large-v3 modelinin Türkçe kelime hata oranı FLEURS'te %6,7, Common Voice 15'te %12,0. Küçük modeller daha hızlı ama daha çok hata yapıyor; gürültülü kayıtta ve özel isimlerde metni kontrol et. Turbo modeli tercüme yapmıyor, tercüme için medium ya da large kullan."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:27",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:54",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:23",
+    "title": "Türkçe"
+   },
+   {
+    "at": "1:52",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "pip install -U openai-whisper",
+   "ffmpeg: brew install ffmpeg (macOS) · sudo apt install ffmpeg (Ubuntu) · choco install ffmpeg (Windows)",
+   "Yazıya dök: whisper dosya.mp3 --language Turkish",
+   "Model seç: --model tiny | base | small | medium | large | turbo",
+   "İngilizceye tercüme: whisper dosya.mp3 --model medium --language Turkish --task translate"
+  ],
+  "notes": [
+   "Diyagramı ve ölçümleri openai/whisper README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "doorlessai/stickman-video-director",
+  "title": "Stickman Video Director Kurulum: Yüzünü Göstermeden YouTube'a Çöp Adam Videosu (Claude Code)",
+  "licenseParas": [],
+  "intro": [
+   "Stickman Video Director, Claude Code ya da Codex'e kurduğun açık kaynak (MIT) bir ajan becerisi. Ajana bir konu, makale ya da link veriyorsun, o da senaryosu, seslendirmesi, altyazısı ve ses efektleriyle bitmiş bir çöp adam videosu çıkarıyor. 17 stil var, video 16:9 ya da 9:16 olabiliyor.",
+   "Bu videoda beceriyi kuruyoruz ve iki modunu (A · Model Engine, B · Code Engine) anlatıyoruz. Sonra nasıl video isteyeceğini ve onay adımlarını gösterip maliyete bakıyoruz.",
+   "Becerinin kendisi ücretsiz, ama görselleri modeller üretiyor. README'deki B örnekleri Codex'in görsel modeliyle (gpt-image-2) yapılmış, A modu için de Google Flow gibi video servisleri öneriliyor. Bu servislerin kendi kota ve abonelik kuralları var. Sonuç modele göre değiştiği için ilk denemeyi 30 saniyelik bir videoyla yap."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:59",
+    "title": "Video yaptır"
+   },
+   {
+    "at": "1:37",
+    "title": "Maliyet"
+   },
+   {
+    "at": "2:13",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum: Help me install this skill: https://github.com/kaomei/stickman-video-director — After installation, read SKILL.md and tell me you're ready.",
+   "B modu: Use Code Engine (B) to turn the following topic or article into an engaging stickman video: [konu] — Requirements: 16:9, style B1, with voiceover, captions, and sound effects. First provide a complete script and a preview of the opening 20 seconds with audio.",
+   "Kapak ve metinler: Create a thumbnail, video title, description, and pinned comment for the video we just made, using the approved visual style."
+  ],
+  "notes": [
+   "Örnek videoları kaomei/stickman-video-director README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "firecrawl/firecrawl",
+  "title": "Firecrawl Kurulum: Web Sitelerini Yapay Zekâ Ajanına Okut (Markdown, MCP, Kendi Bilgisayarında)",
+  "licenseParas": [
+   "Ana kod AGPL-3.0, SDK'lar ve bazı arayüz bileşenleri MIT lisanslı. Kodu değiştirip ağ üzerinden hizmet olarak sunarsan kaynak kodunu paylaşman gerekir. Taradığın sitelerin kullanım kurallarına da uy."
+  ],
+  "intro": [
+   "Firecrawl, web sayfalarını yapay zekânın okuyabileceği temiz markdown'a çeviren açık kaynak bir araç. Tek sayfayı scrape ile okuyor, bütün siteyi crawl ile tarayıp her sayfayı ayrı dosyaya yazıyor, sitedeki tüm adresleri de map ile listeliyor. Claude Code, Cursor ve Codex gibi araçlara MCP sunucusu olarak da ekleniyor.",
+   "Bu videoda Firecrawl Local'ı kendi makinende kuruyoruz ve temel komutları gösteriyoruz. Sonra ajanına bağlayıp dikkat etmen gerekenlere bakıyoruz.",
+   "Makinende açılamayan tek sayfalık istekler varsayılan olarak Firecrawl Cloud'dan çekiliyor ve sonuçta \"source\": \"firecrawl-cloud\" diye işaretleniyor. Her şey yerelde kalsın istiyorsan FIRECRAWL_CLOUD=off ayarını kullan.",
+   "Ana kod AGPL-3.0, SDK'lar ve bazı arayüz bileşenleri MIT lisanslı. Kodu değiştirip ağ üzerinden hizmet olarak sunarsan kaynak kodunu paylaşman gerekir. Taradığın sitelerin kullanım kurallarına da uy.",
+   "Web araması, yapılandırılmış JSON ve tarayıcı etkileşimi bulut tarafında çalışıyor. README'ye göre hesap açmadan ayda 1.000 ücretsiz kredi var."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:23",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:49",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:33",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:09",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum (Rust + C derleyicisi gerekir; macOS: xcode-select --install): cargo install firecrawl-local",
+   "Rust yoksa bulut: npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
+   "Sayfa → markdown: firecrawl-local scrape https://firecrawl.dev --markdown",
+   "Site tarama: firecrawl-local crawl https://docs.firecrawl.dev --limit 50 --out ./pages",
+   "Adres listesi: firecrawl-local map https://firecrawl.dev",
+   "Ajanına ekle (MCP): firecrawl-local init",
+   "Yerel API (port 3002): firecrawl-local serve",
+   "Her şey yerelde: export FIRECRAWL_CLOUD=off"
+  ],
+  "notes": [
+   "Görselleri firecrawl/firecrawl README'sinden ve firecrawl.dev sitesinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "ggml-org/llama.cpp",
+  "title": "llama.cpp Kurulum: Yapay Zekâ Modelini Kendi Bilgisayarında Çalıştır (Sohbet + OpenAI Uyumlu API)",
+  "licenseParas": [],
+  "intro": [
+   "llama.cpp, dil modellerini az kurulumla ve birçok farklı donanımda çalıştırmak için yazılmış açık kaynak (MIT) bir C/C++ projesi. Hugging Face'teki GGUF modellerini tek komutla indirip terminalde sohbet edebiliyorsun. OpenAI uyumlu bir API sunucusu da açıyor, yanında tarayıcıda çalışan Llama Chat arayüzü de geliyor.",
+   "Bu videoda llama.cpp'yi kuruyoruz ve küçük bir Qwen modeliyle terminalde sohbet ediyoruz. Sohbete görsel ve dosya eklemeyi gösterdikten sonra kendi OpenAI uyumlu sunucumuzu açıyoruz.",
+   "Büyük modeller daha çok bellek ister. O yüzden önce küçük bir modelle (örneğin Qwen3.5-0.8B) başla, makinen kaldırıyorsa büyüt."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:27",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:54",
+    "title": "Sohbet"
+   },
+   {
+    "at": "1:16",
+    "title": "Sunucu"
+   },
+   {
+    "at": "1:56",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS / Linux: curl -LsSf https://llama.app/install.sh | sh",
+   "Windows (PowerShell): irm https://llama.app/install.ps1 | iex",
+   "Diğer: Docker · hazır sürümler (GitHub Releases) · kaynaktan derleme",
+   "Terminalde sohbet: llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF",
+   "OpenAI uyumlu sunucu + Llama Chat: llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
+   "Sohbette: /image <dosya> · /read <dosya> · /video <dosya>"
+  ],
+  "notes": [
+   "Görselleri ggml-org/llama.cpp README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "mem0ai/mem0",
+  "title": "Mem0 Kurulum: Yapay Zekâ Ajanına Kalıcı Hafıza Ver (CLI, Claude Code, Kendi Sunucun)",
+  "licenseParas": [],
+  "intro": [
+   "Mem0, yapay zekâ asistanlarına ve ajanlarına kalıcı hafıza ekleyen açık kaynak (Apache-2.0) bir proje. Konuşmalardan önemli bilgileri çıkarıp saklıyor. Sonraki oturumda bunları anlam, anahtar kelime ve varlık eşleşmesiyle bulup ajanına geri veriyor.",
+   "Bu videoda Mem0 CLI'ı kuruyoruz, hafızaya bilgi ekleyip içinde arama yapıyoruz. Ardından Claude Code, Codex ve Cursor için skill paketini ekleyip sunucuyu Docker ile kendi makinende nasıl çalıştıracağına bakıyoruz.",
+   "mem0 init --agent yolu Mem0'ın bulut platformunu kullanıyor ve e-posta istemeden bir API anahtarı açıyor. Hesabı sonra mem0 init --email ile sahiplenebilirsin. Verilerin kendi makinende kalsın istiyorsan self-hosted sunucuyu kullan.",
+   "Python kütüphanesi varsayılan olarak OpenAI modelini kullanıyor, bunun için API anahtarı gerekiyor. İstersen başka LLM ve embedding modellerine ayarlayabilirsin."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:20",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:51",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:30",
+    "title": "Kendi sunucun"
+   },
+   {
+    "at": "2:09",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "CLI kurulum: npm install -g @mem0/cli (ya da pip install mem0-cli)",
+   "Ajan olarak kaydol: mem0 init --agent --agent-caller claude-code",
+   "Ekle: mem0 add \"Koyu tema ve vim kısayollarını seviyor\" --user-id ayse",
+   "Ara: mem0 search \"Ayşe neyi tercih ediyor?\" --user-id ayse",
+   "Skill (Claude Code, Codex, Cursor…): npx skills add https://github.com/mem0ai/mem0 --skill mem0",
+   "Projene bağla: /mem0-integrate",
+   "Kendi sunucun: cd server && make bootstrap (panel: http://localhost:3000)",
+   "Python kütüphanesi: pip install mem0ai"
+  ],
+  "notes": [
+   "Görselleri mem0ai/mem0 README'sinden ve belgelerinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "excalidraw/excalidraw",
+  "title": "Excalidraw Kurulum: Ücretsiz El Çizimi Beyaz Tahta (Mermaid'den Şema, Claude Code, Kendi Sunucun)",
+  "licenseParas": [],
+  "intro": [
+   "Excalidraw, el çizimi tarzında, açık kaynak (MIT) ve ücretsiz bir sanal beyaz tahta. Tarayıcıda hesap açmadan çalışıyor ve çizimlerini tarayıcında saklıyor. Birlikte çizim uçtan uca şifreli. Mermaid kodunu da düzenlenebilir bir şemaya çeviriyor.",
+   "Bu videoda excalidraw.com'da çiziyoruz ve 6 satırlık bir Mermaid kodunu el çizimi bir akış şemasına çeviriyoruz. Claude Code ile nasıl birlikte kullanacağını gösterip PNG/SVG dışa aktarıyoruz. En sonda da Excalidraw'ı Docker ile kendi makinende çalıştırıyoruz.",
+   "Editör ve Mermaid dönüştürme ücretsiz. MCP sunucusu, REST API ve daha fazla yapay zekâ kullanımı ise ücretli Excalidraw+ tarafında."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:23",
+    "title": "Başla"
+   },
+   {
+    "at": "0:53",
+    "title": "Mermaid"
+   },
+   {
+    "at": "1:31",
+    "title": "Kendi sunucun"
+   },
+   {
+    "at": "2:11",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Tarayıcıda: https://excalidraw.com (R kutu · A ok · Enter yazı · Alt+Shift+D koyu tema)",
+   "Mermaid: Araçlar menüsü → \"Mermaid to Excalidraw\"",
+   "Kendi sunucun: git clone https://github.com/excalidraw/excalidraw && cd excalidraw && docker compose up -d → http://localhost:3000",
+   "CLI: npx @excalidraw/cli mermaid flow.mmd --out flow.excalidraw",
+   "CLI: npx @excalidraw/cli render drawing.excalidraw --out drawing.png",
+   "Kendi uygulamana göm: npm install react react-dom @excalidraw/excalidraw"
+  ],
+  "notes": [
+   "Örnek Mermaid: flowchart TD A[Fikir] -->|taslak| B[Tasarım] B --> C{Ekip onayladı mı?} C -->|evet| D[Kodla] C -->|hayır| B D --> E[Yayına al]"
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "cloudflare/security-audit-skill",
+  "title": "Cloudflare security-audit Kurulum: Kodundaki Güvenlik Açıklarını Ajanın Bulsun (Claude Code)",
+  "licenseParas": [],
+  "intro": [
+   "security-audit, Cloudflare'in yayımladığı açık kaynak (MIT) bir kodlama ajanı becerisi (skill). Ajanını bir güvenlik denetçisine çeviriyor. Önce projenin haritasını çıkarıyor, sonra her saldırı türü için ayrı bir ajan gönderiyor. Her bulguyu, onu bulmamış yeni bir ajan çürütmeye çalışıyor ve rapor doğrulanmış kayıtlardan yazılıyor. Cloudflare'in 128 repoyu tarayan açık bulma sistemi de bu beceriden doğdu.",
+   "Bu videoda beceriyi kuruyoruz ve altı aşamasına bakıyoruz. Rapor dosyalarını gösterdikten sonra güvenli kullanım için nelere dikkat etmen gerektiğini konuşuyoruz.",
+   "Bu beceriyi yalnızca kendi kodunda ya da izin aldığın kodda kullan. Hedef kodu çalıştırması gerekiyorsa ağı kapalı, sınırlı bir sanal alan (sandbox) istiyor. Sanal alan yoksa kodu çalıştırmıyor, bulguyu \"needs_validation\" olarak bırakıyor.",
+   "Cloudflare'in testlerinde tek çalıştırma, tekrarlı çalıştırmaların bulduğu açıkların yaklaşık yarısını buldu. O yüzden birkaç kez çalıştır ve sonuçları yine de kendin kontrol et."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:25",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:52",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:34",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:09",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit (bütün projeler için --global)",
+   "Ajana: \"security audit this codebase\" · \"find security vulnerabilities in ./src\" · \"do a security review, output to ~/audits/my-project\"",
+   "Çıktılar: REPORT.md · FINDINGS-DETAIL.md · NEEDS-VALIDATION.md · findings.json",
+   "Gerekenler: alt ajan çalıştırabilen bir kodlama ajanı, Node.js, gerekiyorsa ağı kapalı sanal alan"
+  ],
+  "notes": [
+   "Görselleri Cloudflare Blog'daki \"Build your own vulnerability harness\" yazısından aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "zarazhangrui/frontend-slides",
+  "title": "Frontend Slides Kurulum: Sunumunu Claude Code Yapsın (Tek HTML Dosyası, PowerPoint'ten Web Sunumu)",
+  "licenseParas": [],
+  "intro": [
+   "Frontend Slides, kodlama ajanına web sunumu hazırlatan açık kaynak (MIT) bir beceri (skill). Claude Code eklentisi olarak geliyor. Codex, Gemini CLI ve OpenCode gibi ajanlar da SKILL.md dosyasını okuyup kullanabiliyor. Önce sana sunumla ilgili sorular soruyor ve üç stil önizlemesi gösteriyor. Sen birini seçince bütün sunumu o stilde tek bir HTML dosyası olarak yazıyor. Elindeki PowerPoint dosyasını da web sunumuna çevirebiliyor.",
+   "Bu videoda eklentiyi kuruyoruz ve ilk sunumu nasıl başlatacağını gösteriyoruz. Sonra 12 hazır stile ve 34 cesur şablona bakıyoruz. PowerPoint çevirmeyi ve çıktıyı düzenleme ipuçlarını da anlatıyoruz.",
+   "Repoda PowerPoint çevirme, PDF alma ve yayınlama için hazır betikler var (extract-pptx.py, export-pdf.sh, deploy.sh). Ajanın bunları çalıştırmadan önce ne yaptıklarına bir göz at."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:25",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:59",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:39",
+    "title": "İpuçları"
+   },
+   {
+    "at": "2:08",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "/plugin marketplace add https://github.com/zarazhangrui/frontend-slides",
+   "/plugin install frontend-slides@frontend-slides",
+   "Kullanım: /frontend-slides:frontend-slides → \"Yapay zekâ girişimim için yatırımcı sunumu istiyorum\"",
+   "PowerPoint: /frontend-slides:frontend-slides → \"Convert my presentation.pptx to a web slideshow\"",
+   "Diğer ajanlar: repo adresini ver ve \"Frontend Slides becerisini kullan\" de."
+  ],
+  "notes": [
+   "Görselleri zarazhangrui/frontend-slides README demosundan ve beautiful-html-templates (MIT) ekran görüntülerinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "louislam/uptime-kuma",
+  "title": "Uptime Kuma Kurulum: Siten Çökünce Haberin Olsun (Ücretsiz İzleme Paneli, Docker)",
+  "licenseParas": [],
+  "intro": [
+   "Uptime Kuma, kendi sunucunda çalışan, açık kaynak (MIT) ve ücretsiz bir izleme aracı. Web sitelerini, API'lerini, portlarını, DNS kayıtlarını ve Docker konteynerlerini 20 saniyeye kadar inen aralıklarla kontrol ediyor. Bir şey düşünce Telegram, Discord, Slack, e-posta ve 90'dan fazla servisle haber veriyor. Müşterilerin için bir durum sayfası da açabiliyorsun.",
+   "Bu videoda Uptime Kuma'yı Docker ile kuruyoruz. Sonra neleri izleyebildiğine, bildirimlere ve durum sayfalarına bakıyoruz.",
+   "Google'da en üstte uptimekuma.co çıkıyor ama o site projenin resmi sitesi olmadığı için kurulumu GitHub'daki repodan yap. Verileri NFS üzerinde tutma, yerel bir klasör ya da volume kullan. Paneli internete açacaksan 2FA'yı aç ve izleme sunucusunu izlediğin sunucudan ayrı bir yerde çalıştır."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:23",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:52",
+    "title": "Neler izliyor"
+   },
+   {
+    "at": "1:34",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:05",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Docker Compose:",
+   "mkdir uptime-kuma && cd uptime-kuma",
+   "curl -o compose.yaml https://raw.githubusercontent.com/louislam/uptime-kuma/master/compose.yaml",
+   "docker compose up -d → http://localhost:3001",
+   "Tek komut: docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2",
+   "Yalnızca bu makineden erişim: -p 127.0.0.1:3001:3001"
+  ],
+  "notes": [
+   "Görselleri louislam/uptime-kuma README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "e2b-dev/e2b",
+  "title": "E2B Kurulum: Yapay Zekâ Ajanına Bulut Bilgisayar Ver (Python Sandbox, Code Interpreter, Desktop)",
+  "licenseParas": [],
+  "intro": [
+   "E2B, yapay zekânın yazdığı kodu buluttaki yalıtılmış sandbox'larda çalıştıran açık kaynak (Apache-2.0) bir altyapı. Ajan kodu kendine ait ayrı bir makinede yazıp test ediyor ve orada çalıştırıyor, böylece senin bilgisayarın etkilenmiyor. Python ve JavaScript SDK'larıyla birkaç satırda başlıyorsun.",
+   "Bu videoda E2B'yi kuruyoruz, ilk sandbox'ı açıp içinde komut çalıştırıyoruz. Sonra Code Interpreter ve Desktop paketlerine bakıp ücretsiz planı ve kendi sunucuna kurma seçeneğini anlatıyoruz.",
+   "Kod açık kaynak ama sandbox'lar varsayılan olarak E2B'nin bulutunda çalışıyor. Bunun için e2b.dev'de hesap açıp bir API anahtarı alman gerekiyor.",
+   "Ücretsiz Hobby planında tek seferlik 100$ kredi var. Bir oturum en fazla 1 saat sürüyor ve aynı anda 10 sandbox açabiliyorsun (e2b.dev/pricing, Aralık 2026). Bazı hesaplardan 5$'lık tek seferlik kart doğrulaması istenebiliyor.",
+   "API anahtarını koda gömme. .env dosyasında tut ve o dosyayı .gitignore'a ekle."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:28",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:07",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:42",
+    "title": "Fiyat"
+   },
+   {
+    "at": "2:20",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Python: pip install e2b",
+   "JavaScript: npm i e2b",
+   "Anahtar: E2B_API_KEY=e2b_***",
+   "İlk sandbox (Python):",
+   "from e2b import Sandbox",
+   "with Sandbox.create() as sandbox:",
+   "print(sandbox.commands.run('echo \"Hello from E2B!\"').stdout)",
+   "Kod çalıştırma: pip install e2b-code-interpreter → sandbox.run_code('x = 1; x += 1; x')",
+   "Masaüstü: pip install e2b-desktop → desktop.launch('google-chrome'), desktop.screenshot()",
+   "Kendi sunucunda: github.com/e2b-dev/runtime (Terraform · AWS, GCP, Azure, Linux)"
+  ],
+  "notes": [
+   "Görselleri e2b.dev, e2b.dev/docs, e2b.dev/pricing ve e2b-dev/E2B README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "nocodb/nocodb",
+  "title": "NocoDB Kurulum: Ücretsiz Airtable Alternatifi, Kendi Sunucunda (Docker ile Tek Komut)",
+  "licenseParas": [
+   "Bu videoda NocoDB'yi Docker ile tek komutla kuruyoruz, sonra görünümlerine ve lisansına bakıyoruz.",
+   "Lisansı Sustainable Use License. Kod GitHub'da açık. Kişisel kullanımda ve şirket içinde serbestçe kullanabilirsin ama başkalarına ücretli bir barındırma hizmeti olarak satamazsın. Bu yüzden klasik bir OSI açık kaynak lisansı sayılmıyor."
+  ],
+  "intro": [
+   "NocoDB, veritabanını tablo gibi kullanmanı sağlayan ve kendi sunucuna kurabildiğin bir Airtable alternatifi. Satır ekliyor, filtreliyor, grupluyor, ekibinle birlikte düzenliyorsun. Aynı veriyi tablo, galeri, kanban, form ya da takvim olarak görebiliyorsun. Her tablo için REST API de hazır geliyor.",
+   "Bu videoda NocoDB'yi Docker ile tek komutla kuruyoruz, sonra görünümlerine ve lisansına bakıyoruz.",
+   "Lisansı Sustainable Use License. Kod GitHub'da açık. Kişisel kullanımda ve şirket içinde serbestçe kullanabilirsin ama başkalarına ücretli bir barındırma hizmeti olarak satamazsın. Bu yüzden klasik bir OSI açık kaynak lisansı sayılmıyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:24",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:00",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:38",
+    "title": "Lisans"
+   },
+   {
+    "at": "2:01",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Docker (SQLite):",
+   "docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest",
+   "Aç: http://localhost:8080/dashboard",
+   "PostgreSQL ile: -e NC_DB=\"pg://host.docker.internal:5432?u=root&p=password&d=d1\" -e NC_AUTH_JWT_SECRET=\"<rastgele-bir-değer>\"",
+   "Sunucu için (Docker + PostgreSQL + Redis + Traefik + SSL): bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick"
+  ],
+  "notes": [
+   "Görselleri nocodb/nocodb README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "feitangyuan/onetake",
+  "title": "onetake Kurulum: Claude Code ile Tek Cümleden Ürün Tanıtım Filmi (Kesintisiz Kamera + Lisans)",
+  "licenseParas": [
+   "Bu videoda onetake'i kuruyoruz, nasıl çalıştığına ve lisansına bakıyoruz.",
+   "Lisansı PolyForm Noncommercial 1.0.0. Kişisel, eğitim, araştırma ve ticari olmayan işlerde ücretsiz. Müşteri ya da şirket için film yapacaksan onetake Pro gerekiyor (tek seferlik 79$, Aralık 2026). Bu lisans OSI'nin açık kaynak lisansları arasında yer almıyor."
+  ],
+  "intro": [
+   "onetake, Claude Code ve Codex gibi beceri okuyan ajanlar için yazılmış bir agent skill. Tek cümlelik bir istekten ürün tanıtım filmi, teaser ya da özellik demosu çıkarıyor. Sahneler birbirinin yerine geçmiyor, her sahne bir öncekinden doğuyor ve kamera hiç kesmiyor. Arayüzü ekran kaydından almak yerine ekran görüntülerinden HTML ile yeniden kuruyor. Film bir insana gösterilmeden önce bir kontrol betiği her geçişi ölçüyor.",
+   "Bu videoda onetake'i kuruyoruz, nasıl çalıştığına ve lisansına bakıyoruz.",
+   "Lisansı PolyForm Noncommercial 1.0.0. Kişisel, eğitim, araştırma ve ticari olmayan işlerde ücretsiz. Müşteri ya da şirket için film yapacaksan onetake Pro gerekiyor (tek seferlik 79$, Aralık 2026). Bu lisans OSI'nin açık kaynak lisansları arasında yer almıyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:24",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:55",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:36",
+    "title": "Lisans"
+   },
+   {
+    "at": "1:58",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Claude Code: git clone https://github.com/feitangyuan/onetake.git ~/.claude/skills/onetake",
+   "Codex / diğer ajanlar: git clone https://github.com/feitangyuan/onetake.git ~/.agents/skills/onetake",
+   "Gerekenler: python3 + playwright (chromium), numpy, scipy, Pillow, matplotlib, ffmpeg, node",
+   "Örnek istek: \"Make a 15 s launch video for my app\" ya da \"a UI reel for my product from these screenshots\""
+  ],
+  "notes": [
+   "Videodaki filmler (domino, onetake launch, onetake 2.0, clawd) feitangyuan/onetake reposundaki örnek filmlerdir."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "leonxlnx/earshot",
+  "title": "earshot Kurulum: Kodlama Ajanına Ses Efekti Yaptır (Claude Code, 922 Ses, Ekran Kartı Gerekmez)",
+  "licenseParas": [
+   "Kod MIT lisanslı, earshot'un ürettiği sesler de senin. Sesleri dinleyip puanlayan modeller isteğe bağlı. Onlar [listen] ekiyle geliyor ve yaklaşık 1,1 GB indirme istiyor."
+  ],
+  "intro": [
+   "earshot, kodlama ajanları için ses efekti üreten açık kaynak (MIT) bir araç. Sesi kelimelerle tarif ediyorsun (\"a door closing\", \"three footsteps on gravel\"), earshot da katalogdaki en uygun tasarımı bulup kodla yeni bir kopyasını üretiyor. Ses modeli kullanmadığı için ekran kartı gerekmiyor, senin işlemcinde saniyeler içinde çalışıyor. Komut satırı aracı, Python paketi, MCP sunucusu ya da Claude Code eklentisi olarak kullanabiliyorsun.",
+   "Bu videoda earshot'u kuruyoruz ve birkaç ses üretiyoruz (sesi aç!). Sonra Claude Code'a nasıl bağlanacağını gösteriyoruz.",
+   "Kurulumu GitHub'dan yap, çünkü PyPI'daki \"earshot\" adı başka bir projeye ait. Katalogda 922 ses var ve bunların 309'u kamuya açık gerçek kayıtlardan öğrenilmiş. Repoda hiç ses dosyası yok, her ses istendiğinde kodla üretiliyor.",
+   "Kod MIT lisanslı, earshot'un ürettiği sesler de senin. Sesleri dinleyip puanlayan modeller isteğe bağlı. Onlar [listen] ekiyle geliyor ve yaklaşık 1,1 GB indirme istiyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:22",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:45",
+    "title": "Ses yap"
+   },
+   {
+    "at": "1:22",
+    "title": "Ajana bağla"
+   },
+   {
+    "at": "1:55",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum: pip install \"earshot @ git+https://github.com/Leonxlnx/earshot\"",
+   "Ajan becerileri: npx skills add Leonxlnx/earshot",
+   "Ses yap: earshot make \"a door closing\" -o door.wav",
+   "Üç farklı ayak sesi: earshot make \"three footsteps on gravel\" -o step.ogg",
+   "Claude Code eklentisi: /plugin marketplace add Leonxlnx/earshot → /plugin install earshot@earshot",
+   "MCP: claude mcp add earshot --scope user -- earshot mcp   (pip install \"earshot[mcp] @ git+https://github.com/Leonxlnx/earshot\")"
+  ],
+  "notes": [
+   "Görselleri ve sesler earshot tanıtım videosundan ve earshot sitesinden (earshot'un ürettiği örnek sesler) aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "usebruno/bruno",
+  "title": "Bruno Kurulum: Hesapsız, Ücretsiz Postman Alternatifi (Çevrimdışı API İstemcisi + Git + CLI)",
+  "licenseParas": [],
+  "intro": [
+   "Bruno, açık kaynak (MIT) bir API istemcisi ve Postman ile Insomnia'ya hafif bir alternatif. Hesap açmadan kullanıyorsun. Koleksiyonların bilgisayarındaki bir klasörde düz dosya olarak duruyor, hiçbir şey buluta gitmiyor. İstekleri kodunla aynı Git reposunda tutup değişiklikleri pull request'te görebiliyorsun.",
+   "Bu videoda Bruno'yu kurup ilk isteği atıyoruz. Sonra Git ile nasıl kullanıldığına ve komut satırı aracı bru'ya bakıyoruz.",
+   "Bruno ekibi bulut eşitleme eklemeyi planlamadığını söylüyor. Çoğu özellik ücretsiz ve açık kaynak, bazı ekip özellikleri ise ücretli sürümlerde (usebruno.com/pricing)."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:49",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:22",
+    "title": "Git ve CLI"
+   },
+   {
+    "at": "2:04",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS: brew install bruno",
+   "Windows: winget install Bruno.Bruno  (ya da choco / scoop)",
+   "Linux: snap install bruno · flatpak install com.usebruno.Bruno · apt",
+   "CLI: npm install -g @usebruno/cli",
+   "Koleksiyonu çalıştır: bru run   ·   ortamla: bru run folder --env Local",
+   "CI için Docker: docker run -v $(pwd):/bruno usebruno/cli run"
+  ],
+  "notes": [
+   "Görselleri usebruno/bruno README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "docling-project/docling",
+  "title": "Docling Kurulum: PDF, Word ve Sunumları Yapay Zekâ İçin Markdown'a Çevir (Ücretsiz, Yerel, MCP)",
+  "licenseParas": [],
+  "intro": [
+   "Docling, belgeleri yapay zekâya hazır hâle getiren açık kaynak (MIT) bir araç. PDF, DOCX, PPTX, XLSX, HTML, EPUB ve daha fazlasını okuyup temiz Markdown, JSON ya da HTML'e çeviriyor. Bunu yaparken sayfa düzenini, okuma sırasını ve tabloları koruyor. Taranmış belgelerde OCR yapıyor, ses ve videodaki konuşmayı da yazıya döküyor. Kendi bilgisayarında çalışıyor ve MCP sunucusuyla ajanına bağlanıyor.",
+   "Bu videoda Docling'i kuruyoruz ve bir makaleyi önce komut satırından, sonra Python'dan dönüştürüyoruz. En sonda ajanına nasıl bağlayacağına bakıyoruz.",
+   "Docling ilk çalıştırmada sayfa düzeni modellerini indiriyor. Python 3.10 ya da üstü gerekiyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:25",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:46",
+    "title": "Dönüştür"
+   },
+   {
+    "at": "1:33",
+    "title": "Ajana bağla"
+   },
+   {
+    "at": "2:03",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum: pip install docling",
+   "Komut satırı: docling https://arxiv.org/pdf/2206.01062   (aynı klasöre .md yazar)",
+   "Görsel model ile: docling --vlm-model granite_docling https://arxiv.org/pdf/2206.01062",
+   "Python:",
+   "from docling.document_converter import DocumentConverter",
+   "result = DocumentConverter().convert(\"rapor.pdf\")",
+   "print(result.document.export_to_markdown())",
+   "MCP sunucusu: https://docling-project.github.io/docling/usage/mcp/"
+  ],
+  "notes": [
+   "Görselleri docling-project/docling belgelerinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "twentyhq/twenty",
+  "title": "Twenty Kurulum: Salesforce'a Açık Kaynak Alternatif CRM (Kendi Sunucunda, Yapay Zekâ Ajanlarıyla)",
+  "licenseParas": [
+   "Bu videoda Twenty'yi kendi sunucumuza kurup özelliklerine bakıyoruz. Sonra CRM'i kodla nasıl genişleteceğini ve lisansını anlatıyoruz.",
+   "Çekirdek kod AGPL-3.0 lisanslı, yani değiştirip ağ üzerinden hizmet olarak sunarsan kaynak kodunu paylaşman gerekiyor. Twenty CLI, SDK'lar ve twenty-ui MIT lisanslı. \"@license Enterprise\" ile işaretli dosyalar ise ticari lisansla geliyor."
+  ],
+  "intro": [
+   "Twenty, açık kaynak bir CRM. Şirketleri, kişileri ve fırsatları takip ediyor, kanban panoları ve iş akışları kuruyor, e-postanı ve takvimini bağlıyorsun. Verilerin hakkında yapay zekâya soru sorabiliyor, iş akışlarına ajan adımları ekleyebiliyorsun. Docker Compose ile kendi sunucuna kurabilir ya da twenty.com'daki bulut sürümünü kullanabilirsin.",
+   "Bu videoda Twenty'yi kendi sunucumuza kurup özelliklerine bakıyoruz. Sonra CRM'i kodla nasıl genişleteceğini ve lisansını anlatıyoruz.",
+   "Çekirdek kod AGPL-3.0 lisanslı, yani değiştirip ağ üzerinden hizmet olarak sunarsan kaynak kodunu paylaşman gerekiyor. Twenty CLI, SDK'lar ve twenty-ui MIT lisanslı. \"@license Enterprise\" ile işaretli dosyalar ise ticari lisansla geliyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:25",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:52",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:25",
+    "title": "Kod ve lisans"
+   },
+   {
+    "at": "2:07",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kendi sunucunda (Docker Compose, en az 2 GB RAM):",
+   "bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)",
+   "Aç: http://localhost:3000",
+   "Uygulama geliştir: npm install -g twenty → twenty app init my-app → twenty app publish --private",
+   "Ajan becerileri: npx skills add https://github.com/twentyhq/twenty/tree/agent-skills --list"
+  ],
+  "notes": [
+   "Görselleri twentyhq/twenty README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "infiniflow/ragflow",
+  "title": "RAGFlow Kurulum: Belgelerine Soru Sor, Cevap Kaynağıyla Gelsin (Açık Kaynak RAG + Ajan Akışları)",
+  "licenseParas": [],
+  "intro": [
+   "RAGFlow, açık kaynak (Apache-2.0) bir RAG motoru. PDF, taranmış belge, Word, PowerPoint, Excel, resim ve web sayfası gibi belgelerini okuyup parçalara ayırıyor. Sohbette cevap verirken bunu hangi belgenin hangi kısmından aldığını gösteriyor. Parçaları görüp elle düzeltebilir, sürükle-bırak ajan akışları kurabilirsin.",
+   "Bu videoda RAGFlow'u Docker ile kurup belge yüklüyoruz. Sonra kaynak gösteren cevaplara ve ajan akışlarına bakıyoruz.",
+   "Önerilen donanım 4 çekirdek, 16 GB RAM ve 50 GB disk. Docker imajı şu an macOS'u desteklemiyor (README, Aralık 2026), o yüzden Linux bir sunucu ya da Windows kullan. Dil modeli, gömme ve sıralama modellerini ayarlardan kendi API anahtarınla ekliyorsun. Bulut sürümü de var: cloud.ragflow.io"
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:23",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:03",
+    "title": "Belgeler"
+   },
+   {
+    "at": "1:38",
+    "title": "Ajanlar"
+   },
+   {
+    "at": "2:07",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "git clone https://github.com/infiniflow/ragflow.git",
+   "cd ragflow/docker",
+   "git checkout v1.1.0",
+   "docker compose -f docker-compose.yml up -d",
+   "Durum: curl -f http://localhost/api/v1/system/healthz",
+   "Aç: http://SUNUCU_IP (port 80)",
+   "Elasticsearch kullanıyorsan: sudo sysctl -w vm.max_map_count=262144"
+  ],
+  "notes": [
+   "Görselleri infiniflow/ragflow README demolarından aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "jesseduffield/lazygit",
+  "title": "lazygit Kurulum: Git'i Tek Tuşla Kullan (Terminal Arayüzü, Rebase, Cherry-pick, Geri Al)",
+  "licenseParas": [],
+  "intro": [
+   "lazygit, terminalde çalışan açık kaynak (MIT) bir Git arayüzü. Dosyaları, commit'leri, dalları ve stash'i tek ekranda görüyorsun. Satır satır stage, interactive rebase, cherry-pick ve geri alma gibi işleri tek tuşla yapıyorsun.",
+   "Bu videoda lazygit'i kuruyoruz ve en çok işe yarayan özelliklerine bakıyoruz.",
+   "Geri alma (z) reflog'u kullanıyor. Commit'leri ve dalları geri getiriyor ama kaydedilmemiş çalışma klasörü değişikliklerini ve stash'i geri getiremiyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:25",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:45",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:22",
+    "title": "Geri al"
+   },
+   {
+    "at": "1:53",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS: brew install lazygit",
+   "Windows: winget install -e --id=JesseDuffield.lazygit  (ya da scoop bucket add extras && scoop install lazygit · choco install lazygit)",
+   "Çalıştır: repo klasöründe lazygit",
+   "Kısayollar: space = stage · a = satır seçimi · c = commit · i = interactive rebase · s = squash · f = fixup · d = drop · shift+c / shift+v = cherry-pick · z = geri al · shift+z = yeniden yap · + = büyük ekran (commit grafiği)"
+  ],
+  "notes": [
+   "Görüntüleri jesseduffield/lazygit README demolarından aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "astral-sh/uv",
+  "title": "uv Kurulum: pip'ten Kat Kat Hızlı Python Paket Yöneticisi (Kendi Makinemde Test Ettim)",
+  "licenseParas": [
+   "uv'yi Apache-2.0 ya da MIT lisansıyla kullanabilirsin, ikisinden birini seçiyorsun."
+  ],
+  "intro": [
+   "uv, Ruff'ı da yapan Astral'ın Rust ile yazdığı açık kaynak bir Python paket ve proje yöneticisi. pip, pip-tools, virtualenv, pyenv, poetry ve pipx'in işini tek araçta topluyor. Paket kuruyor, sanal ortam ve kilit dosyası oluşturuyor, Python sürümlerini kuruyor ve araçları kurmadan çalıştırabiliyor.",
+   "Bu videoda uv'yi kuruyoruz, kendi makinemde pip ile yarıştırıyoruz ve proje komutlarına bakıyoruz.",
+   "Kendi testimde macOS çalışan bir Apple M3 makinede boş bir sanal ortama requests ve pandas kurdum, iki aracın da önbelleği doluydu. pip 8,75 sn, uv pip install 0,32 sn sürdü. Sonuçlar makineye, ağa ve önbelleğe göre değişir. README'deki testte (Trio bağımlılıkları, önbellek dolu) uv 0,06 sn, poetry 0,99 sn, pdm 1,90 sn, pip-sync 4,63 sn.",
+   "uv'yi Apache-2.0 ya da MIT lisansıyla kullanabilirsin, ikisinden birini seçiyorsun."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:48",
+    "title": "Hız testi"
+   },
+   {
+    "at": "1:19",
+    "title": "Projeler"
+   },
+   {
+    "at": "1:50",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS / Linux: curl -LsSf https://astral.sh/uv/install.sh | sh",
+   "Windows: powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"",
+   "Alternatif: pip install uv · brew install uv",
+   "pip yerine: uv pip install requests pandas",
+   "Proje: uv init ornek → cd ornek → uv add requests → uv run main.py",
+   "Python sürümleri: uv python install 3.12 3.13 3.14 · uv python pin 3.12",
+   "Kurmadan çalıştır: uvx ruff check"
+  ],
+  "notes": [
+   "Görseller astral-sh/uv README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "gradio-app/gradio",
+  "title": "Gradio Kurulum: Python ile Yapay Zekâ Demosu ve Web Arayüzü Yap, Tek Parametreyle Paylaş",
+  "licenseParas": [],
+  "intro": [
+   "Gradio, birkaç satır Python'dan web arayüzü çıkaran açık kaynak (Apache-2.0) bir kütüphane. Ona bir fonksiyon, girdiler ve çıktılar veriyorsun. Yazı kutusu, kaydırıcı, görsel, ses, video ve sohbet penceresi gibi 30'dan fazla hazır bileşenle arayüzün hazır oluyor. JavaScript, CSS ya da sunucu bilgisi gerekmiyor. share=True ile herkese açık bir link de oluşturabiliyorsun.",
+   "Bu videoda Gradio'yu kurup ilk demoyu yapıyoruz. Sonra Blocks ile özel düzene bakıp demoyu paylaşıyoruz.",
+   "share=True ile açılan gradio.live linkinde model senin bilgisayarında çalışmaya devam ediyor. Linki kime verirsen o kişi uygulamanı kullanabilir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:45",
+    "title": "İlk demo"
+   },
+   {
+    "at": "1:26",
+    "title": "Paylaş"
+   },
+   {
+    "at": "1:59",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum (Python 3.10+): pip install --upgrade gradio",
+   "İlk demo (app.py):",
+   "import gradio as gr",
+   "def greet(name, intensity):",
+   "return \"Hello, \" + name + \"!\" * int(intensity)",
+   "demo = gr.Interface(fn=greet, inputs=[\"text\", \"slider\"], outputs=[\"text\"])",
+   "demo.launch()          # http://localhost:7860",
+   "demo.launch(share=True)  # herkese açık link",
+   "Otomatik yenileme: gradio app.py · Sohbetle düzenle: gradio --vibe app.py"
+  ],
+  "notes": [
+   "Görselleri gradio-app/gradio README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "karpathy/nanochat",
+  "title": "nanochat Kurulum: Kendi Dil Modelini Sıfırdan Eğit (Karpathy · GPT-2 Seviyesi ~48$ · Mac'te Deneme)",
+  "licenseParas": [],
+  "intro": [
+   "nanochat, Andrej Karpathy'nin bir dil modelini sıfırdan eğitip onunla sohbet etmek için yazdığı sade, açık kaynak (MIT) repo. Tokenizer, ön eğitim, ince ayar, değerlendirme ve sohbet arayüzü tek repoda; ayarlaman gereken tek şey katman sayısı (--depth).",
+   "README'ye göre OpenAI 2019'da GPT-2'yi yaklaşık 43.000$'a eğitmişti. nanochat'le GPT-2 seviyesinde bir model 8×H100 düğümünde yaklaşık 2 saatte, ~48$'a eğitilebiliyor; spot makinede bu ~15$'a kadar düşebiliyor. Liderlik tablosunda \"GPT-2'ye ulaşma süresi\" 168 saatten 1,65 saate indi.",
+   "Bu videoda önce nanochat'in nasıl çalıştığına bakıyoruz, sonra modeli eğitip onunla konuşuyoruz. Son bölümde tek GPU, CPU ya da Mac gibi küçük donanımda neler yapabileceğini görüyoruz.",
+   "Bilmen gerekenler:\n• Hızlı eğitim için 8×H100 gibi bir bulut makinesi kiralaman gerekiyor (README'deki hesap: ~3$/GPU/saat). Tek GPU'da aynı sonuç ~8 kat uzun sürüyor; Kartın 80 GB'tan küçükse --device-batch-size değerini düşürmen gerekiyor.\n• CPU / Apple Silicon betiği (runs/runcpu.sh) çok küçük bir model eğitiyor. Kalite beklemeden, işin nasıl yürüdüğünü öğrenmek için var.\n• Model \"anaokulu çocuğu\" seviyesinde; yanlış ve uydurma cevaplar verebiliyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:32",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:04",
+    "title": "Eğit ve konuş"
+   },
+   {
+    "at": "1:44",
+    "title": "Küçük donanım"
+   },
+   {
+    "at": "2:16",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "git clone https://github.com/karpathy/nanochat && cd nanochat",
+   "uv sync --extra gpu   (ekran kartı yoksa: uv sync --extra cpu)",
+   "source .venv/bin/activate",
+   "bash runs/speedrun.sh   (8×H100, ~1,5 saat)",
+   "python -m scripts.chat_cli",
+   "CPU / Mac denemesi: bash runs/runcpu.sh"
+  ],
+  "notes": [
+   "Görselleri ve sohbet örneği karpathy/nanochat README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "coollabsio/coolify",
+  "title": "Coolify Kurulum: Kendi Vercel / Heroku'nu Kur (Ücretsiz, Kendi Sunucunda, Otomatik HTTPS)",
+  "licenseParas": [],
+  "intro": [
+   "Coolify, uygulamalarını, veritabanlarını ve servislerini kendi sunucuna kuran açık kaynak (Apache-2.0) bir platform; Heroku, Netlify ve Vercel'e alternatif. GitHub/GitLab reponu bağlıyorsun, her push'ta otomatik yayına alıyor; Docker imajı ve Compose dosyası da olur. Postgres, Redis ve 360'tan fazla servis tek tıkla kuruluyor; alan adı ve HTTPS sertifikası otomatik.",
+   "Bu videoda Coolify'ı kurup bir uygulamayı yayına alıyoruz, sonra izleme özelliklerine bakıyoruz.",
+   "Bilmen gerekenler:\n• Sunucu Linux olmalı; en az 2 çekirdek, 2 GB RAM, 10 GB disk (coolify.io/docs). VPS, fiziksel sunucu, Raspberry Pi ya da eski bir laptop olabilir; SSH yeterli.\n• Kurulum komutu internetten bir betiği bash'e veriyor; çalıştırmadan önce repodaki scripts/install.sh dosyasını okuyabilirsin.\n• Coolify'ı bıraksan bile uygulamaların sunucunda çalışmaya devam ediyor. Yönetilen bir sürümü de var, adı Coolify Cloud."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:03",
+    "title": "Uygulama yükle"
+   },
+   {
+    "at": "1:33",
+    "title": "İzleme"
+   },
+   {
+    "at": "2:07",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum (sunucuda): curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash",
+   "Panel: http://SUNUCU_IP:8000",
+   "REST API · CLI · MCP sunucusu: coolify.io/docs"
+  ],
+  "notes": [
+   "Görselleri coollabsio/coolify README ekran görüntülerinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "junegunn/fzf",
+  "title": "fzf Kurulum: Terminalde Her Şeyi Birkaç Harfle Bul (Ctrl+T, Ctrl+R, Alt+C, Önizleme)",
+  "licenseParas": [],
+  "intro": [
+   "fzf, terminal için açık kaynak (MIT) bir bulanık arama aracı. Dosyalarda, komut geçmişinde ve aklına gelen her listede yazdıkça arıyor; harfleri sırayla yazman yeterli. Tek dosyalık bir program; Bash, Zsh, Fish, Vim ve Neovim entegrasyonlarıyla geliyor.",
+   "Bu videoda fzf'i kuruyoruz, en çok işe yarayan kısayollarına ve önizleme özelliğine bakıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:53",
+    "title": "Kısayollar"
+   },
+   {
+    "at": "1:26",
+    "title": "Önizleme"
+   },
+   {
+    "at": "1:55",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS: brew install fzf · Windows: winget install fzf · Linux: paket yöneticin",
+   "Zsh (~/.zshrc): source <(fzf --zsh)",
+   "Bash (~/.bashrc): eval \"$(fzf --bash)\"",
+   "Kısayollar: CTRL-T dosya seç · CTRL-R komut geçmişi · ALT-C klasöre geç",
+   "Tamamlama: vim **<TAB> · cd **<TAB> · ssh **<TAB> · kill -9 **<TAB>",
+   "Örnek: vim $(fzf) · önizleme: fzf --preview 'cat {}'"
+  ],
+  "notes": [
+   "Görselleri junegunn/fzf README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "starship/starship",
+  "title": "Starship Kurulum: Terminalini Güzelleştir (Git Durumu, Dil Sürümü, Her Kabukta Aynı Komut Satırı)",
+  "licenseParas": [],
+  "intro": [
+   "Starship, Rust ile yazılmış, açık kaynak (ISC) ve her kabukta çalışan bir komut satırı (prompt). Hangi Git dalında olduğunu, dosyaların durumunu, projenin dil sürümünü, uzun komutların süresini ve hata durumunu tek bakışta gösteriyor. Bash, Zsh, Fish, PowerShell ve daha fazlasında aynı ayar dosyasıyla çalışıyor.",
+   "Bu videoda Starship'i kurup neler gösterdiğine bakıyoruz, sonra starship.toml ile kendimize göre ayarlıyoruz.",
+   "Simgelerin görünmesi için terminaline bir Nerd Font kurman gerekiyor, mesela FiraCode Nerd Font."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:52",
+    "title": "Neler gösteriyor"
+   },
+   {
+    "at": "1:21",
+    "title": "Özelleştir"
+   },
+   {
+    "at": "1:49",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS: brew install starship",
+   "Linux: curl -sS https://starship.rs/install.sh | sh",
+   "Windows: winget install --id Starship.Starship",
+   "Zsh (~/.zshrc sonuna): eval \"$(starship init zsh)\"",
+   "Bash (~/.bashrc sonuna): eval \"$(starship init bash)\"",
+   "Fish: starship init fish | source",
+   "Ayarlar: ~/.config/starship.toml · hazır temalar: starship.rs/presets"
+  ],
+  "notes": [
+   "Görüntüleri starship/starship README demosundan aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "coder/code-server",
+  "title": "code-server Kurulum: VS Code'u Tarayıcıda Çalıştır (Kendi Sunucunda, Tabletten Kod Yaz)",
+  "licenseParas": [],
+  "intro": [
+   "code-server, VS Code'u kendi sunucunda çalıştırıp tarayıcıya getiren açık kaynak (MIT) bir proje. Tabletten, Chromebook'tan ya da başka bir bilgisayardan bağlandığında aynı geliştirme ortamı karşına çıkıyor; derleme ve testler sunucuda koşuyor.",
+   "Bu videoda code-server'ı bir Linux sunucuya kurup tarayıcıdan bağlanıyoruz. Sonra onu internete güvenli şekilde nasıl açabileceğine bakıyoruz.",
+   "Bilmen gerekenler:\n• WebSocket'i açık bir Linux makine, 1 GB RAM ve 2 vCPU gerekiyor.\n• Kurulum betiğini önce --dry-run ile çalıştırıp ne yapacağını görebilirsin.\n• code-server'a giren, sunucunun terminaline de girmiş olur. O yüzden şifreyi kapatma; dışarı açacaksan alan adı ve HTTPS kullan.\n• Eklentiler Open VSX'ten geliyor, çünkü Microsoft'un kullanım koşulları Marketplace'i kendi ürünleriyle sınırlıyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:28",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:05",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:29",
+    "title": "Güvenlik"
+   },
+   {
+    "at": "2:01",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Önizleme: curl -fsSL https://code-server.dev/install.sh | sh -s -- --dry-run",
+   "Kurulum: curl -fsSL https://code-server.dev/install.sh | sh",
+   "Servis (Debian/Ubuntu/Fedora/Arch): sudo systemctl enable --now code-server@$USER",
+   "Aç: http://127.0.0.1:8080 · şifre: ~/.config/code-server/config.yaml"
+  ],
+  "notes": [
+   "Görselleri coder/code-server README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "shadcn-ui/ui",
+  "title": "shadcn/ui Kurulum: React Arayüz Bileşenleri, Kod Senin Olsun (Bloklar + Claude Code MCP)",
+  "licenseParas": [
+   "shadcn/ui React için hazır arayüz bileşenleri sunuyor, ama bunları paket olarak kurmuyorsun. shadcn add dediğinde bileşenin kodu doğrudan projene kopyalanıyor ve istediğin gibi değiştirebiliyorsun. Next.js, Vite, React Router ve Astro ile çalışıyor; Tailwind kullanıyor. MIT lisanslı."
+  ],
+  "intro": [
+   "shadcn/ui React için hazır arayüz bileşenleri sunuyor, ama bunları paket olarak kurmuyorsun. shadcn add dediğinde bileşenin kodu doğrudan projene kopyalanıyor ve istediğin gibi değiştirebiliyorsun. Next.js, Vite, React Router ve Astro ile çalışıyor; Tailwind kullanıyor. MIT lisanslı.",
+   "Bu videoda shadcn/ui'yi projeye ekleyip ilk bileşeni kuruyoruz. Ardından hazır bloklara bakıyor, en son da MCP sunucusuyla Claude Code'a bağlıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:49",
+    "title": "Bileşenler"
+   },
+   {
+    "at": "1:18",
+    "title": "Bloklar ve ajan"
+   },
+   {
+    "at": "1:46",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Projeye ekle: npx shadcn@latest init",
+   "Bileşen: npx shadcn@latest add button card dialog",
+   "Hazır blok: npx shadcn@latest add dashboard-01",
+   "Claude Code MCP: npx shadcn@latest mcp init --client claude  (ya da pnpm dlx shadcn@latest mcp init --client claude)"
+  ],
+  "notes": [
+   "Görselleri ui.shadcn.com'dan aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "title": "UI UX Pro Max Kurulum: Ajanına Tasarımcı Gibi Düşünmeyi Öğret (Claude Code, Cursor, Codex)",
+  "licenseParas": [],
+  "intro": [
+   "UI UX Pro Max, yapay zekâ kodlama ajanları için açık kaynak (MIT) bir tasarım becerisi, yani skill. Ajan kod yazmadan önce projeye uygun bir tasarım sistemi çıkarıyor: sayfa yapısı, stil, renk paleti, yazı tipi eşleşmesi, efektler ve kaçınılacak hatalar. Aralık 2026'daki README'ye göre arkasında 194 ürün türü için kurallar, 80 aranabilir UI stili ve 74 yazı tipi eşleşmesi var. Claude Code, Cursor, Codex, Copilot, Gemini CLI, OpenCode ve 20'den fazla ajanla çalışıyor.",
+   "Bu videoda UI UX Pro Max'i Claude Code'a kuruyoruz ve bir açılış sayfası isteğinde nasıl çalıştığına README'deki örnek üzerinden bakıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:28",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:57",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:29",
+    "title": "İpuçları"
+   },
+   {
+    "at": "1:53",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npm install -g ui-ux-pro-max-cli",
+   "uipro init --ai claude   (cursor · codex · copilot · gemini · opencode ...)",
+   "Önce bakmak için: uipro init --dry-run · tüm projeler için: uipro init --ai claude --global",
+   "Claude Code eklentisi: /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill → /plugin install ui-ux-pro-max@ui-ux-pro-max-skill"
+  ],
+  "notes": [
+   "Görselleri ve tasarım sistemi örneği (Serenity Spa) nextlevelbuilder/ui-ux-pro-max-skill README'sinden aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "ajeetdsouza/zoxide",
+  "title": "zoxide Kurulum: cd Yerine z Yaz, Klasörlere 2 Harfle Atla (Akıllı cd · Her Kabuk)",
+  "licenseParas": [
+   "zoxide, daha akıllı bir cd komutu. Hangi klasörlere ne sıklıkla ve ne zaman girdiğini hatırlıyor; bir klasöre bir kez tam yoluyla girdikten sonra z ve birkaç harfle oraya atlıyorsun. Rust ile yazılmış, MIT lisanslı; Bash, Zsh, Fish, PowerShell, Nushell ve daha fazlasında çalışıyor."
+  ],
+  "intro": [
+   "zoxide, daha akıllı bir cd komutu. Hangi klasörlere ne sıklıkla ve ne zaman girdiğini hatırlıyor; bir klasöre bir kez tam yoluyla girdikten sonra z ve birkaç harfle oraya atlıyorsun. Rust ile yazılmış, MIT lisanslı; Bash, Zsh, Fish, PowerShell, Nushell ve daha fazlasında çalışıyor.",
+   "Bu videoda zoxide'ı kurup z ve zi komutlarını deniyoruz. Sonunda cd komutunun kendisini nasıl akıllandıracağını gösteriyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:27",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:44",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:14",
+    "title": "İpuçları"
+   },
+   {
+    "at": "1:41",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS: brew install zoxide · Windows: winget install ajeetdsouza.zoxide",
+   "Zsh (~/.zshrc sonuna): eval \"$(zoxide init zsh)\"  (bash: eval \"$(zoxide init bash)\")",
+   "z foo · z foo bar · z - (önceki klasör) · zi foo (fzf ile seç) · z foo<Space><Tab>",
+   "cd'nin kendisini akıllandır: eval \"$(zoxide init zsh --cmd cd)\""
+  ],
+  "notes": [
+   "Görüntüleri ajeetdsouza/zoxide README demosundan aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "charmbracelet/gum",
+  "title": "gum Kurulum: Shell Betiklerine Menü, Onay ve Animasyon Ekle (Go Yazmadan · Charm)",
+  "licenseParas": [],
+  "intro": [
+   "gum, shell betikleri için hazır arayüz parçaları veren açık kaynak (MIT) bir araç. choose ile listeden seçim, filter ile yazdıkça arama, input ve write ile yazı kutusu, confirm ile evet-hayır sorusu, spin ile bekleme animasyonu yapıyorsun; dosya seçici ve tablo da var. Go kodu yazmıyorsun, hepsini tek tek komutlarla kullanıyorsun.",
+   "Bu videoda gum'u kurup komutlarına bakıyoruz, sonra README'deki örnekle bir commit betiği yazıyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:28",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:45",
+    "title": "Komutlar"
+   },
+   {
+    "at": "1:14",
+    "title": "Commit betiği"
+   },
+   {
+    "at": "1:43",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS: brew install gum · Windows: winget install charmbracelet.gum (ya da scoop install charm-gum) · Debian/Ubuntu: apt install gum (Charm deposu)",
+   "TYPE=$(gum choose fix feat docs style refactor test)",
+   "SUMMARY=$(gum input --placeholder \"Özet\")",
+   "gum confirm \"Commit atılsın mı?\" && git commit -m \"$SUMMARY\"",
+   "gum spin --spinner dot --title \"Yükleniyor...\" -- sleep 5"
+  ],
+  "notes": [
+   "Görüntüleri charmbracelet/gum README demolarından aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "burntsushi/ripgrep",
+  "title": "ripgrep Kurulum: grep'ten Kat Kat Hızlı Kod Araması (Kendi Testim · Claude Code'un Kullandığı Araç)",
+  "licenseParas": [],
+  "intro": [
+   "ripgrep (rg), klasörlerde metin arayan, Rust ile yazılmış açık kaynak bir komut satırı aracı (MIT veya Unlicense). Varsayılan olarak .gitignore'daki dosyaları, gizli klasörleri ve ikili dosyaları atlıyor. Claude Code da dosya ararken ripgrep kullanıyor.",
+   "Bu videoda ripgrep'i kurup kendi makinemde grep ile yarıştırıyoruz, sonra günlük kullanımına bakıyoruz.",
+   "Kendi testim (Apple M3, önbellek dolu, 32.531 dosya / 3,6 GB node_modules, \"useEffect\" araması, ikisi de 1575 sonuç): grep -rnI 7,03 sn · rg -uu -n 0,35 sn. Adil olsun diye rg'nin gitignore/gizli dosya atlamasını -uu ile kapattım. Sonuçlar makineye göre değişir. README'deki Linux çekirdeği testi (i9-12900K): ripgrep 0,082 sn · git grep 0,273 sn · ack 2,935 sn."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:32",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:51",
+    "title": "Hız testi"
+   },
+   {
+    "at": "1:24",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:58",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS: brew install ripgrep · Windows: winget install BurntSushi.ripgrep.MSVC · Linux: apt install ripgrep · cargo install ripgrep",
+   "rg useEffect · rg -w TODO -t py · rg -i hata · rg -uuu kelime (hiçbir şeyi atlama)"
+  ],
+  "notes": [
+   "Görseller BurntSushi/ripgrep README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "fastapi/fastapi",
+  "title": "FastAPI Kurulum: 15 Satır Python, Doküman Kendiliğinden (Swagger /docs + Otomatik Doğrulama)",
+  "licenseParas": [],
+  "intro": [
+   "FastAPI, Python ile API yazmak için açık kaynak (MIT) bir çatı. Tip ipuçlarından (type hints) hem veri doğrulamayı hem de /docs adresindeki etkileşimli dokümanı kendisi üretiyor.",
+   "Bu videoda FastAPI'yi kurup küçük bir repo listesi API'si yazıyoruz. Sonra /docs sayfasından istek atıyor, yanlış veri gönderince ne olduğuna bakıyoruz.",
+   "Testi kendi bilgisayarımda fastapi 0.165.2 ile çalıştırdım; videodaki /docs sayfası ve hata yanıtı o testin gerçek çıktısı."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:24",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:40",
+    "title": "İlk API"
+   },
+   {
+    "at": "1:09",
+    "title": "Doğrulama"
+   },
+   {
+    "at": "1:47",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "pip install \"fastapi[standard]\"   (ya da: uv add \"fastapi[standard]\")",
+   "fastapi dev main.py",
+   "Doküman: http://127.0.0.1:8000/docs"
+  ],
+  "notes": [
+   "from fastapi import FastAPI from pydantic import BaseModel app = FastAPI() class Repo(BaseModel): ad: str yildiz: int @app.get(\"/repolar\") def listele(en_az: int = 0) -> list[Repo]: ..."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "duckdb/duckdb",
+  "title": "DuckDB Kurulum: 10 Milyon Satırlık CSV'yi SQL ile Sorgula (pandas'la Karşılaştırdım)",
+  "licenseParas": [],
+  "intro": [
+   "DuckDB, bilgisayarında çalışan açık kaynak (MIT) bir analiz veritabanı. Ayrı bir sunucusu yok, Python'a pip paketi olarak ekleniyor ve CSV ya da Parquet dosyasını içe aktarmadan SQL ile sorgulayabiliyor.",
+   "Videoda DuckDB'yi kurup 304 MB'lık, 10 milyon satırlık bir CSV'yi sorguluyoruz. Aynı soruyu pandas'a da soruyor, sonra dosyayı Parquet'e çeviriyoruz.",
+   "Testi kendi bilgisayarımda yaptım (Apple M3, duckdb 2.0.1, pandas 3.1.2). İkinci çalıştırmada DuckDB 0,23 sn, pandas 1,00 sn sürdü. Parquet dosyası 99 MB çıktı ve aynı sorgu onun üzerinde 0,02 sn sürdü. Sonuçlar makineye ve veriye göre değişir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:42",
+    "title": "CSV sorgusu"
+   },
+   {
+    "at": "1:09",
+    "title": "Parquet"
+   },
+   {
+    "at": "1:46",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "pip install duckdb   (ya da: brew install duckdb)"
+  ],
+  "notes": [
+   "import duckdb duckdb.sql(\"SELECT * FROM 'repolar.csv' LIMIT 3\").show() duckdb.sql(\"SELECT dil, count(*) AS repo, round(avg(yildiz)) AS ort_yildiz FROM 'repolar.csv' GROUP BY dil ORDER BY repo DESC\").show() duckdb.sql(\"COPY (FROM 'repolar.csv') TO 'repolar.parquet'\")"
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "vitejs/vite",
+  "title": "Vite Kurulum: Sunucu 537 ms'de Açıldı, Derleme 216 ms (React + TypeScript, HMR)",
+  "licenseParas": [],
+  "intro": [
+   "Vite, web projeleri için açık kaynak (MIT) bir geliştirme sunucusu ve derleme aracı. React, Vue, Svelte ya da düz JavaScript şablonlarıyla çalışıyor.",
+   "Videoda React + TypeScript şablonuyla yeni bir proje açıyoruz. Dosyayı kaydedince sayfanın yenilenmeden değiştiğini (HMR) gösteriyor, sonra projeyi yayına hazır hâle getiriyoruz.",
+   "Ölçümleri kendi bilgisayarımda aldım (Apple M3, vite 8.4.1). Geliştirme sunucusu 537 ms'de hazırdı, derleme 216 ms sürdü, JavaScript dosyası gzip ile 69 kB çıktı. Bu sayılar şablon projeye ait, büyük projelerde artar."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:43",
+    "title": "Geliştirme"
+   },
+   {
+    "at": "1:04",
+    "title": "Derleme"
+   },
+   {
+    "at": "1:39",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npm create vite@latest app -- --template react-ts",
+   "cd app && npm install",
+   "npm run dev",
+   "npm run build"
+  ],
+  "notes": [
+   "Görüntüleri kendi testimden ve vite.dev'den aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "biomejs/biome",
+  "title": "Biome Kurulum: Prettier 2,9 sn, Biome 0,13 sn (Biçimlendirme + Lint Tek Araçta)",
+  "licenseParas": [
+   "Biome, JavaScript ve TypeScript projeleri için açık kaynak bir biçimlendirici ve lint aracı. Rust ile yazılmış, MIT ya da Apache 2.0 lisansıyla kullanılabiliyor."
+  ],
+  "intro": [
+   "Biome, JavaScript ve TypeScript projeleri için açık kaynak bir biçimlendirici ve lint aracı. Rust ile yazılmış, MIT ya da Apache 2.0 lisansıyla kullanılabiliyor.",
+   "Videoda Biome'u bir projeye kurup hızını Prettier ile karşılaştırıyoruz. Sonra içine bilerek hata koyduğum küçük bir dosyada lint uyarılarına ve otomatik düzeltmelere bakıyoruz.",
+   "Testi kendi bilgisayarımda yaptım (Apple M3, biome 2.6.10, prettier 3.10.2). three.js'in 758 dosyalık kaynak kodunda, dosyaları değiştirmeden biçim kontrolü yaptırdım. Isınmış çalıştırmada Prettier 2,90 sn, Biome 0,13 sn sürdü. Yüzde 97 Prettier uyumu ve 750'den fazla kural bilgisi Biome'un README'sinden."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:32",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:50",
+    "title": "Hız"
+   },
+   {
+    "at": "1:18",
+    "title": "Lint"
+   },
+   {
+    "at": "1:57",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npm i -D -E @biomejs/biome",
+   "npx biome init",
+   "npx biome lint .",
+   "npx biome check --write ."
+  ],
+  "notes": [
+   "Görüntüleri kendi testimden ve biomejs.dev'den aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "pnpm/pnpm",
+  "title": "pnpm Kurulum: npm 1,24 sn, pnpm 0,18 sn (Aynı Proje, Daha Sıkı node_modules)",
+  "licenseParas": [],
+  "intro": [
+   "pnpm, npm yerine kullanabileceğin açık kaynak (MIT) bir paket yöneticisi. Aynı package.json ile çalışıyor, komutlar da neredeyse aynı.",
+   "Videoda pnpm'i kurup aynı Vite + React projesini npm ve pnpm ile kuruyoruz. Sonra node_modules klasörlerini karşılaştırıyor, package.json'da olmayan bir paketi çağırınca ne olduğuna bakıyoruz.",
+   "Testi kendi bilgisayarımda yaptım (Apple M3, pnpm 12.26.0, npm 11.12.1). Her denemede kilit dosyasını ve node_modules'u sildim, iki aracın da önbelleği doluydu. Üçüncü çalıştırmada npm 1,24 sn, pnpm 0,18 sn sürdü. Büyük projelerde ve boş önbellekte sonuç değişir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:27",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:47",
+    "title": "Hız"
+   },
+   {
+    "at": "1:12",
+    "title": "Sıkı kurallar"
+   },
+   {
+    "at": "1:58",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npm install -g pnpm",
+   "pnpm install",
+   "pnpm add <paket>",
+   "pnpm run dev"
+  ],
+  "notes": [
+   "Görüntüleri kendi testimden ve pnpm.io'dan aldım."
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "honojs/hono",
+  "title": "Hono Kurulum: Tek Dosya Node, Bun ve Deno'da Çalıştı (Küçük Web Çatısı, TypeScript)",
+  "licenseParas": [],
+  "intro": [
+   "Hono, web sunucusu ve API yazmak için açık kaynak (MIT) küçük bir çatı. Web standartları üzerine kurulu olduğu için aynı kod farklı çalışma ortamlarında çalışabiliyor.",
+   "Videoda Hono'yu kurup beş satırlık bir uygulama yazıyoruz. Sonra aynı dosyayı Node, Bun ve Deno'da başlatıp üçüne de istek atıyoruz.",
+   "Testi kendi bilgisayarımda yaptım (hono 4.13.23, Node 26.0.0, Bun 1.3.10, Deno 2.9.6). Uygulama dosyası hiç değişmedi, her ortam için yalnızca 2-3 satırlık bir başlatıcı yazdım. Cloudflare Workers desteği ve 12 kB sınırı Hono'nun sitesindeki bilgiden, onları ben denemedim."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:27",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:46",
+    "title": "İlk uygulama"
+   },
+   {
+    "at": "1:06",
+    "title": "Üç ortam"
+   },
+   {
+    "at": "1:46",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npm install hono @hono/node-server   (ya da: npm create hono@latest)"
+  ],
+  "notes": [
+   "import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Merhaba AIRepo!')) export default app"
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "electric-sql/pglite",
+  "title": "PGlite Kurulum: Docker'sız PostgreSQL, Tek npm Paketi (WASM, Node.js)",
+  "licenseParas": [],
+  "intro": [
+   "PGlite, PostgreSQL'in WebAssembly'ye derlenmiş açık kaynak (Apache 2.0) hâli. Bir npm paketi olarak geliyor; ayrı bir sunucu ya da Docker gerekmiyor.",
+   "Videoda PGlite'ı Node.js projesine kurup bir tablo açıyoruz. Sonra programı kapatıp yeniden çalıştırıyor, verinin diskte kalıp kalmadığına bakıyoruz.",
+   "Testi kendi bilgisayarımda yaptım (PGlite 0.6.1, Node 26). Sürüm sorgusu PostgreSQL 19.0 döndürdü. İlk açılış veritabanını sıfırdan kurduğu için 4,9 sn, ikinci açılış 0,6 sn sürdü. Eski satırlar yerinde duruyordu. 3 MB boyutu ve pgvector/PostGIS desteği README'den."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:24",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:41",
+    "title": "İlk tablo"
+   },
+   {
+    "at": "0:57",
+    "title": "Kalıcılık"
+   },
+   {
+    "at": "1:42",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "npm install @electric-sql/pglite"
+  ],
+  "notes": [
+   "import { PGlite } from '@electric-sql/pglite' const db = new PGlite('./veri') await db.exec(`create table repolar (ad text, yildiz int)`) await db.query('select version()') await db.close()"
+  ],
+  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
+  "fetchedAt": "2026-12-23T19:29:22.210Z"
+ },
+ {
+  "repo": "nvlabs/nanolize",
+  "title": "nanolize Kurulumu: Repoyu Ajana Baştan Yazdır, Kod Küçülsün, Testler Geçsin (Ücretsiz)",
+  "licenseParas": [
+   "Lisans Apache 2.0, ücretsiz ve açık kaynak."
+  ],
+  "intro": [
+   "nanolize, NVIDIA Research'ün (NVlabs) açık kaynak aracı. İki parçası var. nano-skill, ajan yeni kod yazarken hep açık duran bir beceri ve kodu baştan kısa tutturuyor. nanolize ise elindeki hazır bir repoyu ajana baştan yazdırıp küçültüyor, seçtiğin özelliklerin testleri de yine geçmek zorunda.",
+   "Videoda önce nano-skill'i tek komutla Claude Code'un skills klasörüne kopyalıyoruz. Sonra nanolize'ın komut satırı aracını uv ile kurup Claude Code eklentisini ekliyoruz. Ardından bir repo nasıl küçülüyor ona bakıyoruz: önce yetenek haritasından hangi özelliklerin kalacağını seçiyorsun, nanolize orijinal testleri kilitliyor, yeni bir ajan kodu boş bir klasörde baştan yazıyor, ayrı bir doğrulayıcı da sonucu orijinalle karşılaştırıp bozulan yeri onarıma yolluyor. En sonda nano-skill'in ikinci becerisine, koddan video yazan nano-code2video'ya geçiyoruz.",
+   "Projenin kendi örneklerine göre requests'in kodu %40,1 azalmış ve 101 davranış kontrolünün hepsi geçmiş. tqdm'de oran %39,5, 77 kontrolün hepsi tamam. Code2Video sayfasındaki 23 karşılaştırmada aynı istek bir kez becerisiz, bir kez nano-skill ile yazdırılmış. Ortalamada kod %51,4, oturum tokenı %68,7, maliyet %53,2 azalmış. Videodaki uzay asansörü örneğinde maliyet 12,21 dolardan 3,74 dolara inmiş. Bu sayıların hepsi projenin kendi ölçümü, biz tekrar ölçmedik.",
+   "Bilmen gerekenler. Hedef, kod ve ayar tokenlarını yarıya indirmek, ama bu bir tavsiye. Testler geçsin diye kod gerekirse büyüyor, seçtiğin özellik atılmıyor. Yeniden yazmayı Claude Code ya da Codex oturumları yapıyor, yani ajan kullanımın harcanıyor. Testlerin geçmesi iki kodun her durumda aynı çalıştığını kanıtlamıyor, projenin belgesi de bunu açıkça yazıyor. Hedef repo temiz bir Git kopyası olmalı. nanolize senin dalına dokunmuyor, iş nanolize-runs klasöründe dönüyor ve sonuç dalını kendisi birleştirmiyor. Linux'ta bwrap (bubblewrap) gerekiyor. nano-code2video videoyu çizmiyor, kodu yazdırıyor. Blender, three.js ya da ffmpeg senin bilgisayarında kurulu olmalı.",
+   "Lisans Apache 2.0, ücretsiz ve açık kaynak."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:37",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:16",
+    "title": "Repoyu küçült"
+   },
+   {
+    "at": "2:42",
+    "title": "Koddan video"
+   },
+   {
+    "at": "3:51",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "nano-skill (Claude Code): git clone --depth 1 https://github.com/NVlabs/nanolize.git /tmp/nanolize-skills && mkdir -p ~/.claude/skills && cp -R /tmp/nanolize-skills/nano-skill/nano-* ~/.claude/skills/ && rm -rf /tmp/nanolize-skills",
+   "Codex için ~/.codex/skills/, Cursor için ~/.cursor/skills/ klasörü",
+   "nanolize aracı: uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git",
+   "Claude Code eklentisi: claude plugin marketplace add https://github.com/NVlabs/nanolize.git && claude plugin install nanolize@nanolize",
+   "Codex eklentisi: codex plugin marketplace add https://github.com/NVlabs/nanolize.git && codex plugin add nanolize@nanolize",
+   "Claude Code sohbet satırı: /nanolize:nanolize path/to/repo",
+   "Hepsini seç, soru sormadan: /nanolize:nanolize path/to/repo scope=all unattended=on",
+   "Artakalan işleri kapat: nanolize stop",
+   "Gereken: Python 3.11+, Git, Linux'ta bwrap"
+  ],
+  "notes": [
+   "Görüntüler nanolize'dan: README'deki tanıtım animasyonu, proje sayfası ve Code2Video sayfasının ekran görüntüleri. Kapsam seçici ekranı projenin belgelerindeki örnek ekran, içindeki veriler deneme verisi. Repo sonuçları github.com/nanolize altındaki repoların kendi açıklamalarından. Beş adımlık akış kartı temsilî, projenin kılavuzundan özetlendi. Terminal kartlarındaki komutlar README'den. nanolize'ı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 23 Aralık 2026 (2.038). NVIDIA adı yalnızca projeyi kimin yaptığını belirtmek için geçiyor, bu videonun NVIDIA ile bir bağı yok."
   ],
   "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
   "fetchedAt": "2026-12-23T18:37:28.616Z"
@@ -606,469 +2496,6 @@
   "fetchedAt": "2026-12-23T18:37:28.616Z"
  },
  {
-  "repo": "f/prompts.chat",
-  "title": "prompts.chat: Dünyanın En Büyük Ücretsiz Prompt Kütüphanesi (ChatGPT, Claude, Gemini + MCP)",
-  "licenseParas": [
-   "Promptlar CC0 lisanslı, yani kamu malı. Kodun lisansı da MIT."
-  ],
-  "intro": [
-   "prompts.chat (eski adıyla Awesome ChatGPT Prompts) dünyanın en büyük açık kaynak prompt kütüphanesi. İçinde ChatGPT, Claude, Gemini ve diğer modellerde çalışan, kategorilere ayrılmış binlerce prompt var. Promptların yanında ajan becerileri, hazır botlar ve bot ekipleri de buluyorsun. Çocuklar için Promi adında bir prompt okulu bile var.",
-   "Bu videoda önce siteyi kullanıyoruz. Sonra prompts.chat'i Claude Code'a eklenti olarak kuruyor, diğer ajanlara da MCP sunucusu olarak bağlıyoruz. En sonda ekibin için özel bir prompt kütüphanesi kurmaya bakıyoruz.",
-   "Promptlar CC0 lisanslı, yani kamu malı. Kodun lisansı da MIT."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:22",
-    "title": "Ne var"
-   },
-   {
-    "at": "0:48",
-    "title": "Claude Code'a bağla"
-   },
-   {
-    "at": "1:22",
-    "title": "Kendi kütüphanen"
-   },
-   {
-    "at": "1:52",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Claude Code: /plugin marketplace add f/prompts.chat · /plugin install prompts.chat@prompts.chat",
-   "MCP (uzak): \"prompts.chat\": { \"url\": \"https://prompts.chat/api/mcp\" }",
-   "MCP (yerel): npx -y prompts.chat mcp",
-   "CLI: npx prompts.chat",
-   "Kendi kütüphanen: npx prompts.chat new my-prompt-library"
-  ],
-  "notes": [
-   "Görüntüleri prompts.chat sitesinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "open-webui/open-webui",
-  "title": "Open WebUI Kurulum: Kendi Makinende ChatGPT Gibi Arayüz (Ollama + Docker, Türkçe)",
-  "licenseParas": [
-   "Hız donanımına bağlı, büyük modeller güçlü bir ekran kartı istiyor. Lisansta özel bir şart var: 30 günde 50'den fazla kullanıcıya sunuyorsan Open WebUI adını ve logosunu kaldıramazsın."
-  ],
-  "intro": [
-   "ChatGPT'ye benzeyen bir arayüz düşün, ama model de sohbetler de senin makinende duruyor ve internet bağlantısı şart olmuyor. Open WebUI, Ollama'daki yerel modellere ya da OpenAI uyumlu servislere bağlanan, kendi sunucunda çalışan bir yapay zekâ arayüzü. GitHub'da 160K yıldızı var.",
-   "Bu videoda Open WebUI'yi Python ve Docker ile kurup Ollama'daki modellere bağlıyoruz. Sonra demodaki örneğe bakıyoruz: bir CSV dosyasından Python ile bir pano çıkıyor.",
-   "Hız donanımına bağlı, büyük modeller güçlü bir ekran kartı istiyor. Lisansta özel bir şart var: 30 günde 50'den fazla kullanıcıya sunuyorsan Open WebUI adını ve logosunu kaldıramazsın."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:19",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:44",
-    "title": "Modeli bağla"
-   },
-   {
-    "at": "1:04",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:22",
-    "title": "Dikkat"
-   },
-   {
-    "at": "1:49",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Python: pip install open-webui · open-webui serve → http://localhost:8080",
-   "uv: DATA_DIR=~/.open-webui uvx --python 3.12 open-webui@latest serve",
-   "Docker: docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main → http://localhost:3000",
-   "Ollama dahil imaj: ghcr.io/open-webui/open-webui:ollama",
-   "Başka sunucudaki Ollama: -e OLLAMA_BASE_URL=http://sunucu:11434",
-   "Çevrimdışı: -e HF_HUB_OFFLINE=1"
-  ],
-  "notes": [
-   "Demo görüntülerini Open WebUI README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "upstash/context7",
-  "title": "Context7 Kurulum: Ajanın Eski Kod Yazmasın (Claude Code + Güncel Belgeler, MCP)",
-  "licenseParas": [],
-  "intro": [
-   "Ajanın eski bir sürümün kodunu mu yazıyor, ya da hiç var olmayan bir fonksiyonu mu kullanıyor? Sebep eğitim verisinin eski olması. Context7, kütüphanelerin güncel ve sürüme özel belgelerini ve kod örneklerini doğrudan ajanının bağlamına getiriyor. 178.000'den fazla kütüphaneyi kapsıyor ve açık kaynak (MIT).",
-   "Bu videoda Context7'yi tek komutla Claude Code'a kurup beceri ve MCP modlarına bakıyoruz. \"use context7\" ile güncel kod yazdırıyoruz. Sonda üç ipucu var: kütüphane kimliği, sürüm ve CLAUDE.md kuralı.",
-   "Daha yüksek limit istersen context7.com'dan ücretsiz bir API anahtarı almanı öneriyorlar, npx ctx7 setup bunu senin için oluşturuyor. ctx7 CLI için Node.js 22.13+ gerekiyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:30",
-    "title": "Kurulum"
-   },
-   {
-    "at": "1:00",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:20",
-    "title": "İpuçları"
-   },
-   {
-    "at": "1:51",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kurulum: npx ctx7 setup (--claude · --cursor · --opencode)",
-   "Kaldırma: npx ctx7 remove",
-   "MCP (elle): https://mcp.context7.com/mcp + Authorization: Bearer API_ANAHTARIN",
-   "Kullanım: \"... use context7\" · \"use library /supabase/supabase\" · \"Next.js 16 ile ...\"",
-   "CLAUDE.md kuralı: Always use Context7 when I need library/API documentation, code generation, setup or configuration steps.",
-   "CLI: ctx7 library <ad> <soru> · ctx7 docs <kimlik> <soru>"
-  ],
-  "notes": [
-   "Görüntüleri context7.com sitesinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "remotion-dev/remotion",
-  "title": "Remotion Kurulum: React ile Kodla Video Yap, Claude Code'a Yaptır (Bu Kanalın Videoları da Böyle)",
-  "licenseParas": [
-   "Bu videoda Remotion'u kurup ajan becerilerini ekliyoruz. /remotion-create ile bir video istiyoruz, sonra Studio'da izleyip render ediyoruz. En sonda lisansına bakıyoruz.",
-   "Lisansa dikkat et. Bireysel kullanımda (ticari dahil), en fazla 3 kişilik ekiplerde ve kâr amacı gütmeyen kuruluşlarda Remotion ücretsiz. 4 kişi ve üstü şirketler şirket lisansı alıyor, burada sayılan şirketin toplam çalışan sayısı. Emin değilsen şu teste bak: https://www.remotion.dev/license/quiz"
-  ],
-  "intro": [
-   "İzlediğin bu videonun her karesi kodla yapıldı, çünkü bu kanalın videoları Remotion ile render ediliyor. Remotion'da videoyu React bileşenleri olarak yazıyorsun; zaman çizelgesi, sesler ve geçişler kodun içinde. Ajan becerileriyle (Agent Skills) Claude Code ya da Codex'e tek cümleyle video yaptırabiliyorsun.",
-   "Bu videoda Remotion'u kurup ajan becerilerini ekliyoruz. /remotion-create ile bir video istiyoruz, sonra Studio'da izleyip render ediyoruz. En sonda lisansına bakıyoruz."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:25",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:53",
-    "title": "Ajanla video"
-   },
-   {
-    "at": "1:22",
-    "title": "Lisans"
-   },
-   {
-    "at": "1:57",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Yeni proje + ajan becerileri: npx create-video@latest --skills",
-   "Var olan projeye beceriler: npx remotion skills add (Remotion yoksa: npx skills add remotion-dev/skills)",
-   "Önizleme: npx remotion studio",
-   "Render: npx remotion render",
-   "Örnek istek: /remotion-create Make a promo video for a record store"
-  ],
-  "notes": [
-   "Görüntüleri remotion-dev/remotion README'sinden, remotion.dev sitesinden ve bu kanalın kendi videosundan aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "openai/whisper",
-  "title": "Whisper Kurulum: Konuşmayı Ücretsiz Yazıya Dök, Altyazı Çıkar (Türkçe, Kendi Bilgisayarında)",
-  "licenseParas": [],
-  "intro": [
-   "Whisper, OpenAI'ın açık kaynak (MIT) ses tanıma modeli: konuşmayı yazıya döküyor, dili tanıyor, İngilizceye tercüme ediyor ve SRT/VTT altyazı dosyaları çıkarıyor. Kendi bilgisayarında, internete gerek olmadan çalışıyor.",
-   "Bu videoda Whisper'ı kurup model boyutlarına bakıyoruz. Türkçe bir ses dosyasını tek komutla yazıya döküyoruz, sonra README'deki Türkçe ölçümlere geçiyoruz. Bu kanal da her seslendirmeyi yayından önce Whisper tabanlı bir araçla (faster-whisper) kontrol ediyor. Açılıştaki çıktı da kendi seslendirme satırımızın gerçek transkripti.",
-   "README'deki ölçümlere göre large-v3 modelinin Türkçe kelime hata oranı FLEURS'te %6,7, Common Voice 15'te %12,0. Küçük modeller daha hızlı ama daha çok hata yapıyor; gürültülü kayıtta ve özel isimlerde metni kontrol et. Turbo modeli tercüme yapmıyor, tercüme için medium ya da large kullan."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:27",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:54",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:23",
-    "title": "Türkçe"
-   },
-   {
-    "at": "1:52",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "pip install -U openai-whisper",
-   "ffmpeg: brew install ffmpeg (macOS) · sudo apt install ffmpeg (Ubuntu) · choco install ffmpeg (Windows)",
-   "Yazıya dök: whisper dosya.mp3 --language Turkish",
-   "Model seç: --model tiny | base | small | medium | large | turbo",
-   "İngilizceye tercüme: whisper dosya.mp3 --model medium --language Turkish --task translate"
-  ],
-  "notes": [
-   "Diyagramı ve ölçümleri openai/whisper README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "doorlessai/stickman-video-director",
-  "title": "Stickman Video Director Kurulum: Yüzünü Göstermeden YouTube'a Çöp Adam Videosu (Claude Code)",
-  "licenseParas": [],
-  "intro": [
-   "Stickman Video Director, Claude Code ya da Codex'e kurduğun açık kaynak (MIT) bir ajan becerisi. Ajana bir konu, makale ya da link veriyorsun, o da senaryosu, seslendirmesi, altyazısı ve ses efektleriyle bitmiş bir çöp adam videosu çıkarıyor. 17 stil var, video 16:9 ya da 9:16 olabiliyor.",
-   "Bu videoda beceriyi kuruyoruz ve iki modunu (A · Model Engine, B · Code Engine) anlatıyoruz. Sonra nasıl video isteyeceğini ve onay adımlarını gösterip maliyete bakıyoruz.",
-   "Becerinin kendisi ücretsiz, ama görselleri modeller üretiyor. README'deki B örnekleri Codex'in görsel modeliyle (gpt-image-2) yapılmış, A modu için de Google Flow gibi video servisleri öneriliyor. Bu servislerin kendi kota ve abonelik kuralları var. Sonuç modele göre değiştiği için ilk denemeyi 30 saniyelik bir videoyla yap."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:29",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:59",
-    "title": "Video yaptır"
-   },
-   {
-    "at": "1:37",
-    "title": "Maliyet"
-   },
-   {
-    "at": "2:13",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kurulum: Help me install this skill: https://github.com/kaomei/stickman-video-director — After installation, read SKILL.md and tell me you're ready.",
-   "B modu: Use Code Engine (B) to turn the following topic or article into an engaging stickman video: [konu] — Requirements: 16:9, style B1, with voiceover, captions, and sound effects. First provide a complete script and a preview of the opening 20 seconds with audio.",
-   "Kapak ve metinler: Create a thumbnail, video title, description, and pinned comment for the video we just made, using the approved visual style."
-  ],
-  "notes": [
-   "Örnek videoları kaomei/stickman-video-director README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "firecrawl/firecrawl",
-  "title": "Firecrawl Kurulum: Web Sitelerini Yapay Zekâ Ajanına Okut (Markdown, MCP, Kendi Bilgisayarında)",
-  "licenseParas": [
-   "Ana kod AGPL-3.0, SDK'lar ve bazı arayüz bileşenleri MIT lisanslı. Kodu değiştirip ağ üzerinden hizmet olarak sunarsan kaynak kodunu paylaşman gerekir. Taradığın sitelerin kullanım kurallarına da uy."
-  ],
-  "intro": [
-   "Firecrawl, web sayfalarını yapay zekânın okuyabileceği temiz markdown'a çeviren açık kaynak bir araç. Tek sayfayı scrape ile okuyor, bütün siteyi crawl ile tarayıp her sayfayı ayrı dosyaya yazıyor, sitedeki tüm adresleri de map ile listeliyor. Claude Code, Cursor ve Codex gibi araçlara MCP sunucusu olarak da ekleniyor.",
-   "Bu videoda Firecrawl Local'ı kendi makinende kuruyoruz ve temel komutları gösteriyoruz. Sonra ajanına bağlayıp dikkat etmen gerekenlere bakıyoruz.",
-   "Makinende açılamayan tek sayfalık istekler varsayılan olarak Firecrawl Cloud'dan çekiliyor ve sonuçta \"source\": \"firecrawl-cloud\" diye işaretleniyor. Her şey yerelde kalsın istiyorsan FIRECRAWL_CLOUD=off ayarını kullan.",
-   "Ana kod AGPL-3.0, SDK'lar ve bazı arayüz bileşenleri MIT lisanslı. Kodu değiştirip ağ üzerinden hizmet olarak sunarsan kaynak kodunu paylaşman gerekir. Taradığın sitelerin kullanım kurallarına da uy.",
-   "Web araması, yapılandırılmış JSON ve tarayıcı etkileşimi bulut tarafında çalışıyor. README'ye göre hesap açmadan ayda 1.000 ücretsiz kredi var."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:23",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:49",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:33",
-    "title": "Dikkat"
-   },
-   {
-    "at": "2:09",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kurulum (Rust + C derleyicisi gerekir; macOS: xcode-select --install): cargo install firecrawl-local",
-   "Rust yoksa bulut: npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
-   "Sayfa → markdown: firecrawl-local scrape https://firecrawl.dev --markdown",
-   "Site tarama: firecrawl-local crawl https://docs.firecrawl.dev --limit 50 --out ./pages",
-   "Adres listesi: firecrawl-local map https://firecrawl.dev",
-   "Ajanına ekle (MCP): firecrawl-local init",
-   "Yerel API (port 3002): firecrawl-local serve",
-   "Her şey yerelde: export FIRECRAWL_CLOUD=off"
-  ],
-  "notes": [
-   "Görselleri firecrawl/firecrawl README'sinden ve firecrawl.dev sitesinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "ggml-org/llama.cpp",
-  "title": "llama.cpp Kurulum: Yapay Zekâ Modelini Kendi Bilgisayarında Çalıştır (Sohbet + OpenAI Uyumlu API)",
-  "licenseParas": [],
-  "intro": [
-   "llama.cpp, dil modellerini az kurulumla ve birçok farklı donanımda çalıştırmak için yazılmış açık kaynak (MIT) bir C/C++ projesi. Hugging Face'teki GGUF modellerini tek komutla indirip terminalde sohbet edebiliyorsun. OpenAI uyumlu bir API sunucusu da açıyor, yanında tarayıcıda çalışan Llama Chat arayüzü de geliyor.",
-   "Bu videoda llama.cpp'yi kuruyoruz ve küçük bir Qwen modeliyle terminalde sohbet ediyoruz. Sohbete görsel ve dosya eklemeyi gösterdikten sonra kendi OpenAI uyumlu sunucumuzu açıyoruz.",
-   "Büyük modeller daha çok bellek ister. O yüzden önce küçük bir modelle (örneğin Qwen3.5-0.8B) başla, makinen kaldırıyorsa büyüt."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:27",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:54",
-    "title": "Sohbet"
-   },
-   {
-    "at": "1:16",
-    "title": "Sunucu"
-   },
-   {
-    "at": "1:56",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS / Linux: curl -LsSf https://llama.app/install.sh | sh",
-   "Windows (PowerShell): irm https://llama.app/install.ps1 | iex",
-   "Diğer: Docker · hazır sürümler (GitHub Releases) · kaynaktan derleme",
-   "Terminalde sohbet: llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF",
-   "OpenAI uyumlu sunucu + Llama Chat: llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
-   "Sohbette: /image <dosya> · /read <dosya> · /video <dosya>"
-  ],
-  "notes": [
-   "Görselleri ggml-org/llama.cpp README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "mem0ai/mem0",
-  "title": "Mem0 Kurulum: Yapay Zekâ Ajanına Kalıcı Hafıza Ver (CLI, Claude Code, Kendi Sunucun)",
-  "licenseParas": [],
-  "intro": [
-   "Mem0, yapay zekâ asistanlarına ve ajanlarına kalıcı hafıza ekleyen açık kaynak (Apache-2.0) bir proje. Konuşmalardan önemli bilgileri çıkarıp saklıyor. Sonraki oturumda bunları anlam, anahtar kelime ve varlık eşleşmesiyle bulup ajanına geri veriyor.",
-   "Bu videoda Mem0 CLI'ı kuruyoruz, hafızaya bilgi ekleyip içinde arama yapıyoruz. Ardından Claude Code, Codex ve Cursor için skill paketini ekleyip sunucuyu Docker ile kendi makinende nasıl çalıştıracağına bakıyoruz.",
-   "mem0 init --agent yolu Mem0'ın bulut platformunu kullanıyor ve e-posta istemeden bir API anahtarı açıyor. Hesabı sonra mem0 init --email ile sahiplenebilirsin. Verilerin kendi makinende kalsın istiyorsan self-hosted sunucuyu kullan.",
-   "Python kütüphanesi varsayılan olarak OpenAI modelini kullanıyor, bunun için API anahtarı gerekiyor. İstersen başka LLM ve embedding modellerine ayarlayabilirsin."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:20",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:51",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:30",
-    "title": "Kendi sunucun"
-   },
-   {
-    "at": "2:09",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "CLI kurulum: npm install -g @mem0/cli (ya da pip install mem0-cli)",
-   "Ajan olarak kaydol: mem0 init --agent --agent-caller claude-code",
-   "Ekle: mem0 add \"Koyu tema ve vim kısayollarını seviyor\" --user-id ayse",
-   "Ara: mem0 search \"Ayşe neyi tercih ediyor?\" --user-id ayse",
-   "Skill (Claude Code, Codex, Cursor…): npx skills add https://github.com/mem0ai/mem0 --skill mem0",
-   "Projene bağla: /mem0-integrate",
-   "Kendi sunucun: cd server && make bootstrap (panel: http://localhost:3000)",
-   "Python kütüphanesi: pip install mem0ai"
-  ],
-  "notes": [
-   "Görselleri mem0ai/mem0 README'sinden ve belgelerinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "excalidraw/excalidraw",
-  "title": "Excalidraw Kurulum: Ücretsiz El Çizimi Beyaz Tahta (Mermaid'den Şema, Claude Code, Kendi Sunucun)",
-  "licenseParas": [],
-  "intro": [
-   "Excalidraw, el çizimi tarzında, açık kaynak (MIT) ve ücretsiz bir sanal beyaz tahta. Tarayıcıda hesap açmadan çalışıyor ve çizimlerini tarayıcında saklıyor. Birlikte çizim uçtan uca şifreli. Mermaid kodunu da düzenlenebilir bir şemaya çeviriyor.",
-   "Bu videoda excalidraw.com'da çiziyoruz ve 6 satırlık bir Mermaid kodunu el çizimi bir akış şemasına çeviriyoruz. Claude Code ile nasıl birlikte kullanacağını gösterip PNG/SVG dışa aktarıyoruz. En sonda da Excalidraw'ı Docker ile kendi makinende çalıştırıyoruz.",
-   "Editör ve Mermaid dönüştürme ücretsiz. MCP sunucusu, REST API ve daha fazla yapay zekâ kullanımı ise ücretli Excalidraw+ tarafında."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:23",
-    "title": "Başla"
-   },
-   {
-    "at": "0:53",
-    "title": "Mermaid"
-   },
-   {
-    "at": "1:31",
-    "title": "Kendi sunucun"
-   },
-   {
-    "at": "2:11",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Tarayıcıda: https://excalidraw.com (R kutu · A ok · Enter yazı · Alt+Shift+D koyu tema)",
-   "Mermaid: Araçlar menüsü → \"Mermaid to Excalidraw\"",
-   "Kendi sunucun: git clone https://github.com/excalidraw/excalidraw && cd excalidraw && docker compose up -d → http://localhost:3000",
-   "CLI: npx @excalidraw/cli mermaid flow.mmd --out flow.excalidraw",
-   "CLI: npx @excalidraw/cli render drawing.excalidraw --out drawing.png",
-   "Kendi uygulamana göm: npm install react react-dom @excalidraw/excalidraw"
-  ],
-  "notes": [
-   "Örnek Mermaid: flowchart TD A[Fikir] -->|taslak| B[Tasarım] B --> C{Ekip onayladı mı?} C -->|evet| D[Kodla] C -->|hayır| B D --> E[Yayına al]"
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
   "repo": "jakeschincariol/youtube-agent-skill",
   "title": "youtube-agent-skill Kurulum: YouTube Kanalını Claude Yönetsin (11 Claude Code Skill'i)",
   "licenseParas": [
@@ -1108,1091 +2535,6 @@
   ],
   "notes": [
    "🧰 Komutlar /yt-script · /yt-package · /yt-seo · /yt-edit · /yt-shorts · /yt-chapters · /yt-retention · /yt-viral · /yt-comment · /yt-plan · /yt-audit İzleyici tutma: python3 skills/yt-retention/retention.py retention.csv (Studio → Analizler → video → Etkileşim → izleyici tutma → indir)"
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "cloudflare/security-audit-skill",
-  "title": "Cloudflare security-audit Kurulum: Kodundaki Güvenlik Açıklarını Ajanın Bulsun (Claude Code)",
-  "licenseParas": [],
-  "intro": [
-   "security-audit, Cloudflare'in yayımladığı açık kaynak (MIT) bir kodlama ajanı becerisi (skill). Ajanını bir güvenlik denetçisine çeviriyor. Önce projenin haritasını çıkarıyor, sonra her saldırı türü için ayrı bir ajan gönderiyor. Her bulguyu, onu bulmamış yeni bir ajan çürütmeye çalışıyor ve rapor doğrulanmış kayıtlardan yazılıyor. Cloudflare'in 128 repoyu tarayan açık bulma sistemi de bu beceriden doğdu.",
-   "Bu videoda beceriyi kuruyoruz ve altı aşamasına bakıyoruz. Rapor dosyalarını gösterdikten sonra güvenli kullanım için nelere dikkat etmen gerektiğini konuşuyoruz.",
-   "Bu beceriyi yalnızca kendi kodunda ya da izin aldığın kodda kullan. Hedef kodu çalıştırması gerekiyorsa ağı kapalı, sınırlı bir sanal alan (sandbox) istiyor. Sanal alan yoksa kodu çalıştırmıyor, bulguyu \"needs_validation\" olarak bırakıyor.",
-   "Cloudflare'in testlerinde tek çalıştırma, tekrarlı çalıştırmaların bulduğu açıkların yaklaşık yarısını buldu. O yüzden birkaç kez çalıştır ve sonuçları yine de kendin kontrol et."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:25",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:52",
-    "title": "Nasıl çalışıyor"
-   },
-   {
-    "at": "1:34",
-    "title": "Dikkat"
-   },
-   {
-    "at": "2:09",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kurulum: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit (bütün projeler için --global)",
-   "Ajana: \"security audit this codebase\" · \"find security vulnerabilities in ./src\" · \"do a security review, output to ~/audits/my-project\"",
-   "Çıktılar: REPORT.md · FINDINGS-DETAIL.md · NEEDS-VALIDATION.md · findings.json",
-   "Gerekenler: alt ajan çalıştırabilen bir kodlama ajanı, Node.js, gerekiyorsa ağı kapalı sanal alan"
-  ],
-  "notes": [
-   "Görselleri Cloudflare Blog'daki \"Build your own vulnerability harness\" yazısından aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "zarazhangrui/frontend-slides",
-  "title": "Frontend Slides Kurulum: Sunumunu Claude Code Yapsın (Tek HTML Dosyası, PowerPoint'ten Web Sunumu)",
-  "licenseParas": [],
-  "intro": [
-   "Frontend Slides, kodlama ajanına web sunumu hazırlatan açık kaynak (MIT) bir beceri (skill). Claude Code eklentisi olarak geliyor. Codex, Gemini CLI ve OpenCode gibi ajanlar da SKILL.md dosyasını okuyup kullanabiliyor. Önce sana sunumla ilgili sorular soruyor ve üç stil önizlemesi gösteriyor. Sen birini seçince bütün sunumu o stilde tek bir HTML dosyası olarak yazıyor. Elindeki PowerPoint dosyasını da web sunumuna çevirebiliyor.",
-   "Bu videoda eklentiyi kuruyoruz ve ilk sunumu nasıl başlatacağını gösteriyoruz. Sonra 12 hazır stile ve 34 cesur şablona bakıyoruz. PowerPoint çevirmeyi ve çıktıyı düzenleme ipuçlarını da anlatıyoruz.",
-   "Repoda PowerPoint çevirme, PDF alma ve yayınlama için hazır betikler var (extract-pptx.py, export-pdf.sh, deploy.sh). Ajanın bunları çalıştırmadan önce ne yaptıklarına bir göz at."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:25",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:59",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:39",
-    "title": "İpuçları"
-   },
-   {
-    "at": "2:08",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "/plugin marketplace add https://github.com/zarazhangrui/frontend-slides",
-   "/plugin install frontend-slides@frontend-slides",
-   "Kullanım: /frontend-slides:frontend-slides → \"Yapay zekâ girişimim için yatırımcı sunumu istiyorum\"",
-   "PowerPoint: /frontend-slides:frontend-slides → \"Convert my presentation.pptx to a web slideshow\"",
-   "Diğer ajanlar: repo adresini ver ve \"Frontend Slides becerisini kullan\" de."
-  ],
-  "notes": [
-   "Görselleri zarazhangrui/frontend-slides README demosundan ve beautiful-html-templates (MIT) ekran görüntülerinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "louislam/uptime-kuma",
-  "title": "Uptime Kuma Kurulum: Siten Çökünce Haberin Olsun (Ücretsiz İzleme Paneli, Docker)",
-  "licenseParas": [],
-  "intro": [
-   "Uptime Kuma, kendi sunucunda çalışan, açık kaynak (MIT) ve ücretsiz bir izleme aracı. Web sitelerini, API'lerini, portlarını, DNS kayıtlarını ve Docker konteynerlerini 20 saniyeye kadar inen aralıklarla kontrol ediyor. Bir şey düşünce Telegram, Discord, Slack, e-posta ve 90'dan fazla servisle haber veriyor. Müşterilerin için bir durum sayfası da açabiliyorsun.",
-   "Bu videoda Uptime Kuma'yı Docker ile kuruyoruz. Sonra neleri izleyebildiğine, bildirimlere ve durum sayfalarına bakıyoruz.",
-   "Google'da en üstte uptimekuma.co çıkıyor ama o site projenin resmi sitesi olmadığı için kurulumu GitHub'daki repodan yap. Verileri NFS üzerinde tutma, yerel bir klasör ya da volume kullan. Paneli internete açacaksan 2FA'yı aç ve izleme sunucusunu izlediğin sunucudan ayrı bir yerde çalıştır."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:23",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:52",
-    "title": "Neler izliyor"
-   },
-   {
-    "at": "1:34",
-    "title": "Dikkat"
-   },
-   {
-    "at": "2:05",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Docker Compose:",
-   "mkdir uptime-kuma && cd uptime-kuma",
-   "curl -o compose.yaml https://raw.githubusercontent.com/louislam/uptime-kuma/master/compose.yaml",
-   "docker compose up -d → http://localhost:3001",
-   "Tek komut: docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2",
-   "Yalnızca bu makineden erişim: -p 127.0.0.1:3001:3001"
-  ],
-  "notes": [
-   "Görselleri louislam/uptime-kuma README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "e2b-dev/e2b",
-  "title": "E2B Kurulum: Yapay Zekâ Ajanına Bulut Bilgisayar Ver (Python Sandbox, Code Interpreter, Desktop)",
-  "licenseParas": [],
-  "intro": [
-   "E2B, yapay zekânın yazdığı kodu buluttaki yalıtılmış sandbox'larda çalıştıran açık kaynak (Apache-2.0) bir altyapı. Ajan kodu kendine ait ayrı bir makinede yazıp test ediyor ve orada çalıştırıyor, böylece senin bilgisayarın etkilenmiyor. Python ve JavaScript SDK'larıyla birkaç satırda başlıyorsun.",
-   "Bu videoda E2B'yi kuruyoruz, ilk sandbox'ı açıp içinde komut çalıştırıyoruz. Sonra Code Interpreter ve Desktop paketlerine bakıp ücretsiz planı ve kendi sunucuna kurma seçeneğini anlatıyoruz.",
-   "Kod açık kaynak ama sandbox'lar varsayılan olarak E2B'nin bulutunda çalışıyor. Bunun için e2b.dev'de hesap açıp bir API anahtarı alman gerekiyor.",
-   "Ücretsiz Hobby planında tek seferlik 100$ kredi var. Bir oturum en fazla 1 saat sürüyor ve aynı anda 10 sandbox açabiliyorsun (e2b.dev/pricing, Aralık 2026). Bazı hesaplardan 5$'lık tek seferlik kart doğrulaması istenebiliyor.",
-   "API anahtarını koda gömme. .env dosyasında tut ve o dosyayı .gitignore'a ekle."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:28",
-    "title": "Kurulum"
-   },
-   {
-    "at": "1:07",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:42",
-    "title": "Fiyat"
-   },
-   {
-    "at": "2:20",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Python: pip install e2b",
-   "JavaScript: npm i e2b",
-   "Anahtar: E2B_API_KEY=e2b_***",
-   "İlk sandbox (Python):",
-   "from e2b import Sandbox",
-   "with Sandbox.create() as sandbox:",
-   "print(sandbox.commands.run('echo \"Hello from E2B!\"').stdout)",
-   "Kod çalıştırma: pip install e2b-code-interpreter → sandbox.run_code('x = 1; x += 1; x')",
-   "Masaüstü: pip install e2b-desktop → desktop.launch('google-chrome'), desktop.screenshot()",
-   "Kendi sunucunda: github.com/e2b-dev/runtime (Terraform · AWS, GCP, Azure, Linux)"
-  ],
-  "notes": [
-   "Görselleri e2b.dev, e2b.dev/docs, e2b.dev/pricing ve e2b-dev/E2B README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "nocodb/nocodb",
-  "title": "NocoDB Kurulum: Ücretsiz Airtable Alternatifi, Kendi Sunucunda (Docker ile Tek Komut)",
-  "licenseParas": [
-   "Bu videoda NocoDB'yi Docker ile tek komutla kuruyoruz, sonra görünümlerine ve lisansına bakıyoruz.",
-   "Lisansı Sustainable Use License. Kod GitHub'da açık. Kişisel kullanımda ve şirket içinde serbestçe kullanabilirsin ama başkalarına ücretli bir barındırma hizmeti olarak satamazsın. Bu yüzden klasik bir OSI açık kaynak lisansı sayılmıyor."
-  ],
-  "intro": [
-   "NocoDB, veritabanını tablo gibi kullanmanı sağlayan ve kendi sunucuna kurabildiğin bir Airtable alternatifi. Satır ekliyor, filtreliyor, grupluyor, ekibinle birlikte düzenliyorsun. Aynı veriyi tablo, galeri, kanban, form ya da takvim olarak görebiliyorsun. Her tablo için REST API de hazır geliyor.",
-   "Bu videoda NocoDB'yi Docker ile tek komutla kuruyoruz, sonra görünümlerine ve lisansına bakıyoruz.",
-   "Lisansı Sustainable Use License. Kod GitHub'da açık. Kişisel kullanımda ve şirket içinde serbestçe kullanabilirsin ama başkalarına ücretli bir barındırma hizmeti olarak satamazsın. Bu yüzden klasik bir OSI açık kaynak lisansı sayılmıyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:24",
-    "title": "Kurulum"
-   },
-   {
-    "at": "1:00",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:38",
-    "title": "Lisans"
-   },
-   {
-    "at": "2:01",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Docker (SQLite):",
-   "docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest",
-   "Aç: http://localhost:8080/dashboard",
-   "PostgreSQL ile: -e NC_DB=\"pg://host.docker.internal:5432?u=root&p=password&d=d1\" -e NC_AUTH_JWT_SECRET=\"<rastgele-bir-değer>\"",
-   "Sunucu için (Docker + PostgreSQL + Redis + Traefik + SSL): bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick"
-  ],
-  "notes": [
-   "Görselleri nocodb/nocodb README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "feitangyuan/onetake",
-  "title": "onetake Kurulum: Claude Code ile Tek Cümleden Ürün Tanıtım Filmi (Kesintisiz Kamera + Lisans)",
-  "licenseParas": [
-   "Bu videoda onetake'i kuruyoruz, nasıl çalıştığına ve lisansına bakıyoruz.",
-   "Lisansı PolyForm Noncommercial 1.0.0. Kişisel, eğitim, araştırma ve ticari olmayan işlerde ücretsiz. Müşteri ya da şirket için film yapacaksan onetake Pro gerekiyor (tek seferlik 79$, Aralık 2026). Bu lisans OSI'nin açık kaynak lisansları arasında yer almıyor."
-  ],
-  "intro": [
-   "onetake, Claude Code ve Codex gibi beceri okuyan ajanlar için yazılmış bir agent skill. Tek cümlelik bir istekten ürün tanıtım filmi, teaser ya da özellik demosu çıkarıyor. Sahneler birbirinin yerine geçmiyor, her sahne bir öncekinden doğuyor ve kamera hiç kesmiyor. Arayüzü ekran kaydından almak yerine ekran görüntülerinden HTML ile yeniden kuruyor. Film bir insana gösterilmeden önce bir kontrol betiği her geçişi ölçüyor.",
-   "Bu videoda onetake'i kuruyoruz, nasıl çalıştığına ve lisansına bakıyoruz.",
-   "Lisansı PolyForm Noncommercial 1.0.0. Kişisel, eğitim, araştırma ve ticari olmayan işlerde ücretsiz. Müşteri ya da şirket için film yapacaksan onetake Pro gerekiyor (tek seferlik 79$, Aralık 2026). Bu lisans OSI'nin açık kaynak lisansları arasında yer almıyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:24",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:55",
-    "title": "Nasıl çalışıyor"
-   },
-   {
-    "at": "1:36",
-    "title": "Lisans"
-   },
-   {
-    "at": "1:58",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Claude Code: git clone https://github.com/feitangyuan/onetake.git ~/.claude/skills/onetake",
-   "Codex / diğer ajanlar: git clone https://github.com/feitangyuan/onetake.git ~/.agents/skills/onetake",
-   "Gerekenler: python3 + playwright (chromium), numpy, scipy, Pillow, matplotlib, ffmpeg, node",
-   "Örnek istek: \"Make a 15 s launch video for my app\" ya da \"a UI reel for my product from these screenshots\""
-  ],
-  "notes": [
-   "Videodaki filmler (domino, onetake launch, onetake 2.0, clawd) feitangyuan/onetake reposundaki örnek filmlerdir."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "leonxlnx/earshot",
-  "title": "earshot Kurulum: Kodlama Ajanına Ses Efekti Yaptır (Claude Code, 922 Ses, Ekran Kartı Gerekmez)",
-  "licenseParas": [
-   "Kod MIT lisanslı, earshot'un ürettiği sesler de senin. Sesleri dinleyip puanlayan modeller isteğe bağlı. Onlar [listen] ekiyle geliyor ve yaklaşık 1,1 GB indirme istiyor."
-  ],
-  "intro": [
-   "earshot, kodlama ajanları için ses efekti üreten açık kaynak (MIT) bir araç. Sesi kelimelerle tarif ediyorsun (\"a door closing\", \"three footsteps on gravel\"), earshot da katalogdaki en uygun tasarımı bulup kodla yeni bir kopyasını üretiyor. Ses modeli kullanmadığı için ekran kartı gerekmiyor, senin işlemcinde saniyeler içinde çalışıyor. Komut satırı aracı, Python paketi, MCP sunucusu ya da Claude Code eklentisi olarak kullanabiliyorsun.",
-   "Bu videoda earshot'u kuruyoruz ve birkaç ses üretiyoruz (sesi aç!). Sonra Claude Code'a nasıl bağlanacağını gösteriyoruz.",
-   "Kurulumu GitHub'dan yap, çünkü PyPI'daki \"earshot\" adı başka bir projeye ait. Katalogda 922 ses var ve bunların 309'u kamuya açık gerçek kayıtlardan öğrenilmiş. Repoda hiç ses dosyası yok, her ses istendiğinde kodla üretiliyor.",
-   "Kod MIT lisanslı, earshot'un ürettiği sesler de senin. Sesleri dinleyip puanlayan modeller isteğe bağlı. Onlar [listen] ekiyle geliyor ve yaklaşık 1,1 GB indirme istiyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:22",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:45",
-    "title": "Ses yap"
-   },
-   {
-    "at": "1:22",
-    "title": "Ajana bağla"
-   },
-   {
-    "at": "1:55",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kurulum: pip install \"earshot @ git+https://github.com/Leonxlnx/earshot\"",
-   "Ajan becerileri: npx skills add Leonxlnx/earshot",
-   "Ses yap: earshot make \"a door closing\" -o door.wav",
-   "Üç farklı ayak sesi: earshot make \"three footsteps on gravel\" -o step.ogg",
-   "Claude Code eklentisi: /plugin marketplace add Leonxlnx/earshot → /plugin install earshot@earshot",
-   "MCP: claude mcp add earshot --scope user -- earshot mcp   (pip install \"earshot[mcp] @ git+https://github.com/Leonxlnx/earshot\")"
-  ],
-  "notes": [
-   "Görselleri ve sesler earshot tanıtım videosundan ve earshot sitesinden (earshot'un ürettiği örnek sesler) aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "usebruno/bruno",
-  "title": "Bruno Kurulum: Hesapsız, Ücretsiz Postman Alternatifi (Çevrimdışı API İstemcisi + Git + CLI)",
-  "licenseParas": [],
-  "intro": [
-   "Bruno, açık kaynak (MIT) bir API istemcisi ve Postman ile Insomnia'ya hafif bir alternatif. Hesap açmadan kullanıyorsun. Koleksiyonların bilgisayarındaki bir klasörde düz dosya olarak duruyor, hiçbir şey buluta gitmiyor. İstekleri kodunla aynı Git reposunda tutup değişiklikleri pull request'te görebiliyorsun.",
-   "Bu videoda Bruno'yu kurup ilk isteği atıyoruz. Sonra Git ile nasıl kullanıldığına ve komut satırı aracı bru'ya bakıyoruz.",
-   "Bruno ekibi bulut eşitleme eklemeyi planlamadığını söylüyor. Çoğu özellik ücretsiz ve açık kaynak, bazı ekip özellikleri ise ücretli sürümlerde (usebruno.com/pricing)."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:26",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:49",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:22",
-    "title": "Git ve CLI"
-   },
-   {
-    "at": "2:04",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS: brew install bruno",
-   "Windows: winget install Bruno.Bruno  (ya da choco / scoop)",
-   "Linux: snap install bruno · flatpak install com.usebruno.Bruno · apt",
-   "CLI: npm install -g @usebruno/cli",
-   "Koleksiyonu çalıştır: bru run   ·   ortamla: bru run folder --env Local",
-   "CI için Docker: docker run -v $(pwd):/bruno usebruno/cli run"
-  ],
-  "notes": [
-   "Görselleri usebruno/bruno README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "docling-project/docling",
-  "title": "Docling Kurulum: PDF, Word ve Sunumları Yapay Zekâ İçin Markdown'a Çevir (Ücretsiz, Yerel, MCP)",
-  "licenseParas": [],
-  "intro": [
-   "Docling, belgeleri yapay zekâya hazır hâle getiren açık kaynak (MIT) bir araç. PDF, DOCX, PPTX, XLSX, HTML, EPUB ve daha fazlasını okuyup temiz Markdown, JSON ya da HTML'e çeviriyor. Bunu yaparken sayfa düzenini, okuma sırasını ve tabloları koruyor. Taranmış belgelerde OCR yapıyor, ses ve videodaki konuşmayı da yazıya döküyor. Kendi bilgisayarında çalışıyor ve MCP sunucusuyla ajanına bağlanıyor.",
-   "Bu videoda Docling'i kuruyoruz ve bir makaleyi önce komut satırından, sonra Python'dan dönüştürüyoruz. En sonda ajanına nasıl bağlayacağına bakıyoruz.",
-   "Docling ilk çalıştırmada sayfa düzeni modellerini indiriyor. Python 3.10 ya da üstü gerekiyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:25",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:46",
-    "title": "Dönüştür"
-   },
-   {
-    "at": "1:33",
-    "title": "Ajana bağla"
-   },
-   {
-    "at": "2:03",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kurulum: pip install docling",
-   "Komut satırı: docling https://arxiv.org/pdf/2206.01062   (aynı klasöre .md yazar)",
-   "Görsel model ile: docling --vlm-model granite_docling https://arxiv.org/pdf/2206.01062",
-   "Python:",
-   "from docling.document_converter import DocumentConverter",
-   "result = DocumentConverter().convert(\"rapor.pdf\")",
-   "print(result.document.export_to_markdown())",
-   "MCP sunucusu: https://docling-project.github.io/docling/usage/mcp/"
-  ],
-  "notes": [
-   "Görselleri docling-project/docling belgelerinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "twentyhq/twenty",
-  "title": "Twenty Kurulum: Salesforce'a Açık Kaynak Alternatif CRM (Kendi Sunucunda, Yapay Zekâ Ajanlarıyla)",
-  "licenseParas": [
-   "Bu videoda Twenty'yi kendi sunucumuza kurup özelliklerine bakıyoruz. Sonra CRM'i kodla nasıl genişleteceğini ve lisansını anlatıyoruz.",
-   "Çekirdek kod AGPL-3.0 lisanslı, yani değiştirip ağ üzerinden hizmet olarak sunarsan kaynak kodunu paylaşman gerekiyor. Twenty CLI, SDK'lar ve twenty-ui MIT lisanslı. \"@license Enterprise\" ile işaretli dosyalar ise ticari lisansla geliyor."
-  ],
-  "intro": [
-   "Twenty, açık kaynak bir CRM. Şirketleri, kişileri ve fırsatları takip ediyor, kanban panoları ve iş akışları kuruyor, e-postanı ve takvimini bağlıyorsun. Verilerin hakkında yapay zekâya soru sorabiliyor, iş akışlarına ajan adımları ekleyebiliyorsun. Docker Compose ile kendi sunucuna kurabilir ya da twenty.com'daki bulut sürümünü kullanabilirsin.",
-   "Bu videoda Twenty'yi kendi sunucumuza kurup özelliklerine bakıyoruz. Sonra CRM'i kodla nasıl genişleteceğini ve lisansını anlatıyoruz.",
-   "Çekirdek kod AGPL-3.0 lisanslı, yani değiştirip ağ üzerinden hizmet olarak sunarsan kaynak kodunu paylaşman gerekiyor. Twenty CLI, SDK'lar ve twenty-ui MIT lisanslı. \"@license Enterprise\" ile işaretli dosyalar ise ticari lisansla geliyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:25",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:52",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:25",
-    "title": "Kod ve lisans"
-   },
-   {
-    "at": "2:07",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kendi sunucunda (Docker Compose, en az 2 GB RAM):",
-   "bash <(curl -sL https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-docker/scripts/install.sh)",
-   "Aç: http://localhost:3000",
-   "Uygulama geliştir: npm install -g twenty → twenty app init my-app → twenty app publish --private",
-   "Ajan becerileri: npx skills add https://github.com/twentyhq/twenty/tree/agent-skills --list"
-  ],
-  "notes": [
-   "Görselleri twentyhq/twenty README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "infiniflow/ragflow",
-  "title": "RAGFlow Kurulum: Belgelerine Soru Sor, Cevap Kaynağıyla Gelsin (Açık Kaynak RAG + Ajan Akışları)",
-  "licenseParas": [],
-  "intro": [
-   "RAGFlow, açık kaynak (Apache-2.0) bir RAG motoru. PDF, taranmış belge, Word, PowerPoint, Excel, resim ve web sayfası gibi belgelerini okuyup parçalara ayırıyor. Sohbette cevap verirken bunu hangi belgenin hangi kısmından aldığını gösteriyor. Parçaları görüp elle düzeltebilir, sürükle-bırak ajan akışları kurabilirsin.",
-   "Bu videoda RAGFlow'u Docker ile kurup belge yüklüyoruz. Sonra kaynak gösteren cevaplara ve ajan akışlarına bakıyoruz.",
-   "Önerilen donanım 4 çekirdek, 16 GB RAM ve 50 GB disk. Docker imajı şu an macOS'u desteklemiyor (README, Aralık 2026), o yüzden Linux bir sunucu ya da Windows kullan. Dil modeli, gömme ve sıralama modellerini ayarlardan kendi API anahtarınla ekliyorsun. Bulut sürümü de var: cloud.ragflow.io"
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:23",
-    "title": "Kurulum"
-   },
-   {
-    "at": "1:03",
-    "title": "Belgeler"
-   },
-   {
-    "at": "1:38",
-    "title": "Ajanlar"
-   },
-   {
-    "at": "2:07",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "git clone https://github.com/infiniflow/ragflow.git",
-   "cd ragflow/docker",
-   "git checkout v1.1.0",
-   "docker compose -f docker-compose.yml up -d",
-   "Durum: curl -f http://localhost/api/v1/system/healthz",
-   "Aç: http://SUNUCU_IP (port 80)",
-   "Elasticsearch kullanıyorsan: sudo sysctl -w vm.max_map_count=262144"
-  ],
-  "notes": [
-   "Görselleri infiniflow/ragflow README demolarından aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "jesseduffield/lazygit",
-  "title": "lazygit Kurulum: Git'i Tek Tuşla Kullan (Terminal Arayüzü, Rebase, Cherry-pick, Geri Al)",
-  "licenseParas": [],
-  "intro": [
-   "lazygit, terminalde çalışan açık kaynak (MIT) bir Git arayüzü. Dosyaları, commit'leri, dalları ve stash'i tek ekranda görüyorsun. Satır satır stage, interactive rebase, cherry-pick ve geri alma gibi işleri tek tuşla yapıyorsun.",
-   "Bu videoda lazygit'i kuruyoruz ve en çok işe yarayan özelliklerine bakıyoruz.",
-   "Geri alma (z) reflog'u kullanıyor. Commit'leri ve dalları geri getiriyor ama kaydedilmemiş çalışma klasörü değişikliklerini ve stash'i geri getiremiyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:25",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:45",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:22",
-    "title": "Geri al"
-   },
-   {
-    "at": "1:53",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS: brew install lazygit",
-   "Windows: winget install -e --id=JesseDuffield.lazygit  (ya da scoop bucket add extras && scoop install lazygit · choco install lazygit)",
-   "Çalıştır: repo klasöründe lazygit",
-   "Kısayollar: space = stage · a = satır seçimi · c = commit · i = interactive rebase · s = squash · f = fixup · d = drop · shift+c / shift+v = cherry-pick · z = geri al · shift+z = yeniden yap · + = büyük ekran (commit grafiği)"
-  ],
-  "notes": [
-   "Görüntüleri jesseduffield/lazygit README demolarından aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "astral-sh/uv",
-  "title": "uv Kurulum: pip'ten Kat Kat Hızlı Python Paket Yöneticisi (Kendi Makinemde Test Ettim)",
-  "licenseParas": [
-   "uv'yi Apache-2.0 ya da MIT lisansıyla kullanabilirsin, ikisinden birini seçiyorsun."
-  ],
-  "intro": [
-   "uv, Ruff'ı da yapan Astral'ın Rust ile yazdığı açık kaynak bir Python paket ve proje yöneticisi. pip, pip-tools, virtualenv, pyenv, poetry ve pipx'in işini tek araçta topluyor. Paket kuruyor, sanal ortam ve kilit dosyası oluşturuyor, Python sürümlerini kuruyor ve araçları kurmadan çalıştırabiliyor.",
-   "Bu videoda uv'yi kuruyoruz, kendi makinemde pip ile yarıştırıyoruz ve proje komutlarına bakıyoruz.",
-   "Kendi testimde macOS çalışan bir Apple M3 makinede boş bir sanal ortama requests ve pandas kurdum, iki aracın da önbelleği doluydu. pip 8,75 sn, uv pip install 0,32 sn sürdü. Sonuçlar makineye, ağa ve önbelleğe göre değişir. README'deki testte (Trio bağımlılıkları, önbellek dolu) uv 0,06 sn, poetry 0,99 sn, pdm 1,90 sn, pip-sync 4,63 sn.",
-   "uv'yi Apache-2.0 ya da MIT lisansıyla kullanabilirsin, ikisinden birini seçiyorsun."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:29",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:48",
-    "title": "Hız testi"
-   },
-   {
-    "at": "1:19",
-    "title": "Projeler"
-   },
-   {
-    "at": "1:50",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS / Linux: curl -LsSf https://astral.sh/uv/install.sh | sh",
-   "Windows: powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"",
-   "Alternatif: pip install uv · brew install uv",
-   "pip yerine: uv pip install requests pandas",
-   "Proje: uv init ornek → cd ornek → uv add requests → uv run main.py",
-   "Python sürümleri: uv python install 3.12 3.13 3.14 · uv python pin 3.12",
-   "Kurmadan çalıştır: uvx ruff check"
-  ],
-  "notes": [
-   "Görseller astral-sh/uv README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "gradio-app/gradio",
-  "title": "Gradio Kurulum: Python ile Yapay Zekâ Demosu ve Web Arayüzü Yap, Tek Parametreyle Paylaş",
-  "licenseParas": [],
-  "intro": [
-   "Gradio, birkaç satır Python'dan web arayüzü çıkaran açık kaynak (Apache-2.0) bir kütüphane. Ona bir fonksiyon, girdiler ve çıktılar veriyorsun. Yazı kutusu, kaydırıcı, görsel, ses, video ve sohbet penceresi gibi 30'dan fazla hazır bileşenle arayüzün hazır oluyor. JavaScript, CSS ya da sunucu bilgisi gerekmiyor. share=True ile herkese açık bir link de oluşturabiliyorsun.",
-   "Bu videoda Gradio'yu kurup ilk demoyu yapıyoruz. Sonra Blocks ile özel düzene bakıp demoyu paylaşıyoruz.",
-   "share=True ile açılan gradio.live linkinde model senin bilgisayarında çalışmaya devam ediyor. Linki kime verirsen o kişi uygulamanı kullanabilir."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:26",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:45",
-    "title": "İlk demo"
-   },
-   {
-    "at": "1:26",
-    "title": "Paylaş"
-   },
-   {
-    "at": "1:59",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kurulum (Python 3.10+): pip install --upgrade gradio",
-   "İlk demo (app.py):",
-   "import gradio as gr",
-   "def greet(name, intensity):",
-   "return \"Hello, \" + name + \"!\" * int(intensity)",
-   "demo = gr.Interface(fn=greet, inputs=[\"text\", \"slider\"], outputs=[\"text\"])",
-   "demo.launch()          # http://localhost:7860",
-   "demo.launch(share=True)  # herkese açık link",
-   "Otomatik yenileme: gradio app.py · Sohbetle düzenle: gradio --vibe app.py"
-  ],
-  "notes": [
-   "Görselleri gradio-app/gradio README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "karpathy/nanochat",
-  "title": "nanochat Kurulum: Kendi Dil Modelini Sıfırdan Eğit (Karpathy · GPT-2 Seviyesi ~48$ · Mac'te Deneme)",
-  "licenseParas": [],
-  "intro": [
-   "nanochat, Andrej Karpathy'nin bir dil modelini sıfırdan eğitip onunla sohbet etmek için yazdığı sade, açık kaynak (MIT) repo. Tokenizer, ön eğitim, ince ayar, değerlendirme ve sohbet arayüzü tek repoda; ayarlaman gereken tek şey katman sayısı (--depth).",
-   "README'ye göre OpenAI 2019'da GPT-2'yi yaklaşık 43.000$'a eğitmişti. nanochat'le GPT-2 seviyesinde bir model 8×H100 düğümünde yaklaşık 2 saatte, ~48$'a eğitilebiliyor; spot makinede bu ~15$'a kadar düşebiliyor. Liderlik tablosunda \"GPT-2'ye ulaşma süresi\" 168 saatten 1,65 saate indi.",
-   "Bu videoda önce nanochat'in nasıl çalıştığına bakıyoruz, sonra modeli eğitip onunla konuşuyoruz. Son bölümde tek GPU, CPU ya da Mac gibi küçük donanımda neler yapabileceğini görüyoruz.",
-   "Bilmen gerekenler:\n• Hızlı eğitim için 8×H100 gibi bir bulut makinesi kiralaman gerekiyor (README'deki hesap: ~3$/GPU/saat). Tek GPU'da aynı sonuç ~8 kat uzun sürüyor; Kartın 80 GB'tan küçükse --device-batch-size değerini düşürmen gerekiyor.\n• CPU / Apple Silicon betiği (runs/runcpu.sh) çok küçük bir model eğitiyor. Kalite beklemeden, işin nasıl yürüdüğünü öğrenmek için var.\n• Model \"anaokulu çocuğu\" seviyesinde; yanlış ve uydurma cevaplar verebiliyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:32",
-    "title": "Nasıl çalışıyor"
-   },
-   {
-    "at": "1:04",
-    "title": "Eğit ve konuş"
-   },
-   {
-    "at": "1:44",
-    "title": "Küçük donanım"
-   },
-   {
-    "at": "2:16",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "git clone https://github.com/karpathy/nanochat && cd nanochat",
-   "uv sync --extra gpu   (ekran kartı yoksa: uv sync --extra cpu)",
-   "source .venv/bin/activate",
-   "bash runs/speedrun.sh   (8×H100, ~1,5 saat)",
-   "python -m scripts.chat_cli",
-   "CPU / Mac denemesi: bash runs/runcpu.sh"
-  ],
-  "notes": [
-   "Görselleri ve sohbet örneği karpathy/nanochat README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "coollabsio/coolify",
-  "title": "Coolify Kurulum: Kendi Vercel / Heroku'nu Kur (Ücretsiz, Kendi Sunucunda, Otomatik HTTPS)",
-  "licenseParas": [],
-  "intro": [
-   "Coolify, uygulamalarını, veritabanlarını ve servislerini kendi sunucuna kuran açık kaynak (Apache-2.0) bir platform; Heroku, Netlify ve Vercel'e alternatif. GitHub/GitLab reponu bağlıyorsun, her push'ta otomatik yayına alıyor; Docker imajı ve Compose dosyası da olur. Postgres, Redis ve 360'tan fazla servis tek tıkla kuruluyor; alan adı ve HTTPS sertifikası otomatik.",
-   "Bu videoda Coolify'ı kurup bir uygulamayı yayına alıyoruz, sonra izleme özelliklerine bakıyoruz.",
-   "Bilmen gerekenler:\n• Sunucu Linux olmalı; en az 2 çekirdek, 2 GB RAM, 10 GB disk (coolify.io/docs). VPS, fiziksel sunucu, Raspberry Pi ya da eski bir laptop olabilir; SSH yeterli.\n• Kurulum komutu internetten bir betiği bash'e veriyor; çalıştırmadan önce repodaki scripts/install.sh dosyasını okuyabilirsin.\n• Coolify'ı bıraksan bile uygulamaların sunucunda çalışmaya devam ediyor. Yönetilen bir sürümü de var, adı Coolify Cloud."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:29",
-    "title": "Kurulum"
-   },
-   {
-    "at": "1:03",
-    "title": "Uygulama yükle"
-   },
-   {
-    "at": "1:33",
-    "title": "İzleme"
-   },
-   {
-    "at": "2:07",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Kurulum (sunucuda): curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash",
-   "Panel: http://SUNUCU_IP:8000",
-   "REST API · CLI · MCP sunucusu: coolify.io/docs"
-  ],
-  "notes": [
-   "Görselleri coollabsio/coolify README ekran görüntülerinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "junegunn/fzf",
-  "title": "fzf Kurulum: Terminalde Her Şeyi Birkaç Harfle Bul (Ctrl+T, Ctrl+R, Alt+C, Önizleme)",
-  "licenseParas": [],
-  "intro": [
-   "fzf, terminal için açık kaynak (MIT) bir bulanık arama aracı. Dosyalarda, komut geçmişinde ve aklına gelen her listede yazdıkça arıyor; harfleri sırayla yazman yeterli. Tek dosyalık bir program; Bash, Zsh, Fish, Vim ve Neovim entegrasyonlarıyla geliyor.",
-   "Bu videoda fzf'i kuruyoruz, en çok işe yarayan kısayollarına ve önizleme özelliğine bakıyoruz."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:29",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:53",
-    "title": "Kısayollar"
-   },
-   {
-    "at": "1:26",
-    "title": "Önizleme"
-   },
-   {
-    "at": "1:55",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS: brew install fzf · Windows: winget install fzf · Linux: paket yöneticin",
-   "Zsh (~/.zshrc): source <(fzf --zsh)",
-   "Bash (~/.bashrc): eval \"$(fzf --bash)\"",
-   "Kısayollar: CTRL-T dosya seç · CTRL-R komut geçmişi · ALT-C klasöre geç",
-   "Tamamlama: vim **<TAB> · cd **<TAB> · ssh **<TAB> · kill -9 **<TAB>",
-   "Örnek: vim $(fzf) · önizleme: fzf --preview 'cat {}'"
-  ],
-  "notes": [
-   "Görselleri junegunn/fzf README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "starship/starship",
-  "title": "Starship Kurulum: Terminalini Güzelleştir (Git Durumu, Dil Sürümü, Her Kabukta Aynı Komut Satırı)",
-  "licenseParas": [],
-  "intro": [
-   "Starship, Rust ile yazılmış, açık kaynak (ISC) ve her kabukta çalışan bir komut satırı (prompt). Hangi Git dalında olduğunu, dosyaların durumunu, projenin dil sürümünü, uzun komutların süresini ve hata durumunu tek bakışta gösteriyor. Bash, Zsh, Fish, PowerShell ve daha fazlasında aynı ayar dosyasıyla çalışıyor.",
-   "Bu videoda Starship'i kurup neler gösterdiğine bakıyoruz, sonra starship.toml ile kendimize göre ayarlıyoruz.",
-   "Simgelerin görünmesi için terminaline bir Nerd Font kurman gerekiyor, mesela FiraCode Nerd Font."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:26",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:52",
-    "title": "Neler gösteriyor"
-   },
-   {
-    "at": "1:21",
-    "title": "Özelleştir"
-   },
-   {
-    "at": "1:49",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS: brew install starship",
-   "Linux: curl -sS https://starship.rs/install.sh | sh",
-   "Windows: winget install --id Starship.Starship",
-   "Zsh (~/.zshrc sonuna): eval \"$(starship init zsh)\"",
-   "Bash (~/.bashrc sonuna): eval \"$(starship init bash)\"",
-   "Fish: starship init fish | source",
-   "Ayarlar: ~/.config/starship.toml · hazır temalar: starship.rs/presets"
-  ],
-  "notes": [
-   "Görüntüleri starship/starship README demosundan aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "coder/code-server",
-  "title": "code-server Kurulum: VS Code'u Tarayıcıda Çalıştır (Kendi Sunucunda, Tabletten Kod Yaz)",
-  "licenseParas": [],
-  "intro": [
-   "code-server, VS Code'u kendi sunucunda çalıştırıp tarayıcıya getiren açık kaynak (MIT) bir proje. Tabletten, Chromebook'tan ya da başka bir bilgisayardan bağlandığında aynı geliştirme ortamı karşına çıkıyor; derleme ve testler sunucuda koşuyor.",
-   "Bu videoda code-server'ı bir Linux sunucuya kurup tarayıcıdan bağlanıyoruz. Sonra onu internete güvenli şekilde nasıl açabileceğine bakıyoruz.",
-   "Bilmen gerekenler:\n• WebSocket'i açık bir Linux makine, 1 GB RAM ve 2 vCPU gerekiyor.\n• Kurulum betiğini önce --dry-run ile çalıştırıp ne yapacağını görebilirsin.\n• code-server'a giren, sunucunun terminaline de girmiş olur. O yüzden şifreyi kapatma; dışarı açacaksan alan adı ve HTTPS kullan.\n• Eklentiler Open VSX'ten geliyor, çünkü Microsoft'un kullanım koşulları Marketplace'i kendi ürünleriyle sınırlıyor."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:28",
-    "title": "Kurulum"
-   },
-   {
-    "at": "1:05",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:29",
-    "title": "Güvenlik"
-   },
-   {
-    "at": "2:01",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Önizleme: curl -fsSL https://code-server.dev/install.sh | sh -s -- --dry-run",
-   "Kurulum: curl -fsSL https://code-server.dev/install.sh | sh",
-   "Servis (Debian/Ubuntu/Fedora/Arch): sudo systemctl enable --now code-server@$USER",
-   "Aç: http://127.0.0.1:8080 · şifre: ~/.config/code-server/config.yaml"
-  ],
-  "notes": [
-   "Görselleri coder/code-server README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "shadcn-ui/ui",
-  "title": "shadcn/ui Kurulum: React Arayüz Bileşenleri, Kod Senin Olsun (Bloklar + Claude Code MCP)",
-  "licenseParas": [
-   "shadcn/ui React için hazır arayüz bileşenleri sunuyor, ama bunları paket olarak kurmuyorsun. shadcn add dediğinde bileşenin kodu doğrudan projene kopyalanıyor ve istediğin gibi değiştirebiliyorsun. Next.js, Vite, React Router ve Astro ile çalışıyor; Tailwind kullanıyor. MIT lisanslı."
-  ],
-  "intro": [
-   "shadcn/ui React için hazır arayüz bileşenleri sunuyor, ama bunları paket olarak kurmuyorsun. shadcn add dediğinde bileşenin kodu doğrudan projene kopyalanıyor ve istediğin gibi değiştirebiliyorsun. Next.js, Vite, React Router ve Astro ile çalışıyor; Tailwind kullanıyor. MIT lisanslı.",
-   "Bu videoda shadcn/ui'yi projeye ekleyip ilk bileşeni kuruyoruz. Ardından hazır bloklara bakıyor, en son da MCP sunucusuyla Claude Code'a bağlıyoruz."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:29",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:49",
-    "title": "Bileşenler"
-   },
-   {
-    "at": "1:18",
-    "title": "Bloklar ve ajan"
-   },
-   {
-    "at": "1:46",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "Projeye ekle: npx shadcn@latest init",
-   "Bileşen: npx shadcn@latest add button card dialog",
-   "Hazır blok: npx shadcn@latest add dashboard-01",
-   "Claude Code MCP: npx shadcn@latest mcp init --client claude  (ya da pnpm dlx shadcn@latest mcp init --client claude)"
-  ],
-  "notes": [
-   "Görselleri ui.shadcn.com'dan aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-  "title": "UI UX Pro Max Kurulum: Ajanına Tasarımcı Gibi Düşünmeyi Öğret (Claude Code, Cursor, Codex)",
-  "licenseParas": [],
-  "intro": [
-   "UI UX Pro Max, yapay zekâ kodlama ajanları için açık kaynak (MIT) bir tasarım becerisi, yani skill. Ajan kod yazmadan önce projeye uygun bir tasarım sistemi çıkarıyor: sayfa yapısı, stil, renk paleti, yazı tipi eşleşmesi, efektler ve kaçınılacak hatalar. Aralık 2026'daki README'ye göre arkasında 194 ürün türü için kurallar, 80 aranabilir UI stili ve 74 yazı tipi eşleşmesi var. Claude Code, Cursor, Codex, Copilot, Gemini CLI, OpenCode ve 20'den fazla ajanla çalışıyor.",
-   "Bu videoda UI UX Pro Max'i Claude Code'a kuruyoruz ve bir açılış sayfası isteğinde nasıl çalıştığına README'deki örnek üzerinden bakıyoruz."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:28",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:57",
-    "title": "Nasıl çalışıyor"
-   },
-   {
-    "at": "1:29",
-    "title": "İpuçları"
-   },
-   {
-    "at": "1:53",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "npm install -g ui-ux-pro-max-cli",
-   "uipro init --ai claude   (cursor · codex · copilot · gemini · opencode ...)",
-   "Önce bakmak için: uipro init --dry-run · tüm projeler için: uipro init --ai claude --global",
-   "Claude Code eklentisi: /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill → /plugin install ui-ux-pro-max@ui-ux-pro-max-skill"
-  ],
-  "notes": [
-   "Görselleri ve tasarım sistemi örneği (Serenity Spa) nextlevelbuilder/ui-ux-pro-max-skill README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "ajeetdsouza/zoxide",
-  "title": "zoxide Kurulum: cd Yerine z Yaz, Klasörlere 2 Harfle Atla (Akıllı cd · Her Kabuk)",
-  "licenseParas": [
-   "zoxide, daha akıllı bir cd komutu. Hangi klasörlere ne sıklıkla ve ne zaman girdiğini hatırlıyor; bir klasöre bir kez tam yoluyla girdikten sonra z ve birkaç harfle oraya atlıyorsun. Rust ile yazılmış, MIT lisanslı; Bash, Zsh, Fish, PowerShell, Nushell ve daha fazlasında çalışıyor."
-  ],
-  "intro": [
-   "zoxide, daha akıllı bir cd komutu. Hangi klasörlere ne sıklıkla ve ne zaman girdiğini hatırlıyor; bir klasöre bir kez tam yoluyla girdikten sonra z ve birkaç harfle oraya atlıyorsun. Rust ile yazılmış, MIT lisanslı; Bash, Zsh, Fish, PowerShell, Nushell ve daha fazlasında çalışıyor.",
-   "Bu videoda zoxide'ı kurup z ve zi komutlarını deniyoruz. Sonunda cd komutunun kendisini nasıl akıllandıracağını gösteriyoruz."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:27",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:44",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:14",
-    "title": "İpuçları"
-   },
-   {
-    "at": "1:41",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS: brew install zoxide · Windows: winget install ajeetdsouza.zoxide",
-   "Zsh (~/.zshrc sonuna): eval \"$(zoxide init zsh)\"  (bash: eval \"$(zoxide init bash)\")",
-   "z foo · z foo bar · z - (önceki klasör) · zi foo (fzf ile seç) · z foo<Space><Tab>",
-   "cd'nin kendisini akıllandır: eval \"$(zoxide init zsh --cmd cd)\""
-  ],
-  "notes": [
-   "Görüntüleri ajeetdsouza/zoxide README demosundan aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "charmbracelet/gum",
-  "title": "gum Kurulum: Shell Betiklerine Menü, Onay ve Animasyon Ekle (Go Yazmadan · Charm)",
-  "licenseParas": [],
-  "intro": [
-   "gum, shell betikleri için hazır arayüz parçaları veren açık kaynak (MIT) bir araç. choose ile listeden seçim, filter ile yazdıkça arama, input ve write ile yazı kutusu, confirm ile evet-hayır sorusu, spin ile bekleme animasyonu yapıyorsun; dosya seçici ve tablo da var. Go kodu yazmıyorsun, hepsini tek tek komutlarla kullanıyorsun.",
-   "Bu videoda gum'u kurup komutlarına bakıyoruz, sonra README'deki örnekle bir commit betiği yazıyoruz."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:28",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:45",
-    "title": "Komutlar"
-   },
-   {
-    "at": "1:14",
-    "title": "Commit betiği"
-   },
-   {
-    "at": "1:43",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS: brew install gum · Windows: winget install charmbracelet.gum (ya da scoop install charm-gum) · Debian/Ubuntu: apt install gum (Charm deposu)",
-   "TYPE=$(gum choose fix feat docs style refactor test)",
-   "SUMMARY=$(gum input --placeholder \"Özet\")",
-   "gum confirm \"Commit atılsın mı?\" && git commit -m \"$SUMMARY\"",
-   "gum spin --spinner dot --title \"Yükleniyor...\" -- sleep 5"
-  ],
-  "notes": [
-   "Görüntüleri charmbracelet/gum README demolarından aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "burntsushi/ripgrep",
-  "title": "ripgrep Kurulum: grep'ten Kat Kat Hızlı Kod Araması (Kendi Testim · Claude Code'un Kullandığı Araç)",
-  "licenseParas": [],
-  "intro": [
-   "ripgrep (rg), klasörlerde metin arayan, Rust ile yazılmış açık kaynak bir komut satırı aracı (MIT veya Unlicense). Varsayılan olarak .gitignore'daki dosyaları, gizli klasörleri ve ikili dosyaları atlıyor. Claude Code da dosya ararken ripgrep kullanıyor.",
-   "Bu videoda ripgrep'i kurup kendi makinemde grep ile yarıştırıyoruz, sonra günlük kullanımına bakıyoruz.",
-   "Kendi testim (Apple M3, önbellek dolu, 32.531 dosya / 3,6 GB node_modules, \"useEffect\" araması, ikisi de 1575 sonuç): grep -rnI 7,03 sn · rg -uu -n 0,35 sn. Adil olsun diye rg'nin gitignore/gizli dosya atlamasını -uu ile kapattım. Sonuçlar makineye göre değişir. README'deki Linux çekirdeği testi (i9-12900K): ripgrep 0,082 sn · git grep 0,273 sn · ack 2,935 sn."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:32",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:51",
-    "title": "Hız testi"
-   },
-   {
-    "at": "1:24",
-    "title": "Kullanım"
-   },
-   {
-    "at": "1:58",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "macOS: brew install ripgrep · Windows: winget install BurntSushi.ripgrep.MSVC · Linux: apt install ripgrep · cargo install ripgrep",
-   "rg useEffect · rg -w TODO -t py · rg -i hata · rg -uuu kelime (hiçbir şeyi atlama)"
-  ],
-  "notes": [
-   "Görseller BurntSushi/ripgrep README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
   "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
   "fetchedAt": "2026-12-23T18:37:28.616Z"
@@ -2553,299 +2895,6 @@
   ],
   "notes": [
    "Görüntüleri deno.com'dan ve kendi testimden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "fastapi/fastapi",
-  "title": "FastAPI Kurulum: 15 Satır Python, Doküman Kendiliğinden (Swagger /docs + Otomatik Doğrulama)",
-  "licenseParas": [],
-  "intro": [
-   "FastAPI, Python ile API yazmak için açık kaynak (MIT) bir çatı. Tip ipuçlarından (type hints) hem veri doğrulamayı hem de /docs adresindeki etkileşimli dokümanı kendisi üretiyor.",
-   "Bu videoda FastAPI'yi kurup küçük bir repo listesi API'si yazıyoruz. Sonra /docs sayfasından istek atıyor, yanlış veri gönderince ne olduğuna bakıyoruz.",
-   "Testi kendi bilgisayarımda fastapi 0.165.2 ile çalıştırdım; videodaki /docs sayfası ve hata yanıtı o testin gerçek çıktısı."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:24",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:40",
-    "title": "İlk API"
-   },
-   {
-    "at": "1:09",
-    "title": "Doğrulama"
-   },
-   {
-    "at": "1:47",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "pip install \"fastapi[standard]\"   (ya da: uv add \"fastapi[standard]\")",
-   "fastapi dev main.py",
-   "Doküman: http://127.0.0.1:8000/docs"
-  ],
-  "notes": [
-   "from fastapi import FastAPI from pydantic import BaseModel app = FastAPI() class Repo(BaseModel): ad: str yildiz: int @app.get(\"/repolar\") def listele(en_az: int = 0) -> list[Repo]: ..."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "duckdb/duckdb",
-  "title": "DuckDB Kurulum: 10 Milyon Satırlık CSV'yi SQL ile Sorgula (pandas'la Karşılaştırdım)",
-  "licenseParas": [],
-  "intro": [
-   "DuckDB, bilgisayarında çalışan açık kaynak (MIT) bir analiz veritabanı. Ayrı bir sunucusu yok, Python'a pip paketi olarak ekleniyor ve CSV ya da Parquet dosyasını içe aktarmadan SQL ile sorgulayabiliyor.",
-   "Videoda DuckDB'yi kurup 304 MB'lık, 10 milyon satırlık bir CSV'yi sorguluyoruz. Aynı soruyu pandas'a da soruyor, sonra dosyayı Parquet'e çeviriyoruz.",
-   "Testi kendi bilgisayarımda yaptım (Apple M3, duckdb 2.0.1, pandas 3.1.2). İkinci çalıştırmada DuckDB 0,23 sn, pandas 1,00 sn sürdü. Parquet dosyası 99 MB çıktı ve aynı sorgu onun üzerinde 0,02 sn sürdü. Sonuçlar makineye ve veriye göre değişir."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:26",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:42",
-    "title": "CSV sorgusu"
-   },
-   {
-    "at": "1:09",
-    "title": "Parquet"
-   },
-   {
-    "at": "1:46",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "pip install duckdb   (ya da: brew install duckdb)"
-  ],
-  "notes": [
-   "import duckdb duckdb.sql(\"SELECT * FROM 'repolar.csv' LIMIT 3\").show() duckdb.sql(\"SELECT dil, count(*) AS repo, round(avg(yildiz)) AS ort_yildiz FROM 'repolar.csv' GROUP BY dil ORDER BY repo DESC\").show() duckdb.sql(\"COPY (FROM 'repolar.csv') TO 'repolar.parquet'\")"
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "vitejs/vite",
-  "title": "Vite Kurulum: Sunucu 537 ms'de Açıldı, Derleme 216 ms (React + TypeScript, HMR)",
-  "licenseParas": [],
-  "intro": [
-   "Vite, web projeleri için açık kaynak (MIT) bir geliştirme sunucusu ve derleme aracı. React, Vue, Svelte ya da düz JavaScript şablonlarıyla çalışıyor.",
-   "Videoda React + TypeScript şablonuyla yeni bir proje açıyoruz. Dosyayı kaydedince sayfanın yenilenmeden değiştiğini (HMR) gösteriyor, sonra projeyi yayına hazır hâle getiriyoruz.",
-   "Ölçümleri kendi bilgisayarımda aldım (Apple M3, vite 8.4.1). Geliştirme sunucusu 537 ms'de hazırdı, derleme 216 ms sürdü, JavaScript dosyası gzip ile 69 kB çıktı. Bu sayılar şablon projeye ait, büyük projelerde artar."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:26",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:43",
-    "title": "Geliştirme"
-   },
-   {
-    "at": "1:04",
-    "title": "Derleme"
-   },
-   {
-    "at": "1:39",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "npm create vite@latest app -- --template react-ts",
-   "cd app && npm install",
-   "npm run dev",
-   "npm run build"
-  ],
-  "notes": [
-   "Görüntüleri kendi testimden ve vite.dev'den aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "biomejs/biome",
-  "title": "Biome Kurulum: Prettier 2,9 sn, Biome 0,13 sn (Biçimlendirme + Lint Tek Araçta)",
-  "licenseParas": [
-   "Biome, JavaScript ve TypeScript projeleri için açık kaynak bir biçimlendirici ve lint aracı. Rust ile yazılmış, MIT ya da Apache 2.0 lisansıyla kullanılabiliyor."
-  ],
-  "intro": [
-   "Biome, JavaScript ve TypeScript projeleri için açık kaynak bir biçimlendirici ve lint aracı. Rust ile yazılmış, MIT ya da Apache 2.0 lisansıyla kullanılabiliyor.",
-   "Videoda Biome'u bir projeye kurup hızını Prettier ile karşılaştırıyoruz. Sonra içine bilerek hata koyduğum küçük bir dosyada lint uyarılarına ve otomatik düzeltmelere bakıyoruz.",
-   "Testi kendi bilgisayarımda yaptım (Apple M3, biome 2.6.10, prettier 3.10.2). three.js'in 758 dosyalık kaynak kodunda, dosyaları değiştirmeden biçim kontrolü yaptırdım. Isınmış çalıştırmada Prettier 2,90 sn, Biome 0,13 sn sürdü. Yüzde 97 Prettier uyumu ve 750'den fazla kural bilgisi Biome'un README'sinden."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:32",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:50",
-    "title": "Hız"
-   },
-   {
-    "at": "1:18",
-    "title": "Lint"
-   },
-   {
-    "at": "1:57",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "npm i -D -E @biomejs/biome",
-   "npx biome init",
-   "npx biome lint .",
-   "npx biome check --write ."
-  ],
-  "notes": [
-   "Görüntüleri kendi testimden ve biomejs.dev'den aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "pnpm/pnpm",
-  "title": "pnpm Kurulum: npm 1,24 sn, pnpm 0,18 sn (Aynı Proje, Daha Sıkı node_modules)",
-  "licenseParas": [],
-  "intro": [
-   "pnpm, npm yerine kullanabileceğin açık kaynak (MIT) bir paket yöneticisi. Aynı package.json ile çalışıyor, komutlar da neredeyse aynı.",
-   "Videoda pnpm'i kurup aynı Vite + React projesini npm ve pnpm ile kuruyoruz. Sonra node_modules klasörlerini karşılaştırıyor, package.json'da olmayan bir paketi çağırınca ne olduğuna bakıyoruz.",
-   "Testi kendi bilgisayarımda yaptım (Apple M3, pnpm 12.26.0, npm 11.12.1). Her denemede kilit dosyasını ve node_modules'u sildim, iki aracın da önbelleği doluydu. Üçüncü çalıştırmada npm 1,24 sn, pnpm 0,18 sn sürdü. Büyük projelerde ve boş önbellekte sonuç değişir."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:27",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:47",
-    "title": "Hız"
-   },
-   {
-    "at": "1:12",
-    "title": "Sıkı kurallar"
-   },
-   {
-    "at": "1:58",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "npm install -g pnpm",
-   "pnpm install",
-   "pnpm add <paket>",
-   "pnpm run dev"
-  ],
-  "notes": [
-   "Görüntüleri kendi testimden ve pnpm.io'dan aldım."
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "honojs/hono",
-  "title": "Hono Kurulum: Tek Dosya Node, Bun ve Deno'da Çalıştı (Küçük Web Çatısı, TypeScript)",
-  "licenseParas": [],
-  "intro": [
-   "Hono, web sunucusu ve API yazmak için açık kaynak (MIT) küçük bir çatı. Web standartları üzerine kurulu olduğu için aynı kod farklı çalışma ortamlarında çalışabiliyor.",
-   "Videoda Hono'yu kurup beş satırlık bir uygulama yazıyoruz. Sonra aynı dosyayı Node, Bun ve Deno'da başlatıp üçüne de istek atıyoruz.",
-   "Testi kendi bilgisayarımda yaptım (hono 4.13.23, Node 26.0.0, Bun 1.3.10, Deno 2.9.6). Uygulama dosyası hiç değişmedi, her ortam için yalnızca 2-3 satırlık bir başlatıcı yazdım. Cloudflare Workers desteği ve 12 kB sınırı Hono'nun sitesindeki bilgiden, onları ben denemedim."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:27",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:46",
-    "title": "İlk uygulama"
-   },
-   {
-    "at": "1:06",
-    "title": "Üç ortam"
-   },
-   {
-    "at": "1:46",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "npm install hono @hono/node-server   (ya da: npm create hono@latest)"
-  ],
-  "notes": [
-   "import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Merhaba AIRepo!')) export default app"
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
-  "fetchedAt": "2026-12-23T18:37:28.616Z"
- },
- {
-  "repo": "electric-sql/pglite",
-  "title": "PGlite Kurulum: Docker'sız PostgreSQL, Tek npm Paketi (WASM, Node.js)",
-  "licenseParas": [],
-  "intro": [
-   "PGlite, PostgreSQL'in WebAssembly'ye derlenmiş açık kaynak (Apache 2.0) hâli. Bir npm paketi olarak geliyor; ayrı bir sunucu ya da Docker gerekmiyor.",
-   "Videoda PGlite'ı Node.js projesine kurup bir tablo açıyoruz. Sonra programı kapatıp yeniden çalıştırıyor, verinin diskte kalıp kalmadığına bakıyoruz.",
-   "Testi kendi bilgisayarımda yaptım (PGlite 0.6.1, Node 26). Sürüm sorgusu PostgreSQL 19.0 döndürdü. İlk açılış veritabanını sıfırdan kurduğu için 4,9 sn, ikinci açılış 0,6 sn sürdü. Eski satırlar yerinde duruyordu. 3 MB boyutu ve pgvector/PostGIS desteği README'den."
-  ],
-  "chapters": [
-   {
-    "at": "0:00",
-    "title": "Giriş"
-   },
-   {
-    "at": "0:24",
-    "title": "Kurulum"
-   },
-   {
-    "at": "0:41",
-    "title": "İlk tablo"
-   },
-   {
-    "at": "0:57",
-    "title": "Kalıcılık"
-   },
-   {
-    "at": "1:42",
-    "title": "Kapanış"
-   }
-  ],
-  "commands": [
-   "npm install @electric-sql/pglite"
-  ],
-  "notes": [
-   "import { PGlite } from '@electric-sql/pglite' const db = new PGlite('./veri') await db.exec(`create table repolar (ad text, yildiz int)`) await db.query('select version()') await db.close()"
   ],
   "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
   "fetchedAt": "2026-12-23T18:37:28.616Z"
