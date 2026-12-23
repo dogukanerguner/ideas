@@ -1,0 +1,51 @@
+{
+  "id": "dogukanerguner/vithree",
+  "owner": "dogukanerguner",
+  "name": "vithree",
+  "fullName": "dogukanerguner/vithree",
+  "url": "https://github.com/dogukanerguner/vithree",
+  "description": "Write three.js, get a film. Code-driven, frame-accurate 3D video — cartoons, motion graphics, promos — rendered from WebGL to mp4 with sound.",
+  "homepage": null,
+  "stars": 0,
+  "forks": 0,
+  "openIssues": 0,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "animation",
+    "cartoon",
+    "creative-coding",
+    "ffmpeg",
+    "motion-graphics",
+    "programmatic-video",
+    "threejs",
+    "video",
+    "webgl"
+  ],
+  "createdAt": "2026-12-23T11:30:10Z",
+  "pushedAt": "2026-12-23T13:37:25Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/219527818?v=4",
+  "readme": "Write three.js. Get a film. Code-driven, frame-accurate 3D video — cartoons, motion graphics, promos — rendered straight from WebGL to mp4, with sound. Both clips are in this repo as code. No video files, no audio files, no 3D models — every pixel and every sample is generated. ▶ Watch them in full quality, with sound · Türkçe",
+  "category": "genmedia",
+  "categories": [
+    "genmedia",
+    "ui"
+  ],
+  "tags": [
+    "animation",
+    "cartoon",
+    "creative-coding",
+    "ffmpeg",
+    "motion-graphics",
+    "programmatic-video",
+    "threejs",
+    "video",
+    "webgl",
+    "3d",
+    "javascript"
+  ],
+  "addedAt": "2026-12-23T14:37:44.446Z",
+  "updatedAt": "2026-12-23T14:37:44.446Z",
+  "manualCategory": true
+}
