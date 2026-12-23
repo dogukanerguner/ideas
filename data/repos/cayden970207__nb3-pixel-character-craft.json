@@ -1,0 +1,50 @@
+{
+  "id": "cayden970207/nb3-pixel-character-craft",
+  "owner": "cayden970207",
+  "name": "nb3-pixel-character-craft",
+  "fullName": "cayden970207/nb3-pixel-character-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "homepage": null,
+  "stars": 1588,
+  "forks": 190,
+  "openIssues": 4,
+  "language": "Python",
+  "license": "Other",
+  "topics": [
+    "agent-skill",
+    "cc0",
+    "gamedev",
+    "godot",
+    "indie-game",
+    "isometric",
+    "nano-banana-3",
+    "pixel-art",
+    "sprite-sheet",
+    "top-down"
+  ],
+  "createdAt": "2026-12-13T03:00:55Z",
+  "pushedAt": "2026-12-18T11:12:10Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/254628825?v=4",
+  "readme": "Part of the ☕ Pixel Barista curated pixel-art game craft collection. V3 (v3.0.0) — Now Supporting Humanoids AND 🆕 Non-Human Parametric 8-Dir Quadruped Pets (quad_iso8 — Dogs, Cats, Teacup Piggies, Spirit Foxes + Live Agent Anatomy Sliders!) alongside iso8 · topdown4 · side2 (MapleStory Style)! Pick a Studio Style Starter → Restyle into Your Character or Pet in Nano Banana 3 → Stamp onto 100% Clean-Room CC0 2-Bone IK Mannequins → Native-Pitch Extract & Auto-Mirror into a Game-Ready Sprite Sheet for Godot 4 / Unity / Phaser 3 / RPG Maker. V3 重磅升级：正式迈入「非人类 8 向像素生物」时代！新增参数化四足 4-Leg 2-Bone IK 引擎（内置 cat_chibi / dog_shiba / teacup_piggy / fox_spirit 四大物种白模），并支持 Agent…",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "agent-skill",
+    "cc0",
+    "gamedev",
+    "godot",
+    "indie-game",
+    "isometric",
+    "nano-banana-3",
+    "pixel-art",
+    "sprite-sheet",
+    "top-down",
+    "python"
+  ],
+  "addedAt": "2026-12-23T15:14:01.987Z",
+  "updatedAt": "2026-12-23T15:14:01.987Z"
+}
