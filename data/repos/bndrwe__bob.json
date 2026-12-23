@@ -1,0 +1,51 @@
+{
+  "id": "bndrwe/bob",
+  "owner": "Bndrwe",
+  "name": "bob",
+  "fullName": "Bndrwe/bob",
+  "url": "https://github.com/Bndrwe/bob",
+  "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+  "homepage": "https://github.com/bndrwe/bob/releases/latest",
+  "stars": 3051,
+  "forks": 271,
+  "openIssues": 46,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "3d",
+    "agents",
+    "ai-agents",
+    "cad",
+    "llm-tools",
+    "mcp",
+    "path-tracing",
+    "rattle",
+    "render",
+    "rendering"
+  ],
+  "createdAt": "2026-12-18T20:56:48Z",
+  "pushedAt": "2026-12-22T14:39:51Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/208378793?v=4",
+  "readme": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. Bob is built for AI agents. You tell your agent what you want; it writes a short Bob script, reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video. To edit by hand, open Bob's files in Blender or any 3D tool.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents",
+    "mcp"
+  ],
+  "tags": [
+    "3d",
+    "ai-agents",
+    "cad",
+    "llm-tools",
+    "mcp",
+    "path-tracing",
+    "rattle",
+    "render",
+    "rendering",
+    "llm",
+    "python"
+  ],
+  "addedAt": "2026-12-23T00:24:44.565Z",
+  "updatedAt": "2026-12-23T00:24:44.565Z"
+}
