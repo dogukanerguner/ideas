@@ -1,0 +1,48 @@
+{
+  "id": "obra/superpowers",
+  "owner": "obra",
+  "name": "superpowers",
+  "fullName": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "homepage": null,
+  "stars": 342740,
+  "forks": 30348,
+  "openIssues": 247,
+  "language": "Shell",
+  "license": "MIT",
+  "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+  ],
+  "createdAt": "2025-10-09T19:45:18Z",
+  "pushedAt": "2026-12-18T17:52:18Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/45416?v=4",
+  "readme": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code Hermes Agent Muse The Basic Workflow When Something Goes Wrong Community What's Inside Philosophy Contributing Updating License Visual companion telemetry",
+  "category": "ai-coding",
+  "categories": [
+    "ai-coding",
+    "ai-agents"
+  ],
+  "tags": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers",
+    "ai-agents",
+    "shell"
+  ],
+  "addedAt": "2026-12-23T15:14:05.114Z",
+  "updatedAt": "2026-12-23T15:14:05.114Z"
+}
