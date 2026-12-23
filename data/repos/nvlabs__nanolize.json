@@ -1,0 +1,47 @@
+{
+  "id": "nvlabs/nanolize",
+  "owner": "NVlabs",
+  "name": "nanolize",
+  "fullName": "NVlabs/nanolize",
+  "url": "https://github.com/NVlabs/nanolize",
+  "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+  "homepage": "https://nvlabs.github.io/nanolize/",
+  "stars": 1964,
+  "forks": 131,
+  "openIssues": 35,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "llm",
+    "mcp",
+    "token-efficiency"
+  ],
+  "createdAt": "2026-12-04T16:03:58Z",
+  "pushedAt": "2026-12-23T15:11:12Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/2695301?v=4",
+  "readme": "nano-skill is an always-on skill that keeps agent-written code lean from the first pass—across general software and Code2Video (GLSL, Three.js, Blender, C++). nanolize rewrites any existing repository into a compact nano repo while preserving every behavior you select.",
+  "category": "ai-coding",
+  "categories": [
+    "ai-coding",
+    "ai-agents",
+    "mcp"
+  ],
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "llm",
+    "mcp",
+    "token-efficiency",
+    "claude",
+    "python"
+  ],
+  "addedAt": "2026-12-23T15:14:11.172Z",
+  "updatedAt": "2026-12-23T15:14:11.172Z"
+}
