@@ -1,0 +1,48 @@
+{
+  "id": "stencil-hq/tern",
+  "owner": "stencil-hq",
+  "name": "tern",
+  "fullName": "stencil-hq/tern",
+  "url": "https://github.com/stencil-hq/tern",
+  "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+  "homepage": "https://stencil.so/tern",
+  "stars": 2863,
+  "forks": 271,
+  "openIssues": 143,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "cross-platform",
+    "developer-tools",
+    "gpu-rendering",
+    "remote-terminal",
+    "rust",
+    "terminal",
+    "terminal-emulator",
+    "terminal-multiplexer"
+  ],
+  "createdAt": "2026-12-08T23:15:03Z",
+  "pushedAt": "2026-12-22T23:54:09Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/290938359?v=4",
+  "readme": "A neoterminal for the Electron-weary. Tern is a multiplexing terminal on Stencil's own native UI stack — a retained DOM, a CSS engine, text shaping and a GPU renderer, all in Rust — with no web view or bundled Chromium behind the interface. Sessions outlive the window, follow you to every screen, and keep the apps you ⌘-Tab to beside your shell.",
+  "category": "cli",
+  "categories": [
+    "cli",
+    "ai-agents"
+  ],
+  "tags": [
+    "ai-agents",
+    "cross-platform",
+    "developer-tools",
+    "gpu-rendering",
+    "remote-terminal",
+    "rust",
+    "terminal",
+    "terminal-emulator",
+    "terminal-multiplexer"
+  ],
+  "addedAt": "2026-12-23T00:24:47.184Z",
+  "updatedAt": "2026-12-23T00:24:47.184Z"
+}
