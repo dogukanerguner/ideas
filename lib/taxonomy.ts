@@ -57,6 +57,7 @@ export const CATEGORIES: Category[] = [
       "code generation": 3, "vscode extension": 2, "in your terminal": 3, "autonomous coding": 5,
       "software engineer": 2, "software development agent": 5, "claude code": 4, codex: 2, copilot: 3,
       cursor: 2, "vibe coding": 5, "app builder": 2, "ai code": 4, "code editor": 1, "lives in your terminal": 4,
+      "agent skills": 6, "claude code skills": 7, "skill.md": 5, "agent-skills": 6,
       "ai powered development": 4, "coding": 1.5,
     },
   },
