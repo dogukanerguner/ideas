@@ -1,16 +1,15 @@
 [
  {
-  "repo": "hindsightai/hindsight",
-  "title": "Hindsight Kurulumu: Claude Code ve Codex'e Öğrenen Hafıza, Ajanı Daha Az Düzelt (Ücretsiz)",
-  "licenseParas": [
-   "Lisans MIT, ücretsiz ve açık kaynak."
-  ],
+  "repo": "clipy-recorder/clipy",
+  "title": "Clipy Kurulumu: Ekran Kaydını Claude Code'a Ver, Hatayı Yazma Göster (Açık Kaynak)",
+  "licenseParas": [],
   "intro": [
-   "Hindsight, kodlama ajanların için açık kaynak bir hafıza. Bir düzeltmenin çoğu koddan çıkıyor ama son adım çoğu zaman bir proje kararına bağlı: bir yuvarlama kuralı, bir yeniden deneme listesi. Bu kararlar commit mesajlarında ve eski konuşmalarda kalıyor. Hindsight her repo için bir hafıza bankası açıyor, git geçmişini ve ajanla konuşmalarını arka planda bu bankaya alıyor, ajan işe başlarken ilgili kararları önüne koyuyor.",
-   "Videoda önce kodlama ajanları paketini Claude Code'a tek komutla kuruyoruz. Kurulum ne ekliyor, yerel modda ne lazım, hafıza nerede duruyor, hepsine bakıyoruz. Sonra nasıl öğrendiğini anlatıyoruz: gelen bilgiden olgular çıkıyor, olgular gözlemlerde birleşiyor, yeni bilgi eskisinin üstüne yazılmıyor, güncelleniyor. Mimari, kurallar ve süren işler için de sayfalar yazıyor, yeni oturum bunlarla başlıyor. En sonda da işe yarıyor mu ona bakıyoruz.",
-   "Projenin kendi testine göre (AMB sdebench, 61 gerçek repo işi, her biri 3 kez) çözülen iş sayısı değişmemiş, hafızalı da hafızasız da 61 işin 60 ya da 61'i çözülüyor. Değişen, ajanı ne kadar düzelttiğin. Claude Code'da iş başına düzeltme 0,85'ten 0,36'ya, maliyet 0,445 dolardan 0,338 dolara inmiş. Codex CLI'da düzeltme 1,34'ten 0,47'ye, maliyet 0,577 dolardan 0,276 dolara inmiş. Proje LongMemEval testinde de %94,6 bildiriyor, bu Ocak 2026 rakamı ve grafikteki diğer araçların puanları kendi beyanları. Bu sayıların hepsi projenin kendi ölçümü, biz tekrar ölçmedik.",
-   "Bilmen gerekenler. Kurulum hafızanın nerede duracağını soruyor ve varsayılan seçenek Hindsight Cloud. Cloud kullandıkça ödenen bir hizmet, başta ücretsiz kredi veriyor, ayrıca token istiyor ve proje hafızan onların sunucusunda duruyor. Ücretsiz yol yerel mod (daemon): bilgisayarında uv olmalı, bilgiyi ayıklamak için bir dil modeli lazım. OpenAI, Anthropic, Gemini ya da Groq anahtarı yoksa Claude Code'un kendisini kullanıyor, yani kullanım senin hesabından gidiyor. Mac'te bir de güncel Rust gerekiyor. İlk açılışta bir iki tur hafıza boş gelebilir. Varsayılan ayarda her proje hafıza alıyor, istersen optInOnly ile seçtiğin klasörlerle sınırlıyorsun. Banka repoya ait, Claude Code, Codex ve diğer ajanlar aynı bankayı kullanıyor. Kendi sunucunu Docker ile de kurabilirsin.",
-   "Lisans MIT, ücretsiz ve açık kaynak."
+   "Clipy, yapay zekâ ajanları için yapılmış açık kaynak bir ekran kaydedici. Ekranını kaydediyorsun, hatayı gösterip konuşuyorsun. Durdurduğunda Clipy bir recording.arec dosyası yazıyor. Bu düz bir Markdown dosyası, içinde zaman damgalı konuşma metni, önemli anlar ve her anın ekran görüntüsü var. Claude Code, Codex, Cursor ya da dosya okuyabilen başka bir ajan bu dosyayı okuyup işe koyuluyor. Hatayı uzun uzun yazmana, ekran görüntüsü yapıştırmana gerek kalmıyor.",
+   "Videoda iki kurulum yolunu anlatıyoruz. Birincisi komut satırı aracı: Node 18.17 ve üstü ile ffmpeg yeterli, hesap istemiyor, kayıt bilgisayarında kalıyor. İkincisi Claude Code eklentisi: prompt kutusunun üstüne bir Record with Clipy düğmesi ve bir /record komutu ekliyor. Düğme kaydı kendisi yapmıyor, bilgisayarında ya hazır Clipy uygulaması (Mac, Windows) ya da Clipy Local açık olmalı. Clipy Local bu repodaki açık kaynak masaüstü uygulaması ve hesap istemiyor ama hazır indirme dosyası yok, Rust ve pnpm ile kendin derliyorsun.",
+   "Türkçe konuşacaksan dikkat et. README'deki hızlı başlangıçta indirilen english-fast modeli İngilizceden başka dil anlamıyor. Çok dilli Whisper base modelini (multilingual) indirip dili tr yapman gerekiyor. Repodaki kodda tr bu modelin desteklediği diller arasında. Türkçe metnin ne kadar doğru çıktığını biz denemedik.",
+   "Önemli anları varsayılan olarak bilgisayarındaki kurallar seçiyor: tıklamalar, çizimler, Control ile yapılan vurgular, imlecin durduğu yerler. \"Şu buton\", \"burada bozuluyor\" gibi sözleri de yakalamasını istersen Ollama, LM Studio ya da kendi API anahtarınla bir model eklemen gerekiyor. Codex ve Cursor için setup komutu bir beceri ile MCP sunucusunu kuruyor. MCP sunucusu Clipy hesabındaki kayıtları okumak için, giriş istiyor. Yerel kayıtlarda ajan doğrudan dosyayı okuyor, MCP gerekmiyor.",
+   "İşe yarıyor mu kısmında repodaki docs/hosted-vs-local.md belgesine bakıyoruz. Orada bir katkıcı aynı arayüz hatasını Windows'ta iki yolla kaydedip ajana \"hata ne, nerede oluyor\" diye sormuş. İki kayıtta da ajan hatayı ve sayfayı doğru bulmuş. Barındırılan kayıtta çok daha fazla ayrıntı var (17 önemli an, tıklama verisi), yerel kayıtta önemli an seçilmemiş. Yerel ekran kaydı Windows'ta ffmpeg hatası verip başlamamış, video başka bir araçla alınıp içe aktarılmış. Bu tek bir deneme, ölçüm sayılmaz.",
+   "Fiyat ve gizlilik. Kod Apache-2.0, ücretsiz ve açık kaynak. Hazır Clipy uygulaması barındırılan bir hizmet: 7 gün ücretsiz deneme var, kart istemiyor, Pro aylık 9 dolar ya da yıllık 72 dolar. Hazır uygulamada konuşma metni, tıkladığın yerlerin adları ve imleç/tuş hareketlerinden bir örnek Clipy'ye gidiyor, Windows'ta ses de metne çevrilmek için gidip sonra siliniyor. Komut satırının yerel modunda ve Clipy Local'de, sen bir sağlayıcı eklemedikçe Clipy'ye kayıt gitmiyor. Ama ajanın okuduğu dosyayı ve ekran görüntülerini kendi model sağlayıcısına gönderdiğini unutma. Düğmeyle kayıt 10 dakikada kendiliğinden duruyor, /record ile 29 dakikaya kadar uzatabiliyorsun. Düğme Mac ve Windows'ta çalışıyor, Claude Code 2.1.328 ve üstünü istiyor. Linux'ta Clipy Local X11'de çalışıyor, Wayland desteği üzerinde hâlâ çalışılıyor."
   ],
   "chapters": [
    {
@@ -18,35 +17,39 @@
     "title": "Giriş"
    },
    {
-    "at": "0:45",
+    "at": "0:36",
     "title": "Kurulum"
    },
    {
-    "at": "1:42",
-    "title": "Nasıl öğreniyor"
+    "at": "1:36",
+    "title": "Ajan ne görüyor"
    },
    {
-    "at": "2:58",
-    "title": "İşe yarıyor mu"
+    "at": "2:42",
+    "title": "Hatayı buluyor mu"
    },
    {
-    "at": "4:04",
+    "at": "3:50",
     "title": "Kapanış"
    }
   ],
   "commands": [
-   "Claude Code, hafıza bu bilgisayarda: npx @vectorize-io/hindsight-coding-agents install claude-code --server daemon",
-   "Bulunan bütün ajanlara: npx @vectorize-io/hindsight-coding-agents install all",
-   "Kendi sunucuna bağlamak: npx @vectorize-io/hindsight-coding-agents install claude-code --server self-hosted --api-url http://localhost:8888",
-   "Geri almak: npx @vectorize-io/hindsight-coding-agents uninstall claude-code",
-   "Kendi sunucun (Docker): docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest",
-   "Yerel mod için gereken: uv, bir dil modeli (API anahtarı ya da Claude Code), Mac'te güncel Rust"
+   "Komut satırı (Node 18.17+ ve ffmpeg): npm i -g @clipy/cli",
+   "Türkçe konuşma modeli: clipy models download multilingual",
+   "Konuşma motoru: clipy speech install",
+   "Türkçe ayarı: export CLIPY_TRANSCRIBE_MODEL=multilingual ve export CLIPY_TRANSCRIBE_LANGUAGE=tr",
+   "Kontrol: clipy doctor --local",
+   "Kayıt: clipy record --local --mic --max 120",
+   "Claude Code eklenti pazarı: /plugin marketplace add clipy-recorder/clipy",
+   "Record düğmesi: /plugin install clipy-record@clipy",
+   "/record komutu: /plugin install record@clipy",
+   "Codex için: npx @clipy/cli@latest setup codex (Cursor için cursor)"
   ],
   "notes": [
-   "Görüntüler Hindsight'tan: README'deki demo videosu (sunucunun yüzü kapatıldı, altyazı bandı kesildi, ses kullanılmadı), README'deki retain animasyonu ve LongMemEval grafiği. Düzeltme ve maliyet tablosu Hindsight belgelerindeki coding agents sayfasından. Öğrenme akışı kartı temsilî, belgelerden özetlendi. Terminal kartındaki komutlar belgelerden. Hindsight'ı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 23 Aralık 2026 (76.049)."
+   "Görüntüler Clipy README'sinden: uygulama ve Chrome eklentisi ekranları. Ekranlardaki kamera balonu ve profil resimleri kapatıldı. AREC kartındaki metin repodaki örnek recording.arec dosyasından kısaltıldı. Test kartı docs/hosted-vs-local.md belgesinden. Akış kartı ve Claude Code düğmesi kartı temsilî, README'den çizildi. Terminal kartlarındaki komutlar README'den alındı, temsilî gösterim. Clipy'yi bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026 (5.225)."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "anthropics/claude-code",
@@ -102,8 +105,8 @@
   "notes": [
    "Demo görüntülerini anthropics/claude-code README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "cathrynlavery/diagram-design",
@@ -150,8 +153,8 @@
   "notes": [
    "Görüntüleri diagram-design README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "n8n-io/n8n",
@@ -200,8 +203,8 @@
   "notes": [
    "Görüntüleri n8n README'sinden, n8n.io ve docs.n8n.io sayfalarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "significant-gravitas/autogpt",
@@ -250,8 +253,8 @@
   "notes": [
    "Demo görüntülerini AutoGPT'nin tanıtım videosundan (agpt.co) ve README'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "blader/humanizer",
@@ -297,8 +300,8 @@
   "notes": [
    "Örnek metinleri blader/humanizer README'sinden, görüntüleri Wikipedia ve GitHub'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "lemomo-ai/lemo-opuscar",
@@ -351,8 +354,8 @@
   "notes": [
    "Film görüntüleri: Lemo-Opuscar demo filmleri (Opuscar 98, Swiss Motion Graphics), LemoLab × Claude, CC BY 4.0. Galeri ekranı lemomo-ai.github.io/lemo-opuscar."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "agricidaniel/claude-seo",
@@ -403,8 +406,8 @@
   "notes": [
    "Görüntüleri claude-seo README'sinden ve claude-seo.md sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "openai/codex",
@@ -455,8 +458,8 @@
   "notes": [
    "Görüntüleri openai/codex README'sinden ve Codex belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "kajisho5/ffmpeg-skill",
@@ -503,8 +506,8 @@
   "notes": [
    "Görüntüleri ffmpeg-skill README'sinden ve kajisho5.github.io/ffmpeg-skill sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "anomalyco/opencode",
@@ -552,8 +555,8 @@
   "notes": [
    "Görüntüleri anomalyco/opencode README'sinden ve opencode.ai sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "f/prompts.chat",
@@ -598,8 +601,8 @@
   "notes": [
    "Görüntüleri prompts.chat sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "open-webui/open-webui",
@@ -649,8 +652,8 @@
   "notes": [
    "Demo görüntülerini Open WebUI README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "upstash/context7",
@@ -694,8 +697,8 @@
   "notes": [
    "Görüntüleri context7.com sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "remotion-dev/remotion",
@@ -740,8 +743,8 @@
   "notes": [
    "Görüntüleri remotion-dev/remotion README'sinden, remotion.dev sitesinden ve bu kanalın kendi videosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "openai/whisper",
@@ -784,8 +787,8 @@
   "notes": [
    "Diyagramı ve ölçümleri openai/whisper README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "doorlessai/stickman-video-director",
@@ -826,8 +829,8 @@
   "notes": [
    "Örnek videoları kaomei/stickman-video-director README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "firecrawl/firecrawl",
@@ -877,8 +880,8 @@
   "notes": [
    "Görselleri firecrawl/firecrawl README'sinden ve firecrawl.dev sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "ggml-org/llama.cpp",
@@ -922,8 +925,8 @@
   "notes": [
    "Görselleri ggml-org/llama.cpp README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "mem0ai/mem0",
@@ -970,8 +973,8 @@
   "notes": [
    "Görselleri mem0ai/mem0 README'sinden ve belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "excalidraw/excalidraw",
@@ -1015,8 +1018,8 @@
   "notes": [
    "Örnek Mermaid: flowchart TD A[Fikir] -->|taslak| B[Tasarım] B --> C{Ekip onayladı mı?} C -->|evet| D[Kodla] C -->|hayır| B D --> E[Yayına al]"
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "cloudflare/security-audit-skill",
@@ -1059,8 +1062,8 @@
   "notes": [
    "Görselleri Cloudflare Blog'daki \"Build your own vulnerability harness\" yazısından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "zarazhangrui/frontend-slides",
@@ -1103,8 +1106,8 @@
   "notes": [
    "Görselleri zarazhangrui/frontend-slides README demosundan ve beautiful-html-templates (MIT) ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "louislam/uptime-kuma",
@@ -1148,8 +1151,8 @@
   "notes": [
    "Görselleri louislam/uptime-kuma README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "e2b-dev/e2b",
@@ -1199,8 +1202,8 @@
   "notes": [
    "Görselleri e2b.dev, e2b.dev/docs, e2b.dev/pricing ve e2b-dev/E2B README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "nocodb/nocodb",
@@ -1246,8 +1249,8 @@
   "notes": [
    "Görselleri nocodb/nocodb README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "feitangyuan/onetake",
@@ -1292,8 +1295,8 @@
   "notes": [
    "Videodaki filmler (domino, onetake launch, onetake 2.0, clawd) feitangyuan/onetake reposundaki örnek filmlerdir."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "leonxlnx/earshot",
@@ -1340,8 +1343,8 @@
   "notes": [
    "Görselleri ve sesler earshot tanıtım videosundan ve earshot sitesinden (earshot'un ürettiği örnek sesler) aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "usebruno/bruno",
@@ -1385,8 +1388,8 @@
   "notes": [
    "Görselleri usebruno/bruno README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "docling-project/docling",
@@ -1432,8 +1435,8 @@
   "notes": [
    "Görselleri docling-project/docling belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "twentyhq/twenty",
@@ -1479,8 +1482,8 @@
   "notes": [
    "Görselleri twentyhq/twenty README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "infiniflow/ragflow",
@@ -1525,8 +1528,8 @@
   "notes": [
    "Görselleri infiniflow/ragflow README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "jesseduffield/lazygit",
@@ -1568,8 +1571,8 @@
   "notes": [
    "Görüntüleri jesseduffield/lazygit README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "astral-sh/uv",
@@ -1617,8 +1620,8 @@
   "notes": [
    "Görseller astral-sh/uv README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "gradio-app/gradio",
@@ -1665,8 +1668,8 @@
   "notes": [
    "Görselleri gradio-app/gradio README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "karpathy/nanochat",
@@ -1711,8 +1714,8 @@
   "notes": [
    "Görselleri ve sohbet örneği karpathy/nanochat README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "coollabsio/coolify",
@@ -1753,8 +1756,8 @@
   "notes": [
    "Görselleri coollabsio/coolify README ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "junegunn/fzf",
@@ -1797,8 +1800,8 @@
   "notes": [
    "Görselleri junegunn/fzf README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "starship/starship",
@@ -1843,8 +1846,8 @@
   "notes": [
    "Görüntüleri starship/starship README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "coder/code-server",
@@ -1886,8 +1889,8 @@
   "notes": [
    "Görselleri coder/code-server README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "shadcn-ui/ui",
@@ -1930,8 +1933,8 @@
   "notes": [
    "Görselleri ui.shadcn.com'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -1972,8 +1975,8 @@
   "notes": [
    "Görselleri ve tasarım sistemi örneği (Serenity Spa) nextlevelbuilder/ui-ux-pro-max-skill README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "ajeetdsouza/zoxide",
@@ -2016,8 +2019,8 @@
   "notes": [
    "Görüntüleri ajeetdsouza/zoxide README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "charmbracelet/gum",
@@ -2059,8 +2062,8 @@
   "notes": [
    "Görüntüleri charmbracelet/gum README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "burntsushi/ripgrep",
@@ -2100,8 +2103,8 @@
   "notes": [
    "Görseller BurntSushi/ripgrep README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "fastapi/fastapi",
@@ -2142,8 +2145,8 @@
   "notes": [
    "from fastapi import FastAPI from pydantic import BaseModel app = FastAPI() class Repo(BaseModel): ad: str yildiz: int @app.get(\"/repolar\") def listele(en_az: int = 0) -> list[Repo]: ..."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "duckdb/duckdb",
@@ -2182,8 +2185,8 @@
   "notes": [
    "import duckdb duckdb.sql(\"SELECT * FROM 'repolar.csv' LIMIT 3\").show() duckdb.sql(\"SELECT dil, count(*) AS repo, round(avg(yildiz)) AS ort_yildiz FROM 'repolar.csv' GROUP BY dil ORDER BY repo DESC\").show() duckdb.sql(\"COPY (FROM 'repolar.csv') TO 'repolar.parquet'\")"
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "vitejs/vite",
@@ -2225,8 +2228,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve vite.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "biomejs/biome",
@@ -2270,8 +2273,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve biomejs.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "pnpm/pnpm",
@@ -2313,8 +2316,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve pnpm.io'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "honojs/hono",
@@ -2353,8 +2356,8 @@
   "notes": [
    "import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Merhaba AIRepo!')) export default app"
   ],
-  "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
-  "fetchedAt": "2026-12-23T19:29:22.210Z"
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
  },
  {
   "repo": "electric-sql/pglite",
@@ -2392,6 +2395,55 @@
   ],
   "notes": [
    "import { PGlite } from '@electric-sql/pglite' const db = new PGlite('./veri') await db.exec(`create table repolar (ad text, yildiz int)`) await db.query('select version()') await db.close()"
+  ],
+  "readmeCheckedAt": "2026-12-24T06:36:41.302Z",
+  "fetchedAt": "2026-12-24T06:36:41.302Z"
+ },
+ {
+  "repo": "hindsightai/hindsight",
+  "title": "Hindsight Kurulumu: Claude Code ve Codex'e Öğrenen Hafıza, Ajanı Daha Az Düzelt (Ücretsiz)",
+  "licenseParas": [
+   "Lisans MIT, ücretsiz ve açık kaynak."
+  ],
+  "intro": [
+   "Hindsight, kodlama ajanların için açık kaynak bir hafıza. Bir düzeltmenin çoğu koddan çıkıyor ama son adım çoğu zaman bir proje kararına bağlı: bir yuvarlama kuralı, bir yeniden deneme listesi. Bu kararlar commit mesajlarında ve eski konuşmalarda kalıyor. Hindsight her repo için bir hafıza bankası açıyor, git geçmişini ve ajanla konuşmalarını arka planda bu bankaya alıyor, ajan işe başlarken ilgili kararları önüne koyuyor.",
+   "Videoda önce kodlama ajanları paketini Claude Code'a tek komutla kuruyoruz. Kurulum ne ekliyor, yerel modda ne lazım, hafıza nerede duruyor, hepsine bakıyoruz. Sonra nasıl öğrendiğini anlatıyoruz: gelen bilgiden olgular çıkıyor, olgular gözlemlerde birleşiyor, yeni bilgi eskisinin üstüne yazılmıyor, güncelleniyor. Mimari, kurallar ve süren işler için de sayfalar yazıyor, yeni oturum bunlarla başlıyor. En sonda da işe yarıyor mu ona bakıyoruz.",
+   "Projenin kendi testine göre (AMB sdebench, 61 gerçek repo işi, her biri 3 kez) çözülen iş sayısı değişmemiş, hafızalı da hafızasız da 61 işin 60 ya da 61'i çözülüyor. Değişen, ajanı ne kadar düzelttiğin. Claude Code'da iş başına düzeltme 0,85'ten 0,36'ya, maliyet 0,445 dolardan 0,338 dolara inmiş. Codex CLI'da düzeltme 1,34'ten 0,47'ye, maliyet 0,577 dolardan 0,276 dolara inmiş. Proje LongMemEval testinde de %94,6 bildiriyor, bu Ocak 2026 rakamı ve grafikteki diğer araçların puanları kendi beyanları. Bu sayıların hepsi projenin kendi ölçümü, biz tekrar ölçmedik.",
+   "Bilmen gerekenler. Kurulum hafızanın nerede duracağını soruyor ve varsayılan seçenek Hindsight Cloud. Cloud kullandıkça ödenen bir hizmet, başta ücretsiz kredi veriyor, ayrıca token istiyor ve proje hafızan onların sunucusunda duruyor. Ücretsiz yol yerel mod (daemon): bilgisayarında uv olmalı, bilgiyi ayıklamak için bir dil modeli lazım. OpenAI, Anthropic, Gemini ya da Groq anahtarı yoksa Claude Code'un kendisini kullanıyor, yani kullanım senin hesabından gidiyor. Mac'te bir de güncel Rust gerekiyor. İlk açılışta bir iki tur hafıza boş gelebilir. Varsayılan ayarda her proje hafıza alıyor, istersen optInOnly ile seçtiğin klasörlerle sınırlıyorsun. Banka repoya ait, Claude Code, Codex ve diğer ajanlar aynı bankayı kullanıyor. Kendi sunucunu Docker ile de kurabilirsin.",
+   "Lisans MIT, ücretsiz ve açık kaynak."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:45",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:42",
+    "title": "Nasıl öğreniyor"
+   },
+   {
+    "at": "2:58",
+    "title": "İşe yarıyor mu"
+   },
+   {
+    "at": "4:04",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Claude Code, hafıza bu bilgisayarda: npx @vectorize-io/hindsight-coding-agents install claude-code --server daemon",
+   "Bulunan bütün ajanlara: npx @vectorize-io/hindsight-coding-agents install all",
+   "Kendi sunucuna bağlamak: npx @vectorize-io/hindsight-coding-agents install claude-code --server self-hosted --api-url http://localhost:8888",
+   "Geri almak: npx @vectorize-io/hindsight-coding-agents uninstall claude-code",
+   "Kendi sunucun (Docker): docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest",
+   "Yerel mod için gereken: uv, bir dil modeli (API anahtarı ya da Claude Code), Mac'te güncel Rust"
+  ],
+  "notes": [
+   "Görüntüler Hindsight'tan: README'deki demo videosu (sunucunun yüzü kapatıldı, altyazı bandı kesildi, ses kullanılmadı), README'deki retain animasyonu ve LongMemEval grafiği. Düzeltme ve maliyet tablosu Hindsight belgelerindeki coding agents sayfasından. Öğrenme akışı kartı temsilî, belgelerden özetlendi. Terminal kartındaki komutlar belgelerden. Hindsight'ı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 23 Aralık 2026 (76.049)."
   ],
   "readmeCheckedAt": "2026-12-23T19:29:22.210Z",
   "fetchedAt": "2026-12-23T19:29:22.210Z"
