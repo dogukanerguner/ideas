@@ -61,7 +61,7 @@ for (const dir of readdirSync(DAYS).filter((d) => /^uzun-\d+-/.test(d) && !/^uzu
   const tool = title.match(/^(.+?)\s+Kurulum/i)?.[1] ?? "";
   const repo = canon(gh);
   if (!repo) { console.warn(`skip ${dir}: ${gh} not in catalog`); continue; }
-  if (!uploaded.has(lc(repo)) && ![norm(tool), norm(repo.split("/")[1]), norm(dir.replace(/^uzun-\d+-/, ""))].some((k) => rows.has(k))) { console.warn(`skip ${dir}: not an "uzun" row in TAKVIM.md`); continue; }
+  if (!uploaded.has(lc(repo)) && ![norm(tool), norm(tool.split(/[:·]/).pop() ?? ""), norm(repo.split("/")[1]), norm(dir.replace(/^uzun-\d+-/, ""))].some((k) => rows.has(k))) { console.warn(`skip ${dir}: not an "uzun" row in TAKVIM.md`); continue; }
   if (published.has(lc(repo))) continue; // already built from the public video
   const g = parse(desc);
   if (!g) { console.warn(`skip ${dir}: no intro / command block`); continue; }
