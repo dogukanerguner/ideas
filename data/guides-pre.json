@@ -1,15 +1,20 @@
 [
  {
-  "repo": "kalil0321/reverse-api-engineer",
-  "title": "Reverse API Engineer Kurulumu: Kendi Siteni Tipli Bir API Client'ına Çevir",
-  "licenseParas": [],
+  "repo": "pyckamil/skyfall",
+  "title": "Skyfall Kurulumu: Ekranını Buluta Göndermeyen Yerel Mac Ajanı (Gemma 4)",
+  "licenseParas": [
+   "Lisans: Repodaki kod MIT lisanslı. Model dosyası (Gemma 4 E2B Skyfall) Apache-2.0 lisanslı. Bu bir topluluk ince ayarı, Google yayınlamadı. Temel Gemma 4 modeli de Apache-2.0. İsteğe bağlı Parakeet ses modelinin ağırlıkları CC-BY-4.0."
+  ],
   "intro": [
-   "Reverse API Engineer (kısa adı rae), bir siteyi tarayıcıda gezerken yaptığı istekleri okuyup sana hazır bir API client'ı yazan açık kaynak bir komut satırı aracı. Claude Code, Codex, Cursor ve OpenCode ile çalışıyor. Akış dört adım: siteyi ve hedefini veriyorsun, tarayıcı siteyi geziyor, sitenin istekleri kaydediliyor, seçtiğin model de bu trafikten client'ı yazıyor. Client Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C ya da PowerShell olabiliyor, dili ayarlardan seçiyorsun.",
-   "Önce kuralı söyleyelim. Bu aracı kendi sitende, kendi panelinde ya da kullanım şartları izin veren sitelerde kullan. Projenin kendi beceri dosyası da yalnızca erişim iznin olan siteleri kaydetmeni, kullanım şartlarına ve istek sınırlarına uymanı istiyor. Sitenin resmî bir API'si ya da SDK'sı varsa bu araca gerek yok, onu kullan.",
-   "Kurulum için Python 3.11 ya da üstü lazım. uv ya da pip ile tek satırda kuruluyor. Ajan modu Node.js 20.19 ve üstünü istiyor. Manuel mod için ek paketle Playwright tarayıcısını kuruyorsun. Intel işlemcili Mac ve 32 bit Windows artık desteklenmiyor. Linux, Apple Silicon Mac ve 64 bit Windows'ta sorun yok. Kodlama ajanından kullanmak istersen beceriyi npx skills add ile ekliyorsun.",
-   "Üç mod var, Shift+Tab ile geçiyorsun. Manuelde tarayıcıyı sen kullanıyorsun. Ajan modunda yapay zekâ geziyor. Engineer modu eski bir kayıttan client'ı yeniden üretiyor, bunun için HAR kaydı gerekiyor. Ajan modunun yeni kurulumdaki varsayılan sağlayıcısı chrome-mcp, yani senin gerçek Chrome'un: açık oturumların ve çerezlerin de işin içinde ve bu modda HAR kaydı tutulmuyor. İstemiyorsan --headless ile senin oturumların olmadan ayrı bir Chrome açtırabilir ya da Playwright kullanan auto sağlayıcısını seçebilirsin.",
-   "Model senin seçimin: varsayılan claude, ayrıca codex, cursor, copilot, opencode, hermes ve agy var. README ajan modu için bir API anahtarı istiyor. Araç ücretsiz (MIT), model kullanımı ise seçtiğin servise göre ücretli olabilir. --max-cost ile bir çalışmanın harcamasına sınır koyabiliyorsun (claude ve opencode).",
-   "Güvenlik tarafı: HAR kayıt dosyasında çerez ve token olabilir, onu sohbete, issue'ya ya da commit'e koyma. Client'ı model yazıyor, çalıştırmadan önce oku. Arka planda çalışan ajanlar onay sormadan ilerliyor. Hesaplı, kişisel veri olan siteler için izole mod var: engineer adımında kayıttaki şifre, çerez ve kişisel değerler önce temizleniyor, iş yerel bir Ollama modeline gidiyor. Bu mod yalnızca engineer adımında geçerli, kayıt sırasında kullanılamıyor. Ajanın raporu robots dosyasının durumunu ve kullanım şartları bağlantısını gösterebiliyor ama araç seni durdurmuyor, kararı sen veriyorsun."
+   "Skyfall, Mac'in menü çubuğunda duran açık kaynak bir bilgisayar kullanım ajanı. Ekranı okuyor, ne yapacağını planlıyor ve sıradaki adımı sana gösteriyor. Planlama ve ekranı anlama işi Mac'in içinde, Apple Neural Engine üzerinde çalışıyor. Model, Gemma 4 E2B'den Skyfall için ince ayarlanmış bir sürüm. Ekran görüntülerin, istemlerin, ses dökümlerin ve işlem kaydın Mac'te kalıyor. İnternete yalnızca model indirirken ve günde bir kez GitHub'dan güncelleme kontrolü yaparken çıkıyor. Güncelleme kontrolünü ayarlardan kapatabilirsin.",
+   "Nasıl çalışıyor? Bir istek verdiğinde önce hazır kurallara bakıyor. \"scroll down\" ya da \"new tab\" gibi komutlar modele hiç gitmiyor. Kural yetmezse Gemma ne tür bir adım olduğuna karar veriyor ve erişilebilirlik ağacındaki öğelerden birini seçiyor. Öğe listede yoksa ekran görüntüsüne bakıyor. Her seferinde tek bir adım öneriyor, adımdan sonra ekranı yeniden okuyor ve istek başına en fazla 20 adıma kadar devam ediyor.",
+   "Gereksinimler: Apple silicon (M serisi) bir Mac ve macOS 27 ya da üstü. Intel Mac'te çalışmıyor. Kurulumda yaklaşık 3,2 GB'lık model iniyor. Sesli komut istersen yaklaşık 500 MB'lık Parakeet ses modeli de geliyor. Kurulum sırasında 7 GB kadar boş yer gerekiyor. Proje alfa aşamasında, hata ve yanlış adım bekle.",
+   "Kurulum: GitHub'daki Releases sayfasından en güncel DMG dosyasını indir, Skyfall'u Uygulamalar klasörüne sürükle ve aç. İlk açılışta kurulum modeli indirip SHA-256 ile doğruluyor. İlk çalıştırmada yaklaşık 25 saniye derleme yapıyor, sonra izinleri istiyor. Kaynaktan derlemek istersen Xcode 27 ve Swift 6.4 ya da üstü gerekiyor.",
+   "İzinler: Erişilebilirlik izniyle ekrandaki düğme ve alanları okuyor. Ekran Kaydı izniyle görüntü alıyor, bu izinden sonra uygulamayı yeniden başlatman gerekiyor. Mikrofon isteğe bağlı. Bu izinlerle ekranındaki her şeyi görebiliyor, o yüzden bilerek ver.",
+   "Onay: Bir uygulamada ilk kez iş yapmadan önce soruyor. Allow Once bu seferlik, Always Allow o uygulamada hep izin veriyor. Just Show Me seçersen hiçbir yere tıklamıyor, yalnızca ne yapacağını gösteriyor. İzin verdiğin uygulamalarda tıklıyor ve yazıyor da. Silme ve gönderme gibi geri dönüşü olmayan adımlar senin tıklamanı bekliyor. Ayarlardaki \"Never ask\" seçeneği bütün onayları kapatıyor, bunu kapalı tut. Durdurmak için Esc, kartın Stop düğmesi ya da ⇧⌘Esc yeterli.",
+   "Türkçe kullanıcılar için: README'de ve sürüm notlarında Türkçe geçmiyor. Komutları İngilizce ver. Riskli düğme kontrolü İngilizceyi ve birkaç dili daha tanıyor ama Türkçe bu listede yok, Türkçe arayüzlü uygulamalarda bu kontrole güvenme. İlk denemeleri Just Show Me ile yap.",
+   "Dış ajanlar: Skyfall'a MCP ile bir kodlama ajanı bağlanabiliyor. Bu bağlantı varsayılan olarak kapalı. Açarsan ajanın okuduğu şey o ajanın modeline gidebilir, bu da bulutta çalışan bir model olabilir. Her şey Mac'te kalsın istiyorsan kapalı bırak.",
+   "Lisans: Repodaki kod MIT lisanslı. Model dosyası (Gemma 4 E2B Skyfall) Apache-2.0 lisanslı. Bu bir topluluk ince ayarı, Google yayınlamadı. Temel Gemma 4 modeli de Apache-2.0. İsteğe bağlı Parakeet ses modelinin ağırlıkları CC-BY-4.0."
   ],
   "chapters": [
    {
@@ -17,39 +22,38 @@
     "title": "Giriş"
    },
    {
-    "at": "0:40",
+    "at": "0:36",
     "title": "Nasıl çalışıyor"
    },
    {
-    "at": "1:24",
+    "at": "1:44",
     "title": "Kurulum"
    },
    {
-    "at": "1:59",
-    "title": "Kullanım"
+    "at": "2:41",
+    "title": "İlk komut"
    },
    {
-    "at": "3:08",
-    "title": "Sorumlu kullanım"
+    "at": "3:31",
+    "title": "İzinler ve güvenlik"
    },
    {
-    "at": "4:15",
+    "at": "4:31",
     "title": "Kapanış"
    }
   ],
   "commands": [
-   "Kurulum: uv tool install reverse-api-engineer",
-   "ya da: pip install reverse-api-engineer",
-   "Manuel mod: uv tool install \"reverse-api-engineer[manual]\" sonra playwright install chromium",
-   "Ajan becerisi: npx skills add kalil0321/reverse-api-engineer",
-   "Oturumu aç: reverse-api-engineer",
-   "İzole engineer ön kontrolü: reverse-api-engineer engineer --isolated RUN_ID --dry-run"
+   "Kurulum: GitHub Releases'tan en güncel Skyfall DMG dosyası",
+   "Kaynaktan derleme: cd swift && swift build -c release",
+   "Uygulama paketi: ../scripts/build_app.sh --release",
+   "Yazı kutusunu aç: ⌃Space (Control + Boşluk)",
+   "Durdur: Esc ya da ⇧⌘Esc"
   ],
   "notes": [
-   "Videodaki örnek site panel.example.com, örnek alan adı. Akış, trafik ve client kartları temsilî, README'den çizildi. Terminal kartlarındaki komutlar README'den, oturum satırı temsilî. Açılıştaki illüstrasyon projenin sitesinden, başlık görseli README banner'ından. README'deki demo kayıtlarını kullanmadık, hepsi başka şirketlerin sitelerini gösteriyor. Aracı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026: 9.428."
+   "Videodaki açılış ve ilk komut görüntüsü README'deki tanıtım animasyonu. Proje bu animasyonu uygulamanın kendi görünümlerinden bir betikle çiziyor. Akış, izin, onay ve güvenlik kartları temsilî, README, SECURITY.md ve CHANGELOG'dan çizildi. \"Dört istek\" kartındaki süreler README'deki uydurma bir posta penceresinde projenin kendi ölçümü (Apple M4 Pro). Aracı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026: 2.467."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "anthropics/claude-code",
@@ -105,8 +109,8 @@
   "notes": [
    "Demo görüntülerini anthropics/claude-code README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "cathrynlavery/diagram-design",
@@ -153,8 +157,8 @@
   "notes": [
    "Görüntüleri diagram-design README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "n8n-io/n8n",
@@ -203,8 +207,8 @@
   "notes": [
    "Görüntüleri n8n README'sinden, n8n.io ve docs.n8n.io sayfalarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "significant-gravitas/autogpt",
@@ -253,8 +257,8 @@
   "notes": [
    "Demo görüntülerini AutoGPT'nin tanıtım videosundan (agpt.co) ve README'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "blader/humanizer",
@@ -300,8 +304,8 @@
   "notes": [
    "Örnek metinleri blader/humanizer README'sinden, görüntüleri Wikipedia ve GitHub'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "lemomo-ai/lemo-opuscar",
@@ -354,8 +358,8 @@
   "notes": [
    "Film görüntüleri: Lemo-Opuscar demo filmleri (Opuscar 98, Swiss Motion Graphics), LemoLab × Claude, CC BY 4.0. Galeri ekranı lemomo-ai.github.io/lemo-opuscar."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "agricidaniel/claude-seo",
@@ -406,8 +410,8 @@
   "notes": [
    "Görüntüleri claude-seo README'sinden ve claude-seo.md sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "openai/codex",
@@ -458,8 +462,8 @@
   "notes": [
    "Görüntüleri openai/codex README'sinden ve Codex belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "kajisho5/ffmpeg-skill",
@@ -506,8 +510,8 @@
   "notes": [
    "Görüntüleri ffmpeg-skill README'sinden ve kajisho5.github.io/ffmpeg-skill sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "anomalyco/opencode",
@@ -555,8 +559,8 @@
   "notes": [
    "Görüntüleri anomalyco/opencode README'sinden ve opencode.ai sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "f/prompts.chat",
@@ -601,8 +605,8 @@
   "notes": [
    "Görüntüleri prompts.chat sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "open-webui/open-webui",
@@ -652,8 +656,8 @@
   "notes": [
    "Demo görüntülerini Open WebUI README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "upstash/context7",
@@ -697,8 +701,8 @@
   "notes": [
    "Görüntüleri context7.com sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "remotion-dev/remotion",
@@ -743,8 +747,8 @@
   "notes": [
    "Görüntüleri remotion-dev/remotion README'sinden, remotion.dev sitesinden ve bu kanalın kendi videosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "openai/whisper",
@@ -787,8 +791,8 @@
   "notes": [
    "Diyagramı ve ölçümleri openai/whisper README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "doorlessai/stickman-video-director",
@@ -829,8 +833,8 @@
   "notes": [
    "Örnek videoları kaomei/stickman-video-director README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "firecrawl/firecrawl",
@@ -880,8 +884,8 @@
   "notes": [
    "Görselleri firecrawl/firecrawl README'sinden ve firecrawl.dev sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "ggml-org/llama.cpp",
@@ -925,8 +929,8 @@
   "notes": [
    "Görselleri ggml-org/llama.cpp README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "mem0ai/mem0",
@@ -973,8 +977,8 @@
   "notes": [
    "Görselleri mem0ai/mem0 README'sinden ve belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "excalidraw/excalidraw",
@@ -1018,8 +1022,8 @@
   "notes": [
    "Örnek Mermaid: flowchart TD A[Fikir] -->|taslak| B[Tasarım] B --> C{Ekip onayladı mı?} C -->|evet| D[Kodla] C -->|hayır| B D --> E[Yayına al]"
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "cloudflare/security-audit-skill",
@@ -1062,8 +1066,8 @@
   "notes": [
    "Görselleri Cloudflare Blog'daki \"Build your own vulnerability harness\" yazısından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "zarazhangrui/frontend-slides",
@@ -1106,8 +1110,8 @@
   "notes": [
    "Görselleri zarazhangrui/frontend-slides README demosundan ve beautiful-html-templates (MIT) ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "louislam/uptime-kuma",
@@ -1151,8 +1155,8 @@
   "notes": [
    "Görselleri louislam/uptime-kuma README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "e2b-dev/e2b",
@@ -1202,8 +1206,8 @@
   "notes": [
    "Görselleri e2b.dev, e2b.dev/docs, e2b.dev/pricing ve e2b-dev/E2B README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "nocodb/nocodb",
@@ -1249,8 +1253,8 @@
   "notes": [
    "Görselleri nocodb/nocodb README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "feitangyuan/onetake",
@@ -1295,8 +1299,8 @@
   "notes": [
    "Videodaki filmler (domino, onetake launch, onetake 2.0, clawd) feitangyuan/onetake reposundaki örnek filmlerdir."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "leonxlnx/earshot",
@@ -1343,8 +1347,8 @@
   "notes": [
    "Görselleri ve sesler earshot tanıtım videosundan ve earshot sitesinden (earshot'un ürettiği örnek sesler) aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "usebruno/bruno",
@@ -1388,8 +1392,8 @@
   "notes": [
    "Görselleri usebruno/bruno README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "docling-project/docling",
@@ -1435,8 +1439,8 @@
   "notes": [
    "Görselleri docling-project/docling belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "twentyhq/twenty",
@@ -1482,8 +1486,8 @@
   "notes": [
    "Görselleri twentyhq/twenty README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "infiniflow/ragflow",
@@ -1528,8 +1532,8 @@
   "notes": [
    "Görselleri infiniflow/ragflow README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "jesseduffield/lazygit",
@@ -1571,8 +1575,8 @@
   "notes": [
    "Görüntüleri jesseduffield/lazygit README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "astral-sh/uv",
@@ -1620,8 +1624,8 @@
   "notes": [
    "Görseller astral-sh/uv README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "gradio-app/gradio",
@@ -1668,8 +1672,8 @@
   "notes": [
    "Görselleri gradio-app/gradio README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "karpathy/nanochat",
@@ -1714,8 +1718,8 @@
   "notes": [
    "Görselleri ve sohbet örneği karpathy/nanochat README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "coollabsio/coolify",
@@ -1756,8 +1760,8 @@
   "notes": [
    "Görselleri coollabsio/coolify README ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "junegunn/fzf",
@@ -1800,8 +1804,8 @@
   "notes": [
    "Görselleri junegunn/fzf README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "starship/starship",
@@ -1846,8 +1850,8 @@
   "notes": [
    "Görüntüleri starship/starship README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "coder/code-server",
@@ -1889,8 +1893,8 @@
   "notes": [
    "Görselleri coder/code-server README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "shadcn-ui/ui",
@@ -1933,8 +1937,8 @@
   "notes": [
    "Görselleri ui.shadcn.com'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -1975,8 +1979,8 @@
   "notes": [
    "Görselleri ve tasarım sistemi örneği (Serenity Spa) nextlevelbuilder/ui-ux-pro-max-skill README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "ajeetdsouza/zoxide",
@@ -2019,8 +2023,8 @@
   "notes": [
    "Görüntüleri ajeetdsouza/zoxide README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "charmbracelet/gum",
@@ -2062,8 +2066,8 @@
   "notes": [
    "Görüntüleri charmbracelet/gum README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "burntsushi/ripgrep",
@@ -2103,8 +2107,8 @@
   "notes": [
    "Görseller BurntSushi/ripgrep README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "fastapi/fastapi",
@@ -2145,8 +2149,8 @@
   "notes": [
    "from fastapi import FastAPI from pydantic import BaseModel app = FastAPI() class Repo(BaseModel): ad: str yildiz: int @app.get(\"/repolar\") def listele(en_az: int = 0) -> list[Repo]: ..."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "duckdb/duckdb",
@@ -2185,8 +2189,8 @@
   "notes": [
    "import duckdb duckdb.sql(\"SELECT * FROM 'repolar.csv' LIMIT 3\").show() duckdb.sql(\"SELECT dil, count(*) AS repo, round(avg(yildiz)) AS ort_yildiz FROM 'repolar.csv' GROUP BY dil ORDER BY repo DESC\").show() duckdb.sql(\"COPY (FROM 'repolar.csv') TO 'repolar.parquet'\")"
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "vitejs/vite",
@@ -2228,8 +2232,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve vite.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "biomejs/biome",
@@ -2273,8 +2277,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve biomejs.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "pnpm/pnpm",
@@ -2316,8 +2320,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve pnpm.io'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "honojs/hono",
@@ -2356,8 +2360,8 @@
   "notes": [
    "import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Merhaba AIRepo!')) export default app"
   ],
-  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
-  "fetchedAt": "2026-12-24T14:55:25.366Z"
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
  },
  {
   "repo": "electric-sql/pglite",
@@ -2395,6 +2399,58 @@
   ],
   "notes": [
    "import { PGlite } from '@electric-sql/pglite' const db = new PGlite('./veri') await db.exec(`create table repolar (ad text, yildiz int)`) await db.query('select version()') await db.close()"
+  ],
+  "readmeCheckedAt": "2026-12-24T15:37:31.201Z",
+  "fetchedAt": "2026-12-24T15:37:31.201Z"
+ },
+ {
+  "repo": "kalil0321/reverse-api-engineer",
+  "title": "Reverse API Engineer Kurulumu: Kendi Siteni Tipli Bir API Client'ına Çevir",
+  "licenseParas": [],
+  "intro": [
+   "Reverse API Engineer (kısa adı rae), bir siteyi tarayıcıda gezerken yaptığı istekleri okuyup sana hazır bir API client'ı yazan açık kaynak bir komut satırı aracı. Claude Code, Codex, Cursor ve OpenCode ile çalışıyor. Akış dört adım: siteyi ve hedefini veriyorsun, tarayıcı siteyi geziyor, sitenin istekleri kaydediliyor, seçtiğin model de bu trafikten client'ı yazıyor. Client Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C ya da PowerShell olabiliyor, dili ayarlardan seçiyorsun.",
+   "Önce kuralı söyleyelim. Bu aracı kendi sitende, kendi panelinde ya da kullanım şartları izin veren sitelerde kullan. Projenin kendi beceri dosyası da yalnızca erişim iznin olan siteleri kaydetmeni, kullanım şartlarına ve istek sınırlarına uymanı istiyor. Sitenin resmî bir API'si ya da SDK'sı varsa bu araca gerek yok, onu kullan.",
+   "Kurulum için Python 3.11 ya da üstü lazım. uv ya da pip ile tek satırda kuruluyor. Ajan modu Node.js 20.19 ve üstünü istiyor. Manuel mod için ek paketle Playwright tarayıcısını kuruyorsun. Intel işlemcili Mac ve 32 bit Windows artık desteklenmiyor. Linux, Apple Silicon Mac ve 64 bit Windows'ta sorun yok. Kodlama ajanından kullanmak istersen beceriyi npx skills add ile ekliyorsun.",
+   "Üç mod var, Shift+Tab ile geçiyorsun. Manuelde tarayıcıyı sen kullanıyorsun. Ajan modunda yapay zekâ geziyor. Engineer modu eski bir kayıttan client'ı yeniden üretiyor, bunun için HAR kaydı gerekiyor. Ajan modunun yeni kurulumdaki varsayılan sağlayıcısı chrome-mcp, yani senin gerçek Chrome'un: açık oturumların ve çerezlerin de işin içinde ve bu modda HAR kaydı tutulmuyor. İstemiyorsan --headless ile senin oturumların olmadan ayrı bir Chrome açtırabilir ya da Playwright kullanan auto sağlayıcısını seçebilirsin.",
+   "Model senin seçimin: varsayılan claude, ayrıca codex, cursor, copilot, opencode, hermes ve agy var. README ajan modu için bir API anahtarı istiyor. Araç ücretsiz (MIT), model kullanımı ise seçtiğin servise göre ücretli olabilir. --max-cost ile bir çalışmanın harcamasına sınır koyabiliyorsun (claude ve opencode).",
+   "Güvenlik tarafı: HAR kayıt dosyasında çerez ve token olabilir, onu sohbete, issue'ya ya da commit'e koyma. Client'ı model yazıyor, çalıştırmadan önce oku. Arka planda çalışan ajanlar onay sormadan ilerliyor. Hesaplı, kişisel veri olan siteler için izole mod var: engineer adımında kayıttaki şifre, çerez ve kişisel değerler önce temizleniyor, iş yerel bir Ollama modeline gidiyor. Bu mod yalnızca engineer adımında geçerli, kayıt sırasında kullanılamıyor. Ajanın raporu robots dosyasının durumunu ve kullanım şartları bağlantısını gösterebiliyor ama araç seni durdurmuyor, kararı sen veriyorsun."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:40",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:24",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:59",
+    "title": "Kullanım"
+   },
+   {
+    "at": "3:08",
+    "title": "Sorumlu kullanım"
+   },
+   {
+    "at": "4:15",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum: uv tool install reverse-api-engineer",
+   "ya da: pip install reverse-api-engineer",
+   "Manuel mod: uv tool install \"reverse-api-engineer[manual]\" sonra playwright install chromium",
+   "Ajan becerisi: npx skills add kalil0321/reverse-api-engineer",
+   "Oturumu aç: reverse-api-engineer",
+   "İzole engineer ön kontrolü: reverse-api-engineer engineer --isolated RUN_ID --dry-run"
+  ],
+  "notes": [
+   "Videodaki örnek site panel.example.com, örnek alan adı. Akış, trafik ve client kartları temsilî, README'den çizildi. Terminal kartlarındaki komutlar README'den, oturum satırı temsilî. Açılıştaki illüstrasyon projenin sitesinden, başlık görseli README banner'ından. README'deki demo kayıtlarını kullanmadık, hepsi başka şirketlerin sitelerini gösteriyor. Aracı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026: 9.428."
   ],
   "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
   "fetchedAt": "2026-12-24T14:55:25.366Z"
