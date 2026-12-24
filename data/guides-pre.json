@@ -1,14 +1,15 @@
 [
  {
-  "repo": "microsoft/freehand",
-  "title": "Freehand Kurulumu: Microsoft'un Tek Araçlı Kodlama Ajanı (20 Araç Yerine Tek Terminal)",
+  "repo": "kalil0321/reverse-api-engineer",
+  "title": "Reverse API Engineer Kurulumu: Kendi Siteni Tipli Bir API Client'ına Çevir",
   "licenseParas": [],
   "intro": [
-   "Freehand, Microsoft'un açık kaynak bir terminal kodlama ajanı. Microsoft Research'ün AgentOpt serisinden, bir makaleyle birlikte yayınlandı. Fikri basit: çoğu ajan modele uzun bir kural listesi, yirmiden fazla hazır araç ve sabit bir eşikte otomatik özetlenen bir hafıza veriyor. Freehand bunların yerine modele yaklaşık 200 kelimelik bir açıklama, tek bir bash aracı ve kendi düzenleyebildiği bir konuşma dosyası bırakıyor. Her turun sonunda modele bağlam boyutu, token, maliyet ve geçen süreyi gösteren bir satır gidiyor. Gerisine model karar veriyor.",
-   "Kurulum macOS ve Linux'ta tek satır. Kurulum betiği uv yoksa önce onu kuruyor, sonra Freehand'i GitHub'daki kaynaktan kuruyor. PyPI'dan kuracaksan paket adı freehand-ai, çünkü \"freehand\" adı PyPI'da başka bir pakete ait. Komutun adı yine freehand. Windows'ta PyPI 0.1.6 çalışmıyor, WSL2 kullanman ya da önizleme sürümünü kaynaktan derlemen gerekiyor. Masaüstü uygulaması beta ve kurulum dosyaları imzasız. Proje henüz alfa.",
-   "Hangi hesapla çalışır? ChatGPT Plus ya da Pro hesabınla girersen istekler o planından düşüyor. OpenAI ya da Anthropic API anahtarıyla girersen token başına ödüyorsun. Claude aboneliği kullanılamıyor, Claude modelleri için API anahtarı gerekiyor. Bedrock, Azure, Vertex ve OpenAI uyumlu başka servisler de README'de listeleniyor. Freehand'in kendisi ücretsiz (MIT), ama model kullanımı ücretli.",
-   "Güvenlik kısmını atlama. Freehand'in korumalı alanı (sandbox) yok ve komut çalıştırmadan önce onay sormuyor. Model her komutu senin kullanıcınla çalıştırıyor: dosyalarına, internete, SSH anahtarlarına ve ortam değişkenlerindeki API anahtarlarına senin kadar erişiyor. Bir klasörü ilk açtığında sorduğu güven sorusu yalnızca AGENTS.md ve proje becerilerinin yüklenip yüklenmeyeceğini belirliyor, komutları onaya bağlamıyor. Güvenmediğin kod için README konteyner ya da sanal makine öneriyor. Dockerfile repodaki docs/container.md belgesinde hazır. Konteynerde de internet açık ve bağladığın proje klasörüne yazabiliyor, o yüzden ev klasörünü, ~/.ssh'yi ya da docker.sock'u içeri bağlama. İstersen ~/.freehand/config.json içindeki pre_bash kancasıyla her komutu çalışmadan önce kontrol edip reddedebilirsin.",
-   "Hangi modelle işe yarar? Videodaki rakamlar projenin kendi test sonuçları. README'deki grafiğe göre beş testin GPT-6-astra ve Claude Opus 5.5 ortalamasında Freehand %63,2 puan ve görev başı 3,41 dolar maliyetle, Codex ve Claude Code ise %58,4 ve 6,48 dolarla bitirmiş. Aynı README daha küçük modellerde sonucun tersine döndüğünü de yazıyor: Terminal-Bench 4'te GPT-6 Sol, Claude Sonnet 5.5 ve DeepSeek V4.1 Flash ile modelin kendi ajanı daha yüksek puan almış. Proje bu yüzden güçlü bir model öneriyor. Dolar rakamları test görevlerinin API maliyeti, senin faturan seçtiğin modele ve işe göre değişir."
+   "Reverse API Engineer (kısa adı rae), bir siteyi tarayıcıda gezerken yaptığı istekleri okuyup sana hazır bir API client'ı yazan açık kaynak bir komut satırı aracı. Claude Code, Codex, Cursor ve OpenCode ile çalışıyor. Akış dört adım: siteyi ve hedefini veriyorsun, tarayıcı siteyi geziyor, sitenin istekleri kaydediliyor, seçtiğin model de bu trafikten client'ı yazıyor. Client Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C ya da PowerShell olabiliyor, dili ayarlardan seçiyorsun.",
+   "Önce kuralı söyleyelim. Bu aracı kendi sitende, kendi panelinde ya da kullanım şartları izin veren sitelerde kullan. Projenin kendi beceri dosyası da yalnızca erişim iznin olan siteleri kaydetmeni, kullanım şartlarına ve istek sınırlarına uymanı istiyor. Sitenin resmî bir API'si ya da SDK'sı varsa bu araca gerek yok, onu kullan.",
+   "Kurulum için Python 3.11 ya da üstü lazım. uv ya da pip ile tek satırda kuruluyor. Ajan modu Node.js 20.19 ve üstünü istiyor. Manuel mod için ek paketle Playwright tarayıcısını kuruyorsun. Intel işlemcili Mac ve 32 bit Windows artık desteklenmiyor. Linux, Apple Silicon Mac ve 64 bit Windows'ta sorun yok. Kodlama ajanından kullanmak istersen beceriyi npx skills add ile ekliyorsun.",
+   "Üç mod var, Shift+Tab ile geçiyorsun. Manuelde tarayıcıyı sen kullanıyorsun. Ajan modunda yapay zekâ geziyor. Engineer modu eski bir kayıttan client'ı yeniden üretiyor, bunun için HAR kaydı gerekiyor. Ajan modunun yeni kurulumdaki varsayılan sağlayıcısı chrome-mcp, yani senin gerçek Chrome'un: açık oturumların ve çerezlerin de işin içinde ve bu modda HAR kaydı tutulmuyor. İstemiyorsan --headless ile senin oturumların olmadan ayrı bir Chrome açtırabilir ya da Playwright kullanan auto sağlayıcısını seçebilirsin.",
+   "Model senin seçimin: varsayılan claude, ayrıca codex, cursor, copilot, opencode, hermes ve agy var. README ajan modu için bir API anahtarı istiyor. Araç ücretsiz (MIT), model kullanımı ise seçtiğin servise göre ücretli olabilir. --max-cost ile bir çalışmanın harcamasına sınır koyabiliyorsun (claude ve opencode).",
+   "Güvenlik tarafı: HAR kayıt dosyasında çerez ve token olabilir, onu sohbete, issue'ya ya da commit'e koyma. Client'ı model yazıyor, çalıştırmadan önce oku. Arka planda çalışan ajanlar onay sormadan ilerliyor. Hesaplı, kişisel veri olan siteler için izole mod var: engineer adımında kayıttaki şifre, çerez ve kişisel değerler önce temizleniyor, iş yerel bir Ollama modeline gidiyor. Bu mod yalnızca engineer adımında geçerli, kayıt sırasında kullanılamıyor. Ajanın raporu robots dosyasının durumunu ve kullanım şartları bağlantısını gösterebiliyor ama araç seni durdurmuyor, kararı sen veriyorsun."
   ],
   "chapters": [
    {
@@ -16,43 +17,39 @@
     "title": "Giriş"
    },
    {
-    "at": "0:37",
-    "title": "Fikir"
+    "at": "0:40",
+    "title": "Nasıl çalışıyor"
    },
    {
-    "at": "1:38",
+    "at": "1:24",
     "title": "Kurulum"
    },
    {
-    "at": "2:42",
-    "title": "Güvenlik"
+    "at": "1:59",
+    "title": "Kullanım"
    },
    {
-    "at": "3:41",
-    "title": "Hangi modelle"
+    "at": "3:08",
+    "title": "Sorumlu kullanım"
    },
    {
-    "at": "4:35",
+    "at": "4:15",
     "title": "Kapanış"
    }
   ],
   "commands": [
-   "macOS / Linux: curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh",
-   "PyPI (Python 3.10+): pip install freehand-ai",
-   "uv ile: uv tool install freehand-ai",
-   "Ortam kontrolü (çevrimdışı): freehand doctor",
-   "Giriş: freehand login (ChatGPT) ya da freehand login anthropic / freehand login openai (API anahtarı)",
-   "Proje klasöründe sohbet: freehand",
-   "Son oturuma devam: freehand -c",
-   "Tek görev, ekransız: freehand -p \"fix the failing test\"",
-   "Tarayıcıda: freehand web",
-   "Konteyner (Dockerfile docs/container.md içinde): docker build -t freehand . sonra docker run --rm -it -v \"$PWD\":/work -v freehand-home:/freehand-home -e OPENAI_API_KEY freehand"
+   "Kurulum: uv tool install reverse-api-engineer",
+   "ya da: pip install reverse-api-engineer",
+   "Manuel mod: uv tool install \"reverse-api-engineer[manual]\" sonra playwright install chromium",
+   "Ajan becerisi: npx skills add kalil0321/reverse-api-engineer",
+   "Oturumu aç: reverse-api-engineer",
+   "İzole engineer ön kontrolü: reverse-api-engineer engineer --isolated RUN_ID --dry-run"
   ],
   "notes": [
-   "Görüntüler Freehand README'sinden: tanıtım videosu, harness-overview görseli ve masaüstü demosu. Tanıtım videosunun köşesindeki Microsoft logosu kaldırıldı. Masaüstü demosu README'de 2 kat hızlı, videoda daha da hızlandırıldı. Sistem mesajı kartı repodaki src/freehand/prompt.md dosyasından kısaltılmış alıntı, Türkçesi bizim. Hafıza ve araç kartları temsilî, README'den çizildi; araç adları tanıtım videosundan. Terminal kartlarındaki komutlar README ve docs/container.md'den alındı, temsilî gösterim. Test rakamları projenin kendi sonuçları, biz ölçmedik. Freehand'i bu video için biz kurup çalıştırmadık. Bu videonun Microsoft ile bir bağlantısı yok. Yıldız sayısı GitHub, 24 Aralık 2026: 14.444."
+   "Videodaki örnek site panel.example.com, örnek alan adı. Akış, trafik ve client kartları temsilî, README'den çizildi. Terminal kartlarındaki komutlar README'den, oturum satırı temsilî. Açılıştaki illüstrasyon projenin sitesinden, başlık görseli README banner'ından. README'deki demo kayıtlarını kullanmadık, hepsi başka şirketlerin sitelerini gösteriyor. Aracı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026: 9.428."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "anthropics/claude-code",
@@ -108,8 +105,8 @@
   "notes": [
    "Demo görüntülerini anthropics/claude-code README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "cathrynlavery/diagram-design",
@@ -156,8 +153,8 @@
   "notes": [
    "Görüntüleri diagram-design README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "n8n-io/n8n",
@@ -206,8 +203,8 @@
   "notes": [
    "Görüntüleri n8n README'sinden, n8n.io ve docs.n8n.io sayfalarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "significant-gravitas/autogpt",
@@ -256,8 +253,8 @@
   "notes": [
    "Demo görüntülerini AutoGPT'nin tanıtım videosundan (agpt.co) ve README'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "blader/humanizer",
@@ -303,8 +300,8 @@
   "notes": [
    "Örnek metinleri blader/humanizer README'sinden, görüntüleri Wikipedia ve GitHub'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "lemomo-ai/lemo-opuscar",
@@ -357,8 +354,8 @@
   "notes": [
    "Film görüntüleri: Lemo-Opuscar demo filmleri (Opuscar 98, Swiss Motion Graphics), LemoLab × Claude, CC BY 4.0. Galeri ekranı lemomo-ai.github.io/lemo-opuscar."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "agricidaniel/claude-seo",
@@ -409,8 +406,8 @@
   "notes": [
    "Görüntüleri claude-seo README'sinden ve claude-seo.md sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "openai/codex",
@@ -461,8 +458,8 @@
   "notes": [
    "Görüntüleri openai/codex README'sinden ve Codex belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "kajisho5/ffmpeg-skill",
@@ -509,8 +506,8 @@
   "notes": [
    "Görüntüleri ffmpeg-skill README'sinden ve kajisho5.github.io/ffmpeg-skill sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "anomalyco/opencode",
@@ -558,8 +555,8 @@
   "notes": [
    "Görüntüleri anomalyco/opencode README'sinden ve opencode.ai sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "f/prompts.chat",
@@ -604,8 +601,8 @@
   "notes": [
    "Görüntüleri prompts.chat sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "open-webui/open-webui",
@@ -655,8 +652,8 @@
   "notes": [
    "Demo görüntülerini Open WebUI README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "upstash/context7",
@@ -700,8 +697,8 @@
   "notes": [
    "Görüntüleri context7.com sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "remotion-dev/remotion",
@@ -746,8 +743,8 @@
   "notes": [
    "Görüntüleri remotion-dev/remotion README'sinden, remotion.dev sitesinden ve bu kanalın kendi videosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "openai/whisper",
@@ -790,8 +787,8 @@
   "notes": [
    "Diyagramı ve ölçümleri openai/whisper README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "doorlessai/stickman-video-director",
@@ -832,8 +829,8 @@
   "notes": [
    "Örnek videoları kaomei/stickman-video-director README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "firecrawl/firecrawl",
@@ -883,8 +880,8 @@
   "notes": [
    "Görselleri firecrawl/firecrawl README'sinden ve firecrawl.dev sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "ggml-org/llama.cpp",
@@ -928,8 +925,8 @@
   "notes": [
    "Görselleri ggml-org/llama.cpp README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "mem0ai/mem0",
@@ -976,8 +973,8 @@
   "notes": [
    "Görselleri mem0ai/mem0 README'sinden ve belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "excalidraw/excalidraw",
@@ -1021,8 +1018,8 @@
   "notes": [
    "Örnek Mermaid: flowchart TD A[Fikir] -->|taslak| B[Tasarım] B --> C{Ekip onayladı mı?} C -->|evet| D[Kodla] C -->|hayır| B D --> E[Yayına al]"
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "cloudflare/security-audit-skill",
@@ -1065,8 +1062,8 @@
   "notes": [
    "Görselleri Cloudflare Blog'daki \"Build your own vulnerability harness\" yazısından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "zarazhangrui/frontend-slides",
@@ -1109,8 +1106,8 @@
   "notes": [
    "Görselleri zarazhangrui/frontend-slides README demosundan ve beautiful-html-templates (MIT) ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "louislam/uptime-kuma",
@@ -1154,8 +1151,8 @@
   "notes": [
    "Görselleri louislam/uptime-kuma README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "e2b-dev/e2b",
@@ -1205,8 +1202,8 @@
   "notes": [
    "Görselleri e2b.dev, e2b.dev/docs, e2b.dev/pricing ve e2b-dev/E2B README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "nocodb/nocodb",
@@ -1252,8 +1249,8 @@
   "notes": [
    "Görselleri nocodb/nocodb README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "feitangyuan/onetake",
@@ -1298,8 +1295,8 @@
   "notes": [
    "Videodaki filmler (domino, onetake launch, onetake 2.0, clawd) feitangyuan/onetake reposundaki örnek filmlerdir."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "leonxlnx/earshot",
@@ -1346,8 +1343,8 @@
   "notes": [
    "Görselleri ve sesler earshot tanıtım videosundan ve earshot sitesinden (earshot'un ürettiği örnek sesler) aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "usebruno/bruno",
@@ -1391,8 +1388,8 @@
   "notes": [
    "Görselleri usebruno/bruno README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "docling-project/docling",
@@ -1438,8 +1435,8 @@
   "notes": [
    "Görselleri docling-project/docling belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "twentyhq/twenty",
@@ -1485,8 +1482,8 @@
   "notes": [
    "Görselleri twentyhq/twenty README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "infiniflow/ragflow",
@@ -1531,8 +1528,8 @@
   "notes": [
    "Görselleri infiniflow/ragflow README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "jesseduffield/lazygit",
@@ -1574,8 +1571,8 @@
   "notes": [
    "Görüntüleri jesseduffield/lazygit README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "astral-sh/uv",
@@ -1623,8 +1620,8 @@
   "notes": [
    "Görseller astral-sh/uv README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "gradio-app/gradio",
@@ -1671,8 +1668,8 @@
   "notes": [
    "Görselleri gradio-app/gradio README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "karpathy/nanochat",
@@ -1717,8 +1714,8 @@
   "notes": [
    "Görselleri ve sohbet örneği karpathy/nanochat README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "coollabsio/coolify",
@@ -1759,8 +1756,8 @@
   "notes": [
    "Görselleri coollabsio/coolify README ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "junegunn/fzf",
@@ -1803,8 +1800,8 @@
   "notes": [
    "Görselleri junegunn/fzf README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "starship/starship",
@@ -1849,8 +1846,8 @@
   "notes": [
    "Görüntüleri starship/starship README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "coder/code-server",
@@ -1892,8 +1889,8 @@
   "notes": [
    "Görselleri coder/code-server README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "shadcn-ui/ui",
@@ -1936,8 +1933,8 @@
   "notes": [
    "Görselleri ui.shadcn.com'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -1978,8 +1975,8 @@
   "notes": [
    "Görselleri ve tasarım sistemi örneği (Serenity Spa) nextlevelbuilder/ui-ux-pro-max-skill README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "ajeetdsouza/zoxide",
@@ -2022,8 +2019,8 @@
   "notes": [
    "Görüntüleri ajeetdsouza/zoxide README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "charmbracelet/gum",
@@ -2065,8 +2062,8 @@
   "notes": [
    "Görüntüleri charmbracelet/gum README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "burntsushi/ripgrep",
@@ -2106,8 +2103,8 @@
   "notes": [
    "Görseller BurntSushi/ripgrep README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "fastapi/fastapi",
@@ -2148,8 +2145,8 @@
   "notes": [
    "from fastapi import FastAPI from pydantic import BaseModel app = FastAPI() class Repo(BaseModel): ad: str yildiz: int @app.get(\"/repolar\") def listele(en_az: int = 0) -> list[Repo]: ..."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "duckdb/duckdb",
@@ -2188,8 +2185,8 @@
   "notes": [
    "import duckdb duckdb.sql(\"SELECT * FROM 'repolar.csv' LIMIT 3\").show() duckdb.sql(\"SELECT dil, count(*) AS repo, round(avg(yildiz)) AS ort_yildiz FROM 'repolar.csv' GROUP BY dil ORDER BY repo DESC\").show() duckdb.sql(\"COPY (FROM 'repolar.csv') TO 'repolar.parquet'\")"
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "vitejs/vite",
@@ -2231,8 +2228,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve vite.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "biomejs/biome",
@@ -2276,8 +2273,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve biomejs.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "pnpm/pnpm",
@@ -2319,8 +2316,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve pnpm.io'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "honojs/hono",
@@ -2359,8 +2356,8 @@
   "notes": [
    "import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Merhaba AIRepo!')) export default app"
   ],
-  "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
-  "fetchedAt": "2026-12-24T07:24:44.716Z"
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
  },
  {
   "repo": "electric-sql/pglite",
@@ -2398,6 +2395,61 @@
   ],
   "notes": [
    "import { PGlite } from '@electric-sql/pglite' const db = new PGlite('./veri') await db.exec(`create table repolar (ad text, yildiz int)`) await db.query('select version()') await db.close()"
+  ],
+  "readmeCheckedAt": "2026-12-24T14:55:25.366Z",
+  "fetchedAt": "2026-12-24T14:55:25.366Z"
+ },
+ {
+  "repo": "microsoft/freehand",
+  "title": "Freehand Kurulumu: Microsoft'un Tek Araçlı Kodlama Ajanı (20 Araç Yerine Tek Terminal)",
+  "licenseParas": [],
+  "intro": [
+   "Freehand, Microsoft'un açık kaynak bir terminal kodlama ajanı. Microsoft Research'ün AgentOpt serisinden, bir makaleyle birlikte yayınlandı. Fikri basit: çoğu ajan modele uzun bir kural listesi, yirmiden fazla hazır araç ve sabit bir eşikte otomatik özetlenen bir hafıza veriyor. Freehand bunların yerine modele yaklaşık 200 kelimelik bir açıklama, tek bir bash aracı ve kendi düzenleyebildiği bir konuşma dosyası bırakıyor. Her turun sonunda modele bağlam boyutu, token, maliyet ve geçen süreyi gösteren bir satır gidiyor. Gerisine model karar veriyor.",
+   "Kurulum macOS ve Linux'ta tek satır. Kurulum betiği uv yoksa önce onu kuruyor, sonra Freehand'i GitHub'daki kaynaktan kuruyor. PyPI'dan kuracaksan paket adı freehand-ai, çünkü \"freehand\" adı PyPI'da başka bir pakete ait. Komutun adı yine freehand. Windows'ta PyPI 0.1.6 çalışmıyor, WSL2 kullanman ya da önizleme sürümünü kaynaktan derlemen gerekiyor. Masaüstü uygulaması beta ve kurulum dosyaları imzasız. Proje henüz alfa.",
+   "Hangi hesapla çalışır? ChatGPT Plus ya da Pro hesabınla girersen istekler o planından düşüyor. OpenAI ya da Anthropic API anahtarıyla girersen token başına ödüyorsun. Claude aboneliği kullanılamıyor, Claude modelleri için API anahtarı gerekiyor. Bedrock, Azure, Vertex ve OpenAI uyumlu başka servisler de README'de listeleniyor. Freehand'in kendisi ücretsiz (MIT), ama model kullanımı ücretli.",
+   "Güvenlik kısmını atlama. Freehand'in korumalı alanı (sandbox) yok ve komut çalıştırmadan önce onay sormuyor. Model her komutu senin kullanıcınla çalıştırıyor: dosyalarına, internete, SSH anahtarlarına ve ortam değişkenlerindeki API anahtarlarına senin kadar erişiyor. Bir klasörü ilk açtığında sorduğu güven sorusu yalnızca AGENTS.md ve proje becerilerinin yüklenip yüklenmeyeceğini belirliyor, komutları onaya bağlamıyor. Güvenmediğin kod için README konteyner ya da sanal makine öneriyor. Dockerfile repodaki docs/container.md belgesinde hazır. Konteynerde de internet açık ve bağladığın proje klasörüne yazabiliyor, o yüzden ev klasörünü, ~/.ssh'yi ya da docker.sock'u içeri bağlama. İstersen ~/.freehand/config.json içindeki pre_bash kancasıyla her komutu çalışmadan önce kontrol edip reddedebilirsin.",
+   "Hangi modelle işe yarar? Videodaki rakamlar projenin kendi test sonuçları. README'deki grafiğe göre beş testin GPT-6-astra ve Claude Opus 5.5 ortalamasında Freehand %63,2 puan ve görev başı 3,41 dolar maliyetle, Codex ve Claude Code ise %58,4 ve 6,48 dolarla bitirmiş. Aynı README daha küçük modellerde sonucun tersine döndüğünü de yazıyor: Terminal-Bench 4'te GPT-6 Sol, Claude Sonnet 5.5 ve DeepSeek V4.1 Flash ile modelin kendi ajanı daha yüksek puan almış. Proje bu yüzden güçlü bir model öneriyor. Dolar rakamları test görevlerinin API maliyeti, senin faturan seçtiğin modele ve işe göre değişir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:37",
+    "title": "Fikir"
+   },
+   {
+    "at": "1:38",
+    "title": "Kurulum"
+   },
+   {
+    "at": "2:42",
+    "title": "Güvenlik"
+   },
+   {
+    "at": "3:41",
+    "title": "Hangi modelle"
+   },
+   {
+    "at": "4:35",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS / Linux: curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh",
+   "PyPI (Python 3.10+): pip install freehand-ai",
+   "uv ile: uv tool install freehand-ai",
+   "Ortam kontrolü (çevrimdışı): freehand doctor",
+   "Giriş: freehand login (ChatGPT) ya da freehand login anthropic / freehand login openai (API anahtarı)",
+   "Proje klasöründe sohbet: freehand",
+   "Son oturuma devam: freehand -c",
+   "Tek görev, ekransız: freehand -p \"fix the failing test\"",
+   "Tarayıcıda: freehand web",
+   "Konteyner (Dockerfile docs/container.md içinde): docker build -t freehand . sonra docker run --rm -it -v \"$PWD\":/work -v freehand-home:/freehand-home -e OPENAI_API_KEY freehand"
+  ],
+  "notes": [
+   "Görüntüler Freehand README'sinden: tanıtım videosu, harness-overview görseli ve masaüstü demosu. Tanıtım videosunun köşesindeki Microsoft logosu kaldırıldı. Masaüstü demosu README'de 2 kat hızlı, videoda daha da hızlandırıldı. Sistem mesajı kartı repodaki src/freehand/prompt.md dosyasından kısaltılmış alıntı, Türkçesi bizim. Hafıza ve araç kartları temsilî, README'den çizildi; araç adları tanıtım videosundan. Terminal kartlarındaki komutlar README ve docs/container.md'den alındı, temsilî gösterim. Test rakamları projenin kendi sonuçları, biz ölçmedik. Freehand'i bu video için biz kurup çalıştırmadık. Bu videonun Microsoft ile bir bağlantısı yok. Yıldız sayısı GitHub, 24 Aralık 2026: 14.444."
   ],
   "readmeCheckedAt": "2026-12-24T07:24:44.716Z",
   "fetchedAt": "2026-12-24T07:24:44.716Z"
