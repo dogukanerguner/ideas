@@ -1,0 +1,30 @@
+{
+  "id": "pyckamil/skyfall",
+  "owner": "PycKamil",
+  "name": "skyfall",
+  "fullName": "PycKamil/skyfall",
+  "url": "https://github.com/PycKamil/skyfall",
+  "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+  "homepage": "https://skyfallmac.github.io/",
+  "stars": 2454,
+  "forks": 147,
+  "openIssues": 49,
+  "language": "Swift",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2026-12-19T22:45:06Z",
+  "pushedAt": "2026-12-24T13:52:24Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/1215063?v=4",
+  "readme": "A local-first computer-use agent for macOS. Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action. Download for macOS Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup Build it · How it works · See the app · Voice · Agents · Local models · Benchmarks",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "local-first",
+    "swift"
+  ],
+  "addedAt": "2026-12-24T14:12:55.947Z",
+  "updatedAt": "2026-12-24T14:12:55.947Z"
+}
