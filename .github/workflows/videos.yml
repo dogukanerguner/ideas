@@ -12,10 +12,14 @@ jobs:
     concurrency: { group: catalog-write, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      base: ${{ steps.base.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
+      - id: base
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - run: node scripts/videos.ts --refresh
       - run: node scripts/guides.ts
       - run: |
@@ -23,3 +27,19 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/videos.json data/guides.json
           git diff --cached --quiet || (git commit -m "videos: install videos now public $(date -u +%F)" && (ok=; for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && { ok=1; break; }; sleep $((i * 5)); done; [ -n "$ok" ] || { echo "push failed"; exit 1; }))
+  indexnow:
+    # this job's own push can't trigger indexnow-guides.yml (GITHUB_TOKEN), so it submits the changed guides itself
+    needs: videos
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - env:
+          BASE: ${{ needs.videos.outputs.base }}
+        run: |
+          sleep 180
+          paths=$(node scripts/indexnow-guides.mjs "$BASE") || true
+          [ -n "$paths" ] && node scripts/indexnow.mjs $paths || true

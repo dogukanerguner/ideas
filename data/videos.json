@@ -5,7 +5,8 @@
   "label": "design.md · Yapay Zekâ Hep Aynı Siteyi mi Yapıyor?",
   "date": "2026-11-28T18:00:00+03:00",
   "title": "DESIGN.md Kurulum: Yapay Zekâ Hep Aynı Siteyi mi Yapıyor? (Claude Code + Kullanım)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "IlHyuIN5f4o",
@@ -13,7 +14,8 @@
   "label": "OpenMontage · Bu Animasyon Filmini Yapay Zekâ Yaptı ($1,33)",
   "date": "2026-11-29T18:00:00+03:00",
   "title": "OpenMontage Kurulum: Bu Animasyon Filmini Yapay Zekâ Yaptı ($1,33, Açık Kaynak)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "uSicbD1y4rM",
@@ -21,7 +23,8 @@
   "label": "Graphify · Yapay Zekâ Ajanın Token Yakmasın",
   "date": "2026-12-01T18:00:00+03:00",
   "title": "Graphify Kurulum: Yapay Zekâ Ajanın Token Yakmasın, Kodunu Haritaya Çevir (Kullanım)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "Y5CeO9lfzFI",
@@ -29,7 +32,8 @@
   "label": "OpenHands · Yapay Zekâ Ajanın Sen Uyurken Çalışsın",
   "date": "2026-12-03T18:00:00+03:00",
   "title": "OpenHands Agent Canvas Kurulum: Yapay Zekâ Ajanın Sen Uyurken Çalışsın (Kullanım)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "5mvaagum5UE",
@@ -37,7 +41,8 @@
   "label": "HyperFrames · Claude Code ile Video Yap",
   "date": "2026-12-05T18:00:00+03:00",
   "title": "HyperFrames Kurulum: Claude Code ile Video Yap (HTML → MP4, Açık Kaynak)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "3PT73Mv6u8w",
@@ -45,7 +50,8 @@
   "label": "Understand-Anything · Kodu Okuma, Haritasını Çıkar",
   "date": "2026-12-07T18:00:00+03:00",
   "title": "Understand-Anything Kurulum: Kodu Okuma, Haritasını Çıkar (Claude Code Eklentisi)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "OQ5_jg3jqpU",
@@ -53,7 +59,8 @@
   "label": "OmniRoute · Limit Bitince Ajan Durmasın",
   "date": "2026-12-09T18:00:00+03:00",
   "title": "OmniRoute Kurulum: Limit Bitince Ajan Durmasın (Claude Code + 395 Sağlayıcı, Açık Kaynak)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "_7yNKY3X01M",
@@ -61,7 +68,8 @@
   "label": "Browser Use · Tarayıcıyı Ajan Kullansın",
   "date": "2026-12-11T18:00:00+03:00",
   "title": "Browser Use Kurulum: Tarayıcıyı Ajan Kullansın (Claude Code + Python, Açık Kaynak)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "rYmRx4kU7xg",
@@ -69,7 +77,8 @@
   "label": "Ollama · Yapay Zekâyı Kendi Bilgisayarında Çalıştır",
   "date": "2026-12-13T18:00:00+03:00",
   "title": "Ollama Kurulum: Yapay Zekâyı Kendi Bilgisayarında Çalıştır (Claude Code + Ücretsiz Model)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "DDjw8WQbI8M",
@@ -77,7 +86,8 @@
   "label": "Unsloth · Kendi Yapay Zekânı Eğit",
   "date": "2026-12-15T18:00:00+03:00",
   "title": "Unsloth Kurulum: Yapay Zekâ Modelini Kendi Bilgisayarında Çalıştır ve Eğit (Claude Code + Colab)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "hsWWBrRfskE",
@@ -85,7 +95,8 @@
   "label": "Taste Skill · Bu Siteyi Ajan Yaptı",
   "date": "2026-12-17T18:00:00+03:00",
   "title": "Taste Skill Kurulum: Claude Code Profesyonel Şirket Sitesi Yapsın (Açık Kaynak Ajan Becerisi)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "qO6wjZ9sg1Y",
@@ -93,7 +104,8 @@
   "label": "REA · Uygulamaların Nasıl Çalıştığını Çöz",
   "date": "2026-12-19T18:00:00+03:00",
   "title": "REA Kurulum: Yapay Zekâ Ajanı Uygulamaların Nasıl Çalıştığını Çözsün (Claude Code + MCP)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "taE7S1AHWG8",
@@ -101,7 +113,8 @@
   "label": "ComfyUI · Kendi Bilgisayarında Resim Üret",
   "date": "2026-12-21T18:00:00+03:00",
   "title": "ComfyUI Kurulum: Kendi Bilgisayarında Yapay Zekâ ile Resim ve Video Üret (Claude Code + MCP)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "8BQ30fAedDk",
@@ -109,7 +122,8 @@
   "label": "Freefall · Konuş Mac Tıklasın (Skydive alternatifi)",
   "date": "2026-12-22T18:00:00+03:00",
   "title": "Freefall Kurulumu: OpenAI Skydive'ın Ücretsiz Alternatifi, Konuş Mac Tıklasın (Claude Code + MCP)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "_VgLG7FAbjk",
@@ -117,15 +131,17 @@
   "label": "Claude Code · Sıfırdan Kurulum",
   "date": "2026-12-23T18:00:00+03:00",
   "title": "Claude Code Kurulum ve Kullanım: Sıfırdan Türkçe Başlangıç Rehberi (Mac, Windows, Linux)",
-  "public": true
+  "public": true,
+  "maxres": true
  },
  {
   "id": "OUkLRbjxoOU",
   "repo": "cathrynlavery/diagram-design",
   "label": "Diagram Design · Bu Diyagramı Ajan Çizdi",
   "date": "2026-12-25T18:00:00+03:00",
-  "title": null,
-  "public": false
+  "title": "Diagram Design Kurulum: Claude Code Tasarımcı İşi Diyagram Çizsin (Açık Kaynak Ajan Becerisi)",
+  "public": true,
+  "maxres": true
  },
  {
   "id": "DRtRXHLkrV0",

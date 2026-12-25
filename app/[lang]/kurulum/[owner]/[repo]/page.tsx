@@ -9,7 +9,7 @@ import { canonId } from "@/lib/moved";
 import { liveRoundups, roundupPath } from "@/lib/roundups";
 import { lhref, metaText, num, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
-import { videoLd, videoThumb, videoUrl } from "@/lib/videos";
+import { videoImage, videoLd, videoUrl } from "@/lib/videos";
 
 type P = PageProps<"/[lang]/kurulum/[owner]/[repo]">;
 
@@ -69,8 +69,8 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     description,
     keywords: [`${g.tool} kurulum`, `${g.tool} kurulumu`, `${g.tool} nasıl kurulur`, `${g.tool} türkçe`, `${g.r.name} kurulum`, g.r.fullName],
     alternates: { canonical: lhref("tr", path), languages: { tr: lhref("tr", path) }, types: { "text/markdown": `${lhref("tr", path)}.md` } },
-    // YouTube's hqdefault thumbnail is 480×360; without a video, the repo's own 1200×630 card
-    ...social("tr", path, `${title} · AIRepo`, description, g.video ? { url: videoThumb(g.video), alt: g.video.title ?? title, width: 480, height: 360 } : { url: `/og/${g.r.owner}/${g.r.name}`, alt: title }),
+    // the video's largest YouTube thumbnail, with its real size; without a video, the repo's own 1200×630 card
+    ...social("tr", path, `${title} · AIRepo`, description, g.video ? { ...videoImage(g.video), alt: g.video.title ?? title } : { url: `/og/${g.r.owner}/${g.r.name}`, alt: title }),
   };
 }
 
@@ -99,7 +99,7 @@ export default async function GuidePage({ params }: P) {
               description: g.intro[0],
               inLanguage: "tr",
               url,
-              ...(v ? { image: videoThumb(v), video: { "@id": `${url}#video` } } : {}),
+              ...(v ? { image: videoImage(v).url, video: { "@id": `${url}#video` } } : {}),
               ...(g.needs.length ? { supply: g.needs.map((n) => ({ "@type": "HowToSupply", name: n })) } : {}),
               step: g.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: `Adım ${i + 1}`, text: s, url: `${url}#adim-${i + 1}` })),
               about: { "@type": "SoftwareSourceCode", name: g.r.name, codeRepository: g.r.url, url: `${SITE.url}${repoPath}` },

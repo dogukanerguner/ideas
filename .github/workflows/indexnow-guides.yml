@@ -1,0 +1,23 @@
+name: IndexNow (install guides)
+# A push that changes install-guide data (a new or edited /tr/kurulum guide, or its video going public) tells IndexNow
+# about those guide pages, their .md twins and repo pages, once Vercel has deployed them.
+# Pushes made by the workflows' GITHUB_TOKEN don't trigger this; videos.yml runs the same step itself.
+on:
+  push:
+    branches: [main]
+    paths: [data/guides.json, data/guides-pre.json, data/videos.json]
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          sleep 180
+          paths=$(node scripts/indexnow-guides.mjs "$BEFORE") || true
+          [ -n "$paths" ] && node scripts/indexnow.mjs $paths || true

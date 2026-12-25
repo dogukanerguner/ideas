@@ -12,7 +12,7 @@ const OUT = join(root, "data", "videos.json");
 const CAL = join(root, "vaybkod", "uzun", "TAKVIM.md");
 const RANK = join(root, "vaybkod", "uzun", "siralama.json");
 
-export type Video = { id: string; repo: string; label: string; date: string; title: string | null; public: boolean };
+export type Video = { id: string; repo: string; label: string; date: string; title: string | null; public: boolean; maxres?: boolean };
 
 /** calendar names that don't match a repo name one-to-one */
 const OVERRIDES: Record<string, string> = {
@@ -49,7 +49,7 @@ function fromCalendar(): Video[] {
     const repo = guess && catalog.get(guess.toLowerCase());
     if (!repo) { console.warn(`skip (no catalog repo): ${label}`); continue; }
     const p = prev.get(id);
-    out.push({ id, repo, label, date, title: p?.title ?? null, public: p?.public ?? false });
+    out.push({ id, repo, label, date, title: p?.title ?? null, public: p?.public ?? false, ...(p?.maxres !== undefined ? { maxres: p.maxres } : {}) });
   }
   return out;
 }
@@ -64,9 +64,12 @@ const list = process.argv.includes("--refresh") || !existsSync(CAL) ? old : from
 const now = Date.now();
 for (const v of list) {
   if (Date.parse(v.date) > now) continue; // not due yet: leave as is
-  if (v.public && v.title) continue;
-  const t = await oembed(v.id);
-  if (t) { v.title = t; v.public = true; }
+  if (!(v.public && v.title)) {
+    const t = await oembed(v.id);
+    if (t) { v.title = t; v.public = true; }
+  }
+  // the 1280×720 thumbnail exists only for some uploads (and can appear a while after publishing): record it, so pages never probe YouTube
+  if (v.public && v.maxres !== true) v.maxres = (await fetch(`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`, { method: "HEAD" })).status === 200;
 }
 writeFileSync(OUT, JSON.stringify(list, null, 1) + "\n");
 console.log(`${list.length} videos, ${list.filter((v) => v.public).length} public`);
