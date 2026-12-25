@@ -7,7 +7,7 @@ import { facts, trending, TREND_AT } from "./trend.ts";
 import { trendDay, trendDays } from "./trend-days.ts";
 import type { Doc } from "./types.ts";
 import { videoFor, videoUrl } from "./videos.ts";
-import { guidePath, guides, guideTitle } from "./guides.ts";
+import { guideFor, guidePath, guides, guideTitle, type Guide } from "./guides.ts";
 import { liveRoundups, roundupItems, roundupPath } from "./roundups.ts";
 import { comparePath, compareShort, comparisons } from "./compare.ts";
 
@@ -46,7 +46,7 @@ ${maintenanceSentence(r)}
 \`\`\`bash
 git clone https://github.com/${r.fullName}.git
 \`\`\`
-${(() => { const v = videoFor(r); return v ? `\nInstall video (Turkish, AIRepo YouTube): [${v.title}](${videoUrl(v)})\n` : ""; })()}
+${(() => { const g = guideFor(r); return g ? `\nInstall commands (from the Turkish install guide, ${SITE.url}/tr${guidePath(g)}):\n${g.steps.map((c) => `- ${c}`).join("\n")}\n` : ""; })()}${(() => { const v = videoFor(r); return v ? `\nInstall video (Turkish, AIRepo YouTube): [${v.title}](${videoUrl(v)})\n` : ""; })()}
 ## Alternatives in ${c.name}
 ${alts.map(docLine).join("\n") || "- None listed yet."}
 
@@ -110,7 +110,7 @@ ${allRepos().length} curated GitHub repositories in ${CATEGORIES.length} categor
 - One repository: ${SITE.url}/r/{owner}/{repo}.md
 - One category: ${SITE.url}/c/{slug}.md
 - Open-source alternatives to a repository (ranked by stars): ${SITE.url}/alternatives/{owner}/{repo}
-- Turkish step-by-step install guides with video (kurulum rehberleri): ${SITE.url}/tr/kurulum
+- Turkish step-by-step install guides, some with an AIRepo install video (kurulum rehberleri): ${SITE.url}/tr/kurulum · one guide as Markdown: ${SITE.url}/tr/kurulum/{owner}/{repo}.md
 - Turkish "best of" lists, e.g. Claude Code alternatives, local LLM tools, n8n alternatives (en iyi listeler): ${SITE.url}/tr/en-iyi
 - Turkish side-by-side comparisons, e.g. Dify vs Langflow, Ollama vs llama.cpp (karşılaştırmalar): ${SITE.url}/tr/karsilastir
 - Everything in one file: ${SITE.url}/llms-full.txt
@@ -126,8 +126,8 @@ Archive of past days (each day's radar as published): ${SITE.url}/trending/archi
 ${trendDays().slice(0, 7).map((d) => `- [Trending AI repos on ${d}](${SITE.url}/trending/${d})`).join("\n")}
 
 ## Turkish install guides (kurulum rehberleri)
-Step-by-step install commands + AIRepo's Turkish install video for each tool.
-${guides().map((g) => `- [${guideTitle(g)}](${SITE.url}/tr${guidePath(g)}): ${g.r.fullName}`).join("\n")}
+Step-by-step install commands in Turkish, taken from the repo README and official docs or from the description of AIRepo's Turkish install video (guides marked "video"). Markdown: add .md to the URL.
+${guides().map((g) => `- [${guideTitle(g)}](${SITE.url}/tr${guidePath(g)}): ${g.r.fullName}${g.video ? " · video" : ""}`).join("\n")}
 
 ## Turkish "best of" lists (en iyi listeler)
 Hand-picked catalog repos for common Turkish searches, ranked by GitHub stars, with license and links to install guides.
@@ -150,6 +150,29 @@ ${popularTags(5).slice(0, 40).map((t) => `[${t.tag}](${SITE.url}/t/${t.tag}.md) 
 `;
 }
 
+/** a Turkish install guide as Markdown (/tr/kurulum/{owner}/{repo}.md), built from the processed Guide only */
+export function guideMd(g: Guide): string {
+  const url = `${SITE.url}/tr${guidePath(g)}`;
+  return `# ${guideTitle(g)}
+
+> ${g.intro[0]}
+
+- Repo: ${g.r.fullName} (${g.r.url}) · ★${fmtStars(g.r.stars)}
+- AIRepo sayfası: ${SITE.url}/tr${repoPath(g.r)}
+${g.video ? `- Kurulum videosu (Türkçe): [${g.video.title}](${videoUrl(g.video)})\n` : ""}${g.intro.length > 1 ? `\n${g.intro.slice(1).join("\n\n")}\n` : ""}
+## Adım adım kurulum
+${g.needs.length ? `Gerekenler: ${g.needs.join(", ")}\n\n` : ""}${g.steps.map((c, i) => `${i + 1}. ${c}`).join("\n")}
+${g.notes.length ? `\n${g.notes.join(" ")}\n` : ""}
+Komutlar ${g.video ? "videonun açıklamasından" : `${g.r.fullName} README'sinden ve resmî belgelerinden`}. Kurmadan önce depodaki README'ye de bak; sürümler değişebilir.
+
+## Lisans
+${g.license}
+
+---
+Kaynak: ${url} · Tüm rehberler: ${SITE.url}/tr/kurulum · Katalog: ${SITE.url}/llms.txt
+`;
+}
+
 export function llmsFullTxt(): string {
   const parts = CATEGORIES.map((c) => {
     const items = allRepos().filter((r) => r.category === c.slug);
@@ -160,5 +183,7 @@ export function llmsFullTxt(): string {
   }).filter(Boolean);
   const days = trendDays();
   const archive = days.length ? `\n\n## Trend Radar archive\n> Daily snapshots of the fastest-rising open-source AI repos on GitHub, as published each day. Index: ${SITE.url}/trending/archive\n\n${days.map((d) => { const day = trendDay(d); return `- [${d}](${SITE.url}/trending/${d})${day?.items.length ? `: ${day.items.slice(0, 5).map((x) => x.fullName).join(", ")}` : ""}`; }).join("\n")}` : "";
-  return `# ${SITE.name} — full catalog\n\n> ${SITE.description}\n> ${allRepos().length} repositories · generated ${GENERATED_AT}\n\n${parts.join("\n\n")}${archive}\n`;
+  const gs = guides();
+  const install = gs.length ? `\n\n## Turkish install guides (kurulum rehberleri)\n> Step-by-step install commands in Turkish for ${gs.length} catalog repos. Index: ${SITE.url}/tr/kurulum\n\n${gs.map((g) => `### ${guideTitle(g)}\n${g.intro[0]}\n- ${SITE.url}/tr${guidePath(g)} · repo: ${g.r.fullName}${g.video ? ` · video: ${videoUrl(g.video)}` : ""}\n${g.needs.length ? `- Gerekenler: ${g.needs.join(", ")}\n` : ""}${g.steps.map((c) => `- ${c}`).join("\n")}\n- Lisans: ${g.license}\n`).join("\n")}` : "";
+  return `# ${SITE.name} — full catalog\n\n> ${SITE.description}\n> ${allRepos().length} repositories · generated ${GENERATED_AT}\n\n${parts.join("\n\n")}${install}${archive}\n`;
 }

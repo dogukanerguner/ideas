@@ -28,7 +28,9 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const c = catL(getCategory(r.category), lang);
   const d = t(lang).repo;
   const title = d.metaTitle(r.name, c.short, fmtStars(r.stars));
-  const description = metaText(r.description || r.fullName, 140) + d.metaDescTail(c.name, r.language ?? d.multiLang);
+  const g = lang === "tr" ? guideFor(r) : undefined;
+  // a Turkish install guide gives the Turkish page a Turkish summary instead of the English GitHub description
+  const description = g ? metaText(`${g.intro[0]} Türkçe adım adım kurulum rehberi, alternatifler ve yapay zekâya hazır özet.`, 160) : metaText(r.description || r.fullName, 140) + d.metaDescTail(c.name, r.language ?? d.multiLang);
   const path = `/r/${r.owner}/${r.name}`;
   const image = { url: `/og/${r.owner}/${r.name}`, width: 1200, height: 630, alt: r.fullName };
   return {
@@ -62,6 +64,9 @@ export default async function RepoPage({ params }: P) {
     { q: d.faqAlt(r.name), a: alts.length ? d.faqAltA(c.name, alts.slice(0, 5).map((a) => `${a.fullName} (${fmtStars(a.stars)}★)`).join(", ")) : d.faqAltNone(c.name) },
     { q: d.faqMaint(r.name), a: maintenanceSentence(r, lang) },
     { q: d.faqLic(r.name), a: r.license ? d.faqLicA(r.fullName, r.license) : d.faqLicNone },
+    ...(lang === "tr" && guide
+      ? [{ q: `${guide.tool} nasıl kurulur?`, a: `Kısaca: ${guide.steps.slice(0, 3).join("; ")}. Gerekenler, tüm komutlar ve lisans notu Türkçe kurulum rehberinde: ${SITE.url}${lhref("tr", guidePath(guide))}` }]
+      : []),
   ];
 
   return (

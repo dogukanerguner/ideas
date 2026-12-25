@@ -29,14 +29,14 @@ export function proxy(req: NextRequest) {
   }
 
   // 0. /r/owner/name in the wrong letter case (people and LLMs often lowercase it) → 308 to the canonical casing
-  const rc = pathname.match(/^(\/tr)?\/r\/([^/]+\/[^/]+?)(\.md)?$/);
+  const rc = pathname.match(/^(\/tr)?\/(r|kurulum)\/([^/]+\/[^/]+?)(\.md)?$/);
   if (rc) {
-    const id = decodeURIComponent(rc[2]);
+    const id = decodeURIComponent(rc[3]);
     // repo-case.json lists only names that contain capitals; every other catalog repo is all lowercase
     const canon = (REPO_CASE as Record<string, string>)[id.toLowerCase()] ?? id.toLowerCase();
     if (canon && canon !== id) {
       const url = req.nextUrl.clone();
-      url.pathname = `${rc[1] ?? ""}/r/${canon}${rc[3] ?? ""}`;
+      url.pathname = `${rc[1] ?? ""}/${rc[2]}/${canon}${rc[4] ?? ""}`;
       return NextResponse.redirect(url, 308);
     }
   }
@@ -49,6 +49,18 @@ export function proxy(req: NextRequest) {
     if (isMd || (/text\/markdown/.test(accept) && !/text\/html/.test(accept))) {
       const url = req.nextUrl.clone();
       url.pathname = `/api/md/${m[1]}`;
+      return NextResponse.rewrite(url);
+    }
+  }
+
+  // Turkish install guides: /tr/kurulum/a/b.md (or Accept: text/markdown) → the guide as Markdown
+  const k = pathname.match(/^\/tr\/kurulum\/([^/]+\/[^/]+)$/);
+  if (k) {
+    const accept = req.headers.get("accept") ?? "";
+    const real = REAL_MD.has(`r/${decodeURIComponent(k[1])}`.toLowerCase()); // /tr/kurulum/google-labs-code/design.md is a page
+    if ((pathname.endsWith(".md") && !real) || (/text\/markdown/.test(accept) && !/text\/html/.test(accept))) {
+      const url = req.nextUrl.clone();
+      url.pathname = `/api/md/kurulum/${k[1]}`;
       return NextResponse.rewrite(url);
     }
   }

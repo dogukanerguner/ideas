@@ -36,7 +36,7 @@ function pasteable(line: string): string | null {
 
 function faq(g: Guide) {
   const t = g.tool;
-  const first = g.steps.slice(0, 3).join(" → ");
+  const first = g.steps.slice(0, 3).join("; ");
   return [
     { q: `${t} nasıl kurulur?`, a: g.video ? `AIRepo'nun Türkçe kurulum videosundaki komutlarla: ${first}. Tüm adımlar bu sayfada ve videoda.` : `${g.r.fullName} README'sindeki ve belgelerindeki komutlarla: ${first}. Tüm adımlar bu sayfada.` },
     { q: `${t} ne işe yarar?`, a: g.intro[0] },
@@ -46,10 +46,13 @@ function faq(g: Guide) {
   ];
 }
 
-/** /tr/en-iyi lists and /tr/karsilastir pages this repo is part of */
+/** /tr/en-iyi lists and /tr/karsilastir pages this repo is part of, and other guides in the same category */
 function related(g: Guide) {
   const lists = liveRoundups().filter((u) => u.ids.some((id) => canonId(id) === g.key));
-  return { lists, pairs: comparisonsFor(g.r) };
+  const others = guides().filter((o) => o.key !== g.key);
+  const same = others.filter((o) => o.r.category === g.r.category);
+  const siblings = [...same, ...others.filter((o) => o.video && o.r.category !== g.r.category)].slice(0, 6);
+  return { lists, pairs: comparisonsFor(g.r), siblings };
 }
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
@@ -63,8 +66,9 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title,
     description,
     keywords: [`${g.tool} kurulum`, `${g.tool} kurulumu`, `${g.tool} nasıl kurulur`, `${g.tool} türkçe`, `${g.r.name} kurulum`, g.r.fullName],
-    alternates: { canonical: lhref("tr", path), languages: { tr: lhref("tr", path) } },
-    ...social("tr", path, `${title} · AIRepo`, description, g.video ? { url: videoThumb(g.video), alt: g.video.title ?? title } : undefined),
+    alternates: { canonical: lhref("tr", path), languages: { tr: lhref("tr", path) }, types: { "text/markdown": `${lhref("tr", path)}.md` } },
+    // YouTube's hqdefault thumbnail is 480×360; without a video, the repo's own 1200×630 card
+    ...social("tr", path, `${title} · AIRepo`, description, g.video ? { url: videoThumb(g.video), alt: g.video.title ?? title, width: 480, height: 360 } : { url: `/og/${g.r.owner}/${g.r.name}`, alt: title }),
   };
 }
 
@@ -78,7 +82,7 @@ export default async function GuidePage({ params }: P) {
   const qa = faq(g);
   const title = guideTitle(g);
   const v = g.video;
-  const { lists, pairs } = related(g);
+  const { lists, pairs, siblings } = related(g);
 
   return (
     <main className="wrap wrap-wide" lang="tr">
@@ -221,6 +225,17 @@ export default async function GuidePage({ params }: P) {
               ))}
               {pairs.map((c) => (
                 <li key={c.slug}><Link href={lhref("tr", comparePath(c))}>{compareShort(c)}: karşılaştırma</Link></li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {siblings.length > 0 && (
+          <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
+            <h2 className="h" style={{ marginBottom: 8 }}>Diğer kurulum rehberleri</h2>
+            <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 4 }}>
+              {siblings.map((o) => (
+                <li key={o.key}><Link href={lhref("tr", guidePath(o))}>{o.tool} kurulumu</Link> <span className="muted">· {o.r.fullName}</span></li>
               ))}
             </ul>
           </div>
