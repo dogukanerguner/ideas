@@ -1,0 +1,34 @@
+{
+  "id": "earendil-works/pi",
+  "owner": "earendil-works",
+  "name": "pi",
+  "fullName": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "homepage": null,
+  "stars": 129621,
+  "forks": 16842,
+  "openIssues": 345,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2025-08-09T14:03:50Z",
+  "pushedAt": "2026-12-25T13:42:36Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/207902832?v=4",
+  "readme": "New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md. Adapt Pi to your workflows, not the other way around. Customize Pi with extensions, skills, prompt templates, and themes. Bundle them as Pi packages and share via npm or git.",
+  "category": "cli",
+  "categories": [
+    "cli",
+    "ai-coding"
+  ],
+  "tags": [
+    "llm",
+    "ai-agents",
+    "cli",
+    "tui",
+    "typescript"
+  ],
+  "addedAt": "2026-12-25T14:13:50.113Z",
+  "updatedAt": "2026-12-25T14:13:50.113Z"
+}
