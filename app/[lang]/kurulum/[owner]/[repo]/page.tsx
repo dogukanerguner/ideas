@@ -49,9 +49,11 @@ function faq(g: Guide) {
 /** /tr/en-iyi lists and /tr/karsilastir pages this repo is part of, and other guides in the same category */
 function related(g: Guide) {
   const lists = liveRoundups().filter((u) => u.ids.some((id) => canonId(id) === g.key));
-  const others = guides().filter((o) => o.key !== g.key);
-  const same = others.filter((o) => o.r.category === g.r.category);
-  const siblings = [...same, ...others.filter((o) => o.video && o.r.category !== g.r.category)].slice(0, 6);
+  // start right after this guide and wrap around, so each page links different guides (not always the top ones)
+  const ring = (xs: Guide[]) => { const i = xs.findIndex((o) => o.key === g.key); return [...xs.slice(i + 1), ...xs.slice(0, Math.max(i, 0))].filter((o) => o.key !== g.key); };
+  const same = ring(guides().filter((o) => o.r.category === g.r.category || o.key === g.key)).slice(0, 6);
+  const fill = ring(guides().filter((o) => o.video || o.key === g.key)).filter((o) => o.r.category !== g.r.category);
+  const siblings = [...same, ...fill].slice(0, 6);
   return { lists, pairs: comparisonsFor(g.r), siblings };
 }
 

@@ -8,6 +8,7 @@ import { alternates, catL, isLang, lhref, t, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { CATEGORY_MAP } from "@/lib/taxonomy";
 import { roundupPath, roundupsFor } from "@/lib/roundups";
+import { guidePath, guides } from "@/lib/guides";
 
 type P = PageProps<"/[lang]/c/[slug]">;
 export const dynamicParams = false;
@@ -81,6 +82,13 @@ export default async function CategoryPage({ params }: P) {
             <p className="prose" style={{ margin: "10px 0 0" }}>
               <b>Türkçe listeler:</b>{" "}
               {roundupsFor(slug).map((u, i) => <span key={u.slug}>{i > 0 && " · "}<Link href={L(roundupPath(u))}>{u.title}</Link></span>)}
+            </p>
+          )}
+          {lang === "tr" && guides().some((g) => g.r.category === slug) && (
+            <p className="prose" style={{ margin: "10px 0 0" }}>
+              <b>Türkçe kurulum rehberleri:</b>{" "}
+              {guides().filter((g) => g.r.category === slug).slice(0, 12).map((g, i) => <span key={g.key}>{i > 0 && " · "}<Link href={L(guidePath(g))}>{g.tool} kurulumu</Link></span>)}
+              {" · "}<Link href={L("/kurulum")}>tüm rehberler →</Link>
             </p>
           )}
           {topTags.length > 0 && (

@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const title = d.metaTitle(r.name, c.short, fmtStars(r.stars));
   const g = lang === "tr" ? guideFor(r) : undefined;
   // a Turkish install guide gives the Turkish page a Turkish summary instead of the English GitHub description
-  const description = g ? metaText(`${g.intro[0]} Türkçe adım adım kurulum rehberi, alternatifler ve yapay zekâya hazır özet.`, 160) : metaText(r.description || r.fullName, 140) + d.metaDescTail(c.name, r.language ?? d.multiLang);
+  const description = g ? `${metaText(g.intro[0], 100)} · Türkçe adım adım kurulum rehberi ve alternatifler.` : metaText(r.description || r.fullName, 140) + d.metaDescTail(c.name, r.language ?? d.multiLang);
   const path = `/r/${r.owner}/${r.name}`;
   const image = { url: `/og/${r.owner}/${r.name}`, width: 1200, height: 630, alt: r.fullName };
   return {
@@ -59,7 +59,7 @@ export default async function RepoPage({ params }: P) {
   const clone = `git clone https://github.com/${r.fullName}.git`;
   const aiPrompt = d.aiPrompt(`${SITE.url}${path}.md`, r.fullName);
   const faq = [
-    { q: d.faqWhat(r.name), a: d.faqWhatA(r.fullName, c.short, `${r.description || d.noDesc}${r.readme ? ` ${r.readme.split(/(?<=[.!?])\s/)[0]}` : ""}`) },
+    { q: d.faqWhat(r.name), a: d.faqWhatA(r.fullName, c.short, lang === "tr" && guide ? guide.intro[0] : `${r.description || d.noDesc}${r.readme ? ` ${r.readme.split(/(?<=[.!?])\s/)[0]}` : ""}`) },
     { q: d.faqWhen(r.name), a: useWhenSentence(r, lang) },
     { q: d.faqAlt(r.name), a: alts.length ? d.faqAltA(c.name, alts.slice(0, 5).map((a) => `${a.fullName} (${fmtStars(a.stars)}★)`).join(", ")) : d.faqAltNone(c.name) },
     { q: d.faqMaint(r.name), a: maintenanceSentence(r, lang) },

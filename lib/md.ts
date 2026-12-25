@@ -43,10 +43,7 @@ ${useWhenSentence(r)}
 ${maintenanceSentence(r)}
 
 ## Quick start
-\`\`\`bash
-git clone https://github.com/${r.fullName}.git
-\`\`\`
-${(() => { const g = guideFor(r); return g ? `\nInstall commands (from the Turkish install guide, ${SITE.url}/tr${guidePath(g)}):\n${g.steps.map((c) => `- ${c}`).join("\n")}\n` : ""; })()}${(() => { const v = videoFor(r); return v ? `\nInstall video (Turkish, AIRepo YouTube): [${v.title}](${videoUrl(v)})\n` : ""; })()}
+${(() => { const g = guideFor(r); return g ? `Install commands (from the Turkish install guide, ${SITE.url}/tr${guidePath(g)}):\n${g.steps.map((c) => `- ${c}`).join("\n")}\n` : `\`\`\`bash\ngit clone https://github.com/${r.fullName}.git\n\`\`\`\n`; })()}${(() => { const v = videoFor(r); return v ? `\nInstall video (Turkish, AIRepo YouTube): [${v.title}](${videoUrl(v)})\n` : ""; })()}
 ## Alternatives in ${c.name}
 ${alts.map(docLine).join("\n") || "- None listed yet."}
 

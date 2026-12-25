@@ -73,6 +73,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
           <nav className="nav" aria-label={d.nav.main}>
             <Link href={L("/c")} className="hide-sm">{d.nav.browse}</Link>
             <Link href={L("/trending")}>{d.nav.trending}</Link>
+            {lang === "tr" && <Link href="/tr/kurulum" className="hide-sm">Kurulum</Link>}
             <Link href={L("/stack")} className="hide-sm">{d.nav.stack}</Link>
             <Link href={L("/add")} className="hide-sm">{d.nav.add}</Link>
             <Link href={L("/ai")}>{d.nav.ai}</Link>
@@ -86,6 +87,13 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
             {d.footer} <a href={SITE.design.url}>{SITE.design.name}</a>
           </span>
           <nav aria-label={d.nav.machine}>
+            {lang === "tr" && (
+              <>
+                <Link href="/tr/kurulum">Kurulum rehberleri</Link>
+                <Link href="/tr/en-iyi">En iyi listeler</Link>
+                <Link href="/tr/karsilastir">Karşılaştırmalar</Link>
+              </>
+            )}
             <a href="/llms.txt">llms.txt</a>
             <a href="/llms-full.txt">llms-full.txt</a>
             <a href="/api/repos">JSON</a>
