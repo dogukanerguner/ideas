@@ -1,19 +1,18 @@
 [
  {
-  "repo": "cayden970207/nb3-pixel-character-craft",
-  "title": "Yapay Zekâ ile Piksel Oyun Karakteri ve Sprite Sheet: Pixel Character Craft Kurulumu",
+  "repo": "earendil-works/pi",
+  "title": "Pi Coding Agent Kurulum: Kendi Eklentisini Yazan Açık Kaynak Kodlama Ajanı (Terminal, Ücretsiz)",
   "licenseParas": [
-   "Lisans: GitHub lisansı \"NOASSERTION\" gösteriyor çünkü LICENSE dosyası iki parçalı. mannequins/ ve samples/ klasörleri CC0 1.0 (kamu malı). tools/, viewer/ ve belgeler MIT. README, starters/ klasöründeki hazır stilleri de CC0 sayıyor. Nano Banana 3'te ürettiğin karakterler bu lisansın kapsamında yer almıyor, onlar için Google'ın kullanım şartları geçerli."
+   "Pi, terminalde çalışan açık kaynak bir kodlama ajanı (MIT lisanslı, ücretsiz). Bilerek küçük tutulmuş. Varsayılan olarak dört aracı var: read, bash, edit ve write. Alt ajan ve plan modu yerleşik gelmiyor. Eksik olanı Pi'ye yazdırıyorsun ya da hazır bir Pi paketi kuruyorsun."
   ],
   "intro": [
-   "Pixel Character Craft (nb3-pixel-character-craft), kodlama ajanları için yazılmış bir yetenek. 2D oyunlar için piksel karakter sprite sayfası çıkarıyor. Hazır bir stil seçiyorsun, Google'ın Nano Banana 3 görsel modeli onu tek istemle senin karakterine çeviriyor. Ajan da karakteri hazır bir yürüyüş mankeninin üstüne giydiriyor, kareleri kesiyor ve oyun motoruna hazır bir sprite sayfası birleştiriyor.",
-   "Nasıl çalışıyor? Repoda 15 hazır stil var: 12 insan karakteri ve 3 evcil hayvan. Mankenler iki kemikli IK ile çizilmiş yürüyüş, koşu ve bekleme döngüleri. İzometrik 8 yönün 5'ini Nano Banana 3 çiziyor, kuzeybatı, batı ve güneybatı aynalanarak çıkıyor. Kuşbakışı 4 yönde aşağı, sağ ve yukarı üretiliyor, sol yön sağdan aynalanıyor. Boy seçenekleri 32, 48, 64 ve 128 piksel. README 64 pikseli öneriyor. Yandan görünen iki yönlü bir paket ve üçüncü sürümle gelen dört ayaklı hayvan mankenleri de var (köpek, kedi, domuzcuk, tilki). Ajan bacak, kulak ve kuyruk oranlarını hayvana göre ayarlayabiliyor.",
-   "Neler lazım? Claude Code, Codex, Cursor ya da Antigravity gibi bir kodlama ajanı. Kesme ve birleştirme betikleri için Python ve uv (pillow ve numpy ile çalışıyor). Görseller için Nano Banana 3'e erişim.",
-   "İki mod var. Ajanının görsel üretme aracı ya da API'si varsa Nano Banana 3'ü kendisi çağırıyor. Yoksa ajan iki görseli ve istemi hazırlıyor, sen Gemini'de üretip indirdiğin görseli raw klasörüne kaydediyorsun. Kesme, aynalama ve birleştirme yine ajanda.",
-   "İlk karakter: Ajana bir piksel oyun karakteri istediğini söylediğinde hemen görsel üretmiyor. Önce bakış açısını, boyu, stili ve animasyon kapsamını soruyor. Sonra iki görsellik bir deneme yapıyor: biri karakter tasarımı, öbürü tek yönde 8 karelik yürüyüş. Beğenirsen kalan yönlere geçiyor, böylece görsel kotan boşa gitmiyor.",
-   "Oyun motoru: Repodaki rehber Godot 4, Unity, Phaser 3 ve RPG Maker için ayarları yazıyor. Pikseller bulanıklaşmasın diye doku filtresini kapat (Godot'ta Nearest, Unity'de Point). Yürüyüş için saniyede 8 ile 10 kare öneriliyor.",
-   "Repo ücretsiz ama görselleri Nano Banana 3 çiziyor ve bu senin Gemini erişiminle ya da kotanla oluyor. README'de fiyat yazmıyor, kendi hesabındaki limitlere bak. README'deki örnek istemler İngilizce ve Çince, Türkçe örnek yok, istemleri İngilizce vermek daha güvenli.",
-   "Lisans: GitHub lisansı \"NOASSERTION\" gösteriyor çünkü LICENSE dosyası iki parçalı. mannequins/ ve samples/ klasörleri CC0 1.0 (kamu malı). tools/, viewer/ ve belgeler MIT. README, starters/ klasöründeki hazır stilleri de CC0 sayıyor. Nano Banana 3'te ürettiğin karakterler bu lisansın kapsamında yer almıyor, onlar için Google'ın kullanım şartları geçerli."
+   "Pi, terminalde çalışan açık kaynak bir kodlama ajanı (MIT lisanslı, ücretsiz). Bilerek küçük tutulmuş. Varsayılan olarak dört aracı var: read, bash, edit ve write. Alt ajan ve plan modu yerleşik gelmiyor. Eksik olanı Pi'ye yazdırıyorsun ya da hazır bir Pi paketi kuruyorsun.",
+   "Pi'yi kendine göre yapmanın birkaç yolu var. Klasöre kalıcı talimat için AGENTS.md, tekrar eden istemler için prompt template, göreve özel talimatlar için skill, yeni araç ve komutlar için extension kullanıyorsun. Hepsini Pi paketi olarak npm ya da git üzerinden paylaşabiliyorsun. Repodaki examples/extensions klasöründe 78 örnek var, plan-mode ve subagent da aralarında. Örneklerden biri ajan çalışırken terminalde DOOM açıyor (doom-overlay, ilk çalıştırmada shareware WAD dosyasını kendisi indiriyor).",
+   "Pi.dev'e göre Pi 40'tan fazla model sağlayıcısıyla çalışıyor. Belgelerdeki abonelik listesinde ChatGPT planı, GitHub Copilot, Google AI Ultra, Kimi Code ve SuperGrok gibi planlar var. Bu listede Claude aboneliğiyle giriş yok, Claude'u ANTHROPIC_API_KEY ile, yani API anahtarıyla bağlıyorsun. Yerel model için llama.cpp router'ı ya da models.json üzerinden Ollama, LM Studio ve vLLM kullanılabiliyor.",
+   "Mac ve Linux'ta tek satırlık kurulum betiği var, Windows için PowerShell komutu var. npm ile kurarsan Node.js 22.19 ya da üstü gerekiyor. Proje klasöründe pi yazıyorsun, /login ile sağlayıcını, /model ile modeli seçiyorsun.",
+   "Pi her dosya okumasını, komutu ve düzenlemeyi ekranda gösteriyor. Dosya eklemek için @ yazıp arıyorsun. Alttaki satır modeli, bağlam kullanımını ve harcamayı gösteriyor. Ondan kendine bir araç eklemesini istediğinde önce kendi eklenti belgesini okuyor, sonra eklentiyi yazıyor. /reload ile Pi'yi yeniden başlatmadan yüklüyorsun. Oturumlar ağaç gibi saklanıyor. /tree ile eski bir mesaja dönüp yeni bir dal açıyorsun, eski dal aynı dosyada kalıyor. Ertesi gün pi --continue ile devam ediyorsun.",
+   "Pi her araç çağrısından önce onay sormuyor ve yerleşik bir izin sistemi yok. Onu başlatan kullanıcının yetkileriyle çalışıyor. Güvenmediğin ya da gözetimsiz işlerde konteyner ya da sandbox kullan, önemli projelerde git ya da yedek tut. Eklentiler Pi'nin içinde aynı yetkilerle çalıştığı için üçüncü taraf paketlerin kodunu kurmadan önce oku.",
+   "Pi ücretsiz ama model kullanımı ücretli olabilir. Abonelik kullanırsan planının limitleri geçerli, API anahtarı kullanırsan sağlayıcın kullanım başına ücret alıyor."
   ],
   "chapters": [
    {
@@ -21,36 +20,36 @@
     "title": "Giriş"
    },
    {
-    "at": "0:45",
+    "at": "0:31",
     "title": "Nasıl çalışıyor"
    },
    {
-    "at": "1:54",
+    "at": "1:25",
     "title": "Kurulum"
    },
    {
-    "at": "2:52",
-    "title": "İlk karakter"
+    "at": "2:12",
+    "title": "İlk görev ve eklenti"
    },
    {
-    "at": "3:47",
-    "title": "Maliyet ve lisans"
+    "at": "3:13",
+    "title": "Güvenlik ve maliyet"
    },
    {
-    "at": "4:33",
+    "at": "3:54",
     "title": "Kapanış"
    }
   ],
   "commands": [
-   "Claude Code (kişisel yetenek klasörü): git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ~/.claude/skills/nb3-pixel-character-craft",
-   "README'deki proje içi yol (Antigravity, Cursor, Codex): git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ./.agents/skills/nb3-pixel-character-craft",
-   "Antigravity (README, global): git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ~/.gemini/config/skills/nb3-pixel-character-craft"
+   "macOS / Linux: curl -fsSL https://pi.dev/install.sh | sh",
+   "Windows (PowerShell): powershell -c \"irm https://pi.dev/install.ps1 | iex\"",
+   "npm (Node.js 22.19+): npm install -g --ignore-scripts @earendil-works/pi-coding-agent"
   ],
   "notes": [
-   "Videodaki yürüyen karakterler, mankenler ve hayvanlar repodaki CC0 örnek karelerden ve README'deki örnek animasyondan alındı. Pikselleri bozmadan tam katlarla büyüttük, Türkçe kartlara yerleştirdik. Kurulum, mod, deneme, lisans ve maliyet kartları temsilî, README, SKILL.md, LICENSE ve motor rehberinden çizildi. Claude Code için gösterilen ~/.claude/skills yolu Claude Code'un kendi yetenek klasörü, README proje içi .agents/skills yolunu veriyor. Aracı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026: 1.671."
+   "cd ~/proje pi /login /model pi --continue"
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "anthropics/claude-code",
@@ -106,8 +105,8 @@
   "notes": [
    "Demo görüntülerini anthropics/claude-code README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "cathrynlavery/diagram-design",
@@ -154,8 +153,8 @@
   "notes": [
    "Görüntüleri diagram-design README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "n8n-io/n8n",
@@ -204,8 +203,8 @@
   "notes": [
    "Görüntüleri n8n README'sinden, n8n.io ve docs.n8n.io sayfalarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "significant-gravitas/autogpt",
@@ -254,8 +253,8 @@
   "notes": [
    "Demo görüntülerini AutoGPT'nin tanıtım videosundan (agpt.co) ve README'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "blader/humanizer",
@@ -301,8 +300,8 @@
   "notes": [
    "Örnek metinleri blader/humanizer README'sinden, görüntüleri Wikipedia ve GitHub'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "lemomo-ai/lemo-opuscar",
@@ -355,8 +354,8 @@
   "notes": [
    "Film görüntüleri: Lemo-Opuscar demo filmleri (Opuscar 98, Swiss Motion Graphics), LemoLab × Claude, CC BY 4.0. Galeri ekranı lemomo-ai.github.io/lemo-opuscar."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "agricidaniel/claude-seo",
@@ -407,8 +406,8 @@
   "notes": [
    "Görüntüleri claude-seo README'sinden ve claude-seo.md sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "openai/codex",
@@ -459,8 +458,8 @@
   "notes": [
    "Görüntüleri openai/codex README'sinden ve Codex belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "kajisho5/ffmpeg-skill",
@@ -507,8 +506,8 @@
   "notes": [
    "Görüntüleri ffmpeg-skill README'sinden ve kajisho5.github.io/ffmpeg-skill sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "anomalyco/opencode",
@@ -556,8 +555,8 @@
   "notes": [
    "Görüntüleri anomalyco/opencode README'sinden ve opencode.ai sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "f/prompts.chat",
@@ -602,8 +601,8 @@
   "notes": [
    "Görüntüleri prompts.chat sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "open-webui/open-webui",
@@ -653,8 +652,8 @@
   "notes": [
    "Demo görüntülerini Open WebUI README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "upstash/context7",
@@ -698,8 +697,8 @@
   "notes": [
    "Görüntüleri context7.com sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "remotion-dev/remotion",
@@ -744,8 +743,8 @@
   "notes": [
    "Görüntüleri remotion-dev/remotion README'sinden, remotion.dev sitesinden ve bu kanalın kendi videosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "openai/whisper",
@@ -788,8 +787,8 @@
   "notes": [
    "Diyagramı ve ölçümleri openai/whisper README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "doorlessai/stickman-video-director",
@@ -830,8 +829,8 @@
   "notes": [
    "Örnek videoları kaomei/stickman-video-director README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "firecrawl/firecrawl",
@@ -881,8 +880,8 @@
   "notes": [
    "Görselleri firecrawl/firecrawl README'sinden ve firecrawl.dev sitesinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "ggml-org/llama.cpp",
@@ -926,8 +925,8 @@
   "notes": [
    "Görselleri ggml-org/llama.cpp README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "mem0ai/mem0",
@@ -974,8 +973,8 @@
   "notes": [
    "Görselleri mem0ai/mem0 README'sinden ve belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "excalidraw/excalidraw",
@@ -1019,8 +1018,8 @@
   "notes": [
    "Örnek Mermaid: flowchart TD A[Fikir] -->|taslak| B[Tasarım] B --> C{Ekip onayladı mı?} C -->|evet| D[Kodla] C -->|hayır| B D --> E[Yayına al]"
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "cloudflare/security-audit-skill",
@@ -1063,8 +1062,8 @@
   "notes": [
    "Görselleri Cloudflare Blog'daki \"Build your own vulnerability harness\" yazısından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "zarazhangrui/frontend-slides",
@@ -1107,8 +1106,8 @@
   "notes": [
    "Görselleri zarazhangrui/frontend-slides README demosundan ve beautiful-html-templates (MIT) ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "louislam/uptime-kuma",
@@ -1152,8 +1151,8 @@
   "notes": [
    "Görselleri louislam/uptime-kuma README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "e2b-dev/e2b",
@@ -1203,8 +1202,8 @@
   "notes": [
    "Görselleri e2b.dev, e2b.dev/docs, e2b.dev/pricing ve e2b-dev/E2B README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "nocodb/nocodb",
@@ -1250,8 +1249,8 @@
   "notes": [
    "Görselleri nocodb/nocodb README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "feitangyuan/onetake",
@@ -1296,8 +1295,8 @@
   "notes": [
    "Videodaki filmler (domino, onetake launch, onetake 2.0, clawd) feitangyuan/onetake reposundaki örnek filmlerdir."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "leonxlnx/earshot",
@@ -1344,8 +1343,8 @@
   "notes": [
    "Görselleri ve sesler earshot tanıtım videosundan ve earshot sitesinden (earshot'un ürettiği örnek sesler) aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "usebruno/bruno",
@@ -1389,8 +1388,8 @@
   "notes": [
    "Görselleri usebruno/bruno README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "docling-project/docling",
@@ -1436,8 +1435,8 @@
   "notes": [
    "Görselleri docling-project/docling belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "twentyhq/twenty",
@@ -1483,8 +1482,8 @@
   "notes": [
    "Görselleri twentyhq/twenty README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "infiniflow/ragflow",
@@ -1529,8 +1528,8 @@
   "notes": [
    "Görselleri infiniflow/ragflow README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "jesseduffield/lazygit",
@@ -1572,8 +1571,8 @@
   "notes": [
    "Görüntüleri jesseduffield/lazygit README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "astral-sh/uv",
@@ -1621,8 +1620,8 @@
   "notes": [
    "Görseller astral-sh/uv README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "gradio-app/gradio",
@@ -1669,8 +1668,8 @@
   "notes": [
    "Görselleri gradio-app/gradio README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "karpathy/nanochat",
@@ -1715,8 +1714,8 @@
   "notes": [
    "Görselleri ve sohbet örneği karpathy/nanochat README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "coollabsio/coolify",
@@ -1757,8 +1756,8 @@
   "notes": [
    "Görselleri coollabsio/coolify README ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "junegunn/fzf",
@@ -1801,8 +1800,8 @@
   "notes": [
    "Görselleri junegunn/fzf README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "starship/starship",
@@ -1847,8 +1846,8 @@
   "notes": [
    "Görüntüleri starship/starship README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "coder/code-server",
@@ -1890,8 +1889,8 @@
   "notes": [
    "Görselleri coder/code-server README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "shadcn-ui/ui",
@@ -1934,8 +1933,8 @@
   "notes": [
    "Görselleri ui.shadcn.com'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -1976,8 +1975,8 @@
   "notes": [
    "Görselleri ve tasarım sistemi örneği (Serenity Spa) nextlevelbuilder/ui-ux-pro-max-skill README'sinden aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "ajeetdsouza/zoxide",
@@ -2020,8 +2019,8 @@
   "notes": [
    "Görüntüleri ajeetdsouza/zoxide README demosundan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "charmbracelet/gum",
@@ -2063,8 +2062,8 @@
   "notes": [
    "Görüntüleri charmbracelet/gum README demolarından aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "burntsushi/ripgrep",
@@ -2104,8 +2103,8 @@
   "notes": [
    "Görseller BurntSushi/ripgrep README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "fastapi/fastapi",
@@ -2146,8 +2145,8 @@
   "notes": [
    "from fastapi import FastAPI from pydantic import BaseModel app = FastAPI() class Repo(BaseModel): ad: str yildiz: int @app.get(\"/repolar\") def listele(en_az: int = 0) -> list[Repo]: ..."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "duckdb/duckdb",
@@ -2186,8 +2185,8 @@
   "notes": [
    "import duckdb duckdb.sql(\"SELECT * FROM 'repolar.csv' LIMIT 3\").show() duckdb.sql(\"SELECT dil, count(*) AS repo, round(avg(yildiz)) AS ort_yildiz FROM 'repolar.csv' GROUP BY dil ORDER BY repo DESC\").show() duckdb.sql(\"COPY (FROM 'repolar.csv') TO 'repolar.parquet'\")"
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "vitejs/vite",
@@ -2229,8 +2228,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve vite.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "biomejs/biome",
@@ -2274,8 +2273,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve biomejs.dev'den aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "pnpm/pnpm",
@@ -2317,8 +2316,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve pnpm.io'dan aldım."
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "honojs/hono",
@@ -2357,8 +2356,8 @@
   "notes": [
    "import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Merhaba AIRepo!')) export default app"
   ],
-  "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
-  "fetchedAt": "2026-12-24T16:20:56.148Z"
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
   "repo": "electric-sql/pglite",
@@ -2396,6 +2395,59 @@
   ],
   "notes": [
    "import { PGlite } from '@electric-sql/pglite' const db = new PGlite('./veri') await db.exec(`create table repolar (ad text, yildiz int)`) await db.query('select version()') await db.close()"
+  ],
+  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "fetchedAt": "2026-12-25T15:31:09.648Z"
+ },
+ {
+  "repo": "cayden970207/nb3-pixel-character-craft",
+  "title": "Yapay Zekâ ile Piksel Oyun Karakteri ve Sprite Sheet: Pixel Character Craft Kurulumu",
+  "licenseParas": [
+   "Lisans: GitHub lisansı \"NOASSERTION\" gösteriyor çünkü LICENSE dosyası iki parçalı. mannequins/ ve samples/ klasörleri CC0 1.0 (kamu malı). tools/, viewer/ ve belgeler MIT. README, starters/ klasöründeki hazır stilleri de CC0 sayıyor. Nano Banana 3'te ürettiğin karakterler bu lisansın kapsamında yer almıyor, onlar için Google'ın kullanım şartları geçerli."
+  ],
+  "intro": [
+   "Pixel Character Craft (nb3-pixel-character-craft), kodlama ajanları için yazılmış bir yetenek. 2D oyunlar için piksel karakter sprite sayfası çıkarıyor. Hazır bir stil seçiyorsun, Google'ın Nano Banana 3 görsel modeli onu tek istemle senin karakterine çeviriyor. Ajan da karakteri hazır bir yürüyüş mankeninin üstüne giydiriyor, kareleri kesiyor ve oyun motoruna hazır bir sprite sayfası birleştiriyor.",
+   "Nasıl çalışıyor? Repoda 15 hazır stil var: 12 insan karakteri ve 3 evcil hayvan. Mankenler iki kemikli IK ile çizilmiş yürüyüş, koşu ve bekleme döngüleri. İzometrik 8 yönün 5'ini Nano Banana 3 çiziyor, kuzeybatı, batı ve güneybatı aynalanarak çıkıyor. Kuşbakışı 4 yönde aşağı, sağ ve yukarı üretiliyor, sol yön sağdan aynalanıyor. Boy seçenekleri 32, 48, 64 ve 128 piksel. README 64 pikseli öneriyor. Yandan görünen iki yönlü bir paket ve üçüncü sürümle gelen dört ayaklı hayvan mankenleri de var (köpek, kedi, domuzcuk, tilki). Ajan bacak, kulak ve kuyruk oranlarını hayvana göre ayarlayabiliyor.",
+   "Neler lazım? Claude Code, Codex, Cursor ya da Antigravity gibi bir kodlama ajanı. Kesme ve birleştirme betikleri için Python ve uv (pillow ve numpy ile çalışıyor). Görseller için Nano Banana 3'e erişim.",
+   "İki mod var. Ajanının görsel üretme aracı ya da API'si varsa Nano Banana 3'ü kendisi çağırıyor. Yoksa ajan iki görseli ve istemi hazırlıyor, sen Gemini'de üretip indirdiğin görseli raw klasörüne kaydediyorsun. Kesme, aynalama ve birleştirme yine ajanda.",
+   "İlk karakter: Ajana bir piksel oyun karakteri istediğini söylediğinde hemen görsel üretmiyor. Önce bakış açısını, boyu, stili ve animasyon kapsamını soruyor. Sonra iki görsellik bir deneme yapıyor: biri karakter tasarımı, öbürü tek yönde 8 karelik yürüyüş. Beğenirsen kalan yönlere geçiyor, böylece görsel kotan boşa gitmiyor.",
+   "Oyun motoru: Repodaki rehber Godot 4, Unity, Phaser 3 ve RPG Maker için ayarları yazıyor. Pikseller bulanıklaşmasın diye doku filtresini kapat (Godot'ta Nearest, Unity'de Point). Yürüyüş için saniyede 8 ile 10 kare öneriliyor.",
+   "Repo ücretsiz ama görselleri Nano Banana 3 çiziyor ve bu senin Gemini erişiminle ya da kotanla oluyor. README'de fiyat yazmıyor, kendi hesabındaki limitlere bak. README'deki örnek istemler İngilizce ve Çince, Türkçe örnek yok, istemleri İngilizce vermek daha güvenli.",
+   "Lisans: GitHub lisansı \"NOASSERTION\" gösteriyor çünkü LICENSE dosyası iki parçalı. mannequins/ ve samples/ klasörleri CC0 1.0 (kamu malı). tools/, viewer/ ve belgeler MIT. README, starters/ klasöründeki hazır stilleri de CC0 sayıyor. Nano Banana 3'te ürettiğin karakterler bu lisansın kapsamında yer almıyor, onlar için Google'ın kullanım şartları geçerli."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:45",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:54",
+    "title": "Kurulum"
+   },
+   {
+    "at": "2:52",
+    "title": "İlk karakter"
+   },
+   {
+    "at": "3:47",
+    "title": "Maliyet ve lisans"
+   },
+   {
+    "at": "4:33",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Claude Code (kişisel yetenek klasörü): git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ~/.claude/skills/nb3-pixel-character-craft",
+   "README'deki proje içi yol (Antigravity, Cursor, Codex): git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ./.agents/skills/nb3-pixel-character-craft",
+   "Antigravity (README, global): git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ~/.gemini/config/skills/nb3-pixel-character-craft"
+  ],
+  "notes": [
+   "Videodaki yürüyen karakterler, mankenler ve hayvanlar repodaki CC0 örnek karelerden ve README'deki örnek animasyondan alındı. Pikselleri bozmadan tam katlarla büyüttük, Türkçe kartlara yerleştirdik. Kurulum, mod, deneme, lisans ve maliyet kartları temsilî, README, SKILL.md, LICENSE ve motor rehberinden çizildi. Claude Code için gösterilen ~/.claude/skills yolu Claude Code'un kendi yetenek klasörü, README proje içi .agents/skills yolunu veriyor. Aracı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026: 1.671."
   ],
   "readmeCheckedAt": "2026-12-24T16:20:56.148Z",
   "fetchedAt": "2026-12-24T16:20:56.148Z"
