@@ -30,13 +30,19 @@ export function trendFor(id: string): TrendItem | undefined {
   return shown.find((x) => x.id === id.toLowerCase());
 }
 
-export function catalogRepo(x: TrendItem): RepoV | undefined {
+export function catalogRepo(x: Pick<TrendItem, "fullName" | "inCatalog">): RepoV | undefined {
   const [o, n] = x.fullName.split("/");
   return x.inCatalog ? getRepo(o, n) : undefined;
 }
 
+/** "/r/Owner/Name" in the catalog's casing (a radar id may be lowercase or a renamed repo's old name: those 308) */
+export function catalogPath(x: Pick<TrendItem, "fullName" | "inCatalog">): string | undefined {
+  const r = catalogRepo(x);
+  return r ? `/r/${r.owner}/${r.name}` : x.inCatalog ? `/r/${x.fullName}` : undefined;
+}
+
 export function trendHref(x: TrendItem): string {
-  return x.inCatalog ? `/r/${x.fullName}` : `https://github.com/${x.fullName}`;
+  return catalogPath(x) ?? `https://github.com/${x.fullName}`;
 }
 
 const fmtDate = (lang: Lang, iso: string) => new Date(iso).toLocaleDateString(lang === "tr" ? "tr-TR" : "en-US", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
@@ -66,7 +72,8 @@ export const sourceName = (s: string) => SRC[s] ?? s;
 export function trendingMd(n = 30): string {
   const items = trending(n);
   const lines = items.map((x, i) => {
-    const page = x.inCatalog ? `${SITE.url}/r/${x.fullName}.md` : `https://github.com/${x.fullName}`;
+    const p = catalogPath(x);
+    const page = p ? `${SITE.url}${p}.md` : `https://github.com/${x.fullName}`;
     return `${i + 1}. **[${x.fullName}](${page})** — ${x.description || "(no description)"}\n   ${facts(x, "en").join(" · ")} · ★${x.stars.toLocaleString("en-US")} total · ${x.language ?? "—"} · ${x.license ?? "no license"} · sources: ${x.sources.map(sourceName).join(", ") || "snapshot"}`;
   });
   return `# Trending AI repositories on GitHub — ${trendDate("en")}

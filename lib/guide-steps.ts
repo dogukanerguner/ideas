@@ -48,7 +48,9 @@ export function isSource(s: string): boolean {
     /^(from [\w.]+ )?import [\w{*]/.test(b) ||
     /^(def|class|with|return|const|let|var|type|function|async|await|export)\s/.test(b) ||
     /^[A-Za-z_$][\w$.]*\s*[+-]?=\s*.*[(\[{"'\d]/.test(b) || // x = f(…), notlar = client.create_collection("notlar")
-    /^[A-Za-z_$][\w$]*(\.[\w$]+)*\(.*\);?$/.test(b) // demo.launch(), print(…)
+    /^[A-Za-z_$][\w$]*(\.[\w$]+)*\(.*\);?$/.test(b) || // demo.launch(), print(…)
+    /^<([a-z][\w-]*)(\s[^<>]*)?>.*<\/\1>$|^<[a-z][\w-]*(\s[^<>]*)?\/>$/i.test(b) || // <script src="…"></script>
+    /^(""\s*:\s*)?\{.*\}$/.test(b) // "mcpServers": { … } (a JSON snippet)
   );
 }
 
@@ -73,6 +75,9 @@ export function isCommand(s: string): "strong" | "weak" | "src" | false {
 /** an English request to paste to the agent, written without quotes ("Use Archify to draw: …") */
 const isPrompt = (s: string) => /^[A-Z]/.test(s) && !TR.test(s) && !/→|:$/.test(s) && s.split(/\s+/).length >= 6;
 
+/** "(irm https://…/install.ps1)" after "iex" is part of the command, not a hint like "(Windows)" or "(ya da pip install x)" */
+const codeParen = (h: string) => KNOWN.has(h.replace(/^\(/, "").split(/\s/)[0]);
+
 function part(seg: string, inner = true): Part {
   const s = seg.trim();
   if (inner) {
@@ -84,7 +89,7 @@ function part(seg: string, inner = true): Part {
   if (/^["“][^"”]*["”]$/.test(s)) return { kind: "say", text: s };
   // "brew install ffmpeg (macOS)", "/clear (yeni sohbet)", "open-webui serve → http://localhost:8080": the command, then a hint
   const t = s.match(/^(.*?\S)\s+(\([^()]*\)|→\s.+)$/);
-  if (t) { const p = part(t[1], false); if (p.kind === "cmd" || p.kind === "opt") return { ...p, hint: t[2] }; }
+  if (t && !codeParen(t[2])) { const p = part(t[1], false); if (p.kind === "cmd" || p.kind === "opt") return { ...p, hint: t[2] }; }
   const c = isCommand(s);
   if (c) return { kind: "cmd", text: s, ...(c === "weak" ? { weak: true } : c === "src" ? { src: true } : {}) };
   if (/^(--?[a-z]|~\/)\S*(\s\S+)*$/.test(s) && !TR.test(bare(s))) return { kind: "opt", text: s }; // --offline, -e X=1, ~/.config/x
@@ -98,7 +103,7 @@ export function parseLine(raw: string): Line {
   // "   (paket adında iki y var)" or " (Windows)" at the end: a hint, not part of the command
   let hint: string | undefined;
   const h = body.match(/^(.*?\S)(?:\s{3,}|\s+)(\([^()]*\))$/);
-  if (h && !/^["“]/.test(h[1])) { body = h[1]; hint = h[2]; }
+  if (h && !/^["“]/.test(h[1]) && !codeParen(h[2])) { body = h[1]; hint = h[2]; }
   else { const w = body.match(/^(.*?\S)\s{3,}(.+)$/); if (w) { body = w[1]; hint = w[2]; } }
   const parts = body.split(/\s+·\s+/).map((x, i) => part(x, i > 0));
   return { raw, label, parts, hint };
@@ -192,7 +197,8 @@ export function stepMd(s: Step, indent = "   "): string {
   const body = s.choose || s.lines[0].parts[0]?.kind === "code"
     ? s.lines.map((l) => (s.choose ? `\n${indent}- ${lineMd(l)}` : `\n${lineMd(l, indent)}`)).join("")
     : lineMd(s.lines[0]);
-  const tips = s.tips.map((t) => `\n${indent}Not: ${t}`).join("");
+  // one bullet per note: plain indented lines would run together into one paragraph
+  const tips = s.tips.map((t) => `\n${indent}- Not: ${t}`).join("");
   return `${head}${body}${tips}`.trim();
 }
 
@@ -219,8 +225,9 @@ export function firstCommand(steps: Step[]): { label?: string; text: string; mor
 /** one-line plain summary of a step for FAQ answers: "macOS / Linux: curl … ya da Windows: irm …", "Başlat: cd projem · claude" */
 export function stepShort(s: Step): string {
   const one = (l: Line) => {
-    const p = l.parts.filter((x) => x.kind !== "text" && x.kind !== "opt").map((x) => (x.kind === "code" ? `${x.text.split("\n")[0]} …` : `${x.label ? `${x.label}: ` : ""}${x.text}`));
-    return `${l.label ? `${l.label}: ` : ""}${p.join(" · ")}`;
+    // hints stay: "ollama run gemma4 (küçük makine: gemma4:e2b)"
+    const p = l.parts.filter((x) => x.kind !== "text" && x.kind !== "opt").map((x) => (x.kind === "code" ? `${x.text.split("\n")[0]} …` : `${x.label ? `${x.label}: ` : ""}${x.text}${x.hint ? ` ${x.hint}` : ""}`));
+    return `${l.label ? `${l.label}: ` : ""}${p.join(" · ")}${l.hint ? ` ${l.hint}` : ""}`;
   };
   const label = !s.choose && s.label && !s.lines[0].label ? `${s.label}: ` : "";
   return label + s.lines.map(one).join(" ya da ");

@@ -3,7 +3,7 @@ import { alternatives, allRepos, ago, categoryCounts, fmtStars, GENERATED_AT, ma
 import type { StackResult } from "./search.ts";
 import { CATEGORIES, getCategory } from "./taxonomy.ts";
 import { SITE } from "./site.ts";
-import { facts, trending, TREND_AT } from "./trend.ts";
+import { catalogPath, facts, trending, TREND_AT } from "./trend.ts";
 import { trendDay, trendDays } from "./trend-days.ts";
 import type { Doc } from "./types.ts";
 import { videoFor, videoUrl } from "./videos.ts";
@@ -118,7 +118,7 @@ ${allRepos().length} curated GitHub repositories in ${CATEGORIES.length} categor
 - Remote MCP server (streamable HTTP): ${SITE.url}/mcp — tools: recommend_stack, search_repos, get_repo, list_categories, trending_repos
 
 ## Trending now (${TREND_AT.slice(0, 10)})
-${trending(10).map((x) => `- [${x.fullName}](${x.inCatalog ? `${SITE.url}/r/${x.fullName}.md` : `https://github.com/${x.fullName}`}): ${x.description.slice(0, 140)} (${facts(x, "en").join(", ")})`).join("\n")}
+${trending(10).map((x) => `- [${x.fullName}](${catalogPath(x) ? `${SITE.url}${catalogPath(x)}.md` : `https://github.com/${x.fullName}`}): ${x.description.slice(0, 140)} (${facts(x, "en").join(", ")})`).join("\n")}
 Full list: ${SITE.url}/trending.md
 Archive of past days (each day's radar as published): ${SITE.url}/trending/archive
 ${trendDays().slice(0, 7).map((d) => `- [Trending AI repos on ${d}](${SITE.url}/trending/${d})`).join("\n")}
@@ -174,7 +174,7 @@ ${g.video ? `- Kurulum videosu (Türkçe): [${g.video.title}](${videoUrl(g.video
 ${guideSummaryMd(g)}
 
 ## Adım adım kurulum
-${g.needs.length ? `Gerekenler: ${g.needs.join(", ")}\n\n` : ""}${g.tips.length ? `${g.tips.join("\n")}\n\n` : ""}${mainSteps(g.how).map((st, i) => `${i + 1}. ${stepMd(st)}`).join("\n")}
+${g.needs.length ? `Gerekenler: ${g.needs.join(", ")}\n\n` : ""}${g.tips.length ? `${g.tips.join("\n\n")}\n\n` : ""}${mainSteps(g.how).map((st, i) => `${i + 1}. ${stepMd(st)}`).join("\n")}
 ${extraSteps(g.how).length ? `\n### Güncelleme, kaldırma ve bağlantılar\n${extraSteps(g.how).map((st) => `- ${stepMd(st, "  ")}`).join("\n")}\n` : ""}${g.notes.length ? `\n${g.notes.join(" ")}\n` : ""}
 Komutlar ${g.video ? "videonun açıklamasından" : `${g.r.fullName} README'sinden ve resmî belgelerinden`}. Kurmadan önce depodaki README'ye de bak; sürümler değişebilir.
 

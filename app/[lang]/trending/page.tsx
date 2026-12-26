@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Avatar, JsonLd } from "@/components/ui";
 import { alternates, isLang, lhref, num, t, type Lang, social } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
-import { catalogRepo, facts, sourceName, TRACKING_SINCE, TREND_AT, trendDate, trendHref, trending, type TrendItem } from "@/lib/trend";
+import { catalogPath, catalogRepo, facts, sourceName, TRACKING_SINCE, TREND_AT, trendDate, trendHref, trending, type TrendItem } from "@/lib/trend";
 
 const COPY = {
   en: {
@@ -75,7 +75,7 @@ export default async function TrendingPage({ params }: PageProps<"/[lang]/trendi
   const d = trendDate(lang);
   const top5 = items.slice(0, 5).map((x) => `${x.fullName} (${facts(x, lang)[0] ?? `★${num(lang, x.stars)}`})`).join(", ");
   const url = `${SITE.url}${L("/trending")}`;
-  const abs = (x: TrendItem) => (x.inCatalog ? `${SITE.url}${L(`/r/${x.fullName}`)}` : `https://github.com/${x.fullName}`);
+  const abs = (x: TrendItem) => { const p = catalogPath(x); return p ? `${SITE.url}${L(p)}` : `https://github.com/${x.fullName}`; };
 
   return (
     <main className="wrap wrap-wide">
