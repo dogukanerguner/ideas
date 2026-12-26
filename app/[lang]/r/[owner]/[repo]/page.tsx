@@ -5,6 +5,7 @@ import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
 import { videoFor, videoLd, videoThumb, videoUrl } from "@/lib/videos";
+import { mainSteps, stepShort } from "@/lib/guide-steps";
 import { guideFor, guidePath } from "@/lib/guides";
 import { comparePath, comparisonsFor } from "@/lib/compare";
 import { facts, trendFor } from "@/lib/trend";
@@ -65,7 +66,7 @@ export default async function RepoPage({ params }: P) {
     { q: d.faqMaint(r.name), a: maintenanceSentence(r, lang) },
     { q: d.faqLic(r.name), a: r.license ? d.faqLicA(r.fullName, r.license) : d.faqLicNone },
     ...(lang === "tr" && guide
-      ? [{ q: `${guide.tool} nasıl kurulur?`, a: `Kısaca: ${guide.steps.slice(0, 3).join("; ")}. Gerekenler, tüm komutlar ve lisans notu Türkçe kurulum rehberinde: ${SITE.url}${lhref("tr", guidePath(guide))}` }]
+      ? [{ q: `${guide.tool} nasıl kurulur?`, a: `Kısaca: ${mainSteps(guide.how).slice(0, 3).map(stepShort).join("; ")}. Gerekenler, tüm komutlar ve lisans notu Türkçe kurulum rehberinde: ${SITE.url}${lhref("tr", guidePath(guide))}` }]
       : []),
   ];
 

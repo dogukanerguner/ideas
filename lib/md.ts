@@ -7,6 +7,7 @@ import { facts, trending, TREND_AT } from "./trend.ts";
 import { trendDay, trendDays } from "./trend-days.ts";
 import type { Doc } from "./types.ts";
 import { videoFor, videoUrl } from "./videos.ts";
+import { extraSteps, firstCommand, mainSteps, stepMd, stepShort } from "./guide-steps.ts";
 import { guideFor, guidePath, guides, guideTitle, type Guide } from "./guides.ts";
 import { liveRoundups, roundupItems, roundupPath } from "./roundups.ts";
 import { comparePath, compareShort, comparisons } from "./compare.ts";
@@ -43,7 +44,7 @@ ${useWhenSentence(r)}
 ${maintenanceSentence(r)}
 
 ## Quick start
-${(() => { const g = guideFor(r); return g ? `Install commands (from the Turkish install guide, ${SITE.url}/tr${guidePath(g)}):\n${g.steps.map((c) => `- ${c}`).join("\n")}\n` : `\`\`\`bash\ngit clone https://github.com/${r.fullName}.git\n\`\`\`\n`; })()}${(() => { const v = videoFor(r); return v ? `\nInstall video (Turkish, AIRepo YouTube): [${v.title}](${videoUrl(v)})\n` : ""; })()}
+${(() => { const g = guideFor(r); return g ? `Install commands (from the Turkish install guide, ${SITE.url}/tr${guidePath(g)}):\n${mainSteps(g.how).map((st) => `- ${stepShort(st)}`).join("\n")}\n` : `\`\`\`bash\ngit clone https://github.com/${r.fullName}.git\n\`\`\`\n`; })()}${(() => { const v = videoFor(r); return v ? `\nInstall video (Turkish, AIRepo YouTube): [${v.title}](${videoUrl(v)})\n` : ""; })()}
 ## Alternatives in ${c.name}
 ${alts.map(docLine).join("\n") || "- None listed yet."}
 
@@ -148,6 +149,18 @@ ${popularTags(5).slice(0, 40).map((t) => `[${t.tag}](${SITE.url}/t/${t.tag}.md) 
 }
 
 /** a Turkish install guide as Markdown (/tr/kurulum/{owner}/{repo}.md), built from the processed Guide only */
+/** the guide's summary box as Markdown: same facts as the page, nothing new */
+function guideSummaryMd(g: Guide): string {
+  const first = firstCommand(g.how);
+  return [
+    g.needs.length ? `- Gerekenler: ${g.needs.join(", ")}` : "",
+    first ? `- İlk komut${first.label ? ` (${first.label})` : ""}: \`${first.text}\`${first.more ? " (diğer sistemler için 1. adıma bak)" : ""}` : "",
+    `- Adım sayısı: ${mainSteps(g.how).length}`,
+    `- Lisans: ${g.license}`,
+    g.video ? `- Türkçe kurulum videosu: ${videoUrl(g.video)}` : `- Kaynak: ${g.r.fullName} README'si ve resmî belgeleri${g.readmeCheckedAt ? ` (README son kontrol: ${g.readmeCheckedAt.slice(0, 10)})` : ""}`,
+  ].filter(Boolean).join("\n");
+}
+
 export function guideMd(g: Guide): string {
   const url = `${SITE.url}/tr${guidePath(g)}`;
   return `# ${guideTitle(g)}
@@ -157,9 +170,12 @@ export function guideMd(g: Guide): string {
 - Repo: ${g.r.fullName} (${g.r.url}) · ★${fmtStars(g.r.stars)}
 - AIRepo sayfası: ${SITE.url}/tr${repoPath(g.r)}
 ${g.video ? `- Kurulum videosu (Türkçe): [${g.video.title}](${videoUrl(g.video)})\n` : ""}${g.intro.length > 1 ? `\n${g.intro.slice(1).join("\n\n")}\n` : ""}
+## Özet
+${guideSummaryMd(g)}
+
 ## Adım adım kurulum
-${g.needs.length ? `Gerekenler: ${g.needs.join(", ")}\n\n` : ""}${g.steps.map((c, i) => `${i + 1}. ${c}`).join("\n")}
-${g.notes.length ? `\n${g.notes.join(" ")}\n` : ""}
+${g.needs.length ? `Gerekenler: ${g.needs.join(", ")}\n\n` : ""}${g.tips.length ? `${g.tips.join("\n")}\n\n` : ""}${mainSteps(g.how).map((st, i) => `${i + 1}. ${stepMd(st)}`).join("\n")}
+${extraSteps(g.how).length ? `\n### Güncelleme, kaldırma ve bağlantılar\n${extraSteps(g.how).map((st) => `- ${stepMd(st, "  ")}`).join("\n")}\n` : ""}${g.notes.length ? `\n${g.notes.join(" ")}\n` : ""}
 Komutlar ${g.video ? "videonun açıklamasından" : `${g.r.fullName} README'sinden ve resmî belgelerinden`}. Kurmadan önce depodaki README'ye de bak; sürümler değişebilir.
 
 ## Lisans
@@ -181,6 +197,6 @@ export function llmsFullTxt(): string {
   const days = trendDays();
   const archive = days.length ? `\n\n## Trend Radar archive\n> Daily snapshots of the fastest-rising open-source AI repos on GitHub, as published each day. Index: ${SITE.url}/trending/archive\n\n${days.map((d) => { const day = trendDay(d); return `- [${d}](${SITE.url}/trending/${d})${day?.items.length ? `: ${day.items.slice(0, 5).map((x) => x.fullName).join(", ")}` : ""}`; }).join("\n")}` : "";
   const gs = guides();
-  const install = gs.length ? `\n\n## Turkish install guides (kurulum rehberleri)\n> Step-by-step install commands in Turkish for ${gs.length} catalog repos. Index: ${SITE.url}/tr/kurulum\n\n${gs.map((g) => `### ${guideTitle(g)}\n${g.intro[0]}\n- ${SITE.url}/tr${guidePath(g)} · repo: ${g.r.fullName}${g.video ? ` · video: ${videoUrl(g.video)}` : ""}\n${g.needs.length ? `- Gerekenler: ${g.needs.join(", ")}\n` : ""}${g.steps.map((c) => `- ${c}`).join("\n")}\n- Lisans: ${g.license}\n`).join("\n")}` : "";
+  const install = gs.length ? `\n\n## Turkish install guides (kurulum rehberleri)\n> Step-by-step install commands in Turkish for ${gs.length} catalog repos. Index: ${SITE.url}/tr/kurulum\n\n${gs.map((g) => `### ${guideTitle(g)}\n${g.intro[0]}\n- ${SITE.url}/tr${guidePath(g)} · repo: ${g.r.fullName}${g.video ? ` · video: ${videoUrl(g.video)}` : ""}\n${g.needs.length ? `- Gerekenler: ${g.needs.join(", ")}\n` : ""}${mainSteps(g.how).map((st) => `- ${stepShort(st)}`).join("\n")}\n- Lisans: ${g.license}\n`).join("\n")}` : "";
   return `# ${SITE.name} — full catalog\n\n> ${SITE.description}\n> ${allRepos().length} repositories · generated ${GENERATED_AT}\n\n${parts.join("\n\n")}${install}${archive}\n`;
 }

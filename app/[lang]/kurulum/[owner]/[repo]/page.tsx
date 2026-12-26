@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { CopyButton } from "@/components/client";
 import { Avatar, JsonLd } from "@/components/ui";
 import { comparePath, comparisonsFor, compareShort, licTr } from "@/lib/compare";
+import { extraSteps, firstCommand, mainSteps, stepName, stepShort, stepText, type Line, type Part, type Step } from "@/lib/guide-steps";
 import { guideFor, guidePath, guides, guideTitle, secs, type Guide } from "@/lib/guides";
 import { canonId } from "@/lib/moved";
 import { liveRoundups, roundupPath } from "@/lib/roundups";
@@ -25,18 +26,69 @@ function load(lang: string, owner: string, repo: string): Guide | undefined {
   return guideFor({ owner, name: repo });
 }
 
-/** the part of a command line that can be pasted into a terminal, when the line is a plain command */
-function pasteable(line: string): string | null {
-  const rest = line.replace(/^[^:/]{1,30}:\s+(?!\/\/)/, ""); // drop a "macOS / Linux: " style label
-  const cmd = rest.split(/\s{3,}|\s+·\s+|\s+\(/)[0].trim();
-  if (!cmd || /^https?:/.test(cmd)) return null;
-  const first = cmd.split(/\s/)[0];
-  return /^(\/[\w-]|[A-Z_]+=|[a-z][\w.@-]*$)/.test(first) && !first.endsWith(",") ? cmd : null;
+const LOCAL = /^https?:\/\/(localhost|127\.0\.0\.1|SUNUCU_IP|host\.docker\.internal)\b/;
+const muted = { fontSize: 12.5, color: "var(--text-2)" } as const;
+
+/** a command, code block or agent request: its own box with a copy button; "$ " only for terminal commands */
+function Block({ p }: { p: Part }) {
+  const shell = p.kind === "cmd" && !p.src && !p.text.startsWith("/");
+  return (
+    <div style={{ display: "grid", gap: 3 }}>
+      {p.label && <span style={muted}>{p.label}:</span>}
+      <div className={p.kind === "say" ? "note" : "code code-wrap"} style={{ position: "relative", paddingRight: 70 }}>
+        {shell && <span className="a" aria-hidden="true">$ </span>}
+        {p.kind === "code" ? <code>{p.text}</code> : p.kind === "say" ? p.text : <code>{p.text}</code>}
+        <CopyButton text={p.text} msg="Kopyalandı" />
+      </div>
+      {p.hint && <span style={muted}>{p.hint}</span>}
+    </div>
+  );
+}
+
+/** a link, option or explanation inside a step: inline text */
+function Inline({ p }: { p: Part }) {
+  const body =
+    p.kind === "url" ? (LOCAL.test(p.text) ? <code>{p.text}</code> : <a href={p.text} target="_blank" rel="noopener nofollow">{p.text}</a>) : p.kind === "opt" ? <code>{p.text}</code> : p.text;
+  return <>{p.label && `${p.label}: `}{body}{p.hint && ` ${p.hint}`}</>;
+}
+
+function GuideLine({ l, showLabel }: { l: Line; showLabel: boolean }) {
+  const out: React.ReactNode[] = [];
+  let inl: Part[] = [];
+  const push = () => {
+    if (!inl.length) return;
+    const xs = inl;
+    out.push(<p key={out.length} className="prose" style={{ margin: 0 }}>{xs.map((p, k) => <span key={k}>{k > 0 && " · "}<Inline p={p} /></span>)}</p>);
+    inl = [];
+  };
+  for (const p of l.parts) {
+    if (p.kind === "cmd" || p.kind === "code" || p.kind === "say") { push(); out.push(<Block key={out.length} p={p} />); }
+    else inl.push(p);
+  }
+  push();
+  return (
+    <div style={{ display: "grid", gap: 6 }}>
+      {showLabel && l.label && <b style={{ fontSize: 14 }}>{l.label}</b>}
+      {out}
+      {l.hint && <span style={muted}>{l.hint}</span>}
+    </div>
+  );
+}
+
+function GuideStep({ s }: { s: Step }) {
+  return (
+    <div style={{ display: "grid", gap: 8 }}>
+      {s.choose && <b style={{ fontSize: 14 }}>Sistemine uygun olanı seç:</b>}
+      {!s.choose && s.label && !s.lines[0].label && <b style={{ fontSize: 14 }}>{s.label}</b>}
+      {s.lines.map((l, k) => <GuideLine key={k} l={l} showLabel />)}
+      {s.tips.map((t, k) => <p key={k} className="muted" style={{ margin: 0, fontSize: 13 }}>Not: {t}</p>)}
+    </div>
+  );
 }
 
 function faq(g: Guide) {
   const t = g.tool;
-  const first = g.steps.slice(0, 3).join("; ");
+  const first = mainSteps(g.how).slice(0, 3).map(stepShort).join("; ");
   return [
     { q: `${t} nasıl kurulur?`, a: g.video ? `AIRepo'nun Türkçe kurulum videosundaki komutlarla: ${first}. Tüm adımlar bu sayfada ve videoda.` : `${g.r.fullName} README'sindeki ve belgelerindeki komutlarla: ${first}. Tüm adımlar bu sayfada.` },
     { q: `${t} ne işe yarar?`, a: g.intro[0] },
@@ -85,6 +137,9 @@ export default async function GuidePage({ params }: P) {
   const title = guideTitle(g);
   const v = g.video;
   const { lists, pairs, siblings } = related(g);
+  const how = mainSteps(g.how);
+  const extra = extraSteps(g.how);
+  const first = firstCommand(g.how);
 
   return (
     <main className="wrap wrap-wide" lang="tr">
@@ -101,7 +156,8 @@ export default async function GuidePage({ params }: P) {
               url,
               ...(v ? { image: videoImage(v).url, video: { "@id": `${url}#video` } } : {}),
               ...(g.needs.length ? { supply: g.needs.map((n) => ({ "@type": "HowToSupply", name: n })) } : {}),
-              step: g.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: `Adım ${i + 1}`, text: s, url: `${url}#adim-${i + 1}` })),
+              // install/use steps only: alternatives are one step, updates/uninstall/links and notes are left out
+              step: how.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: stepName(s, i), text: stepText(s), url: `${url}#adim-${i + 1}` })),
               about: { "@type": "SoftwareSourceCode", name: g.r.name, codeRepository: g.r.url, url: `${SITE.url}${repoPath}` },
             },
             ...(v
@@ -149,6 +205,27 @@ export default async function GuidePage({ params }: P) {
           <p key={i} className={i === 0 ? "lede" : "prose"} style={i ? { padding: "0 18px", margin: "0 0 12px" } : undefined}>{p}</p>
         ))}
 
+        <section className="panel-pad" aria-labelledby="ozet" style={{ borderTop: "1px solid var(--line-soft)" }}>
+          <h2 className="h" id="ozet" style={{ marginBottom: 8 }}>Özet</h2>
+          <dl className="meta" style={{ margin: 0 }}>
+            {g.needs.length > 0 && <div><dt>Gerekenler</dt><dd title={g.needs.join(", ")}>{g.needs.join(", ")}</dd></div>}
+            <div><dt>Adım sayısı</dt><dd><a href="#adim-1">{how.length} adım</a></dd></div>
+            <div><dt>Lisans</dt><dd title={g.license}>{licTr(g.r.license)}</dd></div>
+            <div><dt>Kaynak</dt><dd>{v ? <a href={videoUrl(v)} target="_blank" rel="noopener">Türkçe video</a> : `README${g.readmeCheckedAt ? ` · ${g.readmeCheckedAt.slice(0, 10).split("-").reverse().join(".")}` : ""}`}</dd></div>
+          </dl>
+          {first && (
+            <div style={{ marginTop: 10 }}>
+              <span style={muted}>İlk komut{first.label ? ` (${first.label})` : ""}{first.more ? " · diğer sistemler 1. adımda" : ""}:</span>
+              <div className="code code-wrap" style={{ position: "relative", paddingRight: 70, marginTop: 3 }}>
+                {!first.text.startsWith("/") && <span className="a" aria-hidden="true">$ </span>}
+                <code>{first.text}</code>
+                <CopyButton text={first.text} msg="Kopyalandı" />
+              </div>
+            </div>
+          )}
+          <p className="prose" style={{ margin: "10px 0 0", fontSize: 13 }}>{g.license}</p>
+        </section>
+
         {v && (
         <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
           <h2 className="h" style={{ marginBottom: 8 }}>Kurulum videosu</h2>
@@ -172,20 +249,22 @@ export default async function GuidePage({ params }: P) {
         <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
           <h2 className="h" style={{ marginBottom: 8 }}>Adım adım kurulum</h2>
           {g.needs.length > 0 && <p className="prose" style={{ margin: "0 0 10px" }}><b>Gerekenler:</b> {g.needs.join(", ")}</p>}
-          <ol style={{ margin: 0, paddingLeft: 22, display: "grid", gap: 8 }}>
-            {g.steps.map((s, i) => {
-              const cmd = pasteable(s);
-              return (
-                <li key={i} id={`adim-${i + 1}`}>
-                  <div className="code code-wrap" style={{ paddingRight: cmd ? 70 : undefined }}>
-                    {cmd && <span className="a">$ </span>}
-                    {s}
-                    {cmd && <CopyButton text={cmd} msg="Kopyalandı" />}
-                  </div>
-                </li>
-              );
-            })}
+          {g.tips.map((t, k) => <p key={k} className="prose" style={{ margin: "0 0 10px" }}>{t}</p>)}
+          <ol style={{ margin: 0, paddingLeft: 22, display: "grid", gap: 14 }}>
+            {how.map((s, i) => (
+              <li key={i} id={`adim-${i + 1}`} style={{ scrollMarginTop: 80 }}>
+                <GuideStep s={s} />
+              </li>
+            ))}
           </ol>
+          {extra.length > 0 && (
+            <>
+              <h3 style={{ fontSize: 14, margin: "16px 0 8px" }}>Güncelleme, kaldırma ve bağlantılar</h3>
+              <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
+                {extra.map((s, i) => <li key={i}><GuideStep s={s} /></li>)}
+              </ul>
+            </>
+          )}
           <p className="muted" style={{ fontSize: 12, margin: "10px 0 0" }}>
             {v
               ? "Komutlar videonun açıklamasından, olduğu gibi."

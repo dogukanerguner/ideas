@@ -6,11 +6,14 @@
 import list from "../data/guides.json" with { type: "json" };
 import pre from "../data/guides-pre.json" with { type: "json" };
 import { getRepo, type RepoV } from "./data.ts";
+import { toSteps, type Step } from "./guide-steps.ts";
 import { canonId } from "./moved.ts";
 import { videoFor, type Video } from "./videos.ts";
 
 type Raw = { id?: string; repo: string; title?: string; intro: string[]; chapters: { at: string; title: string }[]; commands: string[]; notes: string[]; fetchedAt: string; readmeCheckedAt?: string; licenseParas?: string[] };
-export type Guide = Raw & { key: string; r: RepoV; video?: Video; tool: string; steps: string[]; needs: string[]; license: string };
+/** steps: the command lines as written · how: the same lines as real steps (runnable parts split from explanation, see guide-steps.ts) ·
+    tips: explanation lines before the first real step */
+export type Guide = Raw & { key: string; r: RepoV; video?: Video; tool: string; steps: string[]; how: Step[]; tips: string[]; needs: string[]; license: string };
 
 /** "OmniRoute Kurulum: Limit Bitince…" → "OmniRoute" */
 const toolName = (title: string | null | undefined, fallback: string) => title?.match(/^(.+?)\s+Kurulum/i)?.[1]?.trim() || fallback;
@@ -63,9 +66,12 @@ export function guides(): Guide[] {
     const intro = video ? g.intro : withoutVideoTalk(g.intro);
     const notes = video ? g.notes : g.notes.filter((n) => !/aldım|görüntü|görsel/i.test(n));
     if (!intro.length) return;
-    const needs = g.commands.filter((c) => /^Gerekenler\s*:/i.test(c)).map((c) => c.replace(/^Gerekenler\s*:\s*/i, ""));
-    const steps = g.commands.filter((c) => !/^Gerekenler\s*:/i.test(c));
-    out.set(key, { ...g, intro, notes, key, r, video, tool: toolName(video?.title ?? g.title, r.name), steps, needs, license: licenseText(g.licenseParas ?? g.intro, g.intro, r) });
+    const NEEDS = /^Gereken(?:ler)?\s*:\s*/i; // "Gerekenler:" and "Gereken:"
+    const needs = g.commands.filter((c) => NEEDS.test(c)).map((c) => c.replace(NEEDS, ""));
+    const steps = g.commands.filter((c) => !NEEDS.test(c));
+    const tool = toolName(video?.title ?? g.title, r.name);
+    const { steps: how, tips } = toSteps(steps, [r.name, tool]);
+    out.set(key, { ...g, intro, notes, key, r, video, tool, steps, how, tips, needs, license: licenseText(g.licenseParas ?? g.intro, g.intro, r) });
   };
   for (const g of list as Raw[]) add(g, true);
   for (const g of pre as Raw[]) add(g, false);
