@@ -1,6 +1,8 @@
 // Parser for AIRepo install-video descriptions, shared by scripts/guides.ts (public YouTube description)
 // and scripts/guides-pre.ts (the same description in the local channel folder, before the video is public).
 // Format: intro paragraphs, "⏱️ Bölümler" chapter lines, a "💻 Komutlar" block, then a sources paragraph.
+import { isSource } from "../lib/guide-steps.ts";
+
 export type Parsed = { intro: string[]; chapters: { at: string; title: string }[]; commands: string[]; notes: string[] };
 
 const URL_RE = /https?:\/\//;
@@ -10,7 +12,8 @@ export function parse(d: string): Parsed | null {
     const i = lines.findIndex((l) => head.test(l));
     if (i < 0) return [];
     const out: string[] = [];
-    for (const l of lines.slice(i + 1)) { if (!l.trim()) break; out.push(l.trim()); }
+    // trimEnd only: an indented line is a Python/JS body line and keeps its indentation
+    for (const l of lines.slice(i + 1)) { if (!l.trim()) break; out.push(l.trimEnd()); }
     return out;
   };
   const stop = lines.findIndex((l) => URL_RE.test(l) || /^(⏱️|💻)/.test(l));
@@ -23,9 +26,13 @@ export function parse(d: string): Parsed | null {
   if (ci >= 0) {
     let j = ci + 1;
     while (j < lines.length && lines[j].trim()) j++;
-    while (j < lines.length && !lines[j].trim()) j++;
-    const p: string[] = [];
-    while (j < lines.length && lines[j].trim()) p.push(lines[j++].trim());
+    let p: string[] = [];
+    // a code snippet right after the command block is not a sources note: skip it (joined into one line it is unreadable)
+    do {
+      while (j < lines.length && !lines[j].trim()) j++;
+      p = [];
+      while (j < lines.length && lines[j].trim()) p.push(lines[j++].trim());
+    } while (p.some((l) => isSource(l)));
     const s = p.join(" ");
     if (s && !/^AIRepo:|^#/.test(s) && !URL_RE.test(s)) notes.push(s);
   }

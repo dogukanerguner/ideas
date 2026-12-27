@@ -1,0 +1,118 @@
+{
+ "_about": "Command lists that replace the video description's for pre-video guides (scripts/guides-pre.ts). Every line is copied from the repo README or the official docs it links to, given in source; never invented.",
+ "duckdb/duckdb": {
+  "source": "README → duckdb.org/docs/installation, /clients/python/overview, /clients/cli/overview",
+  "commands": [
+   "Python kütüphanesi: pip install --upgrade duckdb",
+   "Ayrı bir sunucu kurman gerekmiyor, DuckDB doğrudan uygulamanın içinde çalışıyor.",
+   "İlk sorgu (Python):",
+   "import duckdb",
+   "duckdb.sql(\"SELECT 42\").show()",
+   "CSV ve Parquet dosyasını içe aktarmadan sorgula:",
+   "duckdb.sql(\"SELECT * FROM 'example.csv'\")",
+   "duckdb.sql(\"SELECT * FROM 'example.parquet'\")",
+   "Sonucu Parquet dosyasına yaz: duckdb.sql(\"SELECT 42\").write_parquet(\"out.parquet\")",
+   "macOS / Linux (komut satırı aracı): curl https://install.duckdb.org | bash",
+   "Windows (komut satırı aracı): powershell -NoExit -ExecutionPolicy Bypass -Command \"irm https://install.duckdb.org/install.ps1 | iex\"",
+   "pip (komut satırı aracı): pip install duckdb-cli",
+   "Komut satırı aracı, SQL'i Python olmadan doğrudan terminalde yazmak istersen lazım.",
+   "Komut satırını aç: duckdb",
+   "Veritabanını dosyada tut: duckdb my_database.duckdb"
+  ]
+ },
+ "honojs/hono": {
+  "source": "README Quick Start + hono.dev/docs/getting-started/nodejs (honojs/website)",
+  "commands": [
+   "Yeni proje (şablon sorulunca nodejs'i seç): npm create hono@latest my-app",
+   "Bağımlılıkları kur: cd my-app · npm i",
+   "src/index.ts dosyasını şöyle düzenle:",
+   "import { serve } from '@hono/node-server'",
+   "import { Hono } from 'hono'",
+   "const app = new Hono()",
+   "app.get('/', (c) => c.text('Hello Node.js!'))",
+   "serve(app)",
+   "Çalıştır: npm run dev → http://localhost:3000",
+   "Node.js 18.14.1 ya da daha yeni bir sürüm gerekiyor. README'ye göre aynı Hono kodu Cloudflare Workers, Deno, Bun ve Node.js'te çalışıyor; Node.js'te sunucuyu @hono/node-server başlatıyor."
+  ]
+ },
+ "electric-sql/pglite": {
+  "source": "README (Node/Bun/Deno + Browser sections)",
+  "commands": [
+   "npm: npm install @electric-sql/pglite",
+   "Bun: bun install @electric-sql/pglite",
+   "Deno: deno add npm:@electric-sql/pglite",
+   "Bellekte Postgres:",
+   "import { PGlite } from \"@electric-sql/pglite\";",
+   "const db = new PGlite();",
+   "await db.query(\"select 'Hello world' as message;\");",
+   "Diske kaydet (Node, Bun, Deno): const db = new PGlite(\"./path/to/pgdata\");",
+   "Tarayıcıda IndexedDB'ye kaydet: const db = new PGlite(\"idb://my-pgdata\");",
+   "Ayrıca Postgres sunucusu ya da Docker kurman gerekmiyor. PGlite, Postgres'in WASM derlemesi ve pgvector gibi eklentileri de destekliyor."
+  ]
+ },
+ "burntsushi/ripgrep": {
+  "source": "README Installation + README feature list + GUIDE.md",
+  "commands": [
+   "macOS: brew install ripgrep",
+   "Windows: winget install BurntSushi.ripgrep.MSVC · choco install ripgrep · scoop install ripgrep",
+   "Debian / Ubuntu: sudo apt-get install ripgrep",
+   "Fedora: sudo dnf install ripgrep",
+   "Arch: sudo pacman -S ripgrep",
+   "Cargo (Rust): cargo install ripgrep",
+   "Komutun adı rg. Klasörleri kendiliğinden tarıyor; .gitignore'daki dosyaları, gizli dosyaları ve ikili dosyaları atlıyor.",
+   "Ara: rg useEffect · rg -w TODO -t py · rg -i hata · rg -uuu kelime (hiçbir şeyi atlama)",
+   "Sadece Python dosyalarında ara: rg -tpy foo · JavaScript dosyalarını atla: rg -Tjs foo",
+   "Dosya kalıbıyla süz: rg 'fn run' -g '*.rs'",
+   "Eşleşeni değiştirip göster: rg fast README.md -r FAST",
+   "-r sadece ekrandaki çıktıyı değiştiriyor, dosyalarına asla dokunmuyor."
+  ]
+ },
+ "caddyserver/caddy": {
+  "source": "README → caddyserver.com/docs/install, /docs/getting-started, /docs/quick-starts/static-files, /docs/quick-starts/reverse-proxy",
+  "commands": [
+   "macOS: brew install caddy",
+   "Windows: choco install caddy · scoop install caddy",
+   "Arch: pacman -Syu caddy",
+   "Docker: docker pull caddy",
+   "Paket yöneticisi kullanmak istemezsen Caddy'yi GitHub Releases'tan indirip çalıştırılabilir dosyayı PATH'e koyman yeterli.",
+   "Sitenin klasöründe yayınla: caddy file-server",
+   "İzin hatası alırsan yüksek port kullan: caddy file-server --listen :2015 → http://localhost:2015",
+   "Index dosyası yoksa dosya listesini göster: caddy file-server --browse",
+   "Ters vekil (reverse proxy): caddy reverse-proxy --from :2080 --to :9000",
+   "Caddyfile ile çalıştır: caddy run --config Caddyfile",
+   "Caddyfile'ı değiştirdikten sonra Caddy'yi yeniden yüklemeyi unutma.",
+   "Arka planda: caddy start · caddy stop · Ayarı yeniden yükle: caddy reload"
+  ]
+ },
+ "e2b-dev/e2b": {
+  "source": "README 'Run your first Sandbox' (Python example body fixed to README's indentation)",
+  "commands": [
+   "Python: pip install e2b",
+   "JavaScript: npm i e2b",
+   "Anahtar: E2B_API_KEY=e2b_***",
+   "İlk sandbox (Python):",
+   "from e2b import Sandbox",
+   "with Sandbox.create() as sandbox:",
+   "    result = sandbox.commands.run('echo \"Hello from E2B!\"')",
+   "    print(result.stdout)  # Hello from E2B!",
+   "Kod çalıştırma: pip install e2b-code-interpreter → sandbox.run_code('x = 1; x += 1; x')",
+   "Masaüstü: pip install e2b-desktop → desktop.launch('google-chrome'), desktop.screenshot()",
+   "Kendi sunucunda: github.com/e2b-dev/runtime (Terraform · AWS, GCP, Azure, Linux)"
+  ]
+ },
+ "gradio-app/gradio": {
+  "source": "README Installation + 'Building Your First Demo' (function body fixed to README's indentation)",
+  "commands": [
+   "Kurulum (Python 3.10+): pip install --upgrade gradio",
+   "İlk demo (app.py):",
+   "import gradio as gr",
+   "def greet(name, intensity):",
+   "    return \"Hello, \" + name + \"!\" * int(intensity)",
+   "demo = gr.Interface(fn=greet, inputs=[\"text\", \"slider\"], outputs=[\"text\"])",
+   "demo.launch()          # http://localhost:7860",
+   "Çalıştır: python app.py",
+   "Herkese açık link: demo.launch(share=True)",
+   "Otomatik yenileme: gradio app.py · Sohbetle düzenle: gradio --vibe app.py"
+  ]
+ }
+}

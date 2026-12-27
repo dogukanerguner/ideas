@@ -1194,15 +1194,14 @@
    "İlk sandbox (Python):",
    "from e2b import Sandbox",
    "with Sandbox.create() as sandbox:",
-   "print(sandbox.commands.run('echo \"Hello from E2B!\"').stdout)",
+   "    result = sandbox.commands.run('echo \"Hello from E2B!\"')",
+   "    print(result.stdout)  # Hello from E2B!",
    "Kod çalıştırma: pip install e2b-code-interpreter → sandbox.run_code('x = 1; x += 1; x')",
    "Masaüstü: pip install e2b-desktop → desktop.launch('google-chrome'), desktop.screenshot()",
    "Kendi sunucunda: github.com/e2b-dev/runtime (Terraform · AWS, GCP, Azure, Linux)"
   ],
-  "notes": [
-   "Görselleri e2b.dev, e2b.dev/docs, e2b.dev/pricing ve e2b-dev/E2B README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "notes": [],
+  "readmeCheckedAt": "2026-12-27T09:21:32.000Z",
   "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
@@ -1659,16 +1658,15 @@
    "İlk demo (app.py):",
    "import gradio as gr",
    "def greet(name, intensity):",
-   "return \"Hello, \" + name + \"!\" * int(intensity)",
+   "    return \"Hello, \" + name + \"!\" * int(intensity)",
    "demo = gr.Interface(fn=greet, inputs=[\"text\", \"slider\"], outputs=[\"text\"])",
    "demo.launch()          # http://localhost:7860",
-   "demo.launch(share=True)  # herkese açık link",
+   "Çalıştır: python app.py",
+   "Herkese açık link: demo.launch(share=True)",
    "Otomatik yenileme: gradio app.py · Sohbetle düzenle: gradio --vibe app.py"
   ],
-  "notes": [
-   "Görselleri gradio-app/gradio README'sinden aldım."
-  ],
-  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "notes": [],
+  "readmeCheckedAt": "2026-12-27T09:21:32.000Z",
   "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
@@ -2097,13 +2095,21 @@
    }
   ],
   "commands": [
-   "macOS: brew install ripgrep · Windows: winget install BurntSushi.ripgrep.MSVC · Linux: apt install ripgrep · cargo install ripgrep",
-   "rg useEffect · rg -w TODO -t py · rg -i hata · rg -uuu kelime (hiçbir şeyi atlama)"
+   "macOS: brew install ripgrep",
+   "Windows: winget install BurntSushi.ripgrep.MSVC · choco install ripgrep · scoop install ripgrep",
+   "Debian / Ubuntu: sudo apt-get install ripgrep",
+   "Fedora: sudo dnf install ripgrep",
+   "Arch: sudo pacman -S ripgrep",
+   "Cargo (Rust): cargo install ripgrep",
+   "Komutun adı rg. Klasörleri kendiliğinden tarıyor; .gitignore'daki dosyaları, gizli dosyaları ve ikili dosyaları atlıyor.",
+   "Ara: rg useEffect · rg -w TODO -t py · rg -i hata · rg -uuu kelime (hiçbir şeyi atlama)",
+   "Sadece Python dosyalarında ara: rg -tpy foo · JavaScript dosyalarını atla: rg -Tjs foo",
+   "Dosya kalıbıyla süz: rg 'fn run' -g '*.rs'",
+   "Eşleşeni değiştirip göster: rg fast README.md -r FAST",
+   "-r sadece ekrandaki çıktıyı değiştiriyor, dosyalarına asla dokunmuyor."
   ],
-  "notes": [
-   "Görseller BurntSushi/ripgrep README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
-  ],
-  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "notes": [],
+  "readmeCheckedAt": "2026-12-27T09:21:32.000Z",
   "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
@@ -2180,12 +2186,24 @@
    }
   ],
   "commands": [
-   "pip install duckdb   (ya da: brew install duckdb)"
+   "Python kütüphanesi: pip install --upgrade duckdb",
+   "Ayrı bir sunucu kurman gerekmiyor, DuckDB doğrudan uygulamanın içinde çalışıyor.",
+   "İlk sorgu (Python):",
+   "import duckdb",
+   "duckdb.sql(\"SELECT 42\").show()",
+   "CSV ve Parquet dosyasını içe aktarmadan sorgula:",
+   "duckdb.sql(\"SELECT * FROM 'example.csv'\")",
+   "duckdb.sql(\"SELECT * FROM 'example.parquet'\")",
+   "Sonucu Parquet dosyasına yaz: duckdb.sql(\"SELECT 42\").write_parquet(\"out.parquet\")",
+   "macOS / Linux (komut satırı aracı): curl https://install.duckdb.org | bash",
+   "Windows (komut satırı aracı): powershell -NoExit -ExecutionPolicy Bypass -Command \"irm https://install.duckdb.org/install.ps1 | iex\"",
+   "pip (komut satırı aracı): pip install duckdb-cli",
+   "Komut satırı aracı, SQL'i Python olmadan doğrudan terminalde yazmak istersen lazım.",
+   "Komut satırını aç: duckdb",
+   "Veritabanını dosyada tut: duckdb my_database.duckdb"
   ],
-  "notes": [
-   "import duckdb duckdb.sql(\"SELECT * FROM 'repolar.csv' LIMIT 3\").show() duckdb.sql(\"SELECT dil, count(*) AS repo, round(avg(yildiz)) AS ort_yildiz FROM 'repolar.csv' GROUP BY dil ORDER BY repo DESC\").show() duckdb.sql(\"COPY (FROM 'repolar.csv') TO 'repolar.parquet'\")"
-  ],
-  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "notes": [],
+  "readmeCheckedAt": "2026-12-27T09:21:32.000Z",
   "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
@@ -2351,12 +2369,19 @@
    }
   ],
   "commands": [
-   "npm install hono @hono/node-server   (ya da: npm create hono@latest)"
+   "Yeni proje (şablon sorulunca nodejs'i seç): npm create hono@latest my-app",
+   "Bağımlılıkları kur: cd my-app · npm i",
+   "src/index.ts dosyasını şöyle düzenle:",
+   "import { serve } from '@hono/node-server'",
+   "import { Hono } from 'hono'",
+   "const app = new Hono()",
+   "app.get('/', (c) => c.text('Hello Node.js!'))",
+   "serve(app)",
+   "Çalıştır: npm run dev → http://localhost:3000",
+   "Node.js 18.14.1 ya da daha yeni bir sürüm gerekiyor. README'ye göre aynı Hono kodu Cloudflare Workers, Deno, Bun ve Node.js'te çalışıyor; Node.js'te sunucuyu @hono/node-server başlatıyor."
   ],
-  "notes": [
-   "import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Merhaba AIRepo!')) export default app"
-  ],
-  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "notes": [],
+  "readmeCheckedAt": "2026-12-27T09:21:32.000Z",
   "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
@@ -2391,12 +2416,19 @@
    }
   ],
   "commands": [
-   "npm install @electric-sql/pglite"
+   "npm: npm install @electric-sql/pglite",
+   "Bun: bun install @electric-sql/pglite",
+   "Deno: deno add npm:@electric-sql/pglite",
+   "Bellekte Postgres:",
+   "import { PGlite } from \"@electric-sql/pglite\";",
+   "const db = new PGlite();",
+   "await db.query(\"select 'Hello world' as message;\");",
+   "Diske kaydet (Node, Bun, Deno): const db = new PGlite(\"./path/to/pgdata\");",
+   "Tarayıcıda IndexedDB'ye kaydet: const db = new PGlite(\"idb://my-pgdata\");",
+   "Ayrıca Postgres sunucusu ya da Docker kurman gerekmiyor. PGlite, Postgres'in WASM derlemesi ve pgvector gibi eklentileri de destekliyor."
   ],
-  "notes": [
-   "import { PGlite } from '@electric-sql/pglite' const db = new PGlite('./veri') await db.exec(`create table repolar (ad text, yildiz int)`) await db.query('select version()') await db.close()"
-  ],
-  "readmeCheckedAt": "2026-12-25T15:31:09.648Z",
+  "notes": [],
+  "readmeCheckedAt": "2026-12-27T09:21:32.000Z",
   "fetchedAt": "2026-12-25T15:31:09.648Z"
  },
  {
@@ -3305,13 +3337,21 @@
    }
   ],
   "commands": [
-   "brew install caddy",
-   "caddy run --config Caddyfile"
+   "macOS: brew install caddy",
+   "Windows: choco install caddy · scoop install caddy",
+   "Arch: pacman -Syu caddy",
+   "Docker: docker pull caddy",
+   "Paket yöneticisi kullanmak istemezsen Caddy'yi GitHub Releases'tan indirip çalıştırılabilir dosyayı PATH'e koyman yeterli.",
+   "Sitenin klasöründe yayınla: caddy file-server",
+   "İzin hatası alırsan yüksek port kullan: caddy file-server --listen :2015 → http://localhost:2015",
+   "Index dosyası yoksa dosya listesini göster: caddy file-server --browse",
+   "Ters vekil (reverse proxy): caddy reverse-proxy --from :2080 --to :9000",
+   "Caddyfile ile çalıştır: caddy run --config Caddyfile",
+   "Caddyfile'ı değiştirdikten sonra Caddy'yi yeniden yüklemeyi unutma.",
+   "Arka planda: caddy start · caddy stop · Ayarı yeniden yükle: caddy reload"
   ],
-  "notes": [
-   ":8090 { root * ./site file_server browse } :8091 { reverse_proxy localhost:8701 }"
-  ],
-  "readmeCheckedAt": "2026-12-23T18:37:28.616Z",
+  "notes": [],
+  "readmeCheckedAt": "2026-12-27T09:21:32.000Z",
   "fetchedAt": "2026-12-23T18:37:28.616Z"
  },
  {

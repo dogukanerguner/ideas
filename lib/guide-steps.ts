@@ -112,7 +112,7 @@ export function parseLine(raw: string): Line {
 export const runnable = (l: Line) => l.parts.some((p) => p.kind === "cmd" || p.kind === "url" || p.kind === "say" || p.kind === "code");
 
 /** labels of install alternatives: consecutive lines with these labels are "pick one", not steps 1, 2, 3 */
-const ALT = /^(macOS|Linux|Windows|WSL|Homebrew|WinGet|Scoop|Chocolatey|npm|pnpm|yarn|bun|uv|pip|Python|JavaScript|Docker|Debian|Ubuntu|Fedora|Arch)\b/i;
+const ALT = /^(macOS|Linux|Windows|WSL|Homebrew|WinGet|Scoop|Chocolatey|npm|pnpm|yarn|bun|deno|cargo|uv|pip|Python|JavaScript|Docker|Debian|Ubuntu|Fedora|Arch)\b/i;
 /** not an install step: maintenance commands and reference links */
 const EXTRA = /^(Kaldır|Kaldırma|Güncelle|Güncelleme|Tam rehber|Doküman|Belgeler|Örnekler|Model lisansı|Bot güvenliği|İlk oturum rehberi)\b/i;
 /** "…/anarlog.sources dosyasının içeriği:": the lines under it are a file's text, verbatim */
@@ -122,7 +122,9 @@ const shellLine = (raw: string) => KNOWN.has(raw.trim().split(/\s/)[0]);
 /** real steps in order; explanation-only lines become tips of the step before them (or lead tips before the first).
     names: the repo and tool name, which count as known programs ("lazygit", "graphify install"). */
 export function toSteps(lines: string[], names: string[] = []): { steps: Step[]; tips: string[] } {
-  const parsed = lines.map(parseLine);
+  // parsed trimmed; a code line keeps its leading indentation (Python bodies) via src below
+  const parsed = lines.map((l) => parseLine(l.trim()));
+  const src = new Map(parsed.map((l, i) => [l, lines[i].trimEnd()]));
   // programs this guide surely runs: every word of its strong commands ("pip install comfy-cli" → comfy)
   const vocab = new Set([...names.map((n) => n.toLowerCase()), ...names.flatMap((n) => n.toLowerCase().split(/[\s._-]+/))]);
   for (const l of parsed) for (const p of l.parts) if (p.kind === "cmd" && !p.weak && !p.src) for (const w of p.text.toLowerCase().split(/[\s"'@/=:]+/)) if (w) { vocab.add(w); for (const x of w.split(/[.-]+/)) if (x.length > 2) vocab.add(x); }
@@ -145,7 +147,7 @@ export function toSteps(lines: string[], names: string[] = []): { steps: Step[];
   for (const l of parsed) {
     const raw = l.raw.trim();
     if ((inFile && !shellLine(raw)) || (!l.label && isSource(raw)) || (block.length && !l.label && /^(return|print|yield)\b/.test(raw))) {
-      block.push(raw);
+      block.push(src.get(l) ?? raw);
       continue;
     }
     flush();

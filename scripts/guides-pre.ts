@@ -4,7 +4,8 @@
 // public on YouTube, parsed with the same parser as scripts/guides.ts. Only videos listed as "uzun" in the channel
 // calendar (vaybkod/uzun/TAKVIM.md) are used. Every command line is then checked against the repo's current README
 // (gh api): tokens that look like commands, flags, packages or URLs and aren't in the README are printed for review,
-// and known README drifts are corrected in FIX below (never guessed).
+// and known README drifts are corrected in FIX below (never guessed). Thin or broken lists are replaced whole from
+// data/guides-pre-override.json (lines copied from the README or the official docs it links to).
 // Once a video is public, CI's scripts/guides.ts writes its guide from YouTube into data/guides.json, which wins.
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -24,6 +25,14 @@ const FIX: [string, string, string][] = [
   ["infiniflow/ragflow", "git checkout v1.0.0", "git checkout v1.1.0"],
   ["nocodb/nocodb", "bash <(curl -sSL http://install.nocodb.com/noco.sh) <(mktemp)", "bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick"],
 ];
+
+/** README-verified command lists that replace a description's thin or broken one (data/guides-pre-override.json, keyed by repo, lower case) */
+const OVERRIDE = JSON.parse(readFileSync(join(root, "data", "guides-pre-override.json"), "utf8")) as Record<string, { commands: string[]; notes?: string[] }>;
+const override = (g: PreGuide) => {
+  const o = OVERRIDE[g.repo.toLowerCase()];
+  if (o) { g.commands = o.commands; g.notes = o.notes ?? []; }
+  return g;
+};
 
 if (!existsSync(DAYS) || !existsSync(CAL)) {
   console.log("no vaybkod/ folder here: nothing to do (data/guides-pre.json kept)");
@@ -72,7 +81,7 @@ for (const dir of readdirSync(DAYS).filter((d) => /^uzun-\d+-/.test(d) && !/^uzu
   if (unknown.length) console.log(`review ${repo}: not in README → ${unknown.join(" ")}`);
   // the description's license paragraphs, also those the intro parser drops because they carry a link (e.g. a license quiz)
   const licenseParas = desc.split(/^🛒/m)[0].split(/\n\s*\n/).map((p) => p.trim().replace(/\s*\n\s*/g, " ")).filter((p) => /lisans/i.test(p));
-  out.push({ repo, title, licenseParas, ...g, readmeCheckedAt: now, fetchedAt: now });
+  out.push(override({ repo, title, licenseParas, ...g, readmeCheckedAt: now, fetchedAt: now }));
 }
 // Local package folders are deleted once uploaded (disk space). Keep an earlier guide whose folder is gone until the
 // public video's guide (data/guides.json) replaces it; otherwise cleaning up would silently take a live guide down.
@@ -82,7 +91,7 @@ if (existsSync(OUT)) {
   for (const g of JSON.parse(readFileSync(OUT, "utf8")) as PreGuide[]) {
     const k = lc(canon(g.repo) ?? g.repo);
     if (have.has(k) || published.has(k) || !catalog.has(k)) continue;
-    out.push(g); have.add(k); kept++;
+    out.push(override(g)); have.add(k); kept++;
   }
   if (kept) console.log(`kept ${kept} earlier guides whose package folder is gone`);
 }
