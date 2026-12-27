@@ -148,8 +148,9 @@
   "repo": "n8n-io/n8n",
   "label": "n8n · Kod Yazmadan Yapay Zekâ Otomasyonu",
   "date": "2026-12-27T18:00:00+03:00",
-  "title": null,
-  "public": false
+  "title": "n8n Kurulum: Yapay Zekâ Otomasyonlarını Kendi Bilgisayarında Kur (Docker + Claude Code MCP)",
+  "public": true,
+  "maxres": true
  },
  {
   "id": "UApuvS0dOy0",
