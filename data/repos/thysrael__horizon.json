@@ -1,0 +1,48 @@
+{
+  "id": "thysrael/horizon",
+  "owner": "Thysrael",
+  "name": "Horizon",
+  "fullName": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "homepage": "https://www.horizon1123.top",
+  "stars": 20116,
+  "forks": 2763,
+  "openIssues": 41,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw",
+    "personal-assistant",
+    "python",
+    "webhook"
+  ],
+  "createdAt": "2026-02-20T08:22:45Z",
+  "pushedAt": "2026-12-27T02:41:33Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/72613958?v=4",
+  "readme": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion.",
+  "category": "mcp",
+  "categories": [
+    "mcp",
+    "llm"
+  ],
+  "tags": [
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw",
+    "personal-assistant",
+    "python",
+    "webhook"
+  ],
+  "addedAt": "2026-12-27T09:12:47.673Z",
+  "updatedAt": "2026-12-27T09:12:47.673Z"
+}
