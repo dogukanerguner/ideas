@@ -1,0 +1,49 @@
+{
+  "id": "0x0funky/agent-sprite-forge",
+  "owner": "0x0funky",
+  "name": "agent-sprite-forge",
+  "fullName": "0x0funky/agent-sprite-forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "homepage": null,
+  "stars": 9791,
+  "forks": 869,
+  "openIssues": 26,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+  ],
+  "createdAt": "2026-04-23T20:52:52Z",
+  "pushedAt": "2026-12-27T16:57:19Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/148287731?v=4",
+  "readme": "Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog",
+  "category": "ai-coding",
+  "categories": [
+    "ai-coding"
+  ],
+  "tags": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator",
+    "claude",
+    "python"
+  ],
+  "addedAt": "2026-12-28T09:33:32.208Z",
+  "updatedAt": "2026-12-28T09:33:32.208Z"
+}
