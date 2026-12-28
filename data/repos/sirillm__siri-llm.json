@@ -6,9 +6,9 @@
   "url": "https://github.com/SirilLM/siri-llm",
   "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
   "homepage": "https://github.com/SirilLM/siri-llm",
-  "stars": 2456,
-  "forks": 294,
-  "openIssues": 23,
+  "stars": 2898,
+  "forks": 330,
+  "openIssues": 31,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
@@ -26,5 +26,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-19T07:05:48.780Z",
-  "updatedAt": "2026-12-21T11:56:56.664Z"
+  "updatedAt": "2026-12-28T13:17:26.258Z"
 }

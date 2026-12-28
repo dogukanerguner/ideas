@@ -6,9 +6,9 @@
   "url": "https://github.com/langbot-app/LangBot",
   "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "homepage": "https://space.langbot.app/cloud",
-  "stars": 26492,
-  "forks": 2481,
-  "openIssues": 111,
+  "stars": 27621,
+  "forks": 2602,
+  "openIssues": 126,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,10 +34,10 @@
     "wechat"
   ],
   "createdAt": "2022-12-07T08:48:02Z",
-  "pushedAt": "2026-12-21T11:05:22Z",
+  "pushedAt": "2026-12-28T13:14:50Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
-  "readme": "AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open source: host it yourself or use it online.",
+  "readme": "Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open source: host it yourself or use it online. Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin, the bot replies using your community docs. See deploy a multi-platform AI bot in 5 minutes and connect DeepSeek to WeChat, Discord, and Telegram. Help your team: Connect to Slack, Lark, DingTalk or WeCom so teammates can search internal docs, summarize discussions or handle routine requests inside chat. Already…",
   "category": "llm",
   "categories": [
     "llm",
@@ -60,5 +60,5 @@
     "ollama"
   ],
   "addedAt": "2026-12-12T08:34:39.205Z",
-  "updatedAt": "2026-12-21T11:56:35.760Z"
+  "updatedAt": "2026-12-28T13:17:07.418Z"
 }

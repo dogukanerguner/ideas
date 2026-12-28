@@ -6,9 +6,9 @@
   "url": "https://github.com/knadh/listmonk",
   "description": "High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.",
   "homepage": "https://listmonk.app",
-  "stars": 24785,
-  "forks": 2920,
-  "openIssues": 77,
+  "stars": 24889,
+  "forks": 2942,
+  "openIssues": 68,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -27,7 +27,7 @@
     "transactional-emails"
   ],
   "createdAt": "2019-06-26T05:08:39Z",
-  "pushedAt": "2026-12-19T02:14:51Z",
+  "pushedAt": "2026-12-28T02:10:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/547147?v=4",
   "readme": "listmonk is a standalone, self-hosted, newsletter and mailing list manager. It is fast, feature-rich, and packed into a single binary. It uses a PostgreSQL database as its data store. The latest image is available on DockerHub at listmonk/listmonk:latest. Download and use the sample docker-compose.yml.",
@@ -52,5 +52,5 @@
     "email"
   ],
   "addedAt": "2026-12-02T21:07:29.176Z",
-  "updatedAt": "2026-12-21T11:56:35.187Z"
+  "updatedAt": "2026-12-28T13:17:06.778Z"
 }

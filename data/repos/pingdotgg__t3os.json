@@ -6,9 +6,9 @@
   "url": "https://github.com/pingdotgg/t3os",
   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
   "homepage": "https://t3os.dev",
-  "stars": 1687,
-  "forks": 127,
-  "openIssues": 88,
+  "stars": 1713,
+  "forks": 126,
+  "openIssues": 91,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -48,5 +48,5 @@
     "python"
   ],
   "addedAt": "2026-12-28T09:33:27.012Z",
-  "updatedAt": "2026-12-28T09:33:27.012Z"
+  "updatedAt": "2026-12-28T13:17:20.079Z"
 }

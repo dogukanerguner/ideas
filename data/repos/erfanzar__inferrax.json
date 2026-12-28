@@ -6,9 +6,9 @@
   "url": "https://github.com/erfanzar/inferrax",
   "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
   "homepage": null,
-  "stars": 769,
-  "forks": 57,
-  "openIssues": 18,
+  "stars": 1018,
+  "forks": 78,
+  "openIssues": 32,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -25,10 +25,10 @@
     "speculative-decoding"
   ],
   "createdAt": "2026-12-22T23:17:36Z",
-  "pushedAt": "2026-12-23T19:35:01Z",
+  "pushedAt": "2026-12-26T00:01:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/59269023?v=4",
-  "readme": "Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or llama.cpp — and hosts 95B-A7B MoE models in ~23 GiB of unified memory.",
+  "readme": "Native Rust and Metal inference engine and OpenAI/Anthropic server for Apple Silicon. Reads MLX SafeTensors, pre-packed .rax checkpoints, and Hugging Face repos directly with no Python, MLX runtime, or llama.cpp dependency, and runs 95B-A7B MoE checkpoints in ~23 GiB of unified memory with zero macOS swap.",
   "category": "llm",
   "categories": [
     "llm"
@@ -49,5 +49,5 @@
     "claude"
   ],
   "addedAt": "2026-12-25T14:13:49.853Z",
-  "updatedAt": "2026-12-25T14:13:49.853Z"
+  "updatedAt": "2026-12-28T13:16:56.852Z"
 }

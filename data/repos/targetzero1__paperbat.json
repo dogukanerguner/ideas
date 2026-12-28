@@ -6,9 +6,9 @@
   "url": "https://github.com/TargetZero1/paperbat",
   "description": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
   "homepage": "https://github.com/TargetZero1/paperbat/releases/latest",
-  "stars": 1234,
-  "forks": 91,
-  "openIssues": 11,
+  "stars": 1268,
+  "forks": 92,
+  "openIssues": 12,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,7 +34,7 @@
     "webassembly"
   ],
   "createdAt": "2026-12-09T19:52:19Z",
-  "pushedAt": "2026-12-28T08:34:18Z",
+  "pushedAt": "2026-12-28T12:43:56Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/76101883?v=4",
   "readme": "A free, offline PDF editor built in pure Rust. Comes as a desktop app, a CLI, and a 23-tool MCP server. Why Paperbat · Screenshots · Benchmarks · Install · Tools · Security · Build Windows Scoop (live) scoop bucket add paperbat https://github.com/TargetZero1/paperbat && scoop install paperbat/paperbat Windows Winget (PR open) winget install TargetZero1.Paperbat Linux AppImageHub (live) or grab binaries straight from the latest GitHub release",
@@ -60,5 +60,5 @@
     "pdf-editor"
   ],
   "addedAt": "2026-12-28T09:33:46.185Z",
-  "updatedAt": "2026-12-28T09:33:46.185Z"
+  "updatedAt": "2026-12-28T13:17:29.402Z"
 }

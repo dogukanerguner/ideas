@@ -4,15 +4,18 @@
   "name": "OpenUltron",
   "fullName": "codeWithNitish01/OpenUltron",
   "url": "https://github.com/codeWithNitish01/OpenUltron",
-  "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+  "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
   "homepage": null,
-  "stars": 2466,
-  "forks": 386,
-  "openIssues": 32,
+  "stars": 5702,
+  "forks": 886,
+  "openIssues": 150,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
+    "ai-agent",
     "ai-assistant",
+    "android",
+    "computer-use",
     "jarvis",
     "llm",
     "local-first",
@@ -31,16 +34,20 @@
     "windows"
   ],
   "createdAt": "2026-11-28T06:10:41Z",
-  "pushedAt": "2026-12-21T00:41:49Z",
+  "pushedAt": "2026-12-28T12:56:13Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
-  "readme": "One repo. $0. Windows 10/11. With Voice ID, it answers to you, not the TV. ⚡ Quick start · What you can say · vs. Skydive · All features · Privacy Wake it with \"Ultron\". Ask, and it answers out loud. Say \"pilot mode\", and it takes the mouse. The Calculator run at the top is the only recorded Pilot demo so far. The Pilot rows marked \"example\" are things you can ask of what you can ask; how far it gets on a busy website depends on the site and the free model you use.",
+  "readme": "🎉 New: Ultron is on your phone. Ultron for Android 1.0.9 is out as a test version. Download the APK and see what's new ⚡ Get it · What you can say · All features · PC + phone together · vs. Skydive · Privacy 📖 Step by step, with help for common problems: PC guide · Android guide",
   "category": "genmedia",
   "categories": [
-    "genmedia"
+    "genmedia",
+    "mobile-desktop"
   ],
   "tags": [
+    "ai-agents",
     "ai-assistant",
+    "android",
+    "computer-use",
     "jarvis",
     "llm",
     "local-first",
@@ -50,11 +57,8 @@
     "openrouter",
     "privacy",
     "python",
-    "react",
-    "speech-recognition",
-    "ultron",
-    "voice-assistant"
+    "react"
   ],
   "addedAt": "2026-12-20T09:12:17.818Z",
-  "updatedAt": "2026-12-21T11:56:18.065Z"
+  "updatedAt": "2026-12-28T13:16:52.617Z"
 }

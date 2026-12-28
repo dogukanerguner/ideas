@@ -6,9 +6,9 @@
   "url": "https://github.com/thesysdev/openui",
   "description": "The Open Standard for Generative UI",
   "homepage": "https://www.openui.com",
-  "stars": 27079,
-  "forks": 1761,
-  "openIssues": 326,
+  "stars": 27861,
+  "forks": 1814,
+  "openIssues": 335,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -24,7 +24,7 @@
     "react"
   ],
   "createdAt": "2024-12-02T10:40:06Z",
-  "pushedAt": "2026-12-27T07:46:07Z",
+  "pushedAt": "2026-12-28T03:39:16Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
   "readme": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON.",
@@ -45,5 +45,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-27T09:13:03.360Z",
-  "updatedAt": "2026-12-27T09:13:03.360Z"
+  "updatedAt": "2026-12-28T13:17:30.269Z"
 }

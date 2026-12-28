@@ -6,17 +6,17 @@
   "url": "https://github.com/Niko1221/Strata",
   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
   "homepage": null,
-  "stars": 67123,
-  "forks": 7510,
-  "openIssues": 3167,
+  "stars": 70691,
+  "forks": 7938,
+  "openIssues": 2594,
   "language": "C++",
   "license": "MIT",
   "topics": [],
   "createdAt": "2026-09-24T16:40:20Z",
-  "pushedAt": "2026-12-20T23:42:34Z",
+  "pushedAt": "2026-12-25T19:01:56Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
-  "readme": "Run powerful AI on your own computer. Chat, code and work with images, locally. Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed. Starts on an 8 GiB graphics card with RAM or SSD overflow, and runs faster with more memory.",
+  "readme": "Run powerful AI on your own computer. Chat, code and work with images, locally. Free, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed. Built-in companions: DSpark-3 MoE drafter (7.92 GiB, adaptive on by default), Engram table (IQ4\\_NL GGUF 103.0 GiB, Q8\\_0 GGUF, or official 1214 MXFP8 safetensors 189.1 GiB), and Vision (mmproj-Q8_0 0.48 GiB / mmproj-BF16 0.91 GiB).",
   "category": "llm",
   "categories": [
     "llm"
@@ -25,5 +25,5 @@
     "cpp"
   ],
   "addedAt": "2026-12-13T05:55:43.576Z",
-  "updatedAt": "2026-12-21T11:56:44.765Z"
+  "updatedAt": "2026-12-28T13:17:15.753Z"
 }

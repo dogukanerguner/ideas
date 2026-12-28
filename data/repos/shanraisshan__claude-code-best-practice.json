@@ -6,9 +6,9 @@
   "url": "https://github.com/shanraisshan/claude-code-best-practice",
   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
   "homepage": "https://linkedin.com/in/shanraisshan",
-  "stars": 74616,
-  "forks": 7225,
-  "openIssues": 80,
+  "stars": 76564,
+  "forks": 7378,
+  "openIssues": 87,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -34,14 +34,13 @@
     "vibe-coding"
   ],
   "createdAt": "2025-10-31T14:15:28Z",
-  "pushedAt": "2026-12-21T06:33:45Z",
+  "pushedAt": "2026-12-28T06:32:18Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
   "readme": "from vibe coding to agentic engineering - practice makes claude perfect [!TIP] Visit the How to Use section to take full advantage of this repo. See orchestration-workflow for implementation details of Command → Agent → Skill pattern. All major workflows converge on the same architectural pattern: Research → Plan → Execute → Review → Ship",
   "category": "ai-coding",
   "categories": [
-    "ai-coding",
-    "ai-agents"
+    "ai-coding"
   ],
   "tags": [
     "agentic-ai",
@@ -60,5 +59,5 @@
     "claude-code-best-practices"
   ],
   "addedAt": "2026-12-18T05:56:29.930Z",
-  "updatedAt": "2026-12-21T11:56:56.013Z"
+  "updatedAt": "2026-12-28T13:17:25.658Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/voideditor/void",
   "description": "",
   "homepage": "https://voideditor.com",
-  "stars": 28678,
-  "forks": 2662,
-  "openIssues": 5,
+  "stars": 28673,
+  "forks": 2669,
+  "openIssues": 12,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -26,7 +26,7 @@
     "vscode-extension"
   ],
   "createdAt": "2024-09-11T02:37:00Z",
-  "pushedAt": "2026-12-21T11:08:41Z",
+  "pushedAt": "2026-12-28T12:43:39Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/181171420?v=4",
   "readme": "Void is the open source AI IDE. Work with swarms, review bots, and manager agents. Void lets you sync your team's chats and memories in realtime, and bring any model or host locally. Void was previously built on VS Code. You can see that past version on this commit, or backed up here.",
@@ -51,5 +51,5 @@
     "javascript"
   ],
   "addedAt": "2026-12-02T21:07:55.793Z",
-  "updatedAt": "2026-12-21T11:57:06.016Z"
+  "updatedAt": "2026-12-28T13:17:33.892Z"
 }

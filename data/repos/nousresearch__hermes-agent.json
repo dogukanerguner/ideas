@@ -6,9 +6,9 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "description": "The agent that grows with you",
   "homepage": "https://hermesagent.com",
-  "stars": 275062,
-  "forks": 62885,
-  "openIssues": 58013,
+  "stars": 276841,
+  "forks": 63643,
+  "openIssues": 59079,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -27,7 +27,7 @@
     "openai"
   ],
   "createdAt": "2025-07-22T22:22:28Z",
-  "pushedAt": "2026-12-21T11:56:42Z",
+  "pushedAt": "2026-12-28T13:17:08Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
   "readme": "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in.",
@@ -52,5 +52,5 @@
     "python"
   ],
   "addedAt": "2026-12-17T06:13:23.887Z",
-  "updatedAt": "2026-12-21T11:56:45.409Z"
+  "updatedAt": "2026-12-28T13:17:16.565Z"
 }

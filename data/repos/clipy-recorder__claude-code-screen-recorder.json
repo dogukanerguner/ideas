@@ -6,7 +6,7 @@
   "url": "https://github.com/clipy-recorder/claude-code-screen-recorder",
   "description": "Screen recorder for Claude Code: record your screen, talk, and Claude reads what you said, clicked and showed. Record button, /record and /watch. Open source.",
   "homepage": "https://clipy.online/for/claude-code",
-  "stars": 1020,
+  "stars": 1069,
   "forks": 2,
   "openIssues": 0,
   "language": "PowerShell",
@@ -61,5 +61,5 @@
     "plugin-marketplace"
   ],
   "addedAt": "2026-12-27T09:13:09.081Z",
-  "updatedAt": "2026-12-27T09:13:09.081Z"
+  "updatedAt": "2026-12-28T13:16:51.916Z"
 }

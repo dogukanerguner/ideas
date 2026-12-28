@@ -6,9 +6,9 @@
   "url": "https://github.com/browser-use/video-use",
   "description": "Edit videos with coding agents",
   "homepage": "https://video-use.com",
-  "stars": 32608,
-  "forks": 3745,
-  "openIssues": 169,
+  "stars": 32837,
+  "forks": 3772,
+  "openIssues": 170,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -20,11 +20,12 @@
   "category": "ai-agents",
   "categories": [
     "ai-agents",
+    "ai-coding",
     "genmedia"
   ],
   "tags": [
     "python"
   ],
   "addedAt": "2026-11-14T18:49:42.088Z",
-  "updatedAt": "2026-12-21T11:56:14.905Z"
+  "updatedAt": "2026-12-28T13:16:49.548Z"
 }

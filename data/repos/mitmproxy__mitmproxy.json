@@ -6,9 +6,9 @@
   "url": "https://github.com/mitmproxy/mitmproxy",
   "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
   "homepage": "https://mitmproxy.org",
-  "stars": 47801,
-  "forks": 5134,
-  "openIssues": 603,
+  "stars": 48162,
+  "forks": 5232,
+  "openIssues": 632,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -25,7 +25,7 @@
     "websocket"
   ],
   "createdAt": "2010-02-16T04:10:13Z",
-  "pushedAt": "2026-12-18T14:30:42Z",
+  "pushedAt": "2026-12-28T07:21:44Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/4652787?v=4",
   "readme": "`mitmproxy is an interactive, SSL/TLS-capable intercepting proxy with a console interface for HTTP/1, HTTP/2, and WebSockets. mitmdump is the command-line version of mitmproxy. Think tcpdump for HTTP. The installation instructions are here. If you want to install from source, see CONTRIBUTING.md.",
@@ -47,5 +47,5 @@
     "websocket"
   ],
   "addedAt": "2026-12-02T21:07:35.166Z",
-  "updatedAt": "2026-12-21T11:56:41.586Z"
+  "updatedAt": "2026-12-28T13:17:12.606Z"
 }

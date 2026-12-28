@@ -6,9 +6,9 @@
   "url": "https://github.com/hindsightai/hindsight",
   "description": "Hindsight: Agent Memory That Learns",
   "homepage": "https://hindsight.ai/oss",
-  "stars": 75550,
-  "forks": 9279,
-  "openIssues": 187,
+  "stars": 76844,
+  "forks": 9321,
+  "openIssues": 310,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "memory"
   ],
   "createdAt": "2025-10-30T11:49:48Z",
-  "pushedAt": "2026-12-21T11:56:11Z",
+  "pushedAt": "2026-12-28T10:17:29Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
   "readme": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud Hindsight™ is the most popular open source agent memory by GitHub stars, built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.",
@@ -34,5 +34,5 @@
     "python"
   ],
   "addedAt": "2026-12-12T08:33:56.600Z",
-  "updatedAt": "2026-12-21T11:56:30.076Z"
+  "updatedAt": "2026-12-28T13:17:02.348Z"
 }

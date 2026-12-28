@@ -6,9 +6,9 @@
   "url": "https://github.com/lemomo-ai/lemo-opuscar",
   "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
   "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
-  "stars": 31511,
-  "forks": 4220,
-  "openIssues": 4,
+  "stars": 34040,
+  "forks": 4518,
+  "openIssues": 5,
   "language": "JavaScript",
   "license": "Other",
   "topics": [
@@ -38,11 +38,10 @@
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
   "readme": "99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. Official repo: github.com/lemomo-ai/lemo-opuscar · by Lemomo (@lemomo_ai) [!IMPORTANT] This release was audited and improved with Claude Fable 5.2. Built for Claude. Claude Fable, Opus and Sonnet all work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care.",
-  "category": "genmedia",
+  "category": "ai-coding",
   "categories": [
-    "genmedia",
     "ai-coding",
-    "ai-agents"
+    "genmedia"
   ],
   "tags": [
     "agent-skills",
@@ -61,5 +60,5 @@
     "motion-graphics"
   ],
   "addedAt": "2026-11-11T18:14:41.559Z",
-  "updatedAt": "2026-12-21T11:56:36.564Z"
+  "updatedAt": "2026-12-28T13:17:07.942Z"
 }

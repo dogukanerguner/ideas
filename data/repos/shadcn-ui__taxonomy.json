@@ -7,7 +7,7 @@
   "description": "An open source application built using the new router, server components and everything new in Next.js 13.",
   "homepage": null,
   "stars": 19285,
-  "forks": 2740,
+  "forks": 2738,
   "openIssues": 215,
   "language": "TypeScript",
   "license": "MIT",
@@ -40,5 +40,5 @@
     "vercel"
   ],
   "addedAt": "2026-12-02T21:07:47.147Z",
-  "updatedAt": "2026-12-21T11:56:55.757Z"
+  "updatedAt": "2026-12-28T13:17:25.310Z"
 }

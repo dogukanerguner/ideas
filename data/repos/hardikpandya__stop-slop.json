@@ -6,8 +6,8 @@
   "url": "https://github.com/hardikpandya/stop-slop",
   "description": "A skill file for removing AI tells from prose",
   "homepage": null,
-  "stars": 19759,
-  "forks": 1467,
+  "stars": 19866,
+  "forks": 1481,
   "openIssues": 59,
   "language": null,
   "license": "MIT",
@@ -17,11 +17,11 @@
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/591262?v=4",
   "readme": "AI writing has patterns. Predictable phrases, structures, rhythms. This skill teaches Claude (or any LLM) to catch and remove them. Claude Projects: Upload SKILL.md and reference files to project knowledge. API calls: Include SKILL.md in your system prompt. Reference files load on demand.",
-  "category": "devtools",
+  "category": "ai-coding",
   "categories": [
-    "devtools"
+    "ai-coding"
   ],
   "tags": [],
   "addedAt": "2026-11-11T18:41:16.311Z",
-  "updatedAt": "2026-12-21T11:56:29.350Z"
+  "updatedAt": "2026-12-28T13:17:01.824Z"
 }

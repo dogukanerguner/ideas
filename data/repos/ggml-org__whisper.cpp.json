@@ -6,9 +6,9 @@
   "url": "https://github.com/ggml-org/whisper.cpp",
   "description": "Port of OpenAI's Whisper model in C/C++",
   "homepage": null,
-  "stars": 56313,
-  "forks": 6432,
-  "openIssues": 394,
+  "stars": 56535,
+  "forks": 6477,
+  "openIssues": 404,
   "language": "C++",
   "license": "MIT",
   "topics": [
@@ -38,5 +38,5 @@
     "cpp"
   ],
   "addedAt": "2026-11-11T17:41:58.439Z",
-  "updatedAt": "2026-12-21T11:56:27.359Z"
+  "updatedAt": "2026-12-28T13:17:00.077Z"
 }

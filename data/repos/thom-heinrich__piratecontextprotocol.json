@@ -6,9 +6,9 @@
   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
   "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
   "homepage": "https://pcp.cx/",
-  "stars": 697,
-  "forks": 21,
-  "openIssues": 3,
+  "stars": 1245,
+  "forks": 75,
+  "openIssues": 5,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -26,7 +26,7 @@
     "self-hosted"
   ],
   "createdAt": "2026-12-20T12:23:43Z",
-  "pushedAt": "2026-12-24T09:54:59Z",
+  "pushedAt": "2026-12-24T15:41:25Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/123828138?v=4",
   "readme": "All you need is a link to connect any internet-enabled LLM to anything you control. Pirate Context Protocol (PCP) is an open protocol that lets AI agents use applications through ordinary HTTPS links. You decide what each link lets an agent read or change. The first page shows the available data and actions.",
@@ -49,5 +49,5 @@
     "self-hosted"
   ],
   "addedAt": "2026-12-24T14:12:58.308Z",
-  "updatedAt": "2026-12-24T14:12:58.308Z"
+  "updatedAt": "2026-12-28T13:17:30.473Z"
 }

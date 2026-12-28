@@ -6,9 +6,9 @@
   "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
   "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
   "homepage": "https://agentskillshub.top/best/claude-video-skills/",
-  "stars": 4099,
-  "forks": 406,
-  "openIssues": 66,
+  "stars": 4415,
+  "forks": 443,
+  "openIssues": 78,
   "language": null,
   "license": "Other",
   "topics": [
@@ -24,13 +24,14 @@
     "video"
   ],
   "createdAt": "2026-09-27T04:06:05Z",
-  "pushedAt": "2026-12-20T13:41:09Z",
+  "pushedAt": "2026-12-27T14:41:14Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/24306647?v=4",
-  "readme": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video: HyperFrames, Remotion, motion graphics, editing, explainers, avatars. 717 repos, each one read and security-graded by AgentSkillsHub (agentskillshub.top). Live page with filters: https://agentskillshub.top/best/claude-video-skills/ · refreshed every 8 hours",
+  "readme": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video: HyperFrames, Remotion, motion graphics, editing, explainers, avatars. 766 repos, each one read and security-graded by AgentSkillsHub (agentskillshub.top). Live page with filters: https://agentskillshub.top/best/claude-video-skills/ · refreshed every 8 hours",
   "category": "learning",
   "categories": [
-    "learning"
+    "learning",
+    "ai-coding"
   ],
   "tags": [
     "agent-skills",
@@ -46,5 +47,5 @@
     "claude"
   ],
   "addedAt": "2026-11-11T19:14:38.463Z",
-  "updatedAt": "2026-12-21T11:57:08.602Z"
+  "updatedAt": "2026-12-28T13:17:36.032Z"
 }

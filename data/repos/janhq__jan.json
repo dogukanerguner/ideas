@@ -6,9 +6,9 @@
   "url": "https://github.com/janhq/jan",
   "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
   "homepage": "https://jan.ai/",
-  "stars": 46788,
-  "forks": 3366,
-  "openIssues": 635,
+  "stars": 46933,
+  "forks": 3385,
+  "openIssues": 664,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -22,7 +22,7 @@
     "tauri"
   ],
   "createdAt": "2023-08-17T02:17:10Z",
-  "pushedAt": "2026-11-23T07:01:13Z",
+  "pushedAt": "2026-12-28T08:36:23Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/102363196?v=4",
   "readme": "Jan is bringing the best of open-source AI in an easy-to-use product. Download and run LLMs with full control and privacy. The easiest way to get started is by downloading one of the following versions for your respective operating system: Local AI Models: Download and run LLMs (Llama, Gemma, Qwen, GPT-oss etc.) from HuggingFace Cloud Integration: Connect to GPT models via OpenAI, Claude models via Anthropic, Mistral, Groq, MiniMax, and others Custom Assistants: Create specialized AI assistants for your tasks OpenAI-Compatible API: Local server at localhost:1337 for other applications Model Context Protocol: MCP integration for agentic capabilities Privacy First: Everything runs locally when you want it to",
@@ -44,5 +44,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:26.444Z",
-  "updatedAt": "2026-12-21T11:56:32.765Z"
+  "updatedAt": "2026-12-28T13:17:04.785Z"
 }

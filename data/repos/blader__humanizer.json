@@ -6,9 +6,9 @@
   "url": "https://github.com/blader/humanizer",
   "description": "Agent skill that removes signs of AI-generated writing from text",
   "homepage": "https://skills.sh/blader/humanizer",
-  "stars": 83098,
-  "forks": 6630,
-  "openIssues": 7,
+  "stars": 85227,
+  "forks": 6801,
+  "openIssues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -27,15 +27,13 @@
     "writing-tools"
   ],
   "createdAt": "2026-01-18T05:30:15Z",
-  "pushedAt": "2026-12-19T23:47:48Z",
+  "pushedAt": "2026-12-24T07:18:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
   "readme": "An agent skill that rewrites AI-sounding English prose so it reads like you wrote it. If you don't use a terminal, open SKILL.md, copy the prompt into your chat, and paste your draft underneath. I liked the prototype, though the onboarding still feels a little clunky.",
   "category": "ai-coding",
   "categories": [
-    "ai-coding",
-    "llm",
-    "ai-agents"
+    "ai-coding"
   ],
   "tags": [
     "agent-skills",
@@ -54,5 +52,5 @@
     "openai"
   ],
   "addedAt": "2026-11-11T18:40:19.729Z",
-  "updatedAt": "2026-12-21T11:56:14.503Z"
+  "updatedAt": "2026-12-28T13:16:49.097Z"
 }

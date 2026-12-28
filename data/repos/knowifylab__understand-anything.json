@@ -6,9 +6,9 @@
   "url": "https://github.com/KnowifyLab/Understand-Anything",
   "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
   "homepage": "https://understand-anything.com/",
-  "stars": 97243,
-  "forks": 8259,
-  "openIssues": 328,
+  "stars": 98017,
+  "forks": 8308,
+  "openIssues": 346,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,7 +31,7 @@
     "vibe-coding"
   ],
   "createdAt": "2026-03-15T02:30:51Z",
-  "pushedAt": "2026-12-21T09:23:41Z",
+  "pushedAt": "2026-12-27T10:13:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/369397582?v=4",
   "readme": "Turn any codebase, knowledge base, or docs into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Devin, Codex, Cursor, Copilot, Gemini CLI, and more. [!TIP] New: Understand Anything Cloud. Analyze once, then share the graph as a link or keep one private map for your whole team with /understand-publish. Teammates open it without running the analysis again. Plans start at $5/month. See plans →",
@@ -56,5 +56,5 @@
     "opencode-skills"
   ],
   "addedAt": "2026-11-11T18:40:36.170Z",
-  "updatedAt": "2026-12-21T11:56:22.596Z"
+  "updatedAt": "2026-12-28T13:17:06.924Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
   "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
   "homepage": "https://skillry.dev/ai-videos/opus-5-5",
-  "stars": 18054,
-  "forks": 1957,
+  "stars": 18242,
+  "forks": 1979,
   "openIssues": 14,
   "language": null,
   "license": "MIT",
@@ -23,10 +23,10 @@
     "threejs"
   ],
   "createdAt": "2026-09-27T06:19:36Z",
-  "pushedAt": "2026-12-19T14:09:20Z",
+  "pushedAt": "2026-12-28T06:50:44Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/26054274?v=4",
-  "readme": "Christmas Sale · 50% Off Auto-Applied at Checkout (No Code Needed) — Ends Jan 3 at 11:59 PM PT (Jan 4 at 16:00 Beijing Time) · Stop copy-pasting fragile prompts and install 920+ production Agent Skills for Claude Code, Codex & Cursor Viral videos people made with Claude Opus 5.5, each with the prompt the creator shared (or, where no prompt was published, their original post).",
+  "readme": "Christmas Sale · 50% Off Auto-Applied at Checkout (No Code Needed) — Ends Jan 3 at 11:59 PM PT (Jan 4 at 16:00 Beijing Time) · Stop copy-pasting fragile prompts and install 1,000+ production Agent Skills for Claude Code, Codex & Cursor New: Awesome Opus 5.6 Videos → 254 works, a 3-minute film and a remix prompt for each",
   "category": "learning",
   "categories": [
     "learning"
@@ -43,5 +43,5 @@
     "prompt-engineering"
   ],
   "addedAt": "2026-11-13T08:37:29.629Z",
-  "updatedAt": "2026-12-21T11:57:08.001Z"
+  "updatedAt": "2026-12-28T13:17:35.682Z"
 }

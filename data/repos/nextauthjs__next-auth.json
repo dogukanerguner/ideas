@@ -6,9 +6,9 @@
   "url": "https://github.com/nextauthjs/next-auth",
   "description": "Authentication for the Web.",
   "homepage": "https://authjs.dev",
-  "stars": 28386,
-  "forks": 4028,
-  "openIssues": 619,
+  "stars": 28387,
+  "forks": 4022,
+  "openIssues": 616,
   "language": "TypeScript",
   "license": "ISC",
   "topics": [
@@ -57,5 +57,5 @@
     "remix-auth"
   ],
   "addedAt": "2026-11-11T17:41:42.187Z",
-  "updatedAt": "2026-12-21T11:56:44.213Z"
+  "updatedAt": "2026-12-28T13:17:14.873Z"
 }

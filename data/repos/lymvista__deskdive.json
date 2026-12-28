@@ -4,14 +4,15 @@
   "name": "DeskDive",
   "fullName": "lymvista/DeskDive",
   "url": "https://github.com/lymvista/DeskDive",
-  "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-  "homepage": "https://lymvista.github.io/DeskDive/",
-  "stars": 4739,
-  "forks": 513,
-  "openIssues": 86,
+  "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+  "homepage": "https://deskdive.dev/",
+  "stars": 6799,
+  "forks": 768,
+  "openIssues": 30,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
+    "claude-code",
     "codex",
     "computer-use",
     "computer-use-agent",
@@ -29,19 +30,22 @@
     "skydive",
     "skydive-alternative",
     "voice-control",
+    "wayland",
     "windows"
   ],
   "createdAt": "2026-12-15T09:45:49Z",
-  "pushedAt": "2026-12-21T05:00:18Z",
+  "pushedAt": "2026-12-28T13:02:00Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/198450792?v=4",
-  "readme": "Native Rust open-source desktop control for Linux, macOS, and Windows. Any model. One ~10–14 MB binary. Instant physical takeover and local confirmation. Upgrading from v0.3? Read the v0.4.0 upgrade and architecture guide in Discussions . Live X11 capture driving Google Chrome + Excalidraw: click-through HUD excluded from frames, explicit Confirm action? gate on canvas reset, 10.74 ms Stop ack, and 15.89 ms Cancel ack.",
-  "category": "llm",
+  "readme": "--- name: deskdive description: Native Rust open-source alternative to OpenAI Skydive for Linux, macOS, and Windows. One stripped binary under 25 MiB with Native Rust open-source alternative to OpenAI Skydive. Give any AI model or coding agent desktop eyes and hands in one binary under 25 MiB.",
+  "category": "mcp",
   "categories": [
+    "mcp",
     "llm",
-    "mcp"
+    "ai-coding"
   ],
   "tags": [
+    "claude-code",
     "codex",
     "computer-use",
     "computer-use-agent",
@@ -54,9 +58,8 @@
     "macos",
     "mcp",
     "ollama",
-    "openai-skydive",
-    "rust"
+    "openai-skydive"
   ],
   "addedAt": "2026-12-18T05:57:15.467Z",
-  "updatedAt": "2026-12-21T11:56:38.160Z"
+  "updatedAt": "2026-12-28T13:17:09.643Z"
 }

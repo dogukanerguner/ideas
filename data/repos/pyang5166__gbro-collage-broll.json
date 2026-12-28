@@ -6,7 +6,7 @@
   "url": "https://github.com/pyang5166/gbro-collage-broll",
   "description": "半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 | Editorial halftone paper-collage B-roll agent skill",
   "homepage": null,
-  "stars": 2171,
+  "stars": 2198,
   "forks": 192,
   "openIssues": 4,
   "language": "Python",
@@ -37,5 +37,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T19:10:09.317Z",
-  "updatedAt": "2026-12-21T11:56:52.262Z"
+  "updatedAt": "2026-12-28T13:17:22.376Z"
 }

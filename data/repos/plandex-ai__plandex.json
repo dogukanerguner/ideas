@@ -6,8 +6,8 @@
   "url": "https://github.com/plandex-ai/plandex",
   "description": "Open source AI coding agent. Designed for large projects and real world tasks.",
   "homepage": "https://plandex.ai",
-  "stars": 15937,
-  "forks": 1190,
+  "stars": 15945,
+  "forks": 1193,
   "openIssues": 72,
   "language": "Go",
   "license": "MIT",
@@ -56,5 +56,5 @@
     "terminal-based"
   ],
   "addedAt": "2026-12-02T21:07:41.878Z",
-  "updatedAt": "2026-12-21T11:56:49.359Z"
+  "updatedAt": "2026-12-28T13:17:20.172Z"
 }

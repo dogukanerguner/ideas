@@ -6,7 +6,7 @@
   "url": "https://github.com/clipy-recorder/codex-screen-recorder",
   "description": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
   "homepage": "https://clipy.online/for/codex",
-  "stars": 974,
+  "stars": 1026,
   "forks": 0,
   "openIssues": 0,
   "language": "PowerShell",
@@ -60,5 +60,5 @@
     "screen-recorder"
   ],
   "addedAt": "2026-12-27T09:12:55.822Z",
-  "updatedAt": "2026-12-27T09:12:55.822Z"
+  "updatedAt": "2026-12-28T13:16:52.083Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/ChatGPTNextWeb/NextChat",
   "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
   "homepage": "https://nextchat.club",
-  "stars": 88984,
-  "forks": 58171,
-  "openIssues": 895,
+  "stars": 88970,
+  "forks": 58074,
+  "openIssues": 902,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -32,7 +32,7 @@
     "webui"
   ],
   "createdAt": "2023-03-10T18:27:54Z",
-  "pushedAt": "2026-10-20T10:19:31Z",
+  "pushedAt": "2026-12-28T09:41:14Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/153288546?v=4",
   "readme": "✨ Light and Fast AI Assistant,with Claude, DeepSeek, GPT4 & Gemini Pro support. NextChatAI / iOS APP / Web App Demo / Desktop App / Enterprise Edition 302.AI is a pay-as-you-go AI application platform that offers the most comprehensive AI APIs and online applications available.",
@@ -58,5 +58,5 @@
     "react"
   ],
   "addedAt": "2026-12-02T21:07:13.978Z",
-  "updatedAt": "2026-12-21T11:56:16.569Z"
+  "updatedAt": "2026-12-28T13:16:51.110Z"
 }

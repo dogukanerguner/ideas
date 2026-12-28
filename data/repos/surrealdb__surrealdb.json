@@ -6,9 +6,9 @@
   "url": "https://github.com/surrealdb/surrealdb",
   "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web",
   "homepage": "https://surrealdb.com",
-  "stars": 33456,
-  "forks": 1421,
-  "openIssues": 485,
+  "stars": 33488,
+  "forks": 1431,
+  "openIssues": 493,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -58,5 +58,5 @@
     "serverless"
   ],
   "addedAt": "2026-12-02T21:07:50.581Z",
-  "updatedAt": "2026-12-21T11:56:59.209Z"
+  "updatedAt": "2026-12-28T13:17:28.238Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/mongodb/mongo",
   "description": "The MongoDB Database",
   "homepage": "https://www.mongodb.com/",
-  "stars": 28755,
-  "forks": 5863,
-  "openIssues": 55,
+  "stars": 28863,
+  "forks": 5878,
+  "openIssues": 59,
   "language": "C++",
   "license": "Other",
   "topics": [
@@ -18,7 +18,7 @@
     "nosql"
   ],
   "createdAt": "2009-01-15T16:15:18Z",
-  "pushedAt": "2026-12-21T11:02:29Z",
+  "pushedAt": "2026-12-28T10:54:08Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/45120?v=4",
   "readme": "https://www.mongodb.com/try/download/community Using homebrew brew tap mongodb/brew Using docker image docker pull mongodb/mongodb-community-server https://www.mongodb.com/try/download/shell Using homebrew brew install mongosh You can install compass using the install_compass script packaged with MongoDB:",
@@ -34,5 +34,5 @@
     "cpp"
   ],
   "addedAt": "2026-12-02T21:07:36.709Z",
-  "updatedAt": "2026-12-21T11:56:42.772Z"
+  "updatedAt": "2026-12-28T13:17:13.632Z"
 }

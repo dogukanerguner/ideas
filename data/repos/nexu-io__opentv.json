@@ -5,10 +5,10 @@
   "fullName": "nexu-io/opentv",
   "url": "https://github.com/nexu-io/opentv",
   "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-  "homepage": null,
-  "stars": 1916,
-  "forks": 393,
-  "openIssues": 50,
+  "homepage": "https://open-design.ai/studio/short-drama",
+  "stars": 2759,
+  "forks": 560,
+  "openIssues": 68,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,15 +34,13 @@
     "video-generation"
   ],
   "createdAt": "2026-12-14T16:35:31Z",
-  "pushedAt": "2026-12-21T10:51:57Z",
+  "pushedAt": "2026-12-28T13:14:40Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
-  "readme": "🎬 Open-Source Alternative to Higgsfield LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits $100K Dramas Workspace · Quick Start · Agents · Showcase · Why OpenTV · Platforms Roadmap · Setup MCP · Community ✨ OpenTV is the open-source, local-first alternative to Higgsfield & LibTV — and the best open-source tool to both make and watch hit short dramas & motion comics for ReelShort, DramaBox, PineDrama, and Hongguo at 💸 1/10 the production cost.",
+  "readme": "🎬 Open-Source Alternative to Higgsfield & LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits & $100K Dramas [!TIP] ☁️ Want to create short dramas & motion comics without installing anything? Try OpenTV on OpenDesign Cloud. Remix 200+ viral drama templates directly in your browser — zero local GPU, Electron setup, or API keys needed. Launch Cloud Studio →",
   "category": "ai-coding",
   "categories": [
-    "ai-coding",
-    "genmedia",
-    "ai-agents"
+    "ai-coding"
   ],
   "tags": [
     "agent-skills",
@@ -61,5 +59,5 @@
     "local-first"
   ],
   "addedAt": "2026-12-19T07:05:54.930Z",
-  "updatedAt": "2026-12-21T11:56:44.751Z"
+  "updatedAt": "2026-12-28T13:17:15.639Z"
 }

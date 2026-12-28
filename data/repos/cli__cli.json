@@ -6,9 +6,9 @@
   "url": "https://github.com/cli/cli",
   "description": "GitHub’s official command line tool",
   "homepage": "https://cli.github.com",
-  "stars": 47676,
-  "forks": 9537,
-  "openIssues": 1181,
+  "stars": 47873,
+  "forks": 9506,
+  "openIssues": 1193,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -18,7 +18,7 @@
     "golang"
   ],
   "createdAt": "2019-10-03T15:24:53Z",
-  "pushedAt": "2026-12-18T16:53:42Z",
+  "pushedAt": "2026-12-25T14:02:22Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/59704711?v=4",
   "readme": "GitHub CLI, or the gh CLI, is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. [!IMPORTANT] Starting with v2.108.0, gh auth login defaults to expiring tokens that GitHub CLI refreshes automatically; users experiencing authentication or Git credential problems can find solutions in the public announcement.",
@@ -33,5 +33,5 @@
     "go"
   ],
   "addedAt": "2026-12-02T21:07:15.031Z",
-  "updatedAt": "2026-12-21T11:56:17.272Z"
+  "updatedAt": "2026-12-28T13:16:51.639Z"
 }

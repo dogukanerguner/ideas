@@ -1,0 +1,50 @@
+{
+  "id": "cayden970207/nb3-pixel-craft",
+  "owner": "cayden970207",
+  "name": "nb3-pixel-craft",
+  "fullName": "cayden970207/nb3-pixel-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-craft",
+  "description": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "homepage": null,
+  "stars": 2016,
+  "forks": 231,
+  "openIssues": 6,
+  "language": "Python",
+  "license": "Other",
+  "topics": [
+    "agent-skill",
+    "cc0",
+    "gamedev",
+    "godot",
+    "indie-game",
+    "isometric",
+    "nano-banana-3",
+    "pixel-art",
+    "sprite-sheet",
+    "top-down"
+  ],
+  "createdAt": "2026-12-13T03:00:55Z",
+  "pushedAt": "2026-12-27T04:34:33Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/254628825?v=4",
+  "readme": "Tell your AI agent what you imagine. It makes the people, pets, places and clothes, ready to put into your game. Start in three steps · Everything it can do · What it costs · For AI agents · 中文 Build a whole street, and let people live in it. They walk, sit down and wave. This street is from the author's own game.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "agent-skill",
+    "cc0",
+    "gamedev",
+    "godot",
+    "indie-game",
+    "isometric",
+    "nano-banana-3",
+    "pixel-art",
+    "sprite-sheet",
+    "top-down",
+    "python"
+  ],
+  "addedAt": "2026-12-23T15:14:01.987Z",
+  "updatedAt": "2026-12-28T13:16:50.552Z"
+}

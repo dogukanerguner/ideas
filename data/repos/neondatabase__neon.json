@@ -6,9 +6,9 @@
   "url": "https://github.com/neondatabase/neon",
   "description": "Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero.",
   "homepage": "https://neon.tech",
-  "stars": 23539,
-  "forks": 1167,
-  "openIssues": 596,
+  "stars": 23577,
+  "forks": 1168,
+  "openIssues": 614,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,5 +34,5 @@
     "serverless"
   ],
   "addedAt": "2026-11-11T17:41:41.162Z",
-  "updatedAt": "2026-12-21T11:56:43.688Z"
+  "updatedAt": "2026-12-28T13:17:14.451Z"
 }

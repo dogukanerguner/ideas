@@ -6,14 +6,14 @@
   "url": "https://github.com/resemble-ai/chatterbox",
   "description": "SoTA open-source TTS",
   "homepage": "https://resemble-ai.github.io/chatterbox_demopage/",
-  "stars": 29064,
-  "forks": 3924,
-  "openIssues": 400,
+  "stars": 29343,
+  "forks": 3973,
+  "openIssues": 405,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "createdAt": "2025-04-23T08:16:38Z",
-  "pushedAt": "2026-11-04T18:48:12Z",
+  "pushedAt": "2026-12-26T01:54:30Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/49844015?v=4",
   "readme": "[!IMPORTANT] As of August 2026, Chatterbox is retired research and is no longer maintained. Resemble AI does not sell text-to-speech, voice cloning, or any other voice AI product, and this repository is not a Resemble AI product. The code stays public as an archive under the MIT license, with no support, updates, or paid tier. Resemble AI now builds AI detection models for deepfakes, synthetic media, and AI agents. Read why we went all in on deepfake detection.",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:45.851Z",
-  "updatedAt": "2026-12-21T11:56:54.210Z"
+  "updatedAt": "2026-12-28T13:17:24.185Z"
 }

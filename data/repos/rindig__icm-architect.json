@@ -6,9 +6,9 @@
   "url": "https://github.com/RinDig/icm-architect",
   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
   "homepage": null,
-  "stars": 14389,
-  "forks": 1192,
-  "openIssues": 43,
+  "stars": 15940,
+  "forks": 1360,
+  "openIssues": 45,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -19,11 +19,12 @@
   "readme": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.",
   "category": "ai-agents",
   "categories": [
-    "ai-agents"
+    "ai-agents",
+    "ai-coding"
   ],
   "tags": [
     "python"
   ],
   "addedAt": "2026-12-14T05:54:37.334Z",
-  "updatedAt": "2026-12-21T11:56:54.495Z"
+  "updatedAt": "2026-12-28T13:17:24.269Z"
 }

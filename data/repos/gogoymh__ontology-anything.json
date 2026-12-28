@@ -6,9 +6,9 @@
   "url": "https://github.com/gogoymh/ontology-anything",
   "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
   "homepage": "https://goyodrive.com/",
-  "stars": 1693,
-  "forks": 187,
-  "openIssues": 8,
+  "stars": 1948,
+  "forks": 217,
+  "openIssues": 5,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -27,7 +27,7 @@
     "yuniverse"
   ],
   "createdAt": "2026-12-06T03:33:08Z",
-  "pushedAt": "2026-12-21T06:17:26Z",
+  "pushedAt": "2026-12-28T13:01:30Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/42461677?v=4",
   "readme": "Text, documents, images, audio, and video become schema-grounded entities and relations, with provenance for every fact, from one stateless Rust microservice. Reads what it can with zero model calls, sends the rest to an LLM, and keeps only the facts it finds in the source.",
@@ -54,5 +54,5 @@
     "cli"
   ],
   "addedAt": "2026-12-21T07:03:01.031Z",
-  "updatedAt": "2026-12-21T11:56:28.271Z"
+  "updatedAt": "2026-12-28T13:17:00.948Z"
 }

@@ -4,11 +4,11 @@
   "name": "hyperframes",
   "fullName": "heygen-com/hyperframes",
   "url": "https://github.com/heygen-com/hyperframes",
-  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
   "homepage": "https://hyperframes.studio",
-  "stars": 111331,
-  "forks": 10418,
-  "openIssues": 301,
+  "stars": 115361,
+  "forks": 11082,
+  "openIssues": 313,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,15 +34,14 @@
     "video-generation"
   ],
   "createdAt": "2026-03-10T01:51:06Z",
-  "pushedAt": "2026-12-21T11:49:01Z",
+  "pushedAt": "2026-12-28T13:16:43Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
   "readme": "HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that.",
   "category": "genmedia",
   "categories": [
     "genmedia",
-    "ai-coding",
-    "ai-agents"
+    "ai-coding"
   ],
   "tags": [
     "agent-skills",
@@ -61,6 +60,6 @@
     "puppeteer"
   ],
   "addedAt": "2026-11-11T18:15:23.092Z",
-  "updatedAt": "2026-12-21T11:56:30.018Z",
+  "updatedAt": "2026-12-28T13:17:02.360Z",
   "manualCategory": true
 }

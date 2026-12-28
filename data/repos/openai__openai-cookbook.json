@@ -6,22 +6,21 @@
   "url": "https://github.com/openai/openai-cookbook",
   "description": "Examples and guides for using the OpenAI API",
   "homepage": "https://cookbook.openai.com",
-  "stars": 78609,
-  "forks": 13209,
-  "openIssues": 516,
-  "language": "Jupyter Notebook",
+  "stars": 78795,
+  "forks": 13252,
+  "openIssues": 3,
+  "language": "Python",
   "license": "MIT",
   "topics": [
     "chatgpt",
-    "gpt-4",
     "openai",
     "openai-api"
   ],
   "createdAt": "2022-03-11T02:08:53Z",
-  "pushedAt": "2026-12-21T03:47:46Z",
+  "pushedAt": "2026-12-28T09:00:13Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-  "readme": "Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environment variable called OPENAI_API_KEY with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an .env file at the root of your repo containing OPENAI_API_KEY= , which will be picked up by the notebooks.",
+  "readme": "The OpenAI Cookbook offers runnable examples and guides for developers building with the OpenAI API. Most examples use Python, and you can apply the concepts in other languages. Install uv. From the repository root, preview a customer support routing request without an API key.",
   "category": "learning",
   "categories": [
     "learning",
@@ -29,12 +28,11 @@
   ],
   "tags": [
     "chatgpt",
-    "gpt-4",
     "openai",
     "openai-api",
-    "jupyter-notebook"
+    "python"
   ],
   "addedAt": "2026-11-11T17:41:57.571Z",
-  "updatedAt": "2026-12-21T11:56:46.733Z",
+  "updatedAt": "2026-12-28T13:17:17.791Z",
   "manualCategory": true
 }

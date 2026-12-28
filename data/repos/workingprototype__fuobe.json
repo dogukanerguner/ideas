@@ -6,7 +6,7 @@
   "url": "https://github.com/workingprototype/Fuobe",
   "description": "The open creative studio on ComfyUI: images, video, 3D and audio on open weights, on your own GPU or the cloud. Camera motions, effects, apps, Cinema, Layers, Image to 3D and an AI agent.",
   "homepage": "https://fuobe.com",
-  "stars": 281,
+  "stars": 288,
   "forks": 54,
   "openIssues": 2,
   "language": "TypeScript",
@@ -56,5 +56,5 @@
     "text-to-image"
   ],
   "addedAt": "2026-11-12T14:01:58.294Z",
-  "updatedAt": "2026-12-21T11:57:07.831Z"
+  "updatedAt": "2026-12-28T13:17:35.404Z"
 }

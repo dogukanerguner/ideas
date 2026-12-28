@@ -6,9 +6,9 @@
   "url": "https://github.com/spf13/cobra",
   "description": "A Commander for modern Go CLI interactions",
   "homepage": "https://cobra.dev",
-  "stars": 44964,
-  "forks": 3409,
-  "openIssues": 533,
+  "stars": 45012,
+  "forks": 3361,
+  "openIssues": 548,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -55,5 +55,5 @@
     "subcommands"
   ],
   "addedAt": "2026-12-02T21:07:48.062Z",
-  "updatedAt": "2026-12-21T11:56:57.296Z"
+  "updatedAt": "2026-12-28T13:17:26.462Z"
 }

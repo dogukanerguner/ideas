@@ -6,9 +6,9 @@
   "url": "https://github.com/TabbyML/tabby",
   "description": "Self-hosted AI coding assistant",
   "homepage": "https://tabbyml.com",
-  "stars": 33920,
-  "forks": 1803,
-  "openIssues": 346,
+  "stars": 33914,
+  "forks": 1806,
+  "openIssues": 345,
   "language": "Rust",
   "license": "Other",
   "topics": [
@@ -45,5 +45,5 @@
     "rust"
   ],
   "addedAt": "2026-12-02T21:07:51.723Z",
-  "updatedAt": "2026-12-21T11:56:59.911Z"
+  "updatedAt": "2026-12-28T13:17:28.775Z"
 }

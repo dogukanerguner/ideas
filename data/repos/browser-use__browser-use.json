@@ -4,11 +4,11 @@
   "name": "browser-use",
   "fullName": "browser-use/browser-use",
   "url": "https://github.com/browser-use/browser-use",
-  "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+  "description": "Stealth browser infrastructure for AI agents.",
   "homepage": "https://browser-use.com",
-  "stars": 124025,
-  "forks": 13926,
-  "openIssues": 607,
+  "stars": 124556,
+  "forks": 14010,
+  "openIssues": 531,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,10 +32,10 @@
     "web-scraping"
   ],
   "createdAt": "2024-10-31T16:00:56Z",
-  "pushedAt": "2026-12-21T11:25:57Z",
+  "pushedAt": "2026-12-28T11:26:04Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/192012301?v=4",
-  "readme": "Browser Use is stealth browser infrastructure for AI agents. 97.6% on Stealth Bench V2 (Dec 8, 2026). #1 on BrowserArena (91%) and ComputeSDK (97%). The open-source browser agent. Give it a task and the model does it in a real browser by writing Python: one persistent REPL, the browser-harness helpers and raw Chrome DevTools Protocol (CDP). Runs on any LLM, locally or on Browser Use Cloud. MIT licensed.",
+  "readme": "This repo is our open-source browser agent. Browser Use is stealth browser infrastructure for AI agents. 97.6% on Stealth Bench V2 (Dec 8, 2026). #1 of 5 on BrowserArena (91%, Dec 7, 2026). Give the agent a task and the model does it in a real browser by writing Python: one persistent REPL, the browser-harness helpers and raw Chrome DevTools Protocol (CDP). Runs on any LLM, locally or on Browser Use Cloud. MIT licensed.",
   "category": "ai-agents",
   "categories": [
     "ai-agents"
@@ -57,5 +57,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T17:41:22.983Z",
-  "updatedAt": "2026-12-21T11:56:14.995Z"
+  "updatedAt": "2026-12-28T13:16:49.580Z"
 }

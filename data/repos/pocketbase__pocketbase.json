@@ -6,8 +6,8 @@
   "url": "https://github.com/pocketbase/pocketbase",
   "description": "Open Source realtime backend in 1 file",
   "homepage": "https://pocketbase.io",
-  "stars": 61571,
-  "forks": 3784,
+  "stars": 61640,
+  "forks": 3781,
   "openIssues": 1,
   "language": "Go",
   "license": "MIT",
@@ -36,6 +36,6 @@
     "auth"
   ],
   "addedAt": "2026-11-11T17:41:40.635Z",
-  "updatedAt": "2026-12-21T11:56:50.111Z",
+  "updatedAt": "2026-12-28T13:17:20.796Z",
   "manualCategory": true
 }

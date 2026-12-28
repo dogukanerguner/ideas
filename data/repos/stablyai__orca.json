@@ -6,9 +6,9 @@
   "url": "https://github.com/stablyai/orca",
   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
   "homepage": "https://orca.dev",
-  "stars": 200975,
-  "forks": 13033,
-  "openIssues": 15300,
+  "stars": 219076,
+  "forks": 14287,
+  "openIssues": 14764,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,10 +34,10 @@
     "yc-backed"
   ],
   "createdAt": "2026-03-17T03:28:57Z",
-  "pushedAt": "2026-12-21T11:56:50Z",
+  "pushedAt": "2026-12-28T13:16:46Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
-  "readme": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Bot Schedules Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires. Bot Memory in Markdown: a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit. Drag Files to Agents: drag files from the explorer, or images from your desktop, straight into an agent's prompt. Jump Anywhere: one shortcut jumps to any workspace or tab across every repo and host. Rich Previews: open images, PDFs, and Markdown right in the workspace, next to the…",
+  "readme": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Bot Schedules & Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires. Bot Memory in Markdown: a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit. Drag Files to Agents: drag files from the explorer, or images from your desktop, straight into an agent's prompt. Jump Anywhere: one shortcut jumps to any workspace or tab across every repo and host. Rich Previews: open images, PDFs, and Markdown right in the workspace, next to the…",
   "category": "mobile-desktop",
   "categories": [
     "mobile-desktop",
@@ -61,5 +61,5 @@
     "orchestration"
   ],
   "addedAt": "2026-12-12T08:33:37.196Z",
-  "updatedAt": "2026-12-21T11:56:57.651Z"
+  "updatedAt": "2026-12-28T13:17:26.742Z"
 }

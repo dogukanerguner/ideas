@@ -4,12 +4,12 @@
   "name": "ffmpeg-skill",
   "fullName": "kajisho5/ffmpeg-skill",
   "url": "https://github.com/kajisho5/ffmpeg-skill",
-  "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-  "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-  "stars": 18265,
-  "forks": 1385,
-  "openIssues": 18,
-  "language": "Python",
+  "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+  "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
+  "stars": 18990,
+  "forks": 1467,
+  "openIssues": 2,
+  "language": "Rust",
   "license": "MIT",
   "topics": [
     "agent-skills",
@@ -34,14 +34,14 @@
     "whisper"
   ],
   "createdAt": "2026-09-03T14:33:38Z",
-  "pushedAt": "2026-12-19T14:31:18Z",
+  "pushedAt": "2026-12-28T01:26:13Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
-  "readme": "Give your coding agent a video editor. Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output. No cloud · No API keys · Python standard library What you install and what it touches Use cases, end to end: a vertical short with captions · a podcast as an audiogram · cleaning a phone clip · a cut-down of a long recording · one master, several platforms · a talk from two cameras",
-  "category": "mcp",
+  "readme": "You say what should change. One command makes it, in one encode, and checks the file it wrote. Runs on your machine · needs only FFmpeg · no account, no API key, nothing uploaded It puts the skill where the agents on your machine look for it (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Muse Code), and gets FFmpeg when it is missing. Then ask your agent for what you want. Another agent that reads skills: npx ffmpeg-skill setup --dir ITS_FOLDER_OF_SKILLS.",
+  "category": "ai-coding",
   "categories": [
-    "mcp",
     "ai-coding",
+    "mcp",
     "genmedia"
   ],
   "tags": [
@@ -61,5 +61,5 @@
     "subtitles"
   ],
   "addedAt": "2026-11-11T19:12:57.580Z",
-  "updatedAt": "2026-12-21T11:56:34.309Z"
+  "updatedAt": "2026-12-28T13:17:05.955Z"
 }

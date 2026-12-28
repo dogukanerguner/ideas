@@ -6,9 +6,9 @@
   "url": "https://github.com/oobabooga/textgen",
   "description": "Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private.",
   "homepage": null,
-  "stars": 47768,
-  "forks": 5988,
-  "openIssues": 893,
+  "stars": 47771,
+  "forks": 5989,
+  "openIssues": 897,
   "language": "Python",
   "license": "AGPL-3.0",
   "topics": [],
@@ -30,5 +30,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:08:12.926Z",
-  "updatedAt": "2026-12-21T11:56:46.381Z"
+  "updatedAt": "2026-12-28T13:17:17.357Z"
 }

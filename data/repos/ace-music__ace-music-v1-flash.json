@@ -6,10 +6,10 @@
   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
   "homepage": "https://acemusic.ai",
-  "stars": 7014,
-  "forks": 339,
-  "openIssues": 70,
-  "language": "Python",
+  "stars": 8459,
+  "forks": 457,
+  "openIssues": 60,
+  "language": "JavaScript",
   "license": "Apache-2.0",
   "topics": [
     "llama-cpp",
@@ -23,7 +23,7 @@
     "vllm"
   ],
   "createdAt": "2026-12-11T04:21:45Z",
-  "pushedAt": "2026-12-21T11:55:55Z",
+  "pushedAt": "2026-12-28T11:04:23Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/209436471?v=4",
   "readme": "ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB. It is built on Qwen3.5 2B modified into a looped transformer, and it streams whole songs on your own machine faster than they play. Open source, free, local first. If you would rather not install anything, try it online at acemusic.ai.",
@@ -42,8 +42,8 @@
     "text-to-music",
     "vllm",
     "llm",
-    "python"
+    "javascript"
   ],
   "addedAt": "2026-12-16T06:46:05.532Z",
-  "updatedAt": "2026-12-21T11:56:09.664Z"
+  "updatedAt": "2026-12-28T13:16:44.965Z"
 }

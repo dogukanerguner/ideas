@@ -4,11 +4,11 @@
   "name": "paperless-ngx",
   "fullName": "paperless-ngx/paperless-ngx",
   "url": "https://github.com/paperless-ngx/paperless-ngx",
-  "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
-  "homepage": "http://docs.paperless-ngx.com/",
-  "stars": 49507,
-  "forks": 3559,
-  "openIssues": 1,
+  "description": "A community-supported open-source document management system: scan, index and archive all your documents",
+  "homepage": "https://docs.paperless-ngx.com/",
+  "stars": 49988,
+  "forks": 3621,
+  "openIssues": 7,
   "language": "Python",
   "license": "GPL-3.0",
   "topics": [
@@ -23,10 +23,13 @@
     "machine-learning",
     "ocr",
     "optical-character-recognition",
+    "paperless",
+    "paperless-ai",
+    "paperless-ngx",
     "pdf"
   ],
   "createdAt": "2022-02-12T21:56:52Z",
-  "pushedAt": "2026-12-21T06:33:08Z",
+  "pushedAt": "2026-12-28T12:17:02Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/99562962?v=4",
   "readme": "Paperless-ngx is a document management system that transforms your physical documents into a searchable online archive so you can keep, well, less paper. Paperless-ngx is the official successor to the original Paperless & Paperless-ng projects and is designed to distribute the responsibility of advancing and supporting the project among a team of people. Consider joining us!",
@@ -48,9 +51,10 @@
     "machine-learning",
     "ocr",
     "optical-character-recognition",
-    "pdf",
-    "python"
+    "paperless",
+    "paperless-ai",
+    "paperless-ngx"
   ],
   "addedAt": "2026-12-02T21:07:40.882Z",
-  "updatedAt": "2026-12-21T11:56:48.213Z"
+  "updatedAt": "2026-12-28T13:17:19.192Z"
 }

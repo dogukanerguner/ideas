@@ -6,8 +6,8 @@
   "url": "https://github.com/Tejashmakwana/motionmaxxing",
   "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
   "homepage": null,
-  "stars": 2342,
-  "forks": 248,
+  "stars": 2491,
+  "forks": 268,
   "openIssues": 5,
   "language": "JavaScript",
   "license": "Apache-2.0",
@@ -26,9 +26,8 @@
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/89969328?v=4",
   "readme": "Your keyframes get a face rating: first the default (mid), then the measured version (maxxed). Typography and vector only, no photo of anyone, made with the skill's own runtime. Watch the MP4 · how it was made and checked An agent skill that turns AI slop videos into films that look made by a motion designer.",
-  "category": "ai-agents",
+  "category": "ai-coding",
   "categories": [
-    "ai-agents",
     "ai-coding"
   ],
   "tags": [
@@ -44,5 +43,5 @@
     "javascript"
   ],
   "addedAt": "2026-11-13T08:43:09.237Z",
-  "updatedAt": "2026-12-21T11:57:00.947Z"
+  "updatedAt": "2026-12-28T13:17:29.673Z"
 }

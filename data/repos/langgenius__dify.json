@@ -6,9 +6,9 @@
   "url": "https://github.com/langgenius/dify",
   "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
   "homepage": "https://dify.ai",
-  "stars": 163447,
-  "forks": 25915,
-  "openIssues": 1699,
+  "stars": 163867,
+  "forks": 26025,
+  "openIssues": 1792,
   "language": "Python",
   "license": "Other",
   "topics": [
@@ -25,7 +25,6 @@
     "llm",
     "low-code",
     "mcp",
-    "nextjs",
     "no-code",
     "openai",
     "python",
@@ -33,7 +32,7 @@
     "workflow"
   ],
   "createdAt": "2023-04-12T07:40:24Z",
-  "pushedAt": "2026-12-21T11:40:38Z",
+  "pushedAt": "2026-12-28T13:02:12Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
   "readme": "Use Dify’s open-source visual editor to connect models, tools, and data. Publish a web app or API. Turn a document into social posts with your first workflow on Dify Cloud or your own server. Workflows · Agents · Knowledge & RAG · Chatflows · Models · Publishing",
@@ -55,8 +54,8 @@
     "llm",
     "low-code",
     "mcp",
-    "nextjs"
+    "no-code"
   ],
   "addedAt": "2026-11-11T17:41:32.230Z",
-  "updatedAt": "2026-12-21T11:56:36.226Z"
+  "updatedAt": "2026-12-28T13:17:07.845Z"
 }

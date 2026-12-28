@@ -6,9 +6,9 @@
   "url": "https://github.com/firecrawl/firecrawl-mcp-server",
   "description": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
   "homepage": "https://firecrawl.dev",
-  "stars": 8120,
-  "forks": 979,
-  "openIssues": 221,
+  "stars": 8157,
+  "forks": 985,
+  "openIssues": 223,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -29,10 +29,10 @@
     "web-scraping"
   ],
   "createdAt": "2024-12-06T07:50:27Z",
-  "pushedAt": "2026-12-20T23:25:58Z",
+  "pushedAt": "2026-12-28T05:17:52Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
-  "readme": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It works with one Firecrawl account, through OAuth or an API key, in the tools you already use.",
+  "readme": "Firecrawl is the open knowledge economy for AI. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It works with one Firecrawl account, through OAuth or an API key, in the tools you already use.",
   "category": "mcp",
   "categories": [
     "mcp"
@@ -54,5 +54,5 @@
     "llm"
   ],
   "addedAt": "2026-12-02T21:07:34.047Z",
-  "updatedAt": "2026-12-21T11:56:25.247Z"
+  "updatedAt": "2026-12-28T13:16:58.317Z"
 }

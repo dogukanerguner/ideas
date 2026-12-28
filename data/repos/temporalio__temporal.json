@@ -6,9 +6,9 @@
   "url": "https://github.com/temporalio/temporal",
   "description": "Temporal service",
   "homepage": "https://docs.temporal.io",
-  "stars": 25196,
-  "forks": 2231,
-  "openIssues": 1115,
+  "stars": 25317,
+  "forks": 2241,
+  "openIssues": 1126,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -30,7 +30,7 @@
     "workflows"
   ],
   "createdAt": "2019-10-16T22:15:35Z",
-  "pushedAt": "2026-12-21T05:18:14Z",
+  "pushedAt": "2026-12-28T04:47:28Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/56493103?v=4",
   "readme": "Introduction • Getting Started • Contributing • Temporal Docs • Temporal 101 Temporal is a durable execution platform that enables developers to build scalable applications without sacrificing productivity or reliability. The Temporal server executes units of application logic called Workflows in a resilient manner that automatically handles intermittent failures, and retries failed operations.",
@@ -55,5 +55,5 @@
     "workflow-management"
   ],
   "addedAt": "2026-12-02T21:07:52.335Z",
-  "updatedAt": "2026-12-21T11:57:01.004Z"
+  "updatedAt": "2026-12-28T13:17:29.821Z"
 }

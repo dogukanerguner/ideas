@@ -6,9 +6,9 @@
   "url": "https://github.com/EL4CTEO/fast-anything",
   "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
   "homepage": "https://fastanything.com",
-  "stars": 8119,
-  "forks": 649,
-  "openIssues": 2,
+  "stars": 8393,
+  "forks": 673,
+  "openIssues": 0,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,13 +34,14 @@
     "typescript"
   ],
   "createdAt": "2026-11-21T14:40:27Z",
-  "pushedAt": "2026-12-21T00:30:13Z",
+  "pushedAt": "2026-12-24T12:33:42Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
-  "readme": "Give Fast Anything the command that feels slow. It profiles the run, tests changes in a private copy and shows you the diff, the time saved and the memory cost. You need Node 24.14 or newer and Git. Prebuilt for Windows x64, Linux x64 and arm64, and macOS. On your own project, pick a command that finishes and gives repeatable output:",
+  "readme": "Give Fast Anything a command that feels slow. It profiles the run, tries a change in a private copy and shows you the diff, the time saved and the memory cost. Run fast-anything for the guided menu. Use the arrow keys to choose a task or press / to search. Your coding agent can work with the same measurements through MCP.",
   "category": "mcp",
   "categories": [
     "mcp",
+    "ai-coding",
     "ai-agents"
   ],
   "tags": [
@@ -60,5 +61,5 @@
     "profiler"
   ],
   "addedAt": "2026-12-19T07:05:54.379Z",
-  "updatedAt": "2026-12-21T11:56:22.560Z"
+  "updatedAt": "2026-12-28T13:16:56.234Z"
 }

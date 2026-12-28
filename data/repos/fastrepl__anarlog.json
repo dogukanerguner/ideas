@@ -6,9 +6,9 @@
   "url": "https://github.com/fastrepl/anarlog",
   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
   "homepage": "https://anarlog.so",
-  "stars": 13256,
-  "forks": 1005,
-  "openIssues": 60,
+  "stars": 15050,
+  "forks": 1103,
+  "openIssues": 42,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -27,15 +27,13 @@
     "whisper"
   ],
   "createdAt": "2024-12-09T02:51:21Z",
-  "pushedAt": "2026-12-22T23:29:01Z",
+  "pushedAt": "2026-12-28T13:12:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/142983232?v=4",
-  "readme": "Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.",
+  "readme": "Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the commands for Debian and Ubuntu, Arch Linux, or another distribution.",
   "category": "genmedia",
   "categories": [
-    "genmedia",
-    "mcp",
-    "selfhost"
+    "genmedia"
   ],
   "tags": [
     "ai-notetaker",
@@ -53,5 +51,5 @@
     "open-source-alternative"
   ],
   "addedAt": "2026-12-23T00:24:41.606Z",
-  "updatedAt": "2026-12-23T00:24:41.606Z"
+  "updatedAt": "2026-12-28T13:16:57.910Z"
 }

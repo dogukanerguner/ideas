@@ -6,9 +6,9 @@
   "url": "https://github.com/jestjs/jest",
   "description": "Delightful JavaScript Testing.",
   "homepage": "https://jestjs.io",
-  "stars": 45460,
-  "forks": 6776,
-  "openIssues": 313,
+  "stars": 45473,
+  "forks": 6729,
+  "openIssues": 224,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -23,7 +23,7 @@
     "testing"
   ],
   "createdAt": "2013-12-10T00:18:04Z",
-  "pushedAt": "2026-12-21T04:15:50Z",
+  "pushedAt": "2026-12-28T12:29:17Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/103283236?v=4",
   "readme": "👩🏻‍💻 Developer Ready: A comprehensive JavaScript testing solution. Works out of the box for most JavaScript projects. 🏃🏽 Instant Feedback: Fast, interactive watch mode only runs test files related to changed files. 📸 Snapshot Testing: Capture snapshots of large objects to simplify testing and to analyze how they change over time.",
@@ -44,5 +44,5 @@
     "typescript"
   ],
   "addedAt": "2026-12-02T21:07:27.102Z",
-  "updatedAt": "2026-12-21T11:56:33.335Z"
+  "updatedAt": "2026-12-28T13:17:05.248Z"
 }

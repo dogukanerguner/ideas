@@ -6,9 +6,9 @@
   "url": "https://github.com/atuinsh/atuin",
   "description": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
   "homepage": "https://atuin.sh",
-  "stars": 33064,
-  "forks": 1104,
-  "openIssues": 410,
+  "stars": 33140,
+  "forks": 1114,
+  "openIssues": 426,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -25,7 +25,7 @@
     "zsh"
   ],
   "createdAt": "2020-10-04T23:01:58Z",
-  "pushedAt": "2026-12-21T07:08:28Z",
+  "pushedAt": "2026-12-28T07:09:27Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/122059230?v=4",
   "readme": "Shell history: Press Ctrl + R to search past commands. Filter by directory, host or exit code, and see how long each command took. Atuin Threads: You and your coding agents can search the same session history. Run atuin resume to pick up where you left off, or ask your agent to look up past work through Atuin’s MCP server.",
@@ -50,5 +50,5 @@
     "claude"
   ],
   "addedAt": "2026-11-11T17:41:52.745Z",
-  "updatedAt": "2026-12-21T11:56:13.239Z"
+  "updatedAt": "2026-12-28T13:16:48.259Z"
 }

@@ -6,8 +6,8 @@
   "url": "https://github.com/Stability-AI/generative-models",
   "description": "Generative Models by Stability AI",
   "homepage": null,
-  "stars": 27380,
-  "forks": 3091,
+  "stars": 27388,
+  "forks": 3089,
   "openIssues": 337,
   "language": "Python",
   "license": "MIT",
@@ -25,5 +25,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:49.252Z",
-  "updatedAt": "2026-12-21T11:56:57.534Z"
+  "updatedAt": "2026-12-28T13:17:26.785Z"
 }

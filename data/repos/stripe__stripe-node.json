@@ -6,9 +6,9 @@
   "url": "https://github.com/stripe/stripe-node",
   "description": "Node.js library for the Stripe API.",
   "homepage": "https://stripe.com",
-  "stars": 4603,
-  "forks": 966,
-  "openIssues": 48,
+  "stars": 4607,
+  "forks": 970,
+  "openIssues": 51,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -16,7 +16,7 @@
     "stripe-sdk"
   ],
   "createdAt": "2011-09-28T00:28:33Z",
-  "pushedAt": "2026-12-20T22:13:22Z",
+  "pushedAt": "2026-12-27T22:13:19Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/856813?v=4",
   "readme": "[!TIP] Want to chat live with Stripe engineers? Join us on our Discord server. The Stripe Node library provides convenient access to the Stripe API from applications written in server-side JavaScript. For collecting customer and payment information in the browser, use Stripe.js.",
@@ -30,5 +30,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T17:41:43.044Z",
-  "updatedAt": "2026-12-21T11:56:58.536Z"
+  "updatedAt": "2026-12-28T13:17:27.706Z"
 }

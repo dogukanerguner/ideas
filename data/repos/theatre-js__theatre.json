@@ -6,9 +6,9 @@
   "url": "https://github.com/theatre-js/theatre",
   "description": "Motion design editor for the web",
   "homepage": "https://www.theatrejs.com",
-  "stars": 13373,
-  "forks": 557,
-  "openIssues": 141,
+  "stars": 13461,
+  "forks": 565,
+  "openIssues": 142,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -39,5 +39,5 @@
     "typescript"
   ],
   "addedAt": "2026-11-11T19:02:19.872Z",
-  "updatedAt": "2026-12-21T11:57:01.639Z"
+  "updatedAt": "2026-12-28T13:17:30.290Z"
 }

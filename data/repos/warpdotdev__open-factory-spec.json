@@ -6,9 +6,9 @@
   "url": "https://github.com/warpdotdev/open-factory-spec",
   "description": "Open Factory Spec is an open, declarative specification for building software factories.",
   "homepage": null,
-  "stars": 1741,
-  "forks": 132,
-  "openIssues": 8,
+  "stars": 1921,
+  "forks": 144,
+  "openIssues": 9,
   "language": null,
   "license": "MIT",
   "topics": [
@@ -39,5 +39,5 @@
     "software-factory"
   ],
   "addedAt": "2026-12-18T05:57:36.727Z",
-  "updatedAt": "2026-12-21T11:57:06.720Z"
+  "updatedAt": "2026-12-28T13:17:34.422Z"
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/clap-rs/clap",
   "description": "A full featured, fast Command Line Argument Parser for Rust",
   "homepage": "docs.rs/clap",
-  "stars": 17046,
-  "forks": 1409,
-  "openIssues": 469,
+  "stars": 17092,
+  "forks": 1362,
+  "openIssues": 478,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -22,7 +22,7 @@
     "subcommands"
   ],
   "createdAt": "2015-02-25T13:36:33Z",
-  "pushedAt": "2026-12-01T01:45:09Z",
+  "pushedAt": "2026-12-27T20:25:44Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/39927937?v=4",
   "readme": "Create your command-line parser, with all of the bells and whistles, declaratively or procedurally.",
@@ -41,5 +41,5 @@
     "subcommands"
   ],
   "addedAt": "2026-12-02T21:07:14.373Z",
-  "updatedAt": "2026-12-21T11:56:16.884Z"
+  "updatedAt": "2026-12-28T13:16:51.511Z"
 }

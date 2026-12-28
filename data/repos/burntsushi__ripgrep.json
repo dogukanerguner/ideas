@@ -6,9 +6,9 @@
   "url": "https://github.com/BurntSushi/ripgrep",
   "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
   "homepage": null,
-  "stars": 71211,
-  "forks": 3161,
-  "openIssues": 112,
+  "stars": 71337,
+  "forks": 3134,
+  "openIssues": 133,
   "language": "Rust",
   "license": "Unlicense",
   "topics": [
@@ -24,10 +24,10 @@
     "search"
   ],
   "createdAt": "2016-03-11T02:02:33Z",
-  "pushedAt": "2026-11-24T14:57:01Z",
+  "pushedAt": "2026-12-23T18:01:37Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/456674?v=4",
-  "readme": "ripgrep (rg) ----------- ripgrep is a line-oriented search tool that recursively searches the current directory for a regex pattern. By default, ripgrep will respect gitignore rules and automatically skip hidden files/directories and binary files. (To disable all automatic filtering by default, use rg -uuu.) ripgrep has first class support on Windows, macOS and Linux, with binary downloads available for every release. ripgrep is similar to other popular search tools like The Silver Searcher, ack and grep.",
+  "readme": "ripgrep (rg) ------------ ripgrep is a line-oriented search tool that recursively searches the current directory for a regex pattern. By default, ripgrep will respect gitignore rules and automatically skip hidden files/directories and binary files. (To disable all automatic filtering by default, use rg -uuu.) ripgrep has first class support on Windows, macOS and Linux, with binary downloads available for every release. ripgrep is similar to other popular search tools like The Silver Searcher, ack and grep.",
   "category": "cli",
   "categories": [
     "cli"
@@ -43,5 +43,5 @@
     "search"
   ],
   "addedAt": "2026-11-11T17:41:50.966Z",
-  "updatedAt": "2026-12-21T11:56:15.058Z"
+  "updatedAt": "2026-12-28T13:16:49.706Z"
 }

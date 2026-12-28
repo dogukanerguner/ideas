@@ -6,9 +6,9 @@
   "url": "https://github.com/img2threejs/img2threejs",
   "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
   "homepage": "https://img2threejs.io",
-  "stars": 23521,
-  "forks": 2002,
-  "openIssues": 129,
+  "stars": 24085,
+  "forks": 2049,
+  "openIssues": 132,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -24,14 +24,15 @@
     "webgl"
   ],
   "createdAt": "2026-07-15T02:58:39Z",
-  "pushedAt": "2026-12-21T02:31:40Z",
+  "pushedAt": "2026-12-28T12:31:09Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/309001690?v=4",
   "readme": "For the highest quality, we recommend native procedural Three.js. Refine the shape and materials of each part in code, without a mesh provider or Jev. Try it with one photo. For a quick textured GLB draft, you can use Hyper3D or Tripo. Both generators are optional.",
   "category": "ui",
   "categories": [
     "ui",
-    "ai-agents"
+    "ai-agents",
+    "ai-coding"
   ],
   "tags": [
     "3d",
@@ -49,5 +50,5 @@
     "python"
   ],
   "addedAt": "2026-11-11T18:14:17.741Z",
-  "updatedAt": "2026-12-21T11:56:31.929Z"
+  "updatedAt": "2026-12-28T13:17:03.730Z"
 }

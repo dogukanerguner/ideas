@@ -6,9 +6,9 @@
   "url": "https://github.com/OpenBMB/ChatDev",
   "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
   "homepage": "https://arxiv.org/abs/2307.07924",
-  "stars": 34993,
-  "forks": 4374,
-  "openIssues": 133,
+  "stars": 35016,
+  "forks": 4379,
+  "openIssues": 140,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
@@ -27,5 +27,5 @@
     "python"
   ],
   "addedAt": "2026-12-02T21:07:39.725Z",
-  "updatedAt": "2026-12-21T11:56:47.089Z"
+  "updatedAt": "2026-12-28T13:17:18.105Z"
 }

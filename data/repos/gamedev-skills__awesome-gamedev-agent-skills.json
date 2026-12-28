@@ -6,9 +6,9 @@
   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
   "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
   "homepage": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills/",
-  "stars": 16976,
-  "forks": 1816,
-  "openIssues": 24,
+  "stars": 18824,
+  "forks": 2036,
+  "openIssues": 14,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,14 +34,14 @@
     "unreal"
   ],
   "createdAt": "2026-06-24T07:18:39Z",
-  "pushedAt": "2026-12-20T21:23:22Z",
+  "pushedAt": "2026-12-27T18:47:32Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/297345382?v=4",
   "readme": "Make games with your AI coding agent. Describe a whole game or just how a jump should feel. The router picks what your project needs from 82 skills across 12 engines: Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and more. The skills work in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents.",
-  "category": "learning",
+  "category": "ai-coding",
   "categories": [
-    "learning",
-    "ai-coding"
+    "ai-coding",
+    "learning"
   ],
   "tags": [
     "agent-skills",
@@ -60,5 +60,5 @@
     "kiro"
   ],
   "addedAt": "2026-11-13T15:07:11.928Z",
-  "updatedAt": "2026-12-21T11:56:26.513Z"
+  "updatedAt": "2026-12-28T13:16:59.538Z"
 }

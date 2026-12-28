@@ -6,8 +6,8 @@
   "url": "https://github.com/encoredev/encore",
   "description": "Encore lets AI agents ship to production safely, at scale, in your own cloud.",
   "homepage": "https://encore.dev",
-  "stars": 12864,
-  "forks": 672,
+  "stars": 12885,
+  "forks": 675,
   "openIssues": 17,
   "language": "Rust",
   "license": "MPL-2.0",
@@ -34,7 +34,7 @@
     "typescript"
   ],
   "createdAt": "2021-02-17T16:33:24Z",
-  "pushedAt": "2026-12-21T11:55:34Z",
+  "pushedAt": "2026-12-24T02:42:09Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/50438175?v=4",
   "readme": "Encore: The agentic development platform for building distributed systems in your own cloud Encore lets you declare infrastructure in application code, run it locally, and deploy your backend to your own AWS account or Google Cloud project. Keep the framework you use for HTTP, whether that's Express, FastAPI, Go's net/http, or Axum.",
@@ -61,5 +61,5 @@
     "infrastructure-automation"
   ],
   "addedAt": "2026-12-02T21:07:17.694Z",
-  "updatedAt": "2026-12-21T11:56:23.203Z"
+  "updatedAt": "2026-12-28T13:16:56.698Z"
 }

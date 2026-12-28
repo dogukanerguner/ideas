@@ -7,8 +7,8 @@
   "description": "Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies.",
   "homepage": "https://nwjs.io",
   "stars": 41139,
-  "forks": 3843,
-  "openIssues": 923,
+  "forks": 3842,
+  "openIssues": 922,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -37,5 +37,5 @@
     "web-application-framework"
   ],
   "addedAt": "2026-12-02T21:08:12.427Z",
-  "updatedAt": "2026-12-21T11:56:45.933Z"
+  "updatedAt": "2026-12-28T13:17:16.742Z"
 }

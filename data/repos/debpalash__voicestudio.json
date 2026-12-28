@@ -6,9 +6,9 @@
   "url": "https://github.com/debpalash/VoiceStudio",
   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "homepage": "https://voicestudio.sh",
-  "stars": 134169,
-  "forks": 15048,
-  "openIssues": 3,
+  "stars": 136905,
+  "forks": 15365,
+  "openIssues": 7,
   "language": "Python",
   "license": "AGPL-3.0",
   "topics": [
@@ -33,7 +33,7 @@
     "workflow"
   ],
   "createdAt": "2026-04-09T21:40:26Z",
-  "pushedAt": "2026-12-23T00:05:54Z",
+  "pushedAt": "2026-12-28T12:56:46Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/4178343?v=4",
   "readme": "AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud Create local instrumental tracks or songs with ACE Music in Music → Make Music. See the setup and model terms.",
@@ -58,5 +58,5 @@
     "voice-ai"
   ],
   "addedAt": "2026-12-23T00:25:02.410Z",
-  "updatedAt": "2026-12-23T00:25:02.410Z"
+  "updatedAt": "2026-12-28T13:16:53.725Z"
 }

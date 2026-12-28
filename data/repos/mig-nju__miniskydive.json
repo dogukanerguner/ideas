@@ -6,14 +6,14 @@
   "url": "https://github.com/MiG-NJU/MiniSkydive",
   "description": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
   "homepage": "https://miniskydive.github.io",
-  "stars": 1143,
-  "forks": 140,
-  "openIssues": 39,
+  "stars": 1587,
+  "forks": 217,
+  "openIssues": 42,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
   "createdAt": "2026-12-16T06:32:18Z",
-  "pushedAt": "2026-12-24T08:46:13Z",
+  "pushedAt": "2026-12-28T13:16:28Z",
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/268345867?v=4",
   "readme": "You Speak, I Act — An open-source Skydive style desktop agent macOS · Windows · Linux · Android Phone · MCP/Skill 💡 Platform Note: macOS currently delivers the best & complete native experience; other OS builds ( Windows · Linux · Android ) are preview releases for early testing.",
@@ -26,5 +26,5 @@
     "python"
   ],
   "addedAt": "2026-12-24T14:13:11.560Z",
-  "updatedAt": "2026-12-24T14:13:11.560Z"
+  "updatedAt": "2026-12-28T13:17:12.152Z"
 }
