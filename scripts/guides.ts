@@ -3,9 +3,11 @@
 //   node scripts/guides.ts --all    # re-fetch all of them
 // Source: the public video description we wrote ourselves (intro, "⏱️ Bölümler" chapters, "💻 Komutlar" commands).
 // Nothing is generated or guessed: a video whose description can't be read or has no command block is skipped.
+// README-verified command lists in data/guides-pre-override.json replace the description's (scripts/guide-override.ts).
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { override } from "./guide-override.ts";
 import { parse } from "./guide-parse.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -34,11 +36,11 @@ const now = Date.now();
 for (const v of videos) {
   if (!v.public || !v.title || Date.parse(v.date) > now) continue;
   const prev = have.get(v.id);
-  if (prev && !all) { out.push(prev); continue; }
+  if (prev && !all) { out.push(override(prev)); continue; }
   const d = await description(v.id).catch(() => null);
   const g = d ? parse(d) : null;
-  if (g) out.push({ id: v.id, repo: v.repo, ...g, fetchedAt: new Date().toISOString() });
-  else if (prev) out.push(prev);
+  if (g) out.push(override({ id: v.id, repo: v.repo, ...g, fetchedAt: new Date().toISOString() }));
+  else if (prev) out.push(override(prev));
   else console.warn(`skip ${v.id} ${v.repo}: no readable description / command block`);
 }
 writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");

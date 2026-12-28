@@ -12,6 +12,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse, type Parsed } from "./guide-parse.ts";
+import { override } from "./guide-override.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DAYS = join(root, "vaybkod", "gunler");
@@ -25,14 +26,6 @@ const FIX: [string, string, string][] = [
   ["infiniflow/ragflow", "git checkout v1.0.0", "git checkout v1.1.0"],
   ["nocodb/nocodb", "bash <(curl -sSL http://install.nocodb.com/noco.sh) <(mktemp)", "bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick"],
 ];
-
-/** README-verified command lists that replace a description's thin or broken one (data/guides-pre-override.json, keyed by repo, lower case) */
-const OVERRIDE = JSON.parse(readFileSync(join(root, "data", "guides-pre-override.json"), "utf8")) as Record<string, { commands: string[]; notes?: string[] }>;
-const override = (g: PreGuide) => {
-  const o = OVERRIDE[g.repo.toLowerCase()];
-  if (o) { g.commands = o.commands; g.notes = o.notes ?? []; }
-  return g;
-};
 
 if (!existsSync(DAYS) || !existsSync(CAL)) {
   console.log("no vaybkod/ folder here: nothing to do (data/guides-pre.json kept)");
