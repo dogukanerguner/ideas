@@ -1,0 +1,52 @@
+{
+  "id": "pingdotgg/t3os",
+  "owner": "pingdotgg",
+  "name": "t3os",
+  "fullName": "pingdotgg/t3os",
+  "url": "https://github.com/pingdotgg/t3os",
+  "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+  "homepage": "https://t3os.dev",
+  "stars": 1687,
+  "forks": 127,
+  "openIssues": 88,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "autoinstall",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "homelab",
+    "mini-pc",
+    "self-hosted",
+    "t3-code",
+    "ubuntu"
+  ],
+  "createdAt": "2026-12-21T09:14:37Z",
+  "pushedAt": "2026-12-27T01:21:27Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
+  "readme": "[!WARNING] This is an early alpha release. Use with caution. I'm sorry in advance for all the issues 🙃 If you only have one computer, you should not use t3os. If you plan to actually open and look at the computer that you install this operating system on, you should not use t3os. If you want something well maintained externally and reliable, you should not use t3os.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents",
+    "ai-coding"
+  ],
+  "tags": [
+    "ai-agents",
+    "autoinstall",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "homelab",
+    "mini-pc",
+    "self-hosted",
+    "t3-code",
+    "ubuntu",
+    "claude",
+    "python"
+  ],
+  "addedAt": "2026-12-28T09:33:27.012Z",
+  "updatedAt": "2026-12-28T09:33:27.012Z"
+}
