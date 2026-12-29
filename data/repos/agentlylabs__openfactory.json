@@ -1,0 +1,41 @@
+{
+  "id": "agentlylabs/openfactory",
+  "owner": "AgentlyLabs",
+  "name": "OpenFactory",
+  "fullName": "AgentlyLabs/OpenFactory",
+  "url": "https://github.com/AgentlyLabs/OpenFactory",
+  "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+  "homepage": "https://openfactory.agently.dev",
+  "stars": 1099,
+  "forks": 139,
+  "openIssues": 0,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agents-md",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "software-factory"
+  ],
+  "createdAt": "2026-12-24T15:28:49Z",
+  "pushedAt": "2026-12-29T16:32:38Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/244372327?v=4",
+  "readme": "Running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal. One AI builds, another reviews, and you make the decisions. Watch the film · Try the live demo · Connect your AI · Set up a factory It finds the AI tools you have and connects them. Already signed in? Then your first message is two key presses away.",
+  "category": "ai-coding",
+  "categories": [
+    "ai-coding"
+  ],
+  "tags": [
+    "agents-md",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "software-factory",
+    "claude",
+    "javascript"
+  ],
+  "addedAt": "2026-12-29T18:40:18.622Z",
+  "updatedAt": "2026-12-29T18:40:18.622Z"
+}
