@@ -1,0 +1,34 @@
+{
+  "id": "igorsyrbu/openboard",
+  "owner": "igorsyrbu",
+  "name": "openboard",
+  "fullName": "igorsyrbu/openboard",
+  "url": "https://github.com/igorsyrbu/openboard",
+  "description": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
+  "homepage": "https://igorsyrbu.github.io/openboard/",
+  "stars": 1878,
+  "forks": 296,
+  "openIssues": 46,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2026-12-04T00:10:37Z",
+  "pushedAt": "2026-12-29T17:31:18Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/45150239?v=4",
+  "readme": "Plan. Organize. Execute. A small, native project manager for one person on macOS, Windows, and Linux, with room for your AI agents. Download for Mac · Windows x64 · Windows ARM64 · Linux x86_64 · Build for Mac · Website No accounts, no cloud, no seats. Your data stays on your computer, in a database with your attached files beside it, and you can export the board as JSON whenever you like.",
+  "category": "mcp",
+  "categories": [
+    "mcp",
+    "ai-agents"
+  ],
+  "tags": [
+    "ai-agents",
+    "mcp",
+    "cli",
+    "local-first",
+    "rust"
+  ],
+  "addedAt": "2026-12-29T18:40:47.265Z",
+  "updatedAt": "2026-12-29T18:40:47.265Z"
+}
