@@ -157,8 +157,9 @@
   "repo": "significant-gravitas/autogpt",
   "label": "AutoGPT · Yapay Zekâdan Bir Ekip Kur",
   "date": "2026-12-29T18:00:00+03:00",
-  "title": null,
-  "public": false
+  "title": "AutoGPT Kurulum: Yapay Zekâ Ekibini Kendi Bilgisayarında Kur (Docker, Türkçe)",
+  "public": true,
+  "maxres": true
  },
  {
   "id": "uzJn_emMf4o",
