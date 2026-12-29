@@ -1,0 +1,49 @@
+{
+  "id": "therandomsecurityguy/signet",
+  "owner": "therandomsecurityguy",
+  "name": "signet",
+  "fullName": "therandomsecurityguy/signet",
+  "url": "https://github.com/therandomsecurityguy/signet",
+  "description": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+  "homepage": "https://github.com/therandomsecurityguy/signet#readme",
+  "stars": 1218,
+  "forks": 21,
+  "openIssues": 0,
+  "language": "TypeScript",
+  "license": "BSD-3-Clause",
+  "topics": [
+    "agent-registry",
+    "ai-agents",
+    "governance",
+    "mcp",
+    "provenance",
+    "signet",
+    "sigstore",
+    "supply-chain-security",
+    "transparency-log",
+    "typescript"
+  ],
+  "createdAt": "2026-11-14T03:08:20Z",
+  "pushedAt": "2026-12-29T00:06:52Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/8452945?v=4",
+  "readme": "Signet is a graph-first semantic governance system for autonomous agents and computational skills. It goes beyond cataloging: it governs meaning, release state, and evidence, and makes every trusted publication verifiable, replayable, and loadable by both humans and AI agents.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "agent-registry",
+    "ai-agents",
+    "governance",
+    "mcp",
+    "provenance",
+    "signet",
+    "sigstore",
+    "supply-chain-security",
+    "transparency-log",
+    "typescript"
+  ],
+  "addedAt": "2026-12-29T18:40:25.937Z",
+  "updatedAt": "2026-12-29T18:40:25.937Z"
+}
