@@ -1,0 +1,48 @@
+{
+  "id": "affaan-m/ecc",
+  "owner": "affaan-m",
+  "name": "ECC",
+  "fullName": "affaan-m/ECC",
+  "url": "https://github.com/affaan-m/ECC",
+  "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+  "homepage": "https://ecc.tools",
+  "stars": 331618,
+  "forks": 48248,
+  "openIssues": 319,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "productivity"
+  ],
+  "createdAt": "2026-01-18T00:51:51Z",
+  "pushedAt": "2026-12-29T00:17:44Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/124439313?v=4",
+  "readme": "[!WARNING] Official sources only. Install ECC only from verified channels: the GitHub repository github.com/affaan-m/ECC, the npm packages ecc-universal and ecc-agentshield, the GitHub App, the plugin slug ecc@ecc, and the project website ecc.tools. Third-party re-uploads and unofficial mirrors are not maintained or reviewed by the project and may contain malware.",
+  "category": "ai-coding",
+  "categories": [
+    "ai-coding",
+    "ai-agents",
+    "llm"
+  ],
+  "tags": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "productivity",
+    "javascript"
+  ],
+  "addedAt": "2026-12-29T18:40:39.300Z",
+  "updatedAt": "2026-12-29T18:40:39.300Z"
+}
