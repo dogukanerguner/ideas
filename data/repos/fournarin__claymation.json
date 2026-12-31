@@ -1,0 +1,53 @@
+{
+  "id": "fournarin/claymation",
+  "owner": "fournarin",
+  "name": "claymation",
+  "fullName": "fournarin/claymation",
+  "url": "https://github.com/fournarin/claymation",
+  "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+  "homepage": "https://fournarin.github.io/claymation/",
+  "stars": 2150,
+  "forks": 149,
+  "openIssues": 25,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "claymation",
+    "codex",
+    "creative-coding",
+    "procedural-animation",
+    "stop-motion",
+    "threejs",
+    "webgl"
+  ],
+  "createdAt": "2026-12-11T07:48:09Z",
+  "pushedAt": "2026-12-31T07:57:04Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/163346583?v=4",
+  "readme": "A clay kit for three.js and your coding agent. Draw something and it comes alive. Describe a scene and it becomes a film. Shared by Three.js , on the Codrops Discover page, and built by 39 people . Draw your own in the browser Nothing to install, nothing uploaded, and it works on a phone, so hand it to a child. Stick on clay eyes, a hat or a moustache, put your creature in a clay pond, on a floating island or beside your own words, and keep the film or send it as a link. Then show us what came out , the ugly ones too. With a class or children at home, there is a one page activity .",
+  "category": "ai-coding",
+  "categories": [
+    "ai-coding"
+  ],
+  "tags": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "claymation",
+    "codex",
+    "creative-coding",
+    "procedural-animation",
+    "stop-motion",
+    "threejs",
+    "webgl",
+    "claude",
+    "animation",
+    "3d",
+    "javascript"
+  ],
+  "addedAt": "2026-12-31T09:13:58.883Z",
+  "updatedAt": "2026-12-31T09:13:58.883Z"
+}
