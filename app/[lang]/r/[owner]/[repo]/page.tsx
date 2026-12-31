@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
-import { videoFor, videoLd, videoThumb, videoUrl } from "@/lib/videos";
+import { chapterSecs, videoFor, videoLdFull, videoUrl } from "@/lib/videos";
 import { mainSteps, stepShort } from "@/lib/guide-steps";
 import { guideFor, guidePath } from "@/lib/guides";
 import { comparePath, comparisonsFor } from "@/lib/compare";
@@ -97,7 +97,7 @@ export default async function RepoPage({ params }: P) {
                 { "@type": "InteractionCounter", interactionType: "https://schema.org/ShareAction", userInteractionCount: r.forks, name: "GitHub forks" },
               ],
             },
-            ...(video ? [{ ...videoLd(video), "@id": `${SITE.url}${path}#video`, about: { "@id": `${SITE.url}${path}#code` } }] : []),
+            ...(video ? [{ ...videoLdFull(video), "@id": `${SITE.url}${path}#video`, about: { "@id": `${SITE.url}${path}#code` } }] : []),
             { "@type": "FAQPage", inLanguage: lang, mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
             {
               "@type": "BreadcrumbList",
@@ -178,15 +178,31 @@ export default async function RepoPage({ params }: P) {
           </div>
           {video && (
             <>
-              <h2 className="h" style={{ margin: "16px 0 8px" }}>{lang === "tr" ? "Kurulum videosu" : "Install video (in Turkish)"}</h2>
-              <a href={videoUrl(video)} target="_blank" rel="noopener" style={{ display: "flex", gap: 12, alignItems: "center", textDecoration: "none" }}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={videoThumb(video)} alt="" width={160} height={90} loading="lazy" style={{ borderRadius: 8, objectFit: "cover", flexShrink: 0 }} />
-                <span>
-                  <span style={{ display: "block", color: "var(--text)" }}>▶ {video.title}</span>
-                  <span className="muted" style={{ fontSize: 12 }}>{lang === "tr" ? "AIRepo YouTube kanalı · adım adım kurulum" : "AIRepo YouTube channel · step-by-step setup"}</span>
-                </span>
-              </a>
+              <h2 className="h" style={{ margin: "16px 0 8px" }}>{lang === "tr" ? "Video: kurulum ve kullanım" : "Video: install and usage (in Turkish)"}</h2>
+              <div style={{ position: "relative", aspectRatio: "16 / 9", borderRadius: 10, overflow: "hidden", background: "#000", maxWidth: 860 }}>
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${video.id}`}
+                  title={video.title ?? r.fullName}
+                  loading="lazy"
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                  style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }}
+                />
+              </div>
+              <p className="muted" style={{ fontSize: 12, margin: "6px 0 0" }}>
+                <a href={videoUrl(video)} target="_blank" rel="noopener">▶ {video.title}</a> · {lang === "tr" ? "AIRepo YouTube kanalı" : "AIRepo YouTube channel"}
+              </p>
+              {video.desc && <p className="prose" lang="tr" style={{ margin: "8px 0 0" }}>{video.desc}</p>}
+              {video.chapters && video.chapters.length > 0 && (
+                <div className="chips" style={{ marginTop: 8 }}>
+                  {video.chapters.map((c) => (
+                    <a key={c.at} className="chip" lang="tr" href={`${videoUrl(video)}&t=${chapterSecs(c.at)}s`} target="_blank" rel="noopener">
+                      <span className="muted">{c.at}</span> {c.title}
+                    </a>
+                  ))}
+                </div>
+              )}
             </>
           )}
           {guide && (
