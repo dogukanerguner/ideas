@@ -1,0 +1,29 @@
+{
+  "id": "facebookresearch/stem-fission",
+  "owner": "facebookresearch",
+  "name": "stem-fission",
+  "fullName": "facebookresearch/stem-fission",
+  "url": "https://github.com/facebookresearch/stem-fission",
+  "description": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+  "homepage": null,
+  "stars": 911,
+  "forks": 74,
+  "openIssues": 3,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "createdAt": "2026-12-23T20:03:51Z",
+  "pushedAt": "2026-12-31T05:14:05Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/16943930?v=4",
+  "readme": "Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results. Human listeners rate the quality of its outputs just as highly as ground truth stems (on average).",
+  "category": "genmedia",
+  "categories": [
+    "genmedia"
+  ],
+  "tags": [
+    "python"
+  ],
+  "addedAt": "2026-12-31T09:13:58.235Z",
+  "updatedAt": "2026-12-31T09:13:58.235Z"
+}
