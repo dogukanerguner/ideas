@@ -6,6 +6,9 @@ import { isSource } from "../lib/guide-steps.ts";
 export type Parsed = { intro: string[]; chapters: { at: string; title: string }[]; commands: string[]; notes: string[] };
 
 const URL_RE = /https?:\/\//;
+/** after a blank line the command block goes on if the next paragraph is more commands: a "# heading" comment or a command line
+    (not a sentence ending in . ! ?, not a "#hashtag" line, not "AIRepo:") */
+const more = (l: string) => /^#\s/.test(l) || (!/[.!?]\s*$/.test(l.trim()) && !/^#\S/.test(l) && !/^AIRepo:/.test(l) && !URL_RE.test(l) && l.length < 120);
 export function parse(d: string): Parsed | null {
   const lines = d.split("\n");
   const block = (head: RegExp) => {
@@ -13,7 +16,12 @@ export function parse(d: string): Parsed | null {
     if (i < 0) return [];
     const out: string[] = [];
     // trimEnd only: an indented line is a Python/JS body line and keeps its indentation
-    for (const l of lines.slice(i + 1)) { if (!l.trim()) break; out.push(l.trimEnd()); }
+    // a blank line ends the block, unless the next paragraph opens with a "# heading" comment (grouped commands: "# npm", "# Masaüstü")
+    for (let j = i + 1; j < lines.length; j++) {
+      const l = lines[j];
+      if (!l.trim()) { let k = j; while (k < lines.length && !lines[k].trim()) k++; if (k < lines.length && /^💻/.test(lines[i]) && more(lines[k])) { j = k - 1; continue; } break; }
+      out.push(l.trimEnd());
+    }
     return out;
   };
   const stop = lines.findIndex((l) => URL_RE.test(l) || /^(⏱️|💻)/.test(l));
@@ -25,7 +33,8 @@ export function parse(d: string): Parsed | null {
   const notes: string[] = [];
   if (ci >= 0) {
     let j = ci + 1;
-    while (j < lines.length && lines[j].trim()) j++;
+    // same end as the command block: skip "# heading" paragraphs that continue it
+    for (;;) { while (j < lines.length && lines[j].trim()) j++; let k = j; while (k < lines.length && !lines[k].trim()) k++; if (k < lines.length && more(lines[k])) { j = k; continue; } break; }
     let p: string[] = [];
     // a code snippet right after the command block is not a sources note: skip it (joined into one line it is unreadable)
     do {

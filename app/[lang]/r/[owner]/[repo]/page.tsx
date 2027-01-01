@@ -5,7 +5,7 @@ import RepoRow from "@/components/RepoRow";
 import { CopyButton } from "@/components/client";
 import { Avatar, CatIcon, JsonLd, Vibe } from "@/components/ui";
 import { chapterSecs, videoFor, videoLdFull, videoUrl } from "@/lib/videos";
-import { mainSteps, stepShort } from "@/lib/guide-steps";
+import { firstCommand, mainSteps, stepShort } from "@/lib/guide-steps";
 import { guideFor, guidePath } from "@/lib/guides";
 import { comparePath, comparisonsFor } from "@/lib/compare";
 import { facts, trendFor } from "@/lib/trend";
@@ -58,6 +58,9 @@ export default async function RepoPage({ params }: P) {
   const rel = related(r, 6, new Set(alts.map((a) => a.id)));
   const path = `/r/${r.owner}/${r.name}`;
   const clone = `git clone https://github.com/${r.fullName}.git`;
+  // an install guide knows the real install command (npm i -g …, brew …); git clone is only the fallback
+  const fc = guide ? firstCommand(guide.how) : undefined;
+  const quickCmd = fc?.text.split("\n")[0] ?? clone;
   const aiPrompt = d.aiPrompt(`${SITE.url}${path}.md`, r.fullName);
   const faq = [
     { q: d.faqWhat(r.name), a: d.faqWhatA(r.fullName, c.short, lang === "tr" && guide ? guide.intro[0] : `${r.description || d.noDesc}${r.readme ? ` ${r.readme.split(/(?<=[.!?])\s/)[0]}` : ""}`) },
@@ -173,9 +176,12 @@ export default async function RepoPage({ params }: P) {
         <div className="panel-pad" style={{ borderTop: "1px solid var(--line-soft)" }}>
           <h2 className="h" style={{ marginBottom: 8 }}>{d.quick}</h2>
           <div className="code" style={{ paddingRight: 70 }}>
-            <span className="a">$</span> {clone}
-            <CopyButton text={clone} msg={d.cloneCopied} />
+            <span className="a">$</span> {quickCmd}
+            <CopyButton text={quickCmd} msg={fc ? (lang === "tr" ? "Komut kopyalandı" : "Command copied") : d.cloneCopied} />
           </div>
+          {fc?.label && (
+            <p className="muted" style={{ fontSize: 12, margin: "6px 0 0" }}>{fc.label}{fc.more ? (lang === "tr" ? " · diğer sistemler aşağıdaki rehberde" : " · other systems in the guide below") : ""}</p>
+          )}
           {video && (
             <>
               <h2 className="h" style={{ margin: "16px 0 8px" }}>{lang === "tr" ? "Video: kurulum ve kullanım" : "Video: install and usage (in Turkish)"}</h2>
