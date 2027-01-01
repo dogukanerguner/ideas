@@ -1,0 +1,50 @@
+{
+  "id": "colombo-77/trapman",
+  "owner": "colombo-77",
+  "name": "Trapman",
+  "fullName": "colombo-77/Trapman",
+  "url": "https://github.com/colombo-77/Trapman",
+  "description": "Endless honeypot maze for AI attack agents",
+  "homepage": null,
+  "stars": 1580,
+  "forks": 215,
+  "openIssues": 17,
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "ai-security",
+    "cyber-deception",
+    "cybersecurity",
+    "deception",
+    "honeynet",
+    "honeypot",
+    "nodejs",
+    "tarpit",
+    "threat-intelligence"
+  ],
+  "createdAt": "2026-12-28T20:59:58Z",
+  "pushedAt": "2027-01-01T08:03:27Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/62880703?v=4",
+  "readme": "An endless honeypot maze for AI attack agents such as ARTEX. Technically it is a deterministic, low-interaction honeynet that works as a tarpit: there is no shell and no real system behind it, and it wastes a visitor's time and tokens by always giving it more to do. It plays the network of an invented freight company. Every service leaks a little: an address, a low-privilege token, a handover note. Each leak works and opens one more service, without end.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "ai-agents",
+    "ai-security",
+    "cyber-deception",
+    "cybersecurity",
+    "deception",
+    "honeynet",
+    "honeypot",
+    "node",
+    "tarpit",
+    "threat-intelligence",
+    "javascript"
+  ],
+  "addedAt": "2027-01-01T08:43:18.655Z",
+  "updatedAt": "2027-01-01T08:43:18.655Z"
+}
