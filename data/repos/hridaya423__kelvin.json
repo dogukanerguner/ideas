@@ -1,0 +1,53 @@
+{
+  "id": "hridaya423/kelvin",
+  "owner": "hridaya423",
+  "name": "kelvin",
+  "fullName": "hridaya423/kelvin",
+  "url": "https://github.com/hridaya423/kelvin",
+  "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+  "homepage": "https://trykelvin.app/",
+  "stars": 1750,
+  "forks": 178,
+  "openIssues": 3,
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "ai-agents",
+    "autorouter",
+    "claude-code",
+    "eda",
+    "electronics",
+    "kicad",
+    "mcp",
+    "mcp-server",
+    "pcb",
+    "pcb-design",
+    "rust",
+    "wgpu"
+  ],
+  "createdAt": "2026-12-03T19:02:01Z",
+  "pushedAt": "2027-01-01T03:35:26Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/66767013?v=4",
+  "readme": "An open-source editor for KiCad 10 projects. Six views, one window. Built in Rust. Kelvin opens and saves KiCad 10 files directly. You can also import boards and schematics from 14 other tools. Find your editor or file extension to see what to export and how to check the result.",
+  "category": "mcp",
+  "categories": [
+    "mcp"
+  ],
+  "tags": [
+    "ai-agents",
+    "autorouter",
+    "claude-code",
+    "eda",
+    "electronics",
+    "kicad",
+    "mcp",
+    "pcb",
+    "pcb-design",
+    "rust",
+    "wgpu",
+    "claude"
+  ],
+  "addedAt": "2027-01-01T08:43:23.472Z",
+  "updatedAt": "2027-01-01T08:43:23.472Z"
+}
