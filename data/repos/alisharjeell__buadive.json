@@ -1,0 +1,51 @@
+{
+  "id": "alisharjeell/buadive",
+  "owner": "AliSharjeell",
+  "name": "BUADive",
+  "fullName": "AliSharjeell/BUADive",
+  "url": "https://github.com/AliSharjeell/BUADive",
+  "description": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+  "homepage": null,
+  "stars": 1498,
+  "forks": 232,
+  "openIssues": 32,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "computer-use",
+    "computer-vision",
+    "desktop-automation",
+    "local-first",
+    "rust",
+    "speech-recognition",
+    "ui-automation",
+    "voice-control",
+    "windows"
+  ],
+  "createdAt": "2026-12-25T15:26:17Z",
+  "pushedAt": "2027-01-01T07:41:32Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/141981610?v=4",
+  "readme": "An ultra-fast computer-use agent for Windows, macOS and Linux, built in Rust. Recorded with Gemini Pro Helium Low. The montage includes cuts, but all footage plays at real-time speed. Watch the full demo on YouTube Completely free to use with your existing subscriptions. BUA Dive adds no subscription fee or per-task charge. Speak while it works. Change your mind mid-task. See every move.",
+  "category": "ai-agents",
+  "categories": [
+    "ai-agents",
+    "genmedia"
+  ],
+  "tags": [
+    "ai-agents",
+    "computer-use",
+    "computer-vision",
+    "desktop-automation",
+    "local-first",
+    "rust",
+    "speech-recognition",
+    "ui-automation",
+    "voice-control",
+    "windows",
+    "desktop"
+  ],
+  "addedAt": "2027-01-01T08:43:23.353Z",
+  "updatedAt": "2027-01-01T08:43:23.353Z"
+}
