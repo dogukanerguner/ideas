@@ -48,7 +48,7 @@
    "npx @google/design.md export --format css-tailwind DESIGN.md (çıktı: theme.css)"
   ],
   "notes": [],
-  "fetchedAt": "2026-12-21T10:30:23.465Z"
+  "fetchedAt": "2027-01-01T14:21:55.611Z"
  },
  {
   "id": "IlHyuIN5f4o",
@@ -99,7 +99,7 @@
   "notes": [
    "Demo videolar OpenMontage README'sinden alınmıştır."
   ],
-  "fetchedAt": "2026-12-21T10:30:24.421Z"
+  "fetchedAt": "2027-01-01T14:21:56.271Z"
  },
  {
   "id": "uSicbD1y4rM",
@@ -153,12 +153,13 @@
   "notes": [
    "Terminal çıktıları Graphify README'sinden (FastAPI üzerinde çalıştırılmış hali)."
   ],
-  "fetchedAt": "2026-12-21T10:30:25.319Z"
+  "fetchedAt": "2027-01-01T14:21:56.914Z"
  },
  {
   "id": "Y5CeO9lfzFI",
   "repo": "openhands/openhands",
   "intro": [
+   "OpenHands nedir, nasıl kurulur? Agent Canvas'ı adım adım kuruyoruz.",
    "Kod ajanların (Claude Code, Codex, Gemini CLI, OpenHands) sen başında yokken de çalışsın mı? OpenHands Agent Canvas açık kaynak bir kontrol merkezi: ajanlarını kendi bilgisayarında, Docker'da ya da sunucunda çalıştırıyor, zamanlanmış otomasyonlarla PR inceliyor, güvenlik taraması yapıyor, dokümanı güncelliyor.",
    "Bu videoda iki komutla kuruyoruz, Docker ile güvenli hale getiriyoruz, ilk görevi veriyoruz ve otomasyonları açıyoruz."
   ],
@@ -206,7 +207,7 @@
   "notes": [
    "Ekran görüntüleri OpenHands README'sinden alınmıştır."
   ],
-  "fetchedAt": "2026-12-21T10:30:26.028Z"
+  "fetchedAt": "2027-01-01T14:21:57.495Z"
  },
  {
   "id": "5mvaagum5UE",
@@ -257,16 +258,17 @@
    "npx hyperframes preview",
    "npx hyperframes render",
    "npx hyperframes add data-chart",
-   "Gerekenler: Node.js 22+, FFmpeg"
-  ],
-  "notes": [
+   "Gerekenler: Node.js 22+, FFmpeg",
    "Örnek istem: /hyperframes ile 10 saniyelik ürün tanıtımı yap: fade-in başlık, arka plan videosu, hafif müzik"
   ],
-  "fetchedAt": "2026-12-21T10:30:26.819Z"
+  "notes": [
+   "Videodaki animasyon ve ekran kayıtları HyperFrames README'sinden alınmıştır."
+  ],
+  "fetchedAt": "2027-01-01T14:21:58.137Z"
  },
  {
   "id": "3PT73Mv6u8w",
-  "repo": "egonex-ai/understand-anything",
+  "repo": "knowifylab/understand-anything",
   "intro": [
    "Yeni bir ekibe katıldın, kod tabanı 200.000 satır. Nereden başlarsın? Understand-Anything projeni okuyup etkileşimli bir bilgi grafiğine çeviriyor: katmanlar, bağlantılar, iş akışları, adım adım rehberli tur ve kodla sohbet.",
    "Bu videoda Claude Code'a eklenti olarak kuruyoruz, /understand ile analiz ediyoruz, dashboard'u açıyoruz, koda soru soruyoruz ve haritayı ekiple paylaşıyoruz."
@@ -314,15 +316,20 @@
    "/understand-diff",
    "/understand-onboard",
    "/understand --auto-update",
-   "Uyarı: ilk analiz bütün projeyi okur ve büyük projelerde çok token harcar; sonraki çalıştırmalar yalnızca değişen dosyalara bakar."
+   "Uyarı: ilk analiz bütün projeyi okur ve büyük projelerde çok token harcar; sonraki çalıştırmalar yalnızca değişen dosyalara bakar.",
+   "Ekipte Claude Code'u olmayanlar için (Node.js 18+, yapay zekâ çağrısı yok):",
+   "npx https://github.com/Egonex-AI/Understand-Anything/releases/latest/download/understand-anything-viewer.tgz ."
   ],
-  "notes": [],
-  "fetchedAt": "2026-12-21T10:30:27.494Z"
+  "notes": [
+   "Dashboard görüntüleri understand-anything.com canlı demosundan, şema README'den alınmıştır."
+  ],
+  "fetchedAt": "2027-01-01T14:21:58.794Z"
  },
  {
   "id": "OQ5_jg3jqpU",
   "repo": "cheaper-inference/omniroute",
   "intro": [
+   "Omni Router (OmniRoute) nedir, nasıl kurulur? Claude Code ile birlikte adım adım kuruyoruz.",
    "Claude Code'da limitin doldu ve ajan durdu mu? OmniRoute açık kaynak bir yapay zekâ geçidi: Claude Code, Codex, Cursor gibi araçları tek bir yerel adrese bağlıyorsun, o da isteği bağladığın sağlayıcılar arasında yönlendiriyor. Kota bitince sıradakine geçiyor: abonelik → API anahtarı → ucuz modeller → ücretsiz katman.",
    "Bu videoda kuruyoruz, sağlayıcı bağlıyoruz, \"auto\" ve combo ile yönlendirmeyi ayarlıyoruz, Claude Code'a tek komutla bağlıyoruz ve token sıkıştırmasına bakıyoruz.",
    "Not: Ücretsiz katmanları sağlayıcılar veriyor. Hesabı sen açıyorsun, limitleri ve kuralları sağlayıcıya göre değişiyor."
@@ -373,12 +380,13 @@
   "notes": [
    "Ekran görüntüleri ve diyagramlar OmniRoute README'sinden alınmıştır. Tasarruf oranı README'deki ortalamadır."
   ],
-  "fetchedAt": "2026-12-21T10:30:28.068Z"
+  "fetchedAt": "2027-01-01T14:21:59.319Z"
  },
  {
   "id": "_7yNKY3X01M",
   "repo": "browser-use/browser-use",
   "intro": [
+   "Browser Use kurulum ve kullanımı: tarayıcı ajanını adım adım kuruyoruz, kendi modelinle ücretsiz de çalışıyor.",
    "Ajana \"sürücü sınavı için randevu al\" dedim, şubeyi, günü ve saati kendisi seçti, formu doldurdu. Browser Use açık kaynak bir tarayıcı ajanı: model Python yazıyor, kod gerçek bir Chrome'da (Chrome DevTools Protocol) çalışıyor, sonuç modele dönüyor.",
    "Bu videoda kuruyoruz, Claude Code'a yetenek ya da MCP olarak bağlıyoruz, Python'dan üç satırla çağırıyoruz, yerel Chrome ve kendi modelinle ücretsiz nasıl çalıştırılacağına ve güvenlik ayarlarına bakıyoruz.",
    "Not: Kütüphane MIT lisanslı ve ücretsiz. Varsayılan ayar Browser Use'un modelini ve bulut tarayıcısını kullanır, o kısım ücretlidir."
@@ -430,12 +438,13 @@
   "notes": [
    "Demo videosu, şema ve benchmark görseli browser-use README'sinden alınmıştır."
   ],
-  "fetchedAt": "2026-12-21T10:30:28.885Z"
+  "fetchedAt": "2027-01-01T14:21:59.918Z"
  },
  {
   "id": "rYmRx4kU7xg",
   "repo": "ollama/ollama",
   "intro": [
+   "Claude Code'u ücretsiz kullanma: Ollama ile modeli kendi bilgisayarında çalıştırıp Claude Code'a bağlıyoruz.",
    "Claude Code'u kendi bilgisayarında çalışan ücretsiz bir modelle açmak tek komut: ollama launch claude. Ollama açık kaynak (MIT) bir araç; Gemma, Qwen, DeepSeek gibi açık modelleri bir kere indirip kendi makinende çalıştırıyorsun.",
    "Bu videoda Ollama'yı kuruyoruz, ilk modeli (gemma4) çalıştırıyoruz, Claude Code'a bağlıyoruz, REST API ve Python ile kendi kodundan çağırıyoruz. Sonunda kodlama ajanları için en önemli ayara bakıyoruz: bağlam uzunluğu.",
    "Not: Yerel modeller ücretsiz. Model adının sonuna :cloud eklersen Ollama'nın sunucusunda çalışır, o kısım token başına ücretlidir."
@@ -484,7 +493,7 @@
   "notes": [
    "Görüntüler ollama.com ve docs.ollama.com sayfalarından alınmıştır."
   ],
-  "fetchedAt": "2026-12-21T10:30:29.597Z"
+  "fetchedAt": "2027-01-01T14:22:00.513Z"
  },
  {
   "id": "DDjw8WQbI8M",
@@ -537,7 +546,7 @@
   "notes": [
    "Uygulama görüntüsü unsloth README'sinden, belge görüntüleri unsloth.ai/docs sayfalarından alınmıştır."
   ],
-  "fetchedAt": "2026-12-21T10:30:30.365Z"
+  "fetchedAt": "2027-01-01T14:22:01.274Z"
  },
  {
   "id": "hsWWBrRfskE",
@@ -587,7 +596,7 @@
   "notes": [
    "Örnek sayfa görüntülerini taste-skill README'sinden (examples/v2) aldım."
   ],
-  "fetchedAt": "2026-12-21T10:30:31.033Z"
+  "fetchedAt": "2027-01-01T14:22:03.013Z"
  },
  {
   "id": "qO6wjZ9sg1Y",
@@ -640,12 +649,13 @@
   "notes": [
    "Görüntüleri rea.tools sayfalarından ve morluto/rea README'sinden aldım."
   ],
-  "fetchedAt": "2026-12-21T10:30:31.847Z"
+  "fetchedAt": "2027-01-01T14:22:03.666Z"
  },
  {
   "id": "taE7S1AHWG8",
   "repo": "comfy-org/comfyui",
   "intro": [
+   "ComfyUI kurulum ve ComfyUI nasıl kullanılır: kendi bilgisayarında adım adım.",
    "Kutuları bağlıyorsun, Run'a basıyorsun, resim kendi bilgisayarında çıkıyor. ComfyUI açık kaynak (GPL-3.0) bir yapay zekâ üretim motoru: kod yazmadan, düğümlerle resim, video, ses, 3D ve metin iş akışları kuruyorsun. Flux, SDXL, Qwen Image, Wan, LTX-Video gibi açık modelleri yerelde çalıştırıyor.",
    "Bu videoda ComfyUI'yi Comfy Desktop ile kuruyoruz (Windows ve macOS) ve varsayılan iş akışıyla ilk resmi çıkarıyoruz. Bir resimden iş akışını geri alma numarasına da bakıyoruz. Son olarak comfy-mcp ile Claude Code'a bağlayıp ajana resim ürettiriyoruz.",
    "Yerelde kullanmak ücretsiz. Nano Banana, Seedance gibi partner düğümleri kapalı modellere bağlanıyor ve Comfy kredisi harcıyor. Her şey bilgisayarında kalsın istersen ComfyUI'yi --offline ile başlat. Mac'te büyük açık modeller yavaş kalabilir."
@@ -691,6 +701,1009 @@
   "notes": [
    "Görüntüleri ComfyUI README'sinden ve comfy.org sayfalarından aldım."
   ],
-  "fetchedAt": "2026-12-22T06:35:39.224Z"
+  "fetchedAt": "2027-01-01T14:22:04.261Z"
+ },
+ {
+  "id": "8BQ30fAedDk",
+  "repo": "walidboulanouar/freefall",
+  "intro": [
+   "Sen konuşuyorsun, Mac'indeki ajan ekrana bakıp tıklıyor, yazıyor, kaydırıyor. Freefall, OpenAI Skydive'ın açık kaynak (MIT) ve ücretsiz alternatifi. Ses ve ekran ajanı olarak çalışıyor, modeli sen seçiyorsun: OpenAI, Anthropic, Gemini, OpenRouter ya da Ollama ile kendi bilgisayarında bir model.",
+   "Bu videoda Freefall'u tek satırlık komutla kurup ilk sesli komutu gönderiyoruz. Çalışma modlarına ve Esc ile durdurmaya da bakıyoruz. Son olarak freefall mcp ile Claude Code'a bağlayıp ajana ekranı gösteriyoruz.",
+   "Uygulama ücretsiz, kullandığın modelin parasını ödüyorsun. Freefall çalışırken ekranın, sesin ve kullandığın uygulamanın metni seçtiğin model sağlayıcısına gidiyor. Şifre alanları okunmuyor. Hiçbir şey Mac'ten çıkmasın istersen yerel model seç. macOS 14 ve Apple çip gerekiyor, Intel Mac desteklenmiyor. Windows ve Linux sürümleri önizlemede."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:27",
+    "title": "Ne yapıyor"
+   },
+   {
+    "at": "1:07",
+    "title": "Kurulum"
+   },
+   {
+    "at": "2:03",
+    "title": "Kullanım"
+   },
+   {
+    "at": "2:49",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "3:13",
+    "title": "Dikkat"
+   },
+   {
+    "at": "3:53",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Tek satır kurulum: curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+   "Kaynaktan: git clone https://github.com/walidboulanouar/freefall · cd freefall · make app · open app/build/Freefall.app",
+   "Konuşmak için: ⌃Space (Kontrol + Boşluk) basılı tut, söyle, bırak",
+   "Durdurmak için: Esc'ye bir saniye içinde iki kez bas",
+   "Claude Code: claude mcp add freefall -- freefall mcp",
+   "Sorun bulmak için: make doctor (kaynaktan kurulumda)"
+  ],
+  "notes": [
+   "Görüntüleri Freefall README'sinden ve freefall.run sitesinden aldım. Skydive fiyatı Freefall README'sindeki karşılaştırmadan (Aralık 2026)."
+  ],
+  "fetchedAt": "2027-01-01T14:22:04.941Z"
+ },
+ {
+  "id": "_VgLG7FAbjk",
+  "repo": "anthropics/claude-code",
+  "intro": [
+   "Claude Code kurulumu: Windows, Mac ve VS Code için adım adım. Claude Code nasıl kullanılır, ilk komutlarla görüyoruz.",
+   "Claude Code, Anthropic'in terminalde çalışan kodlama ajanı: kod tabanını okuyor, komut çalıştırıyor, dosya değiştiriyor ve git işlerini konuşarak yapıyor. Terminalde, VS Code'da, JetBrains'te ve masaüstü uygulamasında kullanabiliyorsun.",
+   "Bu videoda Claude Code'u macOS, Linux ya da Windows'ta sıfırdan kuruyoruz. İlk oturumda giriş yapıp ilk soruyu soruyoruz ve ilk değişikliği yaptırıyoruz. Shift+Tab ile izin modunu ayarladıktan sonra her gün kullanacağın komutlara bakıyoruz.",
+   "Giriş yapmak için bir Claude aboneliğin (Pro, Max, Team, Enterprise vb.) ya da API kredisi olan bir Claude Console hesabın olmalı. Claude Code'un GitHub deposu herkese açık ama yazılımın açık kaynak lisansı yok."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:09",
+    "title": "İlk oturum"
+   },
+   {
+    "at": "1:35",
+    "title": "İlk değişiklik"
+   },
+   {
+    "at": "2:03",
+    "title": "Komutlar"
+   },
+   {
+    "at": "2:35",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS / Linux / WSL: curl -fsSL https://claude.ai/install.sh | bash",
+   "Windows PowerShell: irm https://claude.ai/install.ps1 | iex",
+   "Homebrew: brew install --cask claude-code",
+   "WinGet: winget install Anthropic.ClaudeCode",
+   "Kontrol: claude --version",
+   "Başlat: cd projem · claude",
+   "Son sohbete devam: claude -c",
+   "Tek seferlik soru: claude -p \"soru\"",
+   "Eski sohbeti seç: claude -r",
+   "Oturumda: /clear (yeni sohbet) · /resume · /help",
+   "İzin modu: Shift+Tab",
+   "Windows'ta Git for Windows önerilir. Homebrew ve WinGet kurulumları kendini güncellemez."
+  ],
+  "notes": [
+   "Demo görüntülerini anthropics/claude-code README'sinden aldım."
+  ],
+  "fetchedAt": "2027-01-01T14:22:05.573Z"
+ },
+ {
+  "id": "Mu-GQxRkqMA",
+  "repo": "stablyai/orca",
+  "intro": [
+   "Orca, Claude Code, Codex ve terminalde çalışan başka kodlama ajanlarını tek pencerede yan yana çalıştıran açık kaynak bir masaüstü uygulaması. Her iş kendi git worktree'sinde açılıyor, bu yüzden aynı görevi üç ajana birden verip içlerinden birini seçebiliyorsun. Telefon uygulamasıyla da ajan seni beklediğinde cevabı oradan yazıyorsun.",
+   "Videoda Orca'yı macOS, Windows ve Linux'ta nasıl kuracağını gösteriyoruz. Homebrew'da neden tam adı yazman gerektiğini, ilk açılışta hangi izinleri istediğini ve kullanım verisini nasıl kapatacağını anlatıyoruz. Sonra aynı istemi Claude Code, Codex ve Cursor'a ayrı worktree'lerde veriyoruz, değişikliklere satır satır not bırakıp en iyisini commitliyoruz. En sonda iOS ve Android uygulamasına, Slack, GitHub ve Linear'dan iş alan botlara bakıyoruz.",
+   "Orca kendi yapay zekâ modelini getirmiyor. Ajanlar bilgisayarındaki Claude Code, Codex ya da başka bir ajanla, senin aboneliğinle çalışıyor, botların işi de o planın kullanımından düşüyor. Lisansı MIT. Homebrew'da yalnızca orca yazarsan Plotly'nin ilgisiz bir uygulaması kuruluyor, stablyai/orca/orca yaz. Kullanım verisini Settings → Privacy'den ya da ORCA_TELEMETRY_DISABLED=1 ile kapatabilirsin. Mobil uygulama beta. Botlar senin yetkinle çalıştığı için başkalarına açmadan önce güvenlik sayfasını oku."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:36",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:35",
+    "title": "Üç ajan yarışı"
+   },
+   {
+    "at": "2:40",
+    "title": "Telefon ve botlar"
+   },
+   {
+    "at": "3:41",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "İndir: https://orca.dev/download",
+   "Mac (Homebrew): brew install --cask stablyai/orca/orca",
+   "Güncelle: brew upgrade --cask stablyai/orca/orca",
+   "Arch Linux (AUR): yay -S stably-orca-bin",
+   "Telemetriyi kapat: ORCA_TELEMETRY_DISABLED=1",
+   "İlk oturum rehberi: https://orca.dev/docs/first-session",
+   "Bot güvenliği: https://orca.dev/docs/bots/security"
+  ],
+  "notes": [
+   "Görüntüleri Orca reposundan ve orca.dev sitesinden aldım. Ekranlardaki proje ve görev adları Orca'nın kendi örnekleri. Terminaldeki ▸ satırları anlatım için temsili. Yıldız sayısı GitHub, 22 Aralık 2026."
+  ],
+  "fetchedAt": "2027-01-01T14:22:06.135Z"
+ },
+ {
+  "id": "mXhQ7yDjZRg",
+  "repo": "dogukanerguner/vithree",
+  "intro": [
+   "vithree, three.js ile yazdığın sahneyi kare kare render edip sesli bir mp4 filme çeviren açık kaynak bir araç. Çizgi film, reklam, Instagram reel ve hareketli grafik çıkarabiliyorsun. En kolay yolu senaryo: kadroyu ve adımları bir JSON dosyasına yazıyorsun, karakterleri, dekoru, kamerayı, dudak senkronunu, altyazıyı, efektleri ve müziği araç kendisi kuruyor.",
+   "Baştan söyleyelim: vithree, AIRepo'yu yapan kişinin kendi aracı. Tarafsız bir keşif olarak sunmuyoruz. Repo yeni açıldı, sürüm 0.1.",
+   "Videoda vithree'yi bu Mac'te kurup çalıştırdık. npm run new ile bir JSON film açtık, hiç dokunmadan render ettik, sonra dosyanın bir kopyasında replikleri Türkçeye çevirip npm run still ile tek kareye baktık ve yeniden render ettik. Senaryonun size satırını değiştirip dikey video aldık, product-launch şablonuyla AIRepo için bir reklam yaptık, reklamın dikey halini de aynı dosyadan çıkardık. Açılıştaki çizgi filmin senaryosunu da bir yapay zekâ ajanına yazdırdık.",
+   "Remotion ve Hyperframes'te her kare bir web sayfası. vithree'de kare bir three.js sahnesi, yani gerçek 3D: shader, PBR malzeme, parçacık, glTF karakter. HTML ve CSS katmanı yok, yazılar canvas üzerine çiziliyor. Yazı, tablo ve veri ağırlıklı videolarda Remotion ya da Hyperframes daha rahat. İçinde kamera dolaşan bir dünya istiyorsan vithree'yi dene.",
+   "Gerekenler: Node 20 ya da üstü, PATH'te ffmpeg, kurulu Chrome ya da Chromium. Hesap ve API anahtarı istemiyor. Şimdilik npm'de yok, repoyu klonlayıp içinde çalışıyorsun. README'ye göre render yalnızca macOS'ta (Apple Silicon) denenmiş, Linux ve Windows yolları var ama test edilmemiş. Windows'ta sorun çıkabilir.",
+   "Hız: README, 40 saniyelik 1080p60 filmin Apple M5'te 4 sekmeyle yaklaşık 45 saniyede bittiğini yazıyor. Bizim M3'te 20 saniyelik Türkçe film 30,4 saniyede, 40 saniyelik little-bot 142,9 saniyede bitti. little-bot sırasında makinede başka bir render da çalışıyordu.",
+   "Karakterler varsayılan olarak kodla üretilen bir mırıltıyla konuşuyor, altyazı senin yazdığın metin. Gerçek ses için voice komutu var: ElevenLabs, macOS'un kendi sesi ya da kendi kayıtlarını içe aktarma. Biz bu videoda voice komutunu çalıştırmadık.",
+   "Lisans MIT, ücretsiz ve açık kaynak. Örnek filmlerdeki müzik (Suno) ve sesler (ElevenLabs) MIT kapsamında yer almıyor, onları kendi işinde kullanmadan önce lisansına bak.",
+   "Sitesine göre 29 karakter hareketi, 7 çekim tipi ve 6 reklam şablonu var. Tek dosyadan 16:9, 1:1, 4:5 ve 9:16 çıkıyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:49",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:22",
+    "title": "İlk film"
+   },
+   {
+    "at": "3:00",
+    "title": "Dikey video ve reklam"
+   },
+   {
+    "at": "4:22",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum (README): git clone https://github.com/dogukanerguner/vithree · cd vithree · npm install",
+   "Yeni JSON film: npm run new ilk-filmim -- --json",
+   "Tek kare: npm run still ilk-filmim -- --frame 300",
+   "Render: npm run render ilk-filmim  → out/ilk-filmim.mp4",
+   "Reklam: npm run new reklamim -- --template product-launch · npm run render reklamim · dikey hali: npm run render reklamim-reel",
+   "Dikey: dosyaya \"size\": [1080, 1920] ekle · reklamda \"formats\": [\"wide\", \"reel\"]",
+   "Chrome başka yerdeyse: CHROME_PATH ortam değişkeni"
+  ],
+  "notes": [
+   "Görüntüler: filmler, reklamlar, little-bot ve showreel bu video için bu Mac'te vithree ile gerçekten render edildi (commit 6c3f278, npm install --ignore-scripts ile kuruldu). Terminal kartlarındaki new, still ve render çıktıları gerçek. git clone ve npm install satırları README'den, klonu biz ayrıca kopyaladık. ilk-filmim-tr, airepo-film ve airepo-reklam dosyalarını bu paketi hazırlayan yapay zekâ ajanı yazdı. Karşılaştırma tablosu vithree sitesinden Türkçeye çevrildi. Bizim kopyamızda Türkçe İ, ş, ğ harfleri için Inter'in latin-ext dosyasını da yükledik. Repo 23 Aralık 2026'da açıldı."
+  ],
+  "fetchedAt": "2027-01-01T14:22:06.682Z"
+ },
+ {
+  "id": "DAUUfhkvTjQ",
+  "repo": "nousresearch/hermes-agent",
+  "intro": [
+   "Hermes Agent nedir, nasıl kurulur, nasıl kullanılır? Adım adım kuruyoruz.",
+   "Hermes Agent seni hatırlayan bir yapay zekâ ajanı. Tercihlerini not ediyor, eski konuşmalarında arama yapıyor ve zor bir işi bitirince ondan tekrar kullanabileceği bir beceri yazıyor. Nous Research geliştiriyor, açık kaynak ve MIT lisanslı. Bilgisayarında ya da bir sunucuda çalışıyor, sohbete telefondan devam edebiliyorsun.",
+   "Bu videoda Hermes'i tek satırla kurup hermes setup ile modelini seçiyoruz ve ilk sohbeti yapıyoruz. Sonra hafızanın ve becerilerin nasıl çalıştığına bakıp Telegram'a bağlıyoruz.",
+   "Modeli sen seçiyorsun: Nous Portal, OpenRouter, OpenAI, Claude ya da kendi sunucundaki bir model. Belgelere göre kurulumda anahtarsız ücretsiz bir başlangıç seçeneği de var, uygun olduğunda listede çıkıyor. Yerel model kullanacaksan modelin en az 64K token bağlam taşıması gerekiyor. Claude Code, Codex ya da Cursor kullanıyorsan ayarlarını, hafızanı ve becerilerini Hermes'e taşıyabiliyorsun."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Ne yapıyor"
+   },
+   {
+    "at": "1:01",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:55",
+    "title": "İlk sohbet"
+   },
+   {
+    "at": "2:30",
+    "title": "Hafıza ve beceriler"
+   },
+   {
+    "at": "3:06",
+    "title": "Telefondan yaz"
+   },
+   {
+    "at": "3:41",
+    "title": "Dikkat"
+   },
+   {
+    "at": "4:20",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum (Linux, macOS, WSL2): curl -fsSL https://hermesagent.com/install.sh | bash",
+   "Kurulum (Windows PowerShell): iex (irm https://hermesagent.com/install.ps1)",
+   "Kabuğu yenile: source ~/.zshrc (ya da source ~/.bashrc)",
+   "Kurulum sihirbazı: hermes setup",
+   "Model değiştir: hermes model",
+   "Sohbet: hermes · yeni arayüz: hermes --tui · son oturuma dön: hermes -c",
+   "Telegram, Discord, Slack, WhatsApp, Signal: hermes gateway setup · hermes gateway start",
+   "Claude Code'dan taşı: hermes plugins install agent-importers · hermes import-agent claude-code",
+   "Terminali Docker'a al: hermes config set terminal.backend docker",
+   "Sorun bulmak için: hermes doctor"
+  ],
+  "notes": [
+   "Görüntüleri Hermes Agent reposundan, belgelerinden ve hermesagent.com sitesinden aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
+  ],
+  "fetchedAt": "2027-01-01T14:22:07.566Z"
+ },
+ {
+  "id": "OUkLRbjxoOU",
+  "repo": "cathrynlavery/diagram-design",
+  "intro": [
+   "Ajana tek cümle yazıyorsun: \"uygulamamın mimari diyagramını çiz.\" Diagram Design bunu yapan açık kaynak bir ajan becerisi (MIT). Diyagramı tek bir HTML + SVG dosyası olarak çiziyor; gölge kullanmıyor, tek vurgu rengiyle senin markana uyduruyor. 52 diyagram türü var: mimari, akış şeması, sıra diyagramı, zaman çizelgesi, öncelik matrisi, Gantt ve dahası.",
+   "Bu videoda beceriyi Claude Code'a kurup düz bir istekle diyagram çizdiriyoruz. Site adresini verip renkleri ve yazı tiplerini oradan aldırıyoruz. Sonucu SVG/PNG/HTML olarak dışa aktarıyoruz. Son olarak eski draw.io, Mermaid, Excalidraw ve PlantUML diyagramlarını baştan çizdiriyoruz."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:27",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:51",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:18",
+    "title": "Markana uydur"
+   },
+   {
+    "at": "1:40",
+    "title": "Eski diyagramlar"
+   },
+   {
+    "at": "2:07",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Beceri (her ajan): npx skills add cathrynlavery/diagram-design",
+   "Claude Code eklentisi: /plugin marketplace add cathrynlavery/diagram-design · /plugin install diagram-design@diagram-design",
+   "Örnek istek: \"uygulamamın mimari diyagramını çiz: frontend, backend, veritabanı, Redis önbelleği\"",
+   "Marka: \"Onboard diagram-design to https://siten.com\"",
+   "Dışa aktar: /diagram-design:export-diagram yol/diyagram.html",
+   "İçe aktar: /diagram-design:import-drawio · import-mermaid · import-excalidraw · import-plantuml"
+  ],
+  "notes": [
+   "Görüntüleri diagram-design README'sinden aldım."
+  ],
+  "fetchedAt": "2027-01-01T14:22:08.092Z"
+ },
+ {
+  "id": "VaMOLKLGi0E",
+  "repo": "dietrichgebert/ponytail",
+  "intro": [
+   "Ponytail, yapay zekâ ajanına tembel bir kıdemli yazılımcı gibi düşünmeyi öğreten bir eklenti. Kod yazmadan önce projede ne olduğuna bakıyor, standart kütüphaneyi ya da platformun kendi özelliğini kullanabiliyorsa onu kullanıyor, gerekeni yazıp duruyor. Claude Code, Codex, Copilot, Cursor, Gemini ve OpenCode dahil yirmi kadar ajanla çalışıyor.",
+   "Videoda Ponytail'i Claude Code'a iki komutla kuruyoruz (iki komutu ayrı mesaj olarak göndermen lazım), Codex kurulumunu ve diğer ajanlar için AGENTS.md yolunu gösteriyoruz. Sonra kod yazmadan önce geçtiği yedi basamaklı merdiveni, tarih seçici örneğini (335 satır yerine 10 satır) ve lite, full, ultra seviyelerini anlatıyoruz. En sonda /ponytail-review, /ponytail-audit komutlarına, Claude Code'daki maliyet şeridine ve görevden PR açan /ponytail-task-to-pr komutuna bakıyoruz.",
+   "Lisans MIT. Açık kaynak ve ücretsiz, ticari projelerde de kullanabilirsin. Kopyalarda lisans metnini korumak yeterli.",
+   "Rakamlar proje sahiplerinin kendi ölçümü: Claude Code 2.1.288 ve Opus 5.5 ile 39 görev, her biri 5 kez. Eklentisiz aynı ajana göre kod satırı %53, çıktı token'ı %45, maliyet %26, süre %41 azalmış. Riskli mantığın %98'i testle teslim edilmiş, eklentisiz bu oran %68. Kendi projende sonuç farklı çıkabilir.",
+   "Kancalar Node.js ile çalışıyor, Node terminalinde kurulu olmalı. Kurulu değilse komutlar yine çalışıyor, ekranda zararsız bir \"node: command not found\" uyarısı çıkıyor. Codex'te kurulumdan sonra /hooks ekranından iki kancayı onaylayıp yeni bir konuşma başlat. Claude Code'daki şerit için Claude Code 2.1.290 ya da üstü gerekiyor. VS Code sohbet panelinde, bulut oturumlarında ve claude -p ile görünmüyor, /ponytail band ile gizleyip geri açabiliyorsun. /ponytail-task-to-pr PR'ı açıp inceletiyor, birleştirmeyi sana bırakıyor.",
+   "Ponytail'i yalnızca GitHub'daki DietrichGebert/ponytail reposundan ya da npm'deki @dietrichgebert/ponytail paketinden kur. Proje .exe ya da .dll dosyası dağıtmıyor, öyle dosya içeren bir kopya görürsen kurma."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:39",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:44",
+    "title": "Nasıl düşünüyor"
+   },
+   {
+    "at": "3:09",
+    "title": "İnceleme ve denetim"
+   },
+   {
+    "at": "4:17",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Claude Code, 1. mesaj: /plugin marketplace add DietrichGebert/ponytail",
+   "Claude Code, 2. mesaj: /plugin install ponytail@ponytail",
+   "Codex: codex plugin marketplace add DietrichGebert/ponytail",
+   "Codex: codex plugin add ponytail@ponytail",
+   "Seviye: /ponytail lite · /ponytail full · /ponytail ultra · /ponytail off",
+   "İnceleme: /ponytail-review · Bütün repo: /ponytail-audit · Şerit: /ponytail band",
+   "Diğer ajanlar (Cursor, Copilot, Gemini, OpenCode…): reponun INSTALL.md dosyası"
+  ],
+  "notes": [
+   "Görüntüler Ponytail reposundaki README görselleri: tarih seçici karşılaştırması, merdiven, benchmark grafikleri, inceleme ve denetim örnekleri, Claude Code şeridi ve görevden PR akışı. Şeritteki dolar ve token rakamları README'deki örnek ekrandan. Terminaldeki ▸ satırları anlatım için temsili. Ponytail'i bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
+  ],
+  "fetchedAt": "2027-01-01T14:22:08.806Z"
+ },
+ {
+  "id": "lN3agRd2TKA",
+  "repo": "mksglu/context-mode",
+  "intro": [
+   "Claude Code bir dosya okuyunca, bir komut çalıştırınca ya da bir web sayfası çekince gelen çıktının hepsi bağlam penceresine giriyor. Pencere dolunca oturum sıkıştırılıyor. Context Mode bu çıktıyı bilgisayarındaki yerel bir veritabanında tutuyor ve ajana yalnızca istediği kısmı veriyor. Proje sayfasındaki ölçüme göre 10 KB'tan büyük çıktılarda ajana giden cevap medyan olarak %99,4 daha küçük.",
+   "Bu videoda Context Mode'u iki komutla Claude Code'a kuruyoruz, /ctx-doctor ile kontrol ediyoruz ve proje sayfasındaki hazır istemle deniyoruz. Sonra /ctx-stats ile ne kadar tasarruf ettiğine ve arka planda neyin çalıştığına bakıyoruz.",
+   "Eklenti ücretsiz, telemetri göndermiyor ve kurulumdan sonra çevrimdışı çalışıyor. Lisansı Elastic License 2.0: kendin ücretsiz kullanabilirsin, onu barındırılan bir hizmet olarak başkalarına sunamazsın. Gateway adındaki abonelikli bulut hizmeti ayrı bir ürün, eklentiyi kullanmak için gerekmiyor. Claude Code, Codex, Gemini CLI, Copilot CLI ve VS Code dahil 11 ajanda çalışıyor. Node 24.15 ya da üstü gerekiyor.",
+   "Videodaki sayılar Context Mode proje sayfasındaki ölçümlerden (bench, 1 Kasım 2026). Token sayıları proje sayfasının tahmini."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:28",
+    "title": "Ne yapıyor"
+   },
+   {
+    "at": "1:08",
+    "title": "Kurulum"
+   },
+   {
+    "at": "2:05",
+    "title": "İlk deneme"
+   },
+   {
+    "at": "2:45",
+    "title": "Tasarrufu gör"
+   },
+   {
+    "at": "3:11",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "3:48",
+    "title": "Dikkat"
+   },
+   {
+    "at": "4:33",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Node sürümü: node -v (24.15.0 ya da üstü)",
+   "Claude Code, 1: claude plugin marketplace add mksglu/context-mode",
+   "Claude Code, 2: claude plugin install context-mode@context-mode",
+   "Kontrol (Claude Code içinde): /ctx-doctor",
+   "Tasarruf raporu (Claude Code içinde): /ctx-stats",
+   "Diğer ajanlar: npm i -g context-mode · context-mode setup",
+   "Kaldırma (Claude Code): claude plugin marketplace remove context-mode",
+   "Kaldırma (npm): context-mode setup --remove · npm rm -g context-mode"
+  ],
+  "notes": [
+   "Görüntüleri Context Mode reposundan aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
+  ],
+  "fetchedAt": "2027-01-01T14:22:09.349Z"
+ },
+ {
+  "id": "fouVIEB093g",
+  "repo": "nvlabs/nanolize",
+  "intro": [
+   "nanolize, NVIDIA Research'ün (NVlabs) açık kaynak aracı. İki parçası var. nano-skill, ajan yeni kod yazarken hep açık duran bir beceri ve kodu baştan kısa tutturuyor. nanolize ise elindeki hazır bir repoyu ajana baştan yazdırıp küçültüyor, seçtiğin özelliklerin testleri de yine geçmek zorunda.",
+   "Videoda önce nano-skill'i tek komutla Claude Code'un skills klasörüne kopyalıyoruz. Sonra nanolize'ın komut satırı aracını uv ile kurup Claude Code eklentisini ekliyoruz. Ardından bir repo nasıl küçülüyor ona bakıyoruz: önce yetenek haritasından hangi özelliklerin kalacağını seçiyorsun, nanolize orijinal testleri kilitliyor, yeni bir ajan kodu boş bir klasörde baştan yazıyor, ayrı bir doğrulayıcı da sonucu orijinalle karşılaştırıp bozulan yeri onarıma yolluyor. En sonda nano-skill'in ikinci becerisine, koddan video yazan nano-code2video'ya geçiyoruz.",
+   "Projenin kendi örneklerine göre requests'in kodu %40,1 azalmış ve 101 davranış kontrolünün hepsi geçmiş. tqdm'de oran %39,5, 77 kontrolün hepsi tamam. Code2Video sayfasındaki 23 karşılaştırmada aynı istek bir kez becerisiz, bir kez nano-skill ile yazdırılmış. Ortalamada kod %51,4, oturum tokenı %68,7, maliyet %53,2 azalmış. Videodaki uzay asansörü örneğinde maliyet 12,21 dolardan 3,74 dolara inmiş. Bu sayıların hepsi projenin kendi ölçümü, biz tekrar ölçmedik.",
+   "Bilmen gerekenler. Hedef, kod ve ayar tokenlarını yarıya indirmek, ama bu bir tavsiye. Testler geçsin diye kod gerekirse büyüyor, seçtiğin özellik atılmıyor. Yeniden yazmayı Claude Code ya da Codex oturumları yapıyor, yani ajan kullanımın harcanıyor. Testlerin geçmesi iki kodun her durumda aynı çalıştığını kanıtlamıyor, projenin belgesi de bunu açıkça yazıyor. Hedef repo temiz bir Git kopyası olmalı. nanolize senin dalına dokunmuyor, iş nanolize-runs klasöründe dönüyor ve sonuç dalını kendisi birleştirmiyor. Linux'ta bwrap (bubblewrap) gerekiyor. nano-code2video videoyu çizmiyor, kodu yazdırıyor. Blender, three.js ya da ffmpeg senin bilgisayarında kurulu olmalı.",
+   "Lisans Apache 2.0, ücretsiz ve açık kaynak."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:37",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:16",
+    "title": "Repoyu küçült"
+   },
+   {
+    "at": "2:42",
+    "title": "Koddan video"
+   },
+   {
+    "at": "3:51",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "nano-skill (Claude Code): git clone --depth 1 https://github.com/NVlabs/nanolize.git /tmp/nanolize-skills && mkdir -p ~/.claude/skills && cp -R /tmp/nanolize-skills/nano-skill/nano-* ~/.claude/skills/ && rm -rf /tmp/nanolize-skills",
+   "Codex için ~/.codex/skills/, Cursor için ~/.cursor/skills/ klasörü",
+   "nanolize aracı: uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git",
+   "Claude Code eklentisi: claude plugin marketplace add https://github.com/NVlabs/nanolize.git && claude plugin install nanolize@nanolize",
+   "Codex eklentisi: codex plugin marketplace add https://github.com/NVlabs/nanolize.git && codex plugin add nanolize@nanolize",
+   "Claude Code sohbet satırı: /nanolize:nanolize path/to/repo",
+   "Hepsini seç, soru sormadan: /nanolize:nanolize path/to/repo scope=all unattended=on",
+   "Artakalan işleri kapat: nanolize stop",
+   "Gereken: Python 3.11+, Git, Linux'ta bwrap"
+  ],
+  "notes": [
+   "Görüntüler nanolize'dan: README'deki tanıtım animasyonu, proje sayfası ve Code2Video sayfasının ekran görüntüleri. Kapsam seçici ekranı projenin belgelerindeki örnek ekran, içindeki veriler deneme verisi. Repo sonuçları github.com/nanolize altındaki repoların kendi açıklamalarından. Beş adımlık akış kartı temsilî, projenin kılavuzundan özetlendi. Terminal kartlarındaki komutlar README'den. nanolize'ı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 23 Aralık 2026 (2.038). NVIDIA adı yalnızca projeyi kimin yaptığını belirtmek için geçiyor, bu videonun NVIDIA ile bir bağı yok."
+  ],
+  "fetchedAt": "2027-01-01T14:22:09.975Z"
+ },
+ {
+  "id": "kMecOvtLHAw",
+  "repo": "earendil-works/pi",
+  "intro": [
+   "Pi, terminalde çalışan açık kaynak bir kodlama ajanı (MIT lisanslı, ücretsiz). Bilerek küçük tutulmuş. Varsayılan olarak dört aracı var: read, bash, edit ve write. Alt ajan ve plan modu yerleşik gelmiyor. Eksik olanı Pi'ye yazdırıyorsun ya da hazır bir Pi paketi kuruyorsun.",
+   "Pi'yi kendine göre yapmanın birkaç yolu var. Klasöre kalıcı talimat için AGENTS.md, tekrar eden istemler için prompt template, göreve özel talimatlar için skill, yeni araç ve komutlar için extension kullanıyorsun. Hepsini Pi paketi olarak npm ya da git üzerinden paylaşabiliyorsun. Repodaki examples/extensions klasöründe 78 örnek var, plan-mode ve subagent da aralarında. Örneklerden biri ajan çalışırken terminalde DOOM açıyor (doom-overlay, ilk çalıştırmada shareware WAD dosyasını kendisi indiriyor).",
+   "Pi.dev'e göre Pi 40'tan fazla model sağlayıcısıyla çalışıyor. Belgelerdeki abonelik listesinde ChatGPT planı, GitHub Copilot, Google AI Ultra, Kimi Code ve SuperGrok gibi planlar var. Bu listede Claude aboneliğiyle giriş yok, Claude'u ANTHROPIC_API_KEY ile, yani API anahtarıyla bağlıyorsun. Yerel model için llama.cpp router'ı ya da models.json üzerinden Ollama, LM Studio ve vLLM kullanılabiliyor.",
+   "Mac ve Linux'ta tek satırlık kurulum betiği var, Windows için PowerShell komutu var. npm ile kurarsan Node.js 22.19 ya da üstü gerekiyor. Proje klasöründe pi yazıyorsun, /login ile sağlayıcını, /model ile modeli seçiyorsun.",
+   "Pi her dosya okumasını, komutu ve düzenlemeyi ekranda gösteriyor. Dosya eklemek için @ yazıp arıyorsun. Alttaki satır modeli, bağlam kullanımını ve harcamayı gösteriyor. Ondan kendine bir araç eklemesini istediğinde önce kendi eklenti belgesini okuyor, sonra eklentiyi yazıyor. /reload ile Pi'yi yeniden başlatmadan yüklüyorsun. Oturumlar ağaç gibi saklanıyor. /tree ile eski bir mesaja dönüp yeni bir dal açıyorsun, eski dal aynı dosyada kalıyor. Ertesi gün pi --continue ile devam ediyorsun.",
+   "Pi her araç çağrısından önce onay sormuyor ve yerleşik bir izin sistemi yok. Onu başlatan kullanıcının yetkileriyle çalışıyor. Güvenmediğin ya da gözetimsiz işlerde konteyner ya da sandbox kullan, önemli projelerde git ya da yedek tut. Eklentiler Pi'nin içinde aynı yetkilerle çalıştığı için üçüncü taraf paketlerin kodunu kurmadan önce oku.",
+   "Pi ücretsiz ama model kullanımı ücretli olabilir. Abonelik kullanırsan planının limitleri geçerli, API anahtarı kullanırsan sağlayıcın kullanım başına ücret alıyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:31",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:25",
+    "title": "Kurulum"
+   },
+   {
+    "at": "2:12",
+    "title": "İlk görev ve eklenti"
+   },
+   {
+    "at": "3:13",
+    "title": "Güvenlik ve maliyet"
+   },
+   {
+    "at": "3:54",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS / Linux: curl -fsSL https://pi.dev/install.sh | sh",
+   "Windows (PowerShell): powershell -c \"irm https://pi.dev/install.ps1 | iex\"",
+   "npm (Node.js 22.19+): npm install -g --ignore-scripts @earendil-works/pi-coding-agent",
+   "cd ~/proje",
+   "pi",
+   "/login",
+   "/model",
+   "pi --continue",
+   "Paket kurma (belgelerden): pi install npm:‹paket› · pi install git:github.com/‹kişi›/‹repo› · pi list"
+  ],
+  "notes": [
+   "Terminal ekran görüntüleri (etkileşimli mod, DOOM örneği, /tree görünümü) Pi'nin kendi belgelerinden alındı ve eski bir sürümü gösteriyor, güncel sürüm v1.11.0. Eklenti yazma akışı, kurulum, model ve güvenlik kartları temsilî. Pi belgelerinden (README, quickstart, subscriptions, providers, sessions, security, examples/extensions/hello.ts) çizildi. Aracı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 25 Aralık 2026: 129.628."
+  ],
+  "fetchedAt": "2027-01-01T14:22:10.617Z"
+ },
+ {
+  "id": "DRtRXHLkrV0",
+  "repo": "n8n-io/n8n",
+  "intro": [
+   "n8n ücretsiz kurulum ve n8n ile yapay zekâ ajanı: kendi bilgisayarında, Docker ile.",
+   "Gmail'e e-posta geliyor, yapay zekâ cevap taslağı yazıyor ve Slack'e haber veriyor. Bunu kod yazmadan, kutuları bağlayarak kuruyorsun. n8n kaynak kodu açık (fair-code) bir otomasyon ve yapay zekâ ajanı platformu. Binlerce uygulamaya bağlanıyor, kendi bilgisayarında ya da sunucunda çalışıyor.",
+   "Bu videoda n8n'i Docker ile kurup README'deki e-posta taslak asistanı akışına bakıyoruz. Akıştaki modeli nasıl seçeceğini görüyoruz: OpenAI, Anthropic, Google ya da açık modeller. Son olarak n8n'in yerleşik MCP sunucusuyla Claude Code'a bağlıyoruz.",
+   "Lisansı fair-code (Sustainable Use License). Kendi işin için ücretsiz kullanabilirsin ama n8n'i başkalarına hizmet olarak satamazsın. Akıştaki yapay zekâ modelleri de sağlayıcısına göre ücretli olabilir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:29",
+    "title": "Kurulum"
+   },
+   {
+    "at": "0:55",
+    "title": "Yapay zekâ ajanı"
+   },
+   {
+    "at": "1:25",
+    "title": "Claude Code'a bağla"
+   },
+   {
+    "at": "1:53",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:25",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Hızlı kurulum (Docker gerekli): curl -fsSL https://get.n8n.io | sh",
+   "Elle: docker volume create n8n_data",
+   "docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+   "Editör: http://localhost:5678",
+   "Claude Code (MCP): Settings → Instance-level MCP → Enable MCP access → Connect → Claude Code → gösterilen komutu çalıştır. Yalnızca MCP için açtığın akışlar erişilebilir; akış kurma/düzenleme n8n 2.13+."
+  ],
+  "notes": [
+   "Görüntüleri n8n README'sinden, n8n.io ve docs.n8n.io sayfalarından aldım."
+  ],
+  "fetchedAt": "2027-01-01T14:22:11.404Z"
+ },
+ {
+  "id": "Y-0xZRFh_Xg",
+  "repo": "ace-music/ace-music-v1-flash",
+  "intro": [
+   "ACE Music V1 Flash, yazdığın bir tariften ve isteğe bağlı sözlerden baştan sona şarkı yapan bir masaüstü uygulaması. Model senin bilgisayarında çalışıyor, şarkıyı daha yazılırken dinlemeye başlıyorsun. Abonelik yok.",
+   "Videoda ACE Music'i macOS, Windows ve Linux'ta nasıl kuracağını gösteriyoruz. Hangi ekran kartı ve ne kadar disk gerektiğini, Mac'teki \"doğrulanamadı\" uyarısını nasıl geçeceğini ve ilk açılışta neler olduğunu anlatıyoruz. Sonra Description ve Lyrics kutularıyla ilk şarkıyı yapıyoruz, bir kısmını yeniden yazdırıyoruz, notasını değiştiriyoruz. En sonda Stüdyo'da şarkıyı vokal, davul ve bas kanallarına ayırıyor, MIDI'ye çeviriyor, cover yapıyor ve Claude Code eklentisini kuruyoruz.",
+   "Lisans iki parça. Kod Apache 2.0 lisanslı, açık kaynak. Model ağırlıkları ücretsiz ama kendi lisansları var (ACE Music v1 Flash Community License). Ticari kullanım serbest. Yıllık gelirin 500 bin doları geçerse 30 gün içinde haber vermen, 90 gün sonra da ayrı lisans alman gerekiyor. Modeli müzik üretme servisi ya da API olarak sunacaksan gelirden bağımsız ayrı lisans lazım. Başkalarına açtığın bir ürün yapacaksan ekranda \"ACE Music\" bağlantısı göstermen isteniyor. Ürettiğin ses dosyalarına bu bağlantıyı eklemen gerekmiyor.",
+   "Kurulum rehberine göre ekran kartında 8 GB bellekten başlıyor, Apple çipli Mac'lerde de çalışıyor. Modeller diskte 13 GB kadar yer kaplıyor. İlk açılış modelleri indirdiği için uzun sürüyor. Hız rakamları proje sahiplerinin kendi ölçümü: ilk ses RTX 5090'da 4,4 saniyede, M5 Max'te 10,7 saniyede geliyor. Stüdyo'daki ayırma ve MIDI modellerini ayrıca indiriyorsun, her birinin kendi lisansı var ve o lisans ürettiği dosyalar için de geçerli."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:30",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:34",
+    "title": "İlk şarkı"
+   },
+   {
+    "at": "2:52",
+    "title": "Stüdyo ve Claude Code"
+   },
+   {
+    "at": "4:01",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "İndir: GitHub sayfasında Releases → dmg, exe, msi, AppImage, deb, rpm",
+   "Mac / Linux (terminal): curl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh",
+   "Windows (PowerShell): irm https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.ps1 | iex",
+   "İlk şarkı (terminal): acemusic run \"Warm jazz piano\" -o piano.flac",
+   "Claude Code eklentisi: /plugin marketplace add ACE-Music/ACE-Music-V1-Flash ardından /plugin install acemusic@acemusic",
+   "Diğer ajanlar: npx skills add ACE-Music/ACE-Music-V1-Flash",
+   "Online dene (kurulumsuz): https://acemusic.ai/acemusic-v1-flash/",
+   "Model lisansı: https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE"
+  ],
+  "notes": [
+   "Görüntüleri ACE Music reposundaki tanıtım GIF'lerinden ve acemusic.ai sitesinden aldım. Ekrandaki şarkı adları ve sözler projenin kendi örnek oturumu. Terminaldeki ▸ satırları anlatım için temsili. Ekrandaki demolar projenin kendi sessiz ve kısaltılmış örnek oturumu, bekleme süreleri kırpılmış. Videodaki fon müziği kanalın kendi müziği, ACE Music'le yapılmadı. Uygulamayı bu video için biz çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
+  ],
+  "fetchedAt": "2027-01-01T14:22:11.925Z"
+ },
+ {
+  "id": "bd4qi0ql_JU",
+  "repo": "clipy-recorder/clipy",
+  "intro": [
+   "Clipy, yapay zekâ ajanları için yapılmış açık kaynak bir ekran kaydedici. Ekranını kaydediyorsun, hatayı gösterip konuşuyorsun. Durdurduğunda Clipy bir recording.arec dosyası yazıyor. Bu düz bir Markdown dosyası, içinde zaman damgalı konuşma metni, önemli anlar ve her anın ekran görüntüsü var. Claude Code, Codex, Cursor ya da dosya okuyabilen başka bir ajan bu dosyayı okuyup işe koyuluyor. Hatayı uzun uzun yazmana, ekran görüntüsü yapıştırmana gerek kalmıyor.",
+   "Videoda iki kurulum yolunu anlatıyoruz. Birincisi komut satırı aracı: Node 18.17 ve üstü ile ffmpeg yeterli, hesap istemiyor, kayıt bilgisayarında kalıyor. İkincisi Claude Code eklentisi: prompt kutusunun üstüne bir Record with Clipy düğmesi ve bir /record komutu ekliyor. Düğme kaydı kendisi yapmıyor, bilgisayarında ya hazır Clipy uygulaması (Mac, Windows) ya da Clipy Local açık olmalı. Clipy Local bu repodaki açık kaynak masaüstü uygulaması ve hesap istemiyor ama hazır indirme dosyası yok, Rust ve pnpm ile kendin derliyorsun.",
+   "Türkçe konuşacaksan dikkat et. README'deki hızlı başlangıçta indirilen english-fast modeli İngilizceden başka dil anlamıyor. Çok dilli Whisper base modelini (multilingual) indirip dili tr yapman gerekiyor. Repodaki kodda tr bu modelin desteklediği diller arasında. Türkçe metnin ne kadar doğru çıktığını biz denemedik.",
+   "Önemli anları varsayılan olarak bilgisayarındaki kurallar seçiyor: tıklamalar, çizimler, Control ile yapılan vurgular, imlecin durduğu yerler. \"Şu buton\", \"burada bozuluyor\" gibi sözleri de yakalamasını istersen Ollama, LM Studio ya da kendi API anahtarınla bir model eklemen gerekiyor. Codex ve Cursor için setup komutu bir beceri ile MCP sunucusunu kuruyor. MCP sunucusu Clipy hesabındaki kayıtları okumak için, giriş istiyor. Yerel kayıtlarda ajan doğrudan dosyayı okuyor, MCP gerekmiyor.",
+   "İşe yarıyor mu kısmında repodaki docs/hosted-vs-local.md belgesine bakıyoruz. Orada bir katkıcı aynı arayüz hatasını Windows'ta iki yolla kaydedip ajana \"hata ne, nerede oluyor\" diye sormuş. İki kayıtta da ajan hatayı ve sayfayı doğru bulmuş. Barındırılan kayıtta çok daha fazla ayrıntı var (17 önemli an, tıklama verisi), yerel kayıtta önemli an seçilmemiş. Yerel ekran kaydı Windows'ta ffmpeg hatası verip başlamamış, video başka bir araçla alınıp içe aktarılmış. Bu tek bir deneme, ölçüm sayılmaz.",
+   "Fiyat ve gizlilik. Kod Apache-2.0, ücretsiz ve açık kaynak. Hazır Clipy uygulaması barındırılan bir hizmet: 7 gün ücretsiz deneme var, kart istemiyor, Pro aylık 9 dolar ya da yıllık 72 dolar. Hazır uygulamada konuşma metni, tıkladığın yerlerin adları ve imleç/tuş hareketlerinden bir örnek Clipy'ye gidiyor, Windows'ta ses de metne çevrilmek için gidip sonra siliniyor. Komut satırının yerel modunda ve Clipy Local'de, sen bir sağlayıcı eklemedikçe Clipy'ye kayıt gitmiyor. Ama ajanın okuduğu dosyayı ve ekran görüntülerini kendi model sağlayıcısına gönderdiğini unutma. Düğmeyle kayıt 10 dakikada kendiliğinden duruyor, /record ile 29 dakikaya kadar uzatabiliyorsun. Düğme Mac ve Windows'ta çalışıyor, Claude Code 2.1.328 ve üstünü istiyor. Linux'ta Clipy Local X11'de çalışıyor, Wayland desteği üzerinde hâlâ çalışılıyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:36",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:36",
+    "title": "Ajan ne görüyor"
+   },
+   {
+    "at": "2:42",
+    "title": "Hatayı buluyor mu"
+   },
+   {
+    "at": "3:50",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Komut satırı (Node 18.17+ ve ffmpeg): npm i -g @clipy/cli",
+   "Türkçe konuşma modeli: clipy models download multilingual",
+   "Konuşma motoru: clipy speech install",
+   "Türkçe ayarı: export CLIPY_TRANSCRIBE_MODEL=multilingual ve export CLIPY_TRANSCRIBE_LANGUAGE=tr",
+   "Kontrol: clipy doctor --local",
+   "Kayıt: clipy record --local --mic --max 120",
+   "Claude Code eklenti pazarı: /plugin marketplace add clipy-recorder/clipy",
+   "Record düğmesi: /plugin install clipy-record@clipy",
+   "/record komutu: /plugin install record@clipy",
+   "Codex için: npx @clipy/cli@latest setup codex (Cursor için cursor)"
+  ],
+  "notes": [
+   "Görüntüler Clipy README'sinden: uygulama ve Chrome eklentisi ekranları. Ekranlardaki kamera balonu ve profil resimleri kapatıldı. AREC kartındaki metin repodaki örnek recording.arec dosyasından kısaltıldı. Test kartı docs/hosted-vs-local.md belgesinden. Akış kartı ve Claude Code düğmesi kartı temsilî, README'den çizildi. Terminal kartlarındaki komutlar README'den alındı, temsilî gösterim. Clipy'yi bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026 (5.225)."
+  ],
+  "fetchedAt": "2027-01-01T14:22:12.455Z"
+ },
+ {
+  "id": "wJDrt0uVfgQ",
+  "repo": "shanraisshan/claude-code-best-practice",
+  "intro": [
+   "Claude Code nasıl kullanılır, CLAUDE.md nasıl yazılır, bağlam dolunca ne yapılır? Claude Code Best Practice reposu bu soruların cevabını tek sayfada topluyor. İpuçları Claude Code ekibinden ve topluluktan geliyor, her birinin kaynağı repoda yazıyor.",
+   "Videoda repoyu klonlayıp Claude Code'da açıyoruz ve /weather-orchestrator ile komut, alt ajan ve skill'in birlikte nasıl çalıştığını görüyoruz. Sonra ipuçlarını kendi projene uyguluyoruz. CLAUDE.md'yi 200 satırın altında tutmak ve uzun kuralları .claude/rules klasörüne bölmek ilk adım. Ardından /compact ve /rewind ile bağlamı temiz tutmayı, plan modunu, tekrar eden işleri skill ve komuta çevirmeyi, hook'larla biçimlendirme ve kontrolü, /permissions ile izinleri ele alıyoruz.",
+   "Repo MIT lisanslı ve ücretsiz. İçindeki hook'lar her olayda bir Python betiği çalıştırıp ses çalıyor. Başlatmadan önce .claude/settings.json dosyasına göz atmanı öneririm."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:31",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:23",
+    "title": "CLAUDE.md"
+   },
+   {
+    "at": "2:19",
+    "title": "Bağlam"
+   },
+   {
+    "at": "2:53",
+    "title": "Plan"
+   },
+   {
+    "at": "3:10",
+    "title": "Skill ve hook"
+   },
+   {
+    "at": "3:47",
+    "title": "İzinler"
+   },
+   {
+    "at": "4:29",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Klonla: git clone https://github.com/shanraisshan/claude-code-best-practice",
+   "Başlat: cd claude-code-best-practice && claude",
+   "Örnek akış (Claude Code içinde): /weather-orchestrator",
+   "Bağlamı sıkıştır: /compact focus on …",
+   "Geri sar: Esc Esc ya da /rewind",
+   "Plan modu: Shift+Tab",
+   "İzin kuralı: /permissions → Bash(npm run *)",
+   "Oto mod: claude --permission-mode auto"
+  ],
+  "notes": [
+   "Görüntüleri Claude Code Best Practice reposundan aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
+  ],
+  "fetchedAt": "2027-01-01T14:22:13.011Z"
+ },
+ {
+  "id": "pczPwVMQ_H8",
+  "repo": "microsoft/freehand",
+  "intro": [
+   "Freehand, Microsoft'un açık kaynak bir terminal kodlama ajanı. Microsoft Research'ün AgentOpt serisinden, bir makaleyle birlikte yayınlandı. Fikri basit: çoğu ajan modele uzun bir kural listesi, yirmiden fazla hazır araç ve sabit bir eşikte otomatik özetlenen bir hafıza veriyor. Freehand bunların yerine modele yaklaşık 200 kelimelik bir açıklama, tek bir bash aracı ve kendi düzenleyebildiği bir konuşma dosyası bırakıyor. Her turun sonunda modele bağlam boyutu, token, maliyet ve geçen süreyi gösteren bir satır gidiyor. Gerisine model karar veriyor.",
+   "Kurulum macOS ve Linux'ta tek satır. Kurulum betiği uv yoksa önce onu kuruyor, sonra Freehand'i GitHub'daki kaynaktan kuruyor. PyPI'dan kuracaksan paket adı freehand-ai, çünkü \"freehand\" adı PyPI'da başka bir pakete ait. Komutun adı yine freehand. Windows'ta PyPI 0.1.6 çalışmıyor, WSL2 kullanman ya da önizleme sürümünü kaynaktan derlemen gerekiyor. Masaüstü uygulaması beta ve kurulum dosyaları imzasız. Proje henüz alfa.",
+   "Hangi hesapla çalışır? ChatGPT Plus ya da Pro hesabınla girersen istekler o planından düşüyor. OpenAI ya da Anthropic API anahtarıyla girersen token başına ödüyorsun. Claude aboneliği kullanılamıyor, Claude modelleri için API anahtarı gerekiyor. Bedrock, Azure, Vertex ve OpenAI uyumlu başka servisler de README'de listeleniyor. Freehand'in kendisi ücretsiz (MIT), ama model kullanımı ücretli.",
+   "Güvenlik kısmını atlama. Freehand'in korumalı alanı (sandbox) yok ve komut çalıştırmadan önce onay sormuyor. Model her komutu senin kullanıcınla çalıştırıyor: dosyalarına, internete, SSH anahtarlarına ve ortam değişkenlerindeki API anahtarlarına senin kadar erişiyor. Bir klasörü ilk açtığında sorduğu güven sorusu yalnızca AGENTS.md ve proje becerilerinin yüklenip yüklenmeyeceğini belirliyor, komutları onaya bağlamıyor. Güvenmediğin kod için README konteyner ya da sanal makine öneriyor. Dockerfile repodaki docs/container.md belgesinde hazır. Konteynerde de internet açık ve bağladığın proje klasörüne yazabiliyor, o yüzden ev klasörünü, ~/.ssh'yi ya da docker.sock'u içeri bağlama. İstersen ~/.freehand/config.json içindeki pre_bash kancasıyla her komutu çalışmadan önce kontrol edip reddedebilirsin.",
+   "Hangi modelle işe yarar? Videodaki rakamlar projenin kendi test sonuçları. README'deki grafiğe göre beş testin GPT-6-astra ve Claude Opus 5.5 ortalamasında Freehand %63,2 puan ve görev başı 3,41 dolar maliyetle, Codex ve Claude Code ise %58,4 ve 6,48 dolarla bitirmiş. Aynı README daha küçük modellerde sonucun tersine döndüğünü de yazıyor: Terminal-Bench 4'te GPT-6 Sol, Claude Sonnet 5.5 ve DeepSeek V4.1 Flash ile modelin kendi ajanı daha yüksek puan almış. Proje bu yüzden güçlü bir model öneriyor. Dolar rakamları test görevlerinin API maliyeti, senin faturan seçtiğin modele ve işe göre değişir."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:37",
+    "title": "Fikir"
+   },
+   {
+    "at": "1:38",
+    "title": "Kurulum"
+   },
+   {
+    "at": "2:42",
+    "title": "Güvenlik"
+   },
+   {
+    "at": "3:41",
+    "title": "Hangi modelle"
+   },
+   {
+    "at": "4:35",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "macOS / Linux: curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh",
+   "PyPI (Python 3.10+): pip install freehand-ai",
+   "uv ile: uv tool install freehand-ai",
+   "Ortam kontrolü (çevrimdışı): freehand doctor",
+   "Giriş: freehand login (ChatGPT) ya da freehand login anthropic / freehand login openai (API anahtarı)",
+   "Proje klasöründe sohbet: freehand",
+   "Son oturuma devam: freehand -c",
+   "Tek görev, ekransız: freehand -p \"fix the failing test\"",
+   "Tarayıcıda: freehand web",
+   "Konteyner (Dockerfile docs/container.md içinde): docker build -t freehand . sonra docker run --rm -it -v \"$PWD\":/work -v freehand-home:/freehand-home -e OPENAI_API_KEY freehand"
+  ],
+  "notes": [
+   "Görüntüler Freehand README'sinden: tanıtım videosu, harness-overview görseli ve masaüstü demosu. Tanıtım videosunun köşesindeki Microsoft logosu kaldırıldı. Masaüstü demosu README'de 2 kat hızlı, videoda daha da hızlandırıldı. Sistem mesajı kartı repodaki src/freehand/prompt.md dosyasından kısaltılmış alıntı, Türkçesi bizim. Hafıza ve araç kartları temsilî, README'den çizildi; araç adları tanıtım videosundan. Terminal kartlarındaki komutlar README ve docs/container.md'den alındı, temsilî gösterim. Test rakamları projenin kendi sonuçları, biz ölçmedik. Freehand'i bu video için biz kurup çalıştırmadık. Bu videonun Microsoft ile bir bağlantısı yok. Yıldız sayısı GitHub, 24 Aralık 2026: 14.444."
+  ],
+  "fetchedAt": "2027-01-01T14:22:13.702Z"
+ },
+ {
+  "id": "UApuvS0dOy0",
+  "repo": "significant-gravitas/autogpt",
+  "intro": [
+   "Tek bir görev tanımı yazıyorsun, Otto da işi uzmanlara dağıtıyor. Maria makaleyi, Max müşteri araştırmasını, Frankie de toplantı gündemini hazırlıyor. AutoGPT, yapay zekâ uzmanlarından bir ekip kurduğun bir platform. Sen onaylamadan hiçbir şey gönderilmiyor, ekibin hangi hesaplara erişeceğini ve ne kadar harcayacağını da sen belirliyorsun.",
+   "Bu videoda AutoGPT'yi tek bir Docker konteyneriyle kendi makinene kuruyoruz. Kendini yönetici yapıp model anahtarını bağlıyoruz ve ekibe ilk işi veriyoruz. Rutinlere, görsel düzenleyiciye ve lisansa da bakıyoruz.",
+   "Barındırılan AutoGPT Platform ücretli. Kendin kurarsan sunucu ve model masrafı sana kalıyor, kendi API anahtarını ya da yerel bir model kullanıyorsun. Platform kodu Polyform Shield lisanslı: kişisel ve şirket içi kullanım ücretsiz ama rakip bir barındırılan hizmet olarak satamazsın. classic/ klasörü ise MIT."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:18",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "0:47",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:24",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:49",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:14",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "docker run -d --name autogpt --restart unless-stopped --shm-size 2g --ulimit nofile=65536:65536 -p 127.0.0.1:3000:3000 -e AUTOGPT_PUBLIC_URL=http://localhost:3000 -v autogpt-data:/data significantgravitas/autogpt:latest",
+   "Birkaç dakika bekle, aç: http://localhost:3000 → hesap oluştur",
+   "Yönetici yap: docker exec autogpt autogpt-admin promote sen@ornek.com",
+   "Tam rehber: https://agpt.co/docs/platform/self-hosting/single-container"
+  ],
+  "notes": [
+   "Demo görüntülerini AutoGPT'nin tanıtım videosundan (agpt.co) ve README'den aldım."
+  ],
+  "fetchedAt": "2027-01-01T14:22:14.379Z"
+ },
+ {
+  "id": "9d5RF2wM4vE",
+  "repo": "erkamyaman/rust-anything",
+  "intro": [
+   "Rust Anything, bir programın ne yaptığını kaydeden, aynı girdileri Rust sürümüne veren ve ikisinin nerede ayrıldığını gösteren bir komut satırı aracı. Portu sen ya da yapay zekâ ajanın yazıyorsun, o da orijinalle karşılaştırıp kontrol ediyor. TypeScript, JavaScript, Python, Go, Ruby, Java, C, C# ve PHP'de gerçek kod üzerinde denenmiş. Kotlin, PowerShell ve Swift için de testleri var. Türkiye'den Erkam Yaman yazmış.",
+   "Videoda Rust Anything'i cargo ile kuruyoruz (npm ve Homebrew'da hazır derlenmiş sürüm de var), doctor ile araçları kontrol ediyoruz, setup ile Claude Code, Codex, Cursor, Gemini ve OpenCode'a bağlıyoruz. Port etmeden önce worth-it komutunun \"değer mi\" cevabına bakıyoruz. Sonra README'deki hasAt örneğiyle bozuk bir portu yakalıyoruz: Rust kodu derleniyor ama yanlış, diff farkı gösteriyor, tek satır düzelince gate geçiyor. En sonda Prettier, json-server ve bir arama kutusunda çıkan sonuçlara bakıyoruz.",
+   "Lisans MIT. Komut satırı aracı açık kaynak ve ücretsiz, hesap ya da telemetri yok. Ürettiği portlar ve kod senin. Ayrıca ücretli bir Pro sürümü var (hız aralığı tahmini, token maliyeti, ek migration skill'leri). Videodaki her şey ücretsiz sürümle yapılabiliyor.",
+   "Rakamlar projenin kendi ölçümü. Prettier: 59 dosyada 3,63 saniyeye karşı 0,20 saniye (18 kat), çıktı bayt bayt aynı. 17.224 kayıtlı vakanın hepsi tutuyor, bunların %92,1'i baştan sona Rust'ta çalışıyor, %7,9'u orijinal Prettier'a devrediliyor. Bu hızın çoğu Node'un açılış süresinden geliyor, ısınmış ölçümde dosya başına kazanç 7 kat civarı. json-server tek bir Rust programına çevrilmiş, 514 kayıtlı isteğin hepsi Node sunucusuyla aynı cevabı veriyor, boştaki bellek 74 MB'tan 3,5 MB'a inmiş. Bazı fonksiyonlar Rust'ta daha yavaş çıkmış. Kendi projende sonuç farklı olabilir.",
+   "Kayıt, orijinal programı çalıştırıyor. Güvendiğin bir projede, bir kopya üzerinde çalış, sunucuya test veritabanı ver. Gate'in geçmesi, denenmemiş her girdide aynı sonucu garanti etmiyor. TypeScript için Node 22.6 ya da üstü, Python için 3.9 ya da üstü gerekiyor. doctor yalnızca ajan kurulumunun eksik olduğunu söylüyorsa analyze yine çalışır. Windows'ta Claude Code eklentisi npm sürümünü başlatamıyor, orada Scoop ya da Cargo ile kur."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:43",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:56",
+    "title": "Bozuk portu yakalamak"
+   },
+   {
+    "at": "3:13",
+    "title": "Gerçek projeler"
+   },
+   {
+    "at": "4:35",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum (Rust ve Cargo varsa): cargo install rust-anything",
+   "Hazır derlenmiş: npm install -g rust-anything · brew install erkamyaman/tap/rust-anything",
+   "Kontrol: rust-anything doctor · Plan: rust-anything analyze .",
+   "Ajanlara bağla: rust-anything setup --dry-run · rust-anything setup",
+   "Claude Code eklentisi: claude plugin marketplace add erkamyaman/rust-anything · claude plugin install rust-anything@rust-anything",
+   "Değer mi: rust-anything worth-it . -- python3 bench.py",
+   "Tek birim: rust-anything bridge · record · diff · gate"
+  ],
+  "notes": [
+   "Görüntüler Rust Anything reposundan: docs/assets klasöründeki Prettier, json-server, arama ve terminal animasyonları ile reponun kendi Türkçe akış şeması. Arama (143,1 ms / 6,9 ms) ve terminal (20,7 kat) rakamları projenin demo animasyonlarından. hasAt kodu ve diff/gate çıktıları reponun docs/examples/first-port.md dosyasından, Shorts'taki mail kartı reponun effects animasyonundaki örnekten Türkçe dizildi. Terminaldeki ▸ satırları anlatım için temsili. Rust Anything'i bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 22 Aralık 2026."
+  ],
+  "fetchedAt": "2027-01-01T14:22:14.909Z"
+ },
+ {
+  "id": "FEKBLtPwGVM",
+  "repo": "tt-a1i/archify",
+  "intro": [
+   "Claude Code'a tek cümle yazıp mimari diyagram almak mümkün. Archify bir ajan becerisi. Anlattığın sistemi ya da projendeki kodu okuyor ve tarayıcıda açılan, tıklanabilir bir HTML diyagramına çeviriyor. Claude Code, Codex ve Cursor ile çalışıyor.",
+   "Videoda Archify'ı Claude Code'a kurup doctor komutuyla kontrol ediyoruz. Sonra repo bile açmadan ilk diyagramı çiziyoruz: tarayıcı, API, Redis önbelleği ve PostgreSQL. R tuşuyla iki kutu arasındaki yolu izliyor, diyagramı sohbetle düzeltiyoruz. Ardından kendi kod tabanının mimarisini çıkarıyoruz. Kod analizinde bağımlılık döngüleri, sıkı bağlı modüller ve karmaşık yerler yıldız haritasında görünüyor. En sonda bir soruya tek sayfalık cevap alıyoruz.",
+   "Archify Apache-2.0 lisanslı ve ücretsiz. Arada bir yeni sürüm var mı diye kontrol ediyor ama kendi kendine güncellemiyor. Bu kontrolü ARCHIFY_UPDATE_CHECK_DISABLED=1 ile kapatabilirsin. Varsayılan kurulumla gelen archify-pr yardımcısı büyük değişikliklerde PR için diyagram öneriyor."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:30",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:10",
+    "title": "İlk diyagram"
+   },
+   {
+    "at": "1:58",
+    "title": "Kendi kodun"
+   },
+   {
+    "at": "2:21",
+    "title": "Kod analizi"
+   },
+   {
+    "at": "2:54",
+    "title": "Tek sayfa cevap"
+   },
+   {
+    "at": "3:27",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kur (Claude Code, tüm projeler): npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --global --copy --yes",
+   "Kontrol: node ~/.claude/skills/archify/bin/archify.mjs doctor",
+   "Ya da ajanına yapıştır: Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt",
+   "İlk diyagram (Claude Code içinde): Use Archify to draw: Browser -› API -› Redis cache -› PostgreSQL fallback.",
+   "Kendi repon: Analyze this repository, then use archify to create a high-level runtime architecture diagram.",
+   "Kod analizi: Use archify Code Analysis on this repository: show module coupling, dependency cycles and hotspots.",
+   "Güncelleme kontrolünü kapat: ARCHIFY_UPDATE_CHECK_DISABLED=1"
+  ],
+  "notes": [
+   "Görüntüleri Archify reposundan aldım. Yıldız sayısı GitHub, 21 Aralık 2026."
+  ],
+  "fetchedAt": "2027-01-01T14:22:15.550Z"
+ },
+ {
+  "id": "9hh2_eqtA6k",
+  "repo": "erkamyaman/sleepytoken",
+  "intro": [
+   "Claude Pro, Max, ChatGPT Plus ya da Pro (Codex), Gemini, Cursor, Copilot... Bu aboneliklerin kullanım hakkı sen kullansan da kullanmasan da belli aralıklarla sıfırlanıyor. sleepytoken kalan kotayı gece harcıyor. Notlarını, ajan oturumlarını, koddaki TODO yorumlarını ve GitHub issue'larını okuyor, hep ertelediğin fikirleri seçiyor, kodlama ajanların da bunları sabaha kadar yapıyor. Sabah tek bir rapor seni bekliyor. Rust ile yazılmış, Türkiye'den Erkam Yaman'ın projesi.",
+   "Videoda önce kuruyoruz: Homebrew, npm ya da cargo ile tek satır, sonra status, ideas ve run komutları. İlk gece için dry-run ile planı görüp tek görevle küçük bir deneme yapmayı gösteriyoruz. Sonra bir gecenin nasıl geçtiğine bakıyoruz. Fikirler toplanıyor, bir ajan bu gecenin işlerini seçiyor, her fikir sorularla netleşip bir SPEC dosyasına dönüyor, ajanlar aynı anda kuruyor. Bir ajanın limiti dolunca işini kaydediyor, öteki ajan NOTES dosyasından devralıyor, kota yenilenince ilk ajan geri geliyor. En sonda maliyet ve güvenlik tarafında bilmen gerekenleri konuşuyoruz.",
+   "Bilmen gerekenler. Ayrı bir API anahtarı istemiyor, bilgisayarında kurulu ajanları senin hesaplarınla çalıştırıyor. README'ye göre ek ücret çıkmaması için ücretli aşım (overage) kapalı olmalı. Claude ve Gemini kalan kotasını bildirmiyor, onlar limit mesajı gelene kadar çalışıyor. --reserve ile sabaha kota bırakmak, kullanımını bildiren ajanlarda işe yarıyor (Codex gibi). Gece boyunca bilgisayarı uyanık tutuyor, laptop şarjda ve kapağı açık kalmalı. Tarama senin bilgisayarında yapılıyor, seçen ajana kısa parçalar gidiyor, anahtar, şifre ve e-posta adresleri önceden siliniyor.",
+   "Güvenlik. Her ajana push yapma, yayınlama, para harcama talimatı veriliyor, ama çoğu ajanda bu bir talimattan ibaret. Claude Code'da git push, gh, npm publish ve cargo publish engelli, ama README'ye göre bu engel aşılabiliyor: pnpm publish ya da sh -c 'git push' gibi komutlar geçiyor. İsteğe bağlı sandbox ayarı var, varsayılan kapalı. Codex kendi korumalı alanında, internet açık çalışıyor. Gemini, Cursor, Aider, Grok, OpenCode gibi ajanlar hiçbir engel olmadan başlıyor. Senin repolarındaki düzeltmeler yerel bir dalda kalıyor, sleepytoken push etmiyor. Gözetimsiz çalıştığını unutma, ilk geceyi küçük tut.",
+   "Kripto uyarısı. Projenin bir coin'i ya da token'ı yok, hiç olmayacak. Adını kullanan bir token görürsen geliştirici çıkarmadı, README açıkça \"alma\" diyor.",
+   "Lisans MIT, ücretsiz ve açık kaynak."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:54",
+    "title": "Kurulum"
+   },
+   {
+    "at": "2:15",
+    "title": "Bir gece nasıl geçiyor"
+   },
+   {
+    "at": "3:27",
+    "title": "Bilmen gerekenler"
+   },
+   {
+    "at": "4:32",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Kurulum: brew install sleepytoken",
+   "ya da: npm install -g sleepytoken",
+   "ya da: cargo install sleepytoken",
+   "Ajanlar ve kalan kota: sleepytoken status",
+   "Seçeceği fikirler: sleepytoken ideas",
+   "Önce plan (ajan başlamaz): sleepytoken run --dry-run",
+   "Küçük bir gece: sleepytoken run --max-tasks 1 --until 07:30",
+   "Belirli bir iş: sleepytoken run \"research how every coding agent reports its usage limits\" --until 08:00",
+   "Sabah: sleepytoken report · sleepytoken replay · sleepytoken serve",
+   "Claude Code sandbox: ~/.sleepytoken/config.toml içinde [agents.claude] sandbox = true"
+  ],
+  "notes": [
+   "Görüntüler sleepytoken'dan: README'deki logo ve tanıtım görseli, README'deki örnek gece kaydı (docs/demo-night). Örnek gece kartları bu kayıttan Türkçeye çevrildi, gerçek bir gecenin sonucu olarak gösterilmiyor. Dört adım, status ve klasör kartları temsilî, README'den özetlendi. Terminal kartlarındaki komutlar README'den, ekrandaki çıktılar temsilî. sleepytoken'ı bu video için biz kurup çalıştırmadık. Yıldız sayısı GitHub, 24 Aralık 2026 (2.621)."
+  ],
+  "fetchedAt": "2027-01-01T14:22:16.058Z"
+ },
+ {
+  "id": "uzJn_emMf4o",
+  "repo": "blader/humanizer",
+  "intro": [
+   "\"I'm thrilled to announce… 🚀\" Yapay zekâ yazısı ilk cümleden belli olur. Humanizer açık kaynak (MIT) bir ajan becerisi. Wikipedia editörlerinin \"Signs of AI writing\" rehberindeki 26 kalıbı buluyor; sahte karşıtlıklar, tek cümlelik kapanışlar, derin görünen boş laflar ve zorla üçlüler bunlardan birkaçı. Sonra metni, söylediğini değiştirmeden insan diline çeviriyor.",
+   "Bu videoda Humanizer'ı Claude Code'a kuruyoruz, Codex gibi diğer ajanlara da kurabiliyorsun. Önce bir metinde, sonra bir dosyada kullanıyoruz. Son olarak çıktıyı kendi yazı sesine nasıl benzettiğini görüyoruz.",
+   "Humanizer okuyan insan için yazıyor, yapay zekâ dedektörlerini atlatmaya uğraşmıyor. README'ye göre dedektörler çıktının çoğunu hâlâ yakalıyor. Kalıplar İngilizce örneklerle anlatılmış, Türkçe metinde sonucu kendin kontrol et."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:26",
+    "title": "Neyi düzeltiyor"
+   },
+   {
+    "at": "0:59",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:23",
+    "title": "Kullanım"
+   },
+   {
+    "at": "1:49",
+    "title": "Dikkat"
+   },
+   {
+    "at": "2:18",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "Claude Code: /plugin marketplace add blader/humanizer · /plugin install humanizer@humanizer",
+   "Diğer ajanlar: npx skills add blader/humanizer --global --agent '*'",
+   "Kullanım: /humanizer [metin] · \"Humanize the prose in docs/launch-post.md\"",
+   "Kendi sesin: /humanizer → \"Here's a sample of my writing: …\" → \"Now humanize this text: …\""
+  ],
+  "notes": [
+   "Örnek metinleri blader/humanizer README'sinden, görüntüleri Wikipedia ve GitHub'dan aldım."
+  ],
+  "fetchedAt": "2027-01-01T14:22:16.643Z"
  }
 ]
