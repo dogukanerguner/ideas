@@ -1,0 +1,48 @@
+{
+  "id": "usemoss/moss",
+  "owner": "usemoss",
+  "name": "moss",
+  "fullName": "usemoss/moss",
+  "url": "https://github.com/usemoss/moss",
+  "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+  "homepage": "https://moss.dev",
+  "stars": 7670,
+  "forks": 3270,
+  "openIssues": 141,
+  "language": "Python",
+  "license": "BSD-2-Clause",
+  "topics": [
+    "ai-agents",
+    "ai-infra",
+    "inference",
+    "llm",
+    "openai-compatible",
+    "real-time",
+    "voice-ai"
+  ],
+  "createdAt": "2025-10-04T22:36:49Z",
+  "pushedAt": "2026-12-29T15:34:34Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/197452566?v=4",
+  "readme": "Low-latency LLM inference with built-in retrieval for real-time and long-running agents. Get project credentials · Run the quickstart · Benchmarks · Use an existing OpenAI client · Pricing Sign up, then copy the project id and key from the API keys page. Calls are billed against the project's credits; see pricing.",
+  "category": "llm",
+  "categories": [
+    "llm",
+    "ai-agents"
+  ],
+  "tags": [
+    "ai-agents",
+    "ai-infra",
+    "inference",
+    "llm",
+    "openai-compatible",
+    "real-time",
+    "voice-ai",
+    "typescript",
+    "python",
+    "openai",
+    "realtime"
+  ],
+  "addedAt": "2027-01-01T14:21:43.542Z",
+  "updatedAt": "2027-01-01T14:21:43.542Z"
+}
