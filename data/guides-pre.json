@@ -41,8 +41,57 @@
    "curl -fsSL https://openclaw.ai/install.sh | bash"
   ],
   "notes": [],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
+ },
+ {
+  "repo": "musistudio/claude-code-router",
+  "title": "Claude Code Ücretsiz Nasıl Kullanılır? Claude Code Router ile OpenRouter Ücretsiz Modeller",
+  "licenseParas": [
+   "Claude Code'u ücretsiz kullanmanın bir yolu bu videoda. Claude Code Router nedir, nasıl kurulur, OpenRouter'daki ücretsiz bir model Claude Code'a nasıl bağlanır, adım adım anlatıyorum. Claude Code Router (CCR) MIT lisanslı, ücretsiz ve açık kaynak. Bilgisayarında bir ağ geçidi çalıştırıyor, Claude Code'un isteklerini senin seçtiğin sağlayıcıya ve modele gönderiyor."
+  ],
+  "intro": [
+   "Claude Code'u ücretsiz kullanmanın bir yolu bu videoda. Claude Code Router nedir, nasıl kurulur, OpenRouter'daki ücretsiz bir model Claude Code'a nasıl bağlanır, adım adım anlatıyorum. Claude Code Router (CCR) MIT lisanslı, ücretsiz ve açık kaynak. Bilgisayarında bir ağ geçidi çalıştırıyor, Claude Code'un isteklerini senin seçtiğin sağlayıcıya ve modele gönderiyor.",
+   "Router ücretsiz, model ücretini seçtiğin sağlayıcı belirliyor. Videoda OpenRouter'ın adı \":free\" ile biten modellerini kullanıyoruz. OpenRouter belgelerine göre bu modellerde dakikada 20 istek sınırı var. Hiç kredi almadıysan günde 50, en az 10 kredi aldıysan günde 1000 istek atabiliyorsun. Claude Code tek bir görevde çok istek atabildiği için 50 istek çabuk biter. Ücretsiz model listesi de değişiyor. Videodaki liste ve örnek model (z-ai/glm-5.3:free) 01.01.2027 tarihli.",
+   "Önce router'ın nasıl çalıştığına bakıyoruz. Sonra masaüstü uygulamasını ya da npm sürümünü kuruyor, OpenRouter'ı sağlayıcı olarak ekliyoruz. Claude Code profilini açıyor, Fable, Opus, Sonnet ve Haiku alanlarına da aynı ücretsiz modeli veriyoruz. Sonra /model ve Logs ekranıyla isteğin ücretsiz modele gittiğini kontrol ediyoruz. Yıldız sayısı 01.01.2027 tarihli.",
+   "Benzer araçlar:"
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Giriş"
+   },
+   {
+    "at": "0:35",
+    "title": "Nasıl çalışıyor"
+   },
+   {
+    "at": "1:02",
+    "title": "Kurulum"
+   },
+   {
+    "at": "1:49",
+    "title": "Ücretsiz modeli bağla"
+   },
+   {
+    "at": "2:33",
+    "title": "Claude Code'u aç"
+   },
+   {
+    "at": "3:33",
+    "title": "Sınırlar ve maliyet"
+   },
+   {
+    "at": "4:28",
+    "title": "Kapanış"
+   }
+  ],
+  "commands": [
+   "# Masaüstü uygulaması (önerilen): GitHub'daki Releases sayfasından Windows, macOS ya da Linux sürümü"
+  ],
+  "notes": [],
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "blader/humanizer",
@@ -88,8 +137,8 @@
   "notes": [
    "Örnek metinleri blader/humanizer README'sinden, görüntüleri Wikipedia ve GitHub'dan aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "lemomo-ai/lemo-opuscar",
@@ -142,8 +191,8 @@
   "notes": [
    "Film görüntüleri: Lemo-Opuscar demo filmleri (Opuscar 98, Swiss Motion Graphics), LemoLab × Claude, CC BY 4.0. Galeri ekranı lemomo-ai.github.io/lemo-opuscar."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "agricidaniel/claude-seo",
@@ -194,8 +243,8 @@
   "notes": [
    "Görüntüleri claude-seo README'sinden ve claude-seo.md sitesinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "openai/codex",
@@ -246,8 +295,8 @@
   "notes": [
    "Görüntüleri openai/codex README'sinden ve Codex belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "kajisho5/ffmpeg-skill",
@@ -294,8 +343,8 @@
   "notes": [
    "Görüntüleri ffmpeg-skill README'sinden ve kajisho5.github.io/ffmpeg-skill sitesinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "anomalyco/opencode",
@@ -343,8 +392,8 @@
   "notes": [
    "Görüntüleri anomalyco/opencode README'sinden ve opencode.ai sitesinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "f/prompts.chat",
@@ -389,8 +438,8 @@
   "notes": [
    "Görüntüleri prompts.chat sitesinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "open-webui/open-webui",
@@ -440,8 +489,8 @@
   "notes": [
    "Demo görüntülerini Open WebUI README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "upstash/context7",
@@ -485,8 +534,8 @@
   "notes": [
    "Görüntüleri context7.com sitesinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "remotion-dev/remotion",
@@ -531,8 +580,8 @@
   "notes": [
    "Görüntüleri remotion-dev/remotion README'sinden, remotion.dev sitesinden ve bu kanalın kendi videosundan aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "openai/whisper",
@@ -575,8 +624,8 @@
   "notes": [
    "Diyagramı ve ölçümleri openai/whisper README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "doorlessai/stickman-video-director",
@@ -617,8 +666,8 @@
   "notes": [
    "Örnek videoları kaomei/stickman-video-director README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "firecrawl/firecrawl",
@@ -668,8 +717,8 @@
   "notes": [
    "Görselleri firecrawl/firecrawl README'sinden ve firecrawl.dev sitesinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "ggml-org/llama.cpp",
@@ -713,8 +762,8 @@
   "notes": [
    "Görselleri ggml-org/llama.cpp README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "mem0ai/mem0",
@@ -761,8 +810,8 @@
   "notes": [
    "Görselleri mem0ai/mem0 README'sinden ve belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "excalidraw/excalidraw",
@@ -806,8 +855,8 @@
   "notes": [
    "Örnek Mermaid: flowchart TD A[Fikir] -->|taslak| B[Tasarım] B --> C{Ekip onayladı mı?} C -->|evet| D[Kodla] C -->|hayır| B D --> E[Yayına al]"
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "cloudflare/security-audit-skill",
@@ -850,8 +899,8 @@
   "notes": [
    "Görselleri Cloudflare Blog'daki \"Build your own vulnerability harness\" yazısından aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "zarazhangrui/frontend-slides",
@@ -894,8 +943,8 @@
   "notes": [
    "Görselleri zarazhangrui/frontend-slides README demosundan ve beautiful-html-templates (MIT) ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "louislam/uptime-kuma",
@@ -939,8 +988,8 @@
   "notes": [
    "Görselleri louislam/uptime-kuma README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "e2b-dev/e2b",
@@ -989,8 +1038,8 @@
    "Kendi sunucunda: github.com/e2b-dev/runtime (Terraform · AWS, GCP, Azure, Linux)"
   ],
   "notes": [],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "nocodb/nocodb",
@@ -1036,8 +1085,8 @@
   "notes": [
    "Görselleri nocodb/nocodb README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "feitangyuan/onetake",
@@ -1082,8 +1131,8 @@
   "notes": [
    "Videodaki filmler (domino, onetake launch, onetake 2.0, clawd) feitangyuan/onetake reposundaki örnek filmlerdir."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "leonxlnx/earshot",
@@ -1130,8 +1179,8 @@
   "notes": [
    "Görselleri ve sesler earshot tanıtım videosundan ve earshot sitesinden (earshot'un ürettiği örnek sesler) aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "usebruno/bruno",
@@ -1175,8 +1224,8 @@
   "notes": [
    "Görselleri usebruno/bruno README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "docling-project/docling",
@@ -1222,8 +1271,8 @@
   "notes": [
    "Görselleri docling-project/docling belgelerinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "twentyhq/twenty",
@@ -1269,8 +1318,8 @@
   "notes": [
    "Görselleri twentyhq/twenty README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "infiniflow/ragflow",
@@ -1315,8 +1364,8 @@
   "notes": [
    "Görselleri infiniflow/ragflow README demolarından aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "jesseduffield/lazygit",
@@ -1358,8 +1407,8 @@
   "notes": [
    "Görüntüleri jesseduffield/lazygit README demolarından aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "astral-sh/uv",
@@ -1407,8 +1456,8 @@
   "notes": [
    "Görseller astral-sh/uv README'sinden; terminal çıktıları kendi makinemde çalıştırdığım komutlardan."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "gradio-app/gradio",
@@ -1454,8 +1503,8 @@
    "Otomatik yenileme: gradio app.py · Sohbetle düzenle: gradio --vibe app.py"
   ],
   "notes": [],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "karpathy/nanochat",
@@ -1500,8 +1549,8 @@
   "notes": [
    "Görselleri ve sohbet örneği karpathy/nanochat README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "coollabsio/coolify",
@@ -1542,8 +1591,8 @@
   "notes": [
    "Görselleri coollabsio/coolify README ekran görüntülerinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "junegunn/fzf",
@@ -1586,8 +1635,8 @@
   "notes": [
    "Görselleri junegunn/fzf README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "starship/starship",
@@ -1632,8 +1681,8 @@
   "notes": [
    "Görüntüleri starship/starship README demosundan aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "coder/code-server",
@@ -1675,8 +1724,8 @@
   "notes": [
    "Görselleri coder/code-server README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "shadcn-ui/ui",
@@ -1719,8 +1768,8 @@
   "notes": [
    "Görselleri ui.shadcn.com'dan aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -1761,8 +1810,8 @@
   "notes": [
    "Görselleri ve tasarım sistemi örneği (Serenity Spa) nextlevelbuilder/ui-ux-pro-max-skill README'sinden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "ajeetdsouza/zoxide",
@@ -1805,8 +1854,8 @@
   "notes": [
    "Görüntüleri ajeetdsouza/zoxide README demosundan aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "charmbracelet/gum",
@@ -1848,8 +1897,8 @@
   "notes": [
    "Görüntüleri charmbracelet/gum README demolarından aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "burntsushi/ripgrep",
@@ -1897,8 +1946,8 @@
    "-r sadece ekrandaki çıktıyı değiştiriyor, dosyalarına asla dokunmuyor."
   ],
   "notes": [],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "fastapi/fastapi",
@@ -1939,8 +1988,8 @@
   "notes": [
    "Görüntüleri kendi testimden aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "duckdb/duckdb",
@@ -1991,8 +2040,8 @@
    "Veritabanını dosyada tut: duckdb my_database.duckdb"
   ],
   "notes": [],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "vitejs/vite",
@@ -2034,8 +2083,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve vite.dev'den aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "biomejs/biome",
@@ -2079,8 +2128,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve biomejs.dev'den aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "pnpm/pnpm",
@@ -2122,8 +2171,8 @@
   "notes": [
    "Görüntüleri kendi testimden ve pnpm.io'dan aldım."
   ],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "honojs/hono",
@@ -2169,8 +2218,8 @@
    "Node.js 18.14.1 ya da daha yeni bir sürüm gerekiyor. README'ye göre aynı Hono kodu Cloudflare Workers, Deno, Bun ve Node.js'te çalışıyor; Node.js'te sunucuyu @hono/node-server başlatıyor."
   ],
   "notes": [],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "electric-sql/pglite",
@@ -2216,8 +2265,8 @@
    "Ayrıca Postgres sunucusu ya da Docker kurman gerekmiyor. PGlite, Postgres'in WASM derlemesi ve pgvector gibi eklentileri de destekliyor."
   ],
   "notes": [],
-  "readmeCheckedAt": "2027-01-01T09:47:24.483Z",
-  "fetchedAt": "2027-01-01T09:47:24.483Z"
+  "readmeCheckedAt": "2027-01-01T10:33:49.783Z",
+  "fetchedAt": "2027-01-01T10:33:49.783Z"
  },
  {
   "repo": "earendil-works/pi",
