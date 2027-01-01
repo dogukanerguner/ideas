@@ -25,9 +25,9 @@
   "archived": false,
   "avatar": "https://avatars.githubusercontent.com/u/252820863?v=4",
   "readme": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference.",
-  "category": "mobile-desktop",
+  "category": "ai-agents",
   "categories": [
-    "mobile-desktop"
+    "ai-agents"
   ],
   "tags": [
     "ai",
@@ -40,6 +40,5 @@
     "typescript"
   ],
   "addedAt": "2027-01-01T08:05:18.630Z",
-  "updatedAt": "2027-01-01T08:05:18.630Z",
-  "note": "Türkçe YouTube aramasında talep var (kurulum sorguları), kurulum videosu planlanıyor."
+  "updatedAt": "2027-01-01T08:05:18.630Z"
 }
