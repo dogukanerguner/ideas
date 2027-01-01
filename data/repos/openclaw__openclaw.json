@@ -1,0 +1,45 @@
+{
+  "id": "openclaw/openclaw",
+  "owner": "openclaw",
+  "name": "openclaw",
+  "fullName": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw",
+  "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+  "homepage": "https://openclaw.ai",
+  "stars": 397223,
+  "forks": 83354,
+  "openIssues": 10152,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai",
+    "assistant",
+    "crustacean",
+    "molty",
+    "openclaw",
+    "own-your-data",
+    "personal"
+  ],
+  "createdAt": "2025-11-24T10:16:47Z",
+  "pushedAt": "2027-01-01T08:03:18Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/252820863?v=4",
+  "readme": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference.",
+  "category": "mobile-desktop",
+  "categories": [
+    "mobile-desktop"
+  ],
+  "tags": [
+    "ai",
+    "assistant",
+    "crustacean",
+    "molty",
+    "openclaw",
+    "own-your-data",
+    "personal",
+    "typescript"
+  ],
+  "addedAt": "2027-01-01T08:05:18.630Z",
+  "updatedAt": "2027-01-01T08:05:18.630Z",
+  "note": "Türkçe YouTube aramasında talep var (kurulum sorguları), kurulum videosu planlanıyor."
+}
