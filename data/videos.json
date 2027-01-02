@@ -1309,8 +1309,9 @@
   "repo": "lemomo-ai/lemo-opuscar",
   "label": "Opuscar · Bu Filmi Kod Yaptı",
   "date": "2027-01-02T18:00:00+03:00",
-  "title": null,
-  "public": false
+  "title": "Lemo Opuscar Kurulum: Claude Code ile Kod Yazarak Film Çek (99 Film Stili, Açık Kaynak)",
+  "public": true,
+  "maxres": true
  },
  {
   "id": "0AsMPYzXTdY",
